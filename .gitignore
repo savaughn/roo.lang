@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+*.o
+*.elf
+*.eng
+*.cue
+*.iso
+*.bin
+*.img
+*.zip
+/build/
+/dist/
+/toolchain/src/
+/toolchain/build/
+/toolchain/sh-elf/

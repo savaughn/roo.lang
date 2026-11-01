@@ -1,0 +1,10 @@
+image = "hissatsu.cue" # Supply the local image with --image.
+blob = "../../runtime/entry.bin"
+symbol_elf = "../../runtime/entry.elf"
+script = "script.csv"
+encoding = "shift_jis"
+
+[[patch]]
+address = "0x0603abac"
+original_hex = "06046f50"
+new_string = "menu_play"
