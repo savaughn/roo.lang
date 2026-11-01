@@ -9,6 +9,9 @@ The current tools run from the command line. A planned GUI will let
 contributors edit translations and subtitle timing and build packs using
 the same build tools. The GUI is not implemented yet.
 
+### Subtitle overlay to stock jp rom
+<img width="330" height="240" alt="mkr-sub" src="https://github.com/user-attachments/assets/32db4c08-ef03-4125-9bb2-58856380823b" />
+
 ## Build the tested Rayearth pack
 
 Requires Python 3.11 or newer and the SH-2 toolchain. On macOS,
