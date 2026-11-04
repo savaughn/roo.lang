@@ -1,0 +1,116 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE02/EV004.MSG",
+  "rows": [
+    {
+      "id": "STAGE02/EV004.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Japanese read from local glyph bitmaps; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:1:0",
+      "original": "",
+      "text": "too",
+      "note": "Fragmentary source text; translated as written.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:3:0",
+      "original": "",
+      "text": "?",
+      "note": "Glyph is unclear in the local bitmap; reading and translation are uncertain.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE02/EV004.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "Punctuation preserved.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:0",
+      "original": "",
+      "text": "A child? How rude!",
+      "note": "Japanese read from local glyph bitmaps; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:1",
+      "original": "",
+      "text": "You're the one who",
+      "note": "Japanese read from local glyph bitmaps; this line continues in the next source run. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:2",
+      "original": "",
+      "text": "looks like a child!",
+      "note": "Japanese read from local glyph bitmaps; English completes the previous source run. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:3",
+      "original": "",
+      "text": "I’m 745 years old!",
+      "note": "Age reading confirmed from the local glyph bitmaps; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:4",
+      "original": "",
+      "text": "Eeeeh?!",
+      "note": "Japanese read from local glyph bitmaps; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:5",
+      "original": "",
+      "text": "Who are you, anyway?",
+      "note": "Japanese read from local glyph bitmaps; interpunct preserved as a pause.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:6",
+      "original": "",
+      "text": "I am Clef, the Master Mage.",
+      "note": "Corrected OCR ※師 to 導師 using the local glyphs, including 導 in the next line; name spelling follows existing Rayearth text drafts.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:7",
+      "original": "",
+      "text": "I am here to guide you.",
+      "note": "Corrected OCR ※ to 導, supported by the same glyph in the preceding source line. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:8",
+      "original": "",
+      "text": "You cannot go",
+      "note": "Japanese read from local glyph bitmaps; this line continues in the next source runs. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:9",
+      "original": "",
+      "text": "back to your world",
+      "note": "Corrected OCR 異 to 帰 by context; character reading remains an inference from the local bitmap. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE02/EV004.MSG:5:10",
+      "original": "",
+      "text": "until you save Cephiro.",
+      "note": "Corrected OCR 散 to 救 by context; character reading remains an inference from the local bitmap. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    }
+  ]
+}

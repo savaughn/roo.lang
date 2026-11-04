@@ -1,0 +1,484 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "ADV/INITMES.BIN",
+  "rows": [
+    {
+      "id": "ADV/INITMES.BIN:0:0",
+      "original": "",
+      "text": "Console backup RAM is not ready.",
+      "note": "Corrected OCR 卒備 to 準備 from the font strip.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:0:1",
+      "original": "",
+      "text": "In the Sega Saturn console’s",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:0:2",
+      "original": "",
+      "text": "data management screen,",
+      "note": "Corrected OCR 営理 to 管理.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:0:3",
+      "original": "",
+      "text": "please erase all saved data.",
+      "note": "Corrected OCR 記飯 to 記録.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:1:0",
+      "original": "",
+      "text": "If you start now, you cannot save.",
+      "note": "Corrected OCR 番く/記飯/セープ to 書く/記録/セーブ.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:1:1",
+      "original": "",
+      "text": "Start the game anyway?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:1:2",
+      "original": "",
+      "text": "Yes",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:1:3",
+      "original": "",
+      "text": "No",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:2:0",
+      "original": "",
+      "text": "Really?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:2:1",
+      "original": "",
+      "text": "If that is what you want...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:2:2",
+      "original": "",
+      "text": "Let’s start the game.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:0",
+      "original": "",
+      "text": "To write in your journal,",
+      "note": "Corrected OCR 番く to 書く.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:1",
+      "original": "",
+      "text": "(save your progress),",
+      "note": "Corrected OCR 記飯 to 記録.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:2",
+      "original": "",
+      "text": "you need 200 free blocks.",
+      "note": "Unit is not stated in this text; rendered as blocks is an inference from Saturn save data.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:3",
+      "original": "",
+      "text": "In the Sega Saturn console’s",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:4",
+      "original": "",
+      "text": "data management screen,",
+      "note": "Corrected OCR 営理 to 管理.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:5",
+      "original": "",
+      "text": "erase data from another game, or...",
+      "note": "Visually read 他のゲーム; OCR 地のグーム is wrong.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:6",
+      "original": "",
+      "text": "copy the data to",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:7",
+      "original": "",
+      "text": "cartridge RAM, then",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:3:8",
+      "original": "",
+      "text": "and restart the game.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:4:0",
+      "original": "",
+      "text": "The journal (game data)",
+      "note": "Corrected OCR 記飯/グーム.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:4:1",
+      "original": "",
+      "text": "could not be",
+      "note": "Corrected OCR 長み込む to 読み込む.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:4:2",
+      "original": "",
+      "text": "read correctly.",
+      "note": "Continuation of the preceding line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:5:0",
+      "original": "",
+      "text": "Could not save to the journal.",
+      "note": "Corrected OCR 番く/記飯/セープ.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:5:1",
+      "original": "",
+      "text": "Please try again.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:6:0",
+      "original": "",
+      "text": "Console RAM",
+      "note": "Removed layout spaces from OCR.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:7:0",
+      "original": "",
+      "text": "Cartridge RAM",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:8:0",
+      "original": "",
+      "text": "Unavailable",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:9:0",
+      "original": "",
+      "text": "Empty journal",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:10:0",
+      "original": "",
+      "text": "Tokyo Tower",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:14:0",
+      "original": "",
+      "text": "Guru’s House",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:16:0",
+      "original": "",
+      "text": "Forest of Silence",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:17:0",
+      "original": "",
+      "text": "Legendary Spring Eterna",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:18:0",
+      "original": "",
+      "text": "Poliz, Veil of Magic",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:19:0",
+      "original": "",
+      "text": "Cave of Invitation",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:22:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Romanization of タフロン is tentative.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:23:0",
+      "original": "",
+      "text": "Cavern of Eternal Ice",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:24:0",
+      "original": "",
+      "text": "Rosen of the White Ice",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:26:0",
+      "original": "",
+      "text": "Cave of Bewilderment",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:27:0",
+      "original": "",
+      "text": "Rosen of the White Ice",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:28:0",
+      "original": "",
+      "text": "Crimson Tunnel",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:29:0",
+      "original": "",
+      "text": "Aiai of the Mirage",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:30:0",
+      "original": "",
+      "text": "Hall of Flame",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:35:0",
+      "original": "",
+      "text": "Riley at the Tree of Life",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:36:0",
+      "original": "",
+      "text": "Tree of Life",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:37:0",
+      "original": "",
+      "text": "Rakataku Great Falls",
+      "note": "Romanization of ラカタク is provisional.",
+      "readingStatus": "tentative"
+    },
+    {
+      "id": "ADV/INITMES.BIN:38:0",
+      "original": "",
+      "text": "Secret Great Cave",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:42:0",
+      "original": "",
+      "text": "Requide of the Distant Lake",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:43:0",
+      "original": "",
+      "text": "Eastern Forest",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:44:0",
+      "original": "",
+      "text": "Aeria, the Hanging Garden",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:45:0",
+      "original": "",
+      "text": "Labyrinth of Azure Clouds",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:48:0",
+      "original": "",
+      "text": "Rustling Forest",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:49:0",
+      "original": "",
+      "text": "Volcano Where Truth Sleeps",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:50:0",
+      "original": "",
+      "text": "Zagato Castle",
+      "note": "Corrected OCR 域 to 城.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:52:0",
+      "original": "",
+      "text": "Rainbow Old Man’s Shop",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:54:0",
+      "original": "",
+      "text": "Legendary Cape",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:56:0",
+      "original": "",
+      "text": "Great Cauldron",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:57:0",
+      "original": "",
+      "text": "Aiai of the Mirage",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:58:0",
+      "original": "",
+      "text": "Riley at the Tree of Life",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:59:0",
+      "original": "",
+      "text": "Poliz, Veil of Magic",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:74:0",
+      "original": "",
+      "text": "Rustling Forest",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:77:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Romanization of タフロン is tentative.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:79:0",
+      "original": "",
+      "text": "Guru’s House",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:81:0",
+      "original": "",
+      "text": "Quiet Sea",
+      "note": "Reviewed against source glyphs with low/high palette indices separated; original solid mask obscured kanji. Location names are our translation, not verified official English names.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:82:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Romanization of タフロン is tentative.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:83:0",
+      "original": "",
+      "text": "Riley Outskirts",
+      "note": "Place-name rendering is provisional.",
+      "readingStatus": "tentative"
+    },
+    {
+      "id": "ADV/INITMES.BIN:84:0",
+      "original": "",
+      "text": "Western Forest",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "ADV/INITMES.BIN:85:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Romanization of タフロン is tentative.",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}

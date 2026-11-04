@@ -1,0 +1,43 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE41/EV08D.MSG",
+  "rows": [
+    {
+      "id": "STAGE41/EV08D.MSG:5:0",
+      "original": "",
+      "text": "Princess Emeraude!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV08D.MSG:5:1",
+      "original": "",
+      "text": "Please calm down!",
+      "note": "OCR is uncertain; likely asks Emeraude to calm down.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV08D.MSG:5:2",
+      "original": "",
+      "text": "Please listen to",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV08D.MSG:5:3",
+      "original": "",
+      "text": "what we have to say!",
+      "note": "OCR verb is uncertain; translated as “listen to us.”",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV08D.MSG:6:0",
+      "original": "",
+      "text": "Princess Emeraude!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

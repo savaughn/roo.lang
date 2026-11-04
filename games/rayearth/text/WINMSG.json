@@ -1,0 +1,1488 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "WINMSG.BIN",
+  "rows": [
+    {
+      "id": "WINMSG.BIN:0:0",
+      "original": "",
+      "text": "【Flame Arrow】 A fireball pierces foes,",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 0,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:0:1",
+      "original": "",
+      "text": "flying straight ahead.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 0,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:1:0",
+      "original": "",
+      "text": "【Red Lightning】 A powerful lightning spell.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 1,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:1:1",
+      "original": "",
+      "text": "Enemies it hits are paralyzed.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 1,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:2:0",
+      "original": "",
+      "text": "【Flash】 The strongest attack spell; it deals heavy damage to every enemy.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 2,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:3:0",
+      "original": "",
+      "text": "【Water Dragon】 A powerful torrent sweeps enemies away.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 3,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:4:0",
+      "original": "",
+      "text": "【Azure Tornado】 Whip up a tornado and send nearby enemies flying.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 4,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:5:0",
+      "original": "",
+      "text": "【Ice Arrow】 Fire ice at your foes,",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 5,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:5:1",
+      "original": "",
+      "text": "and freeze them solid.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 5,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:6:0",
+      "original": "",
+      "text": "【Healing Wind】 All three party members",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 6,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:6:1",
+      "original": "",
+      "text": "recover HP at once.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 6,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:7:0",
+      "original": "",
+      "text": "【Storm Gale】 Summon a fierce gust",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 7,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:7:1",
+      "original": "",
+      "text": "to blow your enemies away.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 7,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:8:0",
+      "original": "",
+      "text": "【Protective Wind】 Wrap yourself in wind and",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 8,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:8:1",
+      "original": "",
+      "text": "float. Enemy attacks cannot touch you.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 8,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:9:0",
+      "original": "",
+      "text": "Hikaru Shidou   Age 14   Type O",
+      "note": "User-approved name spelling: Hikaru Shidou; current official anime character page https://rayearth-anime.com/character/. USA game record 9 also spells Shidou.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 9,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:9:1",
+      "original": "",
+      "text": "Hikaru Shidou   Aries",
+      "note": "User-approved name spelling: Hikaru Shidou; current official anime character page https://rayearth-anime.com/character/. USA game record 9 also spells Shidou.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 9,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:10:0",
+      "original": "",
+      "text": "Umi Ryuzaki   Age 14   Type A",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 10,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:10:1",
+      "original": "",
+      "text": "Umi Ryuzaki   Cancer",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 10,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:11:0",
+      "original": "",
+      "text": "Fuu Hououji   Age 14   Type A",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 11,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:11:1",
+      "original": "",
+      "text": "Fuu Hououji   Sagittarius",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 11,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:12:0",
+      "original": "",
+      "text": "【Tidal Slash】",
+      "note": "Japanese 水流超破斬 checked against source glyphs; English ability name is a provisional natural rendering.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 12,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:12:1",
+      "original": "",
+      "text": "You can swim even in a stormy sea.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 12,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:13:0",
+      "original": "",
+      "text": "【Crushing Tackle】",
+      "note": "Japanese 重衝粉砕弾 checked against source glyphs; English ability name is provisional and reflects the body-slam description.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 13,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:13:1",
+      "original": "",
+      "text": "A powerful body slam can crush even rocks.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 13,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:14:0",
+      "original": "",
+      "text": "【Burst Sprint】",
+      "note": "Japanese 瞬発疾行脚 checked against source glyphs; English ability name is a provisional natural rendering.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 14,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:14:1",
+      "original": "",
+      "text": "You can hit top speed without a running start.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 14,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:15:0",
+      "original": "",
+      "text": "【Keep a Diary】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 15,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:15:1",
+      "original": "",
+      "text": "Write down everything that has happened so far.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 15,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:16:0",
+      "original": "",
+      "text": "【Travel Memories】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 16,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:16:1",
+      "original": "",
+      "text": "Read through your illustrated diary so far.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 16,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:17:0",
+      "original": "",
+      "text": "【Ask Clef】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 17,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:17:1",
+      "original": "",
+      "text": "Speak with Clef telepathically.",
+      "note": "Parent reviewed source glyphs in two-tone page 05: 念話, not 温泉. English draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 17,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:18:0",
+      "original": "",
+      "text": "【Items】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 18,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:18:1",
+      "original": "",
+      "text": "View and use your items.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 18,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:19:0",
+      "original": "",
+      "text": "【Settings】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 19,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:19:1",
+      "original": "",
+      "text": "Change various settings.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 19,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:20:0",
+      "original": "",
+      "text": "Slow text. A/C: OK  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 20,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:21:0",
+      "original": "",
+      "text": "Normal text. A/C: OK  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 21,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:22:0",
+      "original": "",
+      "text": "Display messages quickly.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 22,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:22:1",
+      "original": "",
+      "text": "A/C: Confirm  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 22,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:23:0",
+      "original": "",
+      "text": "Set sound to stereo.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 23,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:23:1",
+      "original": "",
+      "text": "A/C: Confirm  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 23,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:24:0",
+      "original": "",
+      "text": "Set sound to mono.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 24,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:24:1",
+      "original": "",
+      "text": "A/C: Confirm  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 24,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:25:0",
+      "original": "",
+      "text": "Change the button layout.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 25,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:25:1",
+      "original": "",
+      "text": "A/C: Confirm  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 25,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:26:0",
+      "original": "",
+      "text": "Use the D-pad to pick a layout!",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 26,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:26:1",
+      "original": "",
+      "text": "A/C: Confirm  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 26,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:27:0",
+      "original": "",
+      "text": "Settings changed!",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 27,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:27:1",
+      "original": "",
+      "text": "Press any button.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 27,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:28:0",
+      "original": "",
+      "text": "Which one should I write in?",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 28,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:28:1",
+      "original": "",
+      "text": "Up/Down: Pick  A/C: OK  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 28,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:29:0",
+      "original": "",
+      "text": "Which one shall it be?",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 29,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:29:1",
+      "original": "",
+      "text": "Up/Down: Pick  A/C: OK  B: Back",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 29,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:30:0",
+      "original": "",
+      "text": "Saved.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 30,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:31:0",
+      "original": "",
+      "text": "Continue the adventure",
+      "note": "Parent reviewed source glyphs in two-tone page 08: 冒険, not 日記. English draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 31,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:31:1",
+      "original": "",
+      "text": "Call it a day",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 31,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:32:0",
+      "original": "",
+      "text": "【Healing Potion】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 32,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:32:1",
+      "original": "",
+      "text": "A potion that restores you completely.",
+      "note": "Source says 何でもばっちり回復する薬; exact in-game effects not tested.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 32,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:33:0",
+      "original": "",
+      "text": "【Red Key】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 33,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:33:1",
+      "original": "",
+      "text": "Opens red doors.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 33,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:34:0",
+      "original": "",
+      "text": "【Blue Key】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 34,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:34:1",
+      "original": "",
+      "text": "Opens blue doors.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 34,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:35:0",
+      "original": "",
+      "text": "【Green Key】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 35,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:35:1",
+      "original": "",
+      "text": "Opens green doors.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 35,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:36:0",
+      "original": "",
+      "text": "【Presea’s Secret】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 36,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:36:1",
+      "original": "",
+      "text": "?",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 36,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:37:0",
+      "original": "",
+      "text": "【Rainbow Old Man’s Medal】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 37,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:37:1",
+      "original": "",
+      "text": "Proof that you collected every amulet.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 37,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:38:0",
+      "original": "",
+      "text": "【Black Diary】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 38,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:38:1",
+      "original": "",
+      "text": "????",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 38,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:39:0",
+      "original": "",
+      "text": "【Magic Potion】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 39,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:39:1",
+      "original": "",
+      "text": "A potion that fully restores MP.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 39,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:40:0",
+      "original": "",
+      "text": "【Western Medal】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 40,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:40:1",
+      "original": "",
+      "text": "A sparkling medal from the west.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 40,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:41:0",
+      "original": "",
+      "text": "【Eastern Medal】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 41,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:41:1",
+      "original": "",
+      "text": "A sparkling medal from the east.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 41,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:42:0",
+      "original": "",
+      "text": "【Riley’s Cure-All】",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 42,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:42:1",
+      "original": "",
+      "text": "A mysterious potion that cures anything.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 42,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:43:0",
+      "original": "",
+      "text": "【Magic Ring】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 43,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:43:1",
+      "original": "",
+      "text": "A ring that speeds up MP recovery.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 43,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:44:0",
+      "original": "",
+      "text": "【Boo-Boo Sandals】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 44,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:44:1",
+      "original": "",
+      "text": "For some reason, these sandals sound like Mokona.",
+      "note": "Japanese glyphs reviewed; English name rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 44,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:45:0",
+      "original": "",
+      "text": "【Guiding Orb】 Escape from dungeons",
+      "note": "Japanese glyphs reviewed; English name rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 45,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:45:1",
+      "original": "",
+      "text": "with this mysterious orb.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 45,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:46:0",
+      "original": "",
+      "text": "【Rainbow Amulet】",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 46,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:46:1",
+      "original": "",
+      "text": "A delightful amulet to collect.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 46,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:47:0",
+      "original": "",
+      "text": "【Flame Mashin: Rayearth】",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 47,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:47:1",
+      "original": "",
+      "text": "The legendary Mashin who fights alongside Hikaru.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 47,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:48:0",
+      "original": "",
+      "text": "【Sea Mashin: Ceres】",
+      "note": "User-approved name spelling: Ceres; current official anime character page https://rayearth-anime.com/character/. USA game record 48 also spells Ceres.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 48,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:48:1",
+      "original": "",
+      "text": "The legendary Mashin who fights alongside Umi.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 48,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:49:0",
+      "original": "",
+      "text": "【Sky Mashin: Windom】",
+      "note": "User-approved current anime spelling: Windom; https://rayearth-anime.com/character/. USA game record 49 instead spells Windham.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 49,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:49:1",
+      "original": "",
+      "text": "The legendary Mashin who fights alongside Fuu.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 49,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:50:0",
+      "original": "",
+      "text": "【Legendary Mineral Escudo】",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 50,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:50:1",
+      "original": "",
+      "text": "A legendary mineral used to forge a weapon that grows.",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 50,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:51:0",
+      "original": "",
+      "text": "【Presea’s Embarrassing Secret 2】",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 51,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:51:1",
+      "original": "",
+      "text": "??",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 51,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:52:0",
+      "original": "",
+      "text": "【Presea’s Embarrassing Secret 3】",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 52,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:52:1",
+      "original": "",
+      "text": "???",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 52,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:53:0",
+      "original": "",
+      "text": "【Presea’s Embarrassing Secret 4】",
+      "note": "Japanese glyphs reviewed against two-tone source glyphs; English rendering is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 53,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:53:1",
+      "original": "",
+      "text": "????",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 53,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:54:0",
+      "original": "",
+      "text": "【Boo-Boo Sandals】 Equipped!",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 54,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:54:1",
+      "original": "",
+      "text": "A/C: Take off the sandals.",
+      "note": "Glyphs reviewed; English translated from the supplied game text.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 54,
+      "line": 1
+    },
+    {
+      "id": "WINMSG.BIN:55:0",
+      "original": "",
+      "text": "Cannot use this.",
+      "note": "Japanese glyphs reviewed; English place-name rendering is a provisional translation/transliteration.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 55,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:56:0",
+      "original": "",
+      "text": "Empty journal",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 56,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:57:0",
+      "original": "",
+      "text": "Tokyo Tower",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 57,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:61:0",
+      "original": "",
+      "text": "Guru’s House",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 61,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:62:0",
+      "original": "",
+      "text": "Rosen of the White Ice",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 62,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:63:0",
+      "original": "",
+      "text": "Forest of Silence",
+      "note": "Japanese glyphs reviewed; English place-name rendering is a provisional translation/transliteration.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 63,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:64:0",
+      "original": "",
+      "text": "Legendary Spring Eterna",
+      "note": "Japanese glyphs reviewed; English place-name rendering is a provisional translation/transliteration.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 64,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:65:0",
+      "original": "",
+      "text": "Poliz, Veil of Magic",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 65,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:66:0",
+      "original": "",
+      "text": "Cave of Invitation",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 66,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:67:0",
+      "original": "",
+      "text": "Aeria, the Hanging Garden",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 67,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:69:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 69,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:70:0",
+      "original": "",
+      "text": "Cavern of Eternal Ice",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 70,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:71:0",
+      "original": "",
+      "text": "Rosen of the White Ice",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 71,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:72:0",
+      "original": "",
+      "text": "Requide of the Distant Lake",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 72,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:73:0",
+      "original": "",
+      "text": "Cave of Bewilderment",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 73,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:74:0",
+      "original": "",
+      "text": "Rosen of the White Ice",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 74,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:75:0",
+      "original": "",
+      "text": "Wind Underground Passage",
+      "note": "Japanese glyphs reviewed; English place-name rendering is a provisional translation/transliteration.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 75,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:76:0",
+      "original": "",
+      "text": "Aiai of the Mirage",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 76,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:77:0",
+      "original": "",
+      "text": "Hall of Flame",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 77,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:82:0",
+      "original": "",
+      "text": "Riley at the Tree of Life",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 82,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:83:0",
+      "original": "",
+      "text": "Tree of Life",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 83,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:84:0",
+      "original": "",
+      "text": "Rakataku Great Falls",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 84,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:85:0",
+      "original": "",
+      "text": "Secret Great Cave",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 85,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:89:0",
+      "original": "",
+      "text": "Requide of the Distant Lake",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 89,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:90:0",
+      "original": "",
+      "text": "Eastern Forest",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 90,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:91:0",
+      "original": "",
+      "text": "Aeria, the Hanging Garden",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 91,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:92:0",
+      "original": "",
+      "text": "Labyrinth of Azure Clouds",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 92,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:95:0",
+      "original": "",
+      "text": "Rustling Forest",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 95,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:96:0",
+      "original": "",
+      "text": "Volcano Where Truth Sleeps",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 96,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:97:0",
+      "original": "",
+      "text": "Zagato Castle",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 97,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:99:0",
+      "original": "",
+      "text": "Rainbow Old Man’s Shop",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 99,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:101:0",
+      "original": "",
+      "text": "Legendary Cape",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 101,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:103:0",
+      "original": "",
+      "text": "Great Cauldron",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 103,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:104:0",
+      "original": "",
+      "text": "Aiai of the Mirage",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 104,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:105:0",
+      "original": "",
+      "text": "Riley at the Tree of Life",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 105,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:106:0",
+      "original": "",
+      "text": "Poliz, Veil of Magic",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 106,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:121:0",
+      "original": "",
+      "text": "Rustling Forest",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 121,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:124:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 124,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:126:0",
+      "original": "",
+      "text": "Guru’s House",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 126,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:128:0",
+      "original": "",
+      "text": "Quiet Sea",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 128,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:129:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 129,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:130:0",
+      "original": "",
+      "text": "Riley Outskirts",
+      "note": "Japanese glyphs reviewed; English place-name rendering is a provisional translation/transliteration.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 130,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:131:0",
+      "original": "",
+      "text": "Western Forest",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 131,
+      "line": 0
+    },
+    {
+      "id": "WINMSG.BIN:132:0",
+      "original": "",
+      "text": "Taflon by the Sea",
+      "note": "Japanese glyphs reviewed; English place-name rendering follows the reviewed shared label.",
+      "readingStatus": "glyph-reviewed",
+      "file": "WINMSG.BIN",
+      "record": 132,
+      "line": 0
+    }
+  ]
+}

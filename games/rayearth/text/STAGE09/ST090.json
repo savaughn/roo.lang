@@ -1,0 +1,4950 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE09/ST090.MSG",
+  "rows": [
+    {
+      "id": "STAGE09/ST090.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:5:0",
+      "original": "",
+      "text": "Eek!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:5:1",
+      "original": "",
+      "text": "What, it is not a monster?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:5:2",
+      "original": "",
+      "text": "That startled me!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:5:3",
+      "original": "",
+      "text": "This is Polly's Village.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:5:4",
+      "original": "",
+      "text": "Everyone is terrified of monsters.",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:0",
+      "original": "",
+      "text": "Eek!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:1",
+      "original": "",
+      "text": "...That was before...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:2",
+      "original": "",
+      "text": "We'd have been startled...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after a width check.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:3",
+      "original": "",
+      "text": "Apparently...",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:4",
+      "original": "",
+      "text": "a monster hunter...",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:5",
+      "original": "",
+      "text": "has appeared,",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:6",
+      "original": "",
+      "text": "who can drive monsters away.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:7",
+      "original": "",
+      "text": "Now this village of Polly",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:6:8",
+      "original": "",
+      "text": "can finally relax.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:7:0",
+      "original": "",
+      "text": "Hey, you useless",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:7:1",
+      "original": "",
+      "text": "people!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:7:2",
+      "original": "",
+      "text": "used to tremble at monsters,",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:7:3",
+      "original": "",
+      "text": "but this village of Poliz...",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:7:4",
+      "original": "",
+      "text": "is safe now, thanks to Rukino.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:8:0",
+      "original": "",
+      "text": "Polly's Village has completely",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:8:1",
+      "original": "",
+      "text": "returned to peace.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:8:2",
+      "original": "",
+      "text": "It is all thanks to Rukino!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:9:0",
+      "original": "",
+      "text": "Is it still that rough?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:9:1",
+      "original": "",
+      "text": "Monsters sometimes come",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:9:2",
+      "original": "",
+      "text": "right into the village.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:9:3",
+      "original": "",
+      "text": "Can it be helped?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:10:0",
+      "original": "",
+      "text": "Is it still that rough?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:10:1",
+      "original": "",
+      "text": "If those three",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:10:2",
+      "original": "",
+      "text": "from the rumors",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:10:3",
+      "original": "",
+      "text": "could drive the monsters away,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:10:4",
+      "original": "",
+      "text": "we would not have this problem.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:11:0",
+      "original": "",
+      "text": "The village will not",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:11:1",
+      "original": "",
+      "text": "be attacked anymore.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:11:2",
+      "original": "",
+      "text": "What a relief.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:12:0",
+      "original": "",
+      "text": "If nothing happens, it is",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:12:1",
+      "original": "",
+      "text": "lonely, too.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:12:2",
+      "original": "",
+      "text": "People are so greedy.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:13:0",
+      "original": "",
+      "text": "This is the village chief's house.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:13:1",
+      "original": "",
+      "text": "And I am in charge of security.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:14:0",
+      "original": "",
+      "text": "This is the village chief's house.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:14:1",
+      "original": "",
+      "text": "And I am in charge of security.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:14:2",
+      "original": "",
+      "text": "Monsters aren't my problem.",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context. Shortened after a width check.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:15:0",
+      "original": "",
+      "text": "This is the village chief's house.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:15:1",
+      "original": "",
+      "text": "And I am in charge of security.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:15:2",
+      "original": "",
+      "text": "Since the monsters disappeared,",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:15:3",
+      "original": "",
+      "text": "we can relax now.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:15:4",
+      "original": "",
+      "text": "...Probably.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:16:0",
+      "original": "",
+      "text": "This is the village chief's house.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:16:1",
+      "original": "",
+      "text": "And I am in charge of security.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:16:2",
+      "original": "",
+      "text": "I can work without worrying",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:16:3",
+      "original": "",
+      "text": "which makes me very happy.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:17:0",
+      "original": "",
+      "text": "A few monsters...",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:17:1",
+      "original": "",
+      "text": "did show up, but...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:17:2",
+      "original": "",
+      "text": "Rukino used to...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:17:3",
+      "original": "",
+      "text": "put up a barrier",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:17:4",
+      "original": "",
+      "text": "to keep them out.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:18:0",
+      "original": "",
+      "text": "Those three are supposed to...",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:18:1",
+      "original": "",
+      "text": "drive the monsters away.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:18:2",
+      "original": "",
+      "text": "No more tribute to Rukino!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:18:3",
+      "original": "",
+      "text": "anymore!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:19:0",
+      "original": "",
+      "text": "If Rukino really did slay them...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:19:1",
+      "original": "",
+      "text": "I'd owe him tribute...",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:19:2",
+      "original": "",
+      "text": "I could not skip it!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:20:0",
+      "original": "",
+      "text": "Hello, traveler.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:20:1",
+      "original": "",
+      "text": "Have we met before?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:21:0",
+      "original": "",
+      "text": "The sea is to the north,",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:21:1",
+      "original": "",
+      "text": "with a village nearby.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:21:2",
+      "original": "",
+      "text": "But lately, when people fish,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:21:3",
+      "original": "",
+      "text": "it seems they catch nothing...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:22:0",
+      "original": "",
+      "text": "The sea is to the north,",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:22:1",
+      "original": "",
+      "text": "with a village nearby.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:22:2",
+      "original": "",
+      "text": "Was it called Taflon?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:22:3",
+      "original": "",
+      "text": "I wonder if fish bite",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:22:4",
+      "original": "",
+      "text": "there now.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:0",
+      "original": "",
+      "text": "Rukino was not always",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:1",
+      "original": "",
+      "text": "like that.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:2",
+      "original": "",
+      "text": "He studied magic hard,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:3",
+      "original": "",
+      "text": "a hard worker, but...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:4",
+      "original": "",
+      "text": "he became so conceited...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:5",
+      "original": "",
+      "text": "the village called him a hero,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:6",
+      "original": "",
+      "text": "he lost sight of his old self,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:23:7",
+      "original": "",
+      "text": "or so it seems.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:24:0",
+      "original": "",
+      "text": "If they drive off the monsters,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:24:1",
+      "original": "",
+      "text": "Rukino will not be able",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:24:2",
+      "original": "",
+      "text": "to keep acting so high and mighty.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:25:0",
+      "original": "",
+      "text": "Did Rukino really slay",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:25:1",
+      "original": "",
+      "text": "the monsters in the cave?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:25:2",
+      "original": "",
+      "text": "I find it suspicious.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:26:0",
+      "original": "",
+      "text": "It seems Rukino",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:26:1",
+      "original": "",
+      "text": "has turned over a new leaf.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:27:0",
+      "original": "",
+      "text": "That boy has been staying",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:27:1",
+      "original": "",
+      "text": "in the village lately, but he",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:27:2",
+      "original": "",
+      "text": "does not talk to anyone.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:27:3",
+      "original": "",
+      "text": "Rukino's barrier started breaking",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:27:4",
+      "original": "",
+      "text": "once that boy appeared...",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:27:5",
+      "original": "",
+      "text": "I have a feeling...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:27:6",
+      "original": "",
+      "text": "or maybe I am imagining it.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:28:0",
+      "original": "",
+      "text": "The rumored",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:28:1",
+      "original": "",
+      "text": "three-person group",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:28:2",
+      "original": "",
+      "text": "is said to be twice my height,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:28:3",
+      "original": "",
+      "text": "a huge man!",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:28:4",
+      "original": "",
+      "text": "I would love to see him!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:29:0",
+      "original": "",
+      "text": "Rukino seems different now.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:29:1",
+      "original": "",
+      "text": "Even after defeating monsters,",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:29:2",
+      "original": "",
+      "text": "he never brags.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:29:3",
+      "original": "",
+      "text": "That is admirable.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:30:0",
+      "original": "",
+      "text": "Well, long time no see.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:30:1",
+      "original": "",
+      "text": "Have you been well?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:30:2",
+      "original": "",
+      "text": "Travel should be fun!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:31:0",
+      "original": "",
+      "text": "There is a cave outside the village...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:31:1",
+      "original": "",
+      "text": "monsters come from there,",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:31:2",
+      "original": "",
+      "text": "or so I hear.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:32:0",
+      "original": "",
+      "text": "There is a cave outside the village...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:32:1",
+      "original": "",
+      "text": "the three of them have already",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:32:2",
+      "original": "",
+      "text": "gone there, I wonder?",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:33:0",
+      "original": "",
+      "text": "There is a cave outside the village...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:33:1",
+      "original": "",
+      "text": "but there should be",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:33:2",
+      "original": "",
+      "text": "no monsters there now.",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:34:0",
+      "original": "",
+      "text": "There is a cave outside the village...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:34:1",
+      "original": "",
+      "text": "Even if you go there,",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:34:2",
+      "original": "",
+      "text": "you will find nothing now.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:34:3",
+      "original": "",
+      "text": "I said there is nothing there!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:34:4",
+      "original": "",
+      "text": "...Which means,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:34:5",
+      "original": "",
+      "text": "someone is bound to go anyway.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:35:0",
+      "original": "",
+      "text": "Hey, Magi... I mean,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:35:1",
+      "original": "",
+      "text": "Nice to meet you, big sisters.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:35:2",
+      "original": "",
+      "text": "How is your trip going?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:36:0",
+      "original": "",
+      "text": "The legendary...",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:36:1",
+      "original": "",
+      "text": "...are supposed to",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:36:2",
+      "original": "",
+      "text": "slay the monsters",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:36:3",
+      "original": "",
+      "text": "in this cave, apparently.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:36:4",
+      "original": "",
+      "text": "Can they really do",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:36:5",
+      "original": "",
+      "text": "something like that?",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:37:0",
+      "original": "",
+      "text": "Let us see what they can do.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:38:0",
+      "original": "",
+      "text": "Sigh... those were the days.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:38:1",
+      "original": "",
+      "text": "The skies were clear,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:38:2",
+      "original": "",
+      "text": "and monsters",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:38:3",
+      "original": "",
+      "text": "never appeared.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:38:4",
+      "original": "",
+      "text": "I wonder if something happened",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:38:5",
+      "original": "",
+      "text": "to Princess Emeraude.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:39:0",
+      "original": "",
+      "text": "Sigh... those were the days.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:39:1",
+      "original": "",
+      "text": "The skies were clear,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:39:2",
+      "original": "",
+      "text": "and monsters",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:39:3",
+      "original": "",
+      "text": "never appeared.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:39:4",
+      "original": "",
+      "text": "If they drive off the monsters,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:39:5",
+      "original": "",
+      "text": "maybe that peaceful life",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:39:6",
+      "original": "",
+      "text": "will return again.",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:40:0",
+      "original": "",
+      "text": "Thanks to Rukino,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:40:1",
+      "original": "",
+      "text": "monsters have stopped appearing",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:40:2",
+      "original": "",
+      "text": "in this area.",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:41:0",
+      "original": "",
+      "text": "Around here,",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:41:1",
+      "original": "",
+      "text": "monsters do not come out.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Original OCR is uncertain; village-protection context supports \"monsters do not come out\".",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:41:2",
+      "original": "",
+      "text": "Who was it we had to thank?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:41:3",
+      "original": "",
+      "text": "My memory's going.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:42:0",
+      "original": "",
+      "text": "Monsters are still out there!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Shortened after a width check.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:43:0",
+      "original": "",
+      "text": "Until the three of them",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:43:1",
+      "original": "",
+      "text": "drive away the monsters,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:43:2",
+      "original": "",
+      "text": "we are under a strict curfew.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:44:0",
+      "original": "",
+      "text": "The monsters are gone.",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context. Shortened after a width check.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:44:1",
+      "original": "",
+      "text": "You may go outside now.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:45:0",
+      "original": "",
+      "text": "The monsters may be gone,",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context. Shortened after a width check.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:45:1",
+      "original": "",
+      "text": "do not go outside",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:45:2",
+      "original": "",
+      "text": "without a good reason.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:46:0",
+      "original": "",
+      "text": "Want to leave the village?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:46:1",
+      "original": "",
+      "text": "Then get permission from the chief",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:46:2",
+      "original": "",
+      "text": "first.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:47:0",
+      "original": "",
+      "text": "Until the three of them",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:47:1",
+      "original": "",
+      "text": "drive away the monsters,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:47:2",
+      "original": "",
+      "text": "do not go outside.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:48:0",
+      "original": "",
+      "text": "The pride of our village, Cephiro's",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:48:1",
+      "original": "",
+      "text": "great mage, Rukino,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:48:2",
+      "original": "",
+      "text": "has driven the monsters away.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:48:3",
+      "original": "",
+      "text": "You may go outside now!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:49:0",
+      "original": "",
+      "text": "Monsters have stopped appearing,",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:49:1",
+      "original": "",
+      "text": "but do not go outside",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:49:2",
+      "original": "",
+      "text": "too often; it is still dangerous.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:50:0",
+      "original": "",
+      "text": "Monsters, all these newcomers,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:50:1",
+      "original": "",
+      "text": "the strange weather...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:50:2",
+      "original": "",
+      "text": "Princess Emeraude...",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:50:3",
+      "original": "",
+      "text": "something must have happened to her,",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:50:4",
+      "original": "",
+      "text": "or so everyone is saying.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:50:5",
+      "original": "",
+      "text": "Do you girls know anything?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:51:0",
+      "original": "",
+      "text": "Certainly, monsters around here",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:51:1",
+      "original": "",
+      "text": "have become fewer, but",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:51:2",
+      "original": "",
+      "text": "I still cannot shake this unease!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:51:3",
+      "original": "",
+      "text": "At times like these, I wish",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:51:4",
+      "original": "",
+      "text": "I could consult Her Highness...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:52:0",
+      "original": "",
+      "text": "Did you hear, girls?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Source OCR may read 聞いたかい (\"did you hear\"); translation is contextual.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:52:1",
+      "original": "",
+      "text": "Rumors about Emeraude!",
+      "note": "English is a translation draft. Shortened after a width check.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:52:2",
+      "original": "",
+      "text": "They say she was kidnapped,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:52:3",
+      "original": "",
+      "text": "or died in an accident...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:52:4",
+      "original": "",
+      "text": "People say the wildest things!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:52:5",
+      "original": "",
+      "text": "That",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:52:6",
+      "original": "",
+      "text": "cannot possibly be true, right?!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:53:0",
+      "original": "",
+      "text": "You girls keep a diary,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:53:1",
+      "original": "",
+      "text": "do you?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:53:2",
+      "original": "",
+      "text": "I cannot sleep well",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:53:3",
+      "original": "",
+      "text": "unless I write in my diary.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:53:4",
+      "original": "",
+      "text": "It is just my nature.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:54:0",
+      "original": "",
+      "text": "You girls keep a diary,",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:54:1",
+      "original": "",
+      "text": "do you?",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:54:2",
+      "original": "",
+      "text": "Diaries are wonderful.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:54:3",
+      "original": "",
+      "text": "The days of your youth",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:54:4",
+      "original": "",
+      "text": "come flooding back!",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:55:0",
+      "original": "",
+      "text": "A man moved into this house",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:55:1",
+      "original": "",
+      "text": "not long ago.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:55:2",
+      "original": "",
+      "text": "But he stays shut inside",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:55:3",
+      "original": "",
+      "text": "and rarely comes out.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:55:4",
+      "original": "",
+      "text": "It is a little creepy.",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:56:0",
+      "original": "",
+      "text": "About the man in this house...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:56:1",
+      "original": "",
+      "text": "It seems he moved",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:56:2",
+      "original": "",
+      "text": "away again.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:56:3",
+      "original": "",
+      "text": "I rather liked that odd expression",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:56:4",
+      "original": "",
+      "text": "on his face.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:56:5",
+      "original": "",
+      "text": "Tch.",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:0",
+      "original": "",
+      "text": "I am a traveler, but...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:1",
+      "original": "",
+      "text": "have you heard",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:2",
+      "original": "",
+      "text": "of a treasure called Escudo",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:3",
+      "original": "",
+      "text": "somewhere in this world?",
+      "note": "English is a translation draft. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:4",
+      "original": "",
+      "text": "If Cephiro's finest mage touches it...",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:5",
+      "original": "",
+      "text": "it can become a weapon",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:6",
+      "original": "",
+      "text": "that grows stronger over time!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:7",
+      "original": "",
+      "text": "And if you store its power",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:8",
+      "original": "",
+      "text": "and release it all at once,",
+      "note": "English is a translation draft. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:9",
+      "original": "",
+      "text": "it hits even harder!",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. The source OCR appears to misread at least one Japanese word; the English follows context. Name/role wording is provisional.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:10",
+      "original": "",
+      "text": "That is amazing.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:11",
+      "original": "",
+      "text": "I wonder if it is true.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:57:12",
+      "original": "",
+      "text": "Hey!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:58:0",
+      "original": "",
+      "text": "The spring gives you energy!",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:58:1",
+      "original": "",
+      "text": "At least that's what",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:58:2",
+      "original": "",
+      "text": "Grandpa says. I need water.",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:58:3",
+      "original": "",
+      "text": "Want some too, ladies?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:0",
+      "original": "",
+      "text": "Rukino, Cephiro's finest mage,",
+      "note": "OCR 最育/真衛師 is uncertain; rendered as “strongest mage.” Shortened after a width check.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:1",
+      "original": "",
+      "text": "Rukino!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:2",
+      "original": "",
+      "text": "I used to raise barriers",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:3",
+      "original": "",
+      "text": "to repel foes and earn praise,",
+      "note": "OCR 真物 likely means 魔物; 尊サ likely 尊敬. Shortened after a width check. Shortened after checking all variants.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:4",
+      "original": "",
+      "text": "but now...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:5",
+      "original": "",
+      "text": "they break through my wards.",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:6",
+      "original": "",
+      "text": "My title means nothing now.",
+      "note": "OCR 色ない is interpreted as 意味ない.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:59:7",
+      "original": "",
+      "text": "I must do something.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:0",
+      "original": "",
+      "text": "Since then, I have reflected.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:1",
+      "original": "",
+      "text": "I have repented.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:2",
+      "original": "",
+      "text": "I cared only for myself and",
+      "note": " Shortened after checking all variants.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:3",
+      "original": "",
+      "text": "got in your way. I was",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:4",
+      "original": "",
+      "text": "so narrow-minded!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:5",
+      "original": "",
+      "text": "From now on, I'll change",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:6",
+      "original": "",
+      "text": "and devote myself to the villagers.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:60:7",
+      "original": "",
+      "text": "That is what I intend to do.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:61:0",
+      "original": "",
+      "text": "Hello, everyone!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:61:1",
+      "original": "",
+      "text": "It has been a while.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:61:2",
+      "original": "",
+      "text": "Soon, you will all see",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:61:3",
+      "original": "",
+      "text": "the fruits of my training,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:61:4",
+      "original": "",
+      "text": "I promise!",
+      "note": "OCR そ is likely よ.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:0",
+      "original": "",
+      "text": "I am...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:1",
+      "original": "",
+      "text": "Rukino's wife.",
+      "note": "OCR 室 likely means 妻.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:2",
+      "original": "",
+      "text": "Rukino talks big,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:3",
+      "original": "",
+      "text": "but he is not very good.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:4",
+      "original": "",
+      "text": "Still, until now",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:5",
+      "original": "",
+      "text": "he somehow protected the village,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:6",
+      "original": "",
+      "text": "so Rukino got carried away.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:7",
+      "original": "",
+      "text": "But lately, even monsters",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:8",
+      "original": "",
+      "text": "have appeared that ignore his barrier.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:9",
+      "original": "",
+      "text": "The villagers all depend on him...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:10",
+      "original": "",
+      "text": "and Rukino cannot meet",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:11",
+      "original": "",
+      "text": "their expectations.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:12",
+      "original": "",
+      "text": "Oh...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:62:13",
+      "original": "",
+      "text": "What should we do?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:0",
+      "original": "",
+      "text": " rumors sent",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:1",
+      "original": "",
+      "text": "Rukino rushing off.",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:2",
+      "original": "",
+      "text": "Just like that.",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:3",
+      "original": "",
+      "text": "I need no gifts or tribute.",
+      "note": "OCR みつぎ物 is likely 貢ぎ物.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:4",
+      "original": "",
+      "text": "I only want everyone",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:5",
+      "original": "",
+      "text": "to live happily...",
+      "note": "OCR ませに likely 幸せに.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:6",
+      "original": "",
+      "text": "Oh, Rukino!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:7",
+      "original": "",
+      "text": "I hope he is not planning",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:63:8",
+      "original": "",
+      "text": "anything reckless. I am worried.",
+      "note": "OCR 心記 likely 心配.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:0",
+      "original": "",
+      "text": "I understand.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:1",
+      "original": "",
+      "text": "Someone must have helped him",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:2",
+      "original": "",
+      "text": "get this far.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:3",
+      "original": "",
+      "text": "Rukino really",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:4",
+      "original": "",
+      "text": "is not very skilled at magic,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:5",
+      "original": "",
+      "text": "after all...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:6",
+      "original": "",
+      "text": "But this gave him",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:7",
+      "original": "",
+      "text": "a chance to become the mage",
+      "note": "OCR 真衛師 likely means a magic specialist; wording provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:8",
+      "original": "",
+      "text": "the villagers believe he is.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:9",
+      "original": "",
+      "text": "That Rukino...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:64:10",
+      "original": "",
+      "text": "I like him.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:65:0",
+      "original": "",
+      "text": "Rukino has changed so much,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:65:1",
+      "original": "",
+      "text": "and become serious. This is",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:65:2",
+      "original": "",
+      "text": "all thanks to you.",
+      "note": "OCR おかけ is likely おかげ.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:66:0",
+      "original": "",
+      "text": "To tell the truth, this house",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:66:1",
+      "original": "",
+      "text": "is closest to the cave",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:66:2",
+      "original": "",
+      "text": "where monsters appear.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:66:3",
+      "original": "",
+      "text": "That cave is just",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:66:4",
+      "original": "",
+      "text": "north of here.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:66:5",
+      "original": "",
+      "text": "Scary, is it not? Terrifying!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:67:0",
+      "original": "",
+      "text": "To tell the truth, if the ",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:67:1",
+      "original": "",
+      "text": " could",
+      "note": "Fragmentary particle in source; clause inferred from context. Checked against the source run and surrounding controls.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:67:2",
+      "original": "",
+      "text": "drive out the monsters,",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:67:3",
+      "original": "",
+      "text": "we'd be the happiest of all.",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:67:4",
+      "original": "",
+      "text": "Of all the houses here,",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:67:5",
+      "original": "",
+      "text": "ours is closest to the cave.",
+      "note": " Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:68:0",
+      "original": "",
+      "text": "To tell the truth, monsters",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:68:1",
+      "original": "",
+      "text": "no longer come from this cave,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:68:2",
+      "original": "",
+      "text": "the one closest to our house.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:68:3",
+      "original": "",
+      "text": "We are not",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:68:4",
+      "original": "",
+      "text": "afraid anymore.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:69:0",
+      "original": "",
+      "text": "To tell the truth,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:69:1",
+      "original": "",
+      "text": "I am the bravest",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:69:2",
+      "original": "",
+      "text": "person in this village.",
+      "note": "OCR 度目 likely means 度胸.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:69:3",
+      "original": "",
+      "text": "I live in this shabby house,",
+      "note": "OCR 色ない is uncertain; “shabby” is inferred.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:69:4",
+      "original": "",
+      "text": "and never moved away",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:69:5",
+      "original": "",
+      "text": "even through all this.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:70:0",
+      "original": "",
+      "text": "Even with monsters appearing,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:70:1",
+      "original": "",
+      "text": "everyone relies on Rukino's barrier",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:70:2",
+      "original": "",
+      "text": "and just trembles...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:70:3",
+      "original": "",
+      "text": "Is there no one willing",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:70:4",
+      "original": "",
+      "text": "to defeat the monsters?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:71:0",
+      "original": "",
+      "text": "Rumor has it...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:71:1",
+      "original": "",
+      "text": "but...",
+      "note": "Fragmentary source particle; kept as a hesitation.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:71:2",
+      "original": "",
+      "text": "lure them out of the cave.",
+      "note": "Source reading 開く is uncertain; context suggests going out to lure them. Shortened after a width check.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:71:3",
+      "original": "",
+      "text": "Even so, in this village",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:71:4",
+      "original": "",
+      "text": "no one has stepped up",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:71:5",
+      "original": "",
+      "text": "to face the monsters.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:0",
+      "original": "",
+      "text": "Even if we draw out the monsters,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:1",
+      "original": "",
+      "text": "it would only be those near the cave.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:2",
+      "original": "",
+      "text": "Another could appear anytime.",
+      "note": "OCR 目の真物 likely means a new monster. Shortened after a width check.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:3",
+      "original": "",
+      "text": "We cannot let our guard down,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:4",
+      "original": "",
+      "text": "and the people in this village",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:5",
+      "original": "",
+      "text": "should not be carefree.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:6",
+      "original": "",
+      "text": "The villagers cannot",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:72:7",
+      "original": "",
+      "text": "just sit back and relax.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:73:0",
+      "original": "",
+      "text": "To tell the truth, that fellow there",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:73:1",
+      "original": "",
+      "text": "is the laziest man in the village!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:73:2",
+      "original": "",
+      "text": "He lives in this shabby house,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:73:3",
+      "original": "",
+      "text": "and never even",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:73:4",
+      "original": "",
+      "text": "bothered to move.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:74:0",
+      "original": "",
+      "text": "Mr. Rukino's barrier",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:74:1",
+      "original": "",
+      "text": "is not working...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:74:2",
+      "original": "",
+      "text": "What's wrong with him?",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:0",
+      "original": "",
+      "text": "I heard the rumor",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:1",
+      "original": "",
+      "text": "that...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:2",
+      "original": "",
+      "text": "I wonder what they are like?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:3",
+      "original": "",
+      "text": "If they were really",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:4",
+      "original": "",
+      "text": "handsome,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:5",
+      "original": "",
+      "text": "what would I do?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:6",
+      "original": "",
+      "text": "Oh, my heart is racing!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:75:7",
+      "original": "",
+      "text": "I cannot wait to meet them!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:76:0",
+      "original": "",
+      "text": "You say that, but in the end",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:76:1",
+      "original": "",
+      "text": "he was useless, was he not?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:76:2",
+      "original": "",
+      "text": "The one we can count on",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:76:3",
+      "original": "",
+      "text": "is Mr. Rukino after all.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:0",
+      "original": "",
+      "text": "Rumor has it Emeraude",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:1",
+      "original": "",
+      "text": "may be in trouble...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:2",
+      "original": "",
+      "text": "But here in Poliz,",
+      "note": "Place name transliteration is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:3",
+      "original": "",
+      "text": "no monsters appear,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:4",
+      "original": "",
+      "text": "and peaceful days go on.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:5",
+      "original": "",
+      "text": "Grandma says all sorts of things,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:6",
+      "original": "",
+      "text": "but surely those are",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:77:7",
+      "original": "",
+      "text": "just baseless rumors.",
+      "note": "OCR 根も業もない likely 根も葉もない.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:78:0",
+      "original": "",
+      "text": "I feel it... from deep below,",
+      "note": "OCR 地の氏 likely 地の底.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:78:1",
+      "original": "",
+      "text": "something rising up",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:78:2",
+      "original": "",
+      "text": "from beneath the earth...",
+      "note": "OCR 地集り likely 地鳴り; tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:78:3",
+      "original": "",
+      "text": "Something bad",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:78:4",
+      "original": "",
+      "text": "may happen...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:0",
+      "original": "",
+      "text": "I feel it... from deep below,",
+      "note": "OCR 地の氏 likely 地の底.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:1",
+      "original": "",
+      "text": "something rising up",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:2",
+      "original": "",
+      "text": "from beneath the earth...",
+      "note": "OCR 地集り likely 地鳴り; tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:3",
+      "original": "",
+      "text": "If we draw the cave monsters out,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:4",
+      "original": "",
+      "text": "will this unease fade?",
+      "note": "OCR 情れる likely 薄れる.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:5",
+      "original": "",
+      "text": "...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:6",
+      "original": "",
+      "text": "If we draw the cave monsters out,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:79:7",
+      "original": "",
+      "text": "will this anxiety fade?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:0",
+      "original": "",
+      "text": "I feel it... from deep below,",
+      "note": "OCR 地の氏 likely 地の底.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:1",
+      "original": "",
+      "text": "something rising up",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:2",
+      "original": "",
+      "text": "from beneath the earth...",
+      "note": "OCR 地集り likely 地鳴り; tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:3",
+      "original": "",
+      "text": "Something bad",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:4",
+      "original": "",
+      "text": "may happen.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:5",
+      "original": "",
+      "text": "They say the monsters are gone,",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:6",
+      "original": "",
+      "text": "but I cannot shake",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:80:7",
+      "original": "",
+      "text": "this uneasy feeling...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:0",
+      "original": "",
+      "text": "I feel it... from deep below,",
+      "note": "OCR 地の氏 likely 地の底.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:1",
+      "original": "",
+      "text": "something rising up",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:2",
+      "original": "",
+      "text": "from beneath the earth...",
+      "note": "OCR 地集り likely 地鳴り; tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:3",
+      "original": "",
+      "text": "Everyone accepts things",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:4",
+      "original": "",
+      "text": "without question...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:5",
+      "original": "",
+      "text": "If nothing happens,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:6",
+      "original": "",
+      "text": "if nothing at all happens,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:81:7",
+      "original": "",
+      "text": "would that really be enough?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:82:0",
+      "original": "",
+      "text": "Leave me alone!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:82:1",
+      "original": "",
+      "text": "I quit! I am done with it!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:82:2",
+      "original": "",
+      "text": "?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:83:0",
+      "original": "",
+      "text": "You want me to count my strokes?",
+      "note": "Source 泳ぎ is literal “swimming”; context unresolved.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:83:1",
+      "original": "",
+      "text": "Leave me alone...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:83:2",
+      "original": "",
+      "text": "I have already",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:83:3",
+      "original": "",
+      "text": "quit swimming.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:84:0",
+      "original": "",
+      "text": "You want me to count my strokes?",
+      "note": "Source 泳ぎ is literal “swimming”; context unresolved.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:84:1",
+      "original": "",
+      "text": "Leave me alone...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:84:2",
+      "original": "",
+      "text": "I have already",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:84:3",
+      "original": "",
+      "text": "quit swimming.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:0",
+      "original": "",
+      "text": "More monsters lately,",
+      "note": " Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:1",
+      "original": "",
+      "text": "and sometimes they enter the village",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:2",
+      "original": "",
+      "text": "and run wild. It is terrible.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:3",
+      "original": "",
+      "text": "We used to rely on mage Rukino",
+      "note": "OCR 真衛師 likely a magic specialist.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:4",
+      "original": "",
+      "text": "to put up a barrier on the cave road,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:5",
+      "original": "",
+      "text": "but now that barrier is failing...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:6",
+      "original": "",
+      "text": "It is no use anymore!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:7",
+      "original": "",
+      "text": "For some reason, lately",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:8",
+      "original": "",
+      "text": "even worse ones show up...",
+      "note": "OCR 凶悪な is clear by context. Shortened after a width check.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:9",
+      "original": "",
+      "text": "At this rate,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:85:10",
+      "original": "",
+      "text": "the village will be destroyed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:86:0",
+      "original": "",
+      "text": "My husband's worried sick,",
+      "note": "OCR 心記 likely 心配. Shortened after a width check.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:86:1",
+      "original": "",
+      "text": "he cannot sleep at night.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:86:2",
+      "original": "",
+      "text": "Please,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:86:3",
+      "original": "",
+      "text": "I am counting on you.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:87:0",
+      "original": "",
+      "text": "I hear Mr. Rukino defeated",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:87:1",
+      "original": "",
+      "text": "the monsters for you.",
+      "note": "OCR 掲治 likely 退治.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:87:2",
+      "original": "",
+      "text": "So we did not have to",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:87:3",
+      "original": "",
+      "text": "trouble you",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:87:4",
+      "original": "",
+      "text": "after all, is that right?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:88:0",
+      "original": "",
+      "text": "Oh, yes, thanks for that.",
+      "note": "OCR いつそや likely いつぞや.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:88:1",
+      "original": "",
+      "text": "And who were you again?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:89:0",
+      "original": "",
+      "text": "Rukino says that he is",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:89:1",
+      "original": "",
+      "text": "the best mage, or so he says.",
+      "note": "OCR 最育/真衛師 is uncertain. Shortened after a width check.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:89:2",
+      "original": "",
+      "text": "I wonder if that is true?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:90:0",
+      "original": "",
+      "text": "After hearing the rumor,",
+      "note": "OCR 開いて likely 聞いて.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:90:1",
+      "original": "",
+      "text": "Rukino headed into the cave",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:90:2",
+      "original": "",
+      "text": "without hesitation.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:90:3",
+      "original": "",
+      "text": "What is he planning?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:91:0",
+      "original": "",
+      "text": "Rukino...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:91:1",
+      "original": "",
+      "text": "He really is amazing after all!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:91:2",
+      "original": "",
+      "text": "But...",
+      "note": "Fragment starts a contrasting speaker/line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:91:3",
+      "original": "",
+      "text": "he is nothing special!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:92:0",
+      "original": "",
+      "text": "At night, Rukino",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:92:1",
+      "original": "",
+      "text": "sneaks out of his house",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:92:2",
+      "original": "",
+      "text": "to practice magic.",
+      "note": "OCR 真法/線召 likely 魔法の練習.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:92:3",
+      "original": "",
+      "text": "And he thinks",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:92:4",
+      "original": "",
+      "text": "the whole village does not know?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:93:0",
+      "original": "",
+      "text": "I am the",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:93:1",
+      "original": "",
+      "text": "mayor of Poliz Village.",
+      "note": "Place name transliteration is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:93:2",
+      "original": "",
+      "text": "We are in a real bind.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:93:3",
+      "original": "",
+      "text": "Monsters come from the cave",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:93:4",
+      "original": "",
+      "text": "to the northwest and attack us.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:0",
+      "original": "",
+      "text": "I am the",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:1",
+      "original": "",
+      "text": "mayor of Poliz Village.",
+      "note": "Place name transliteration is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:2",
+      "original": "",
+      "text": "Anyway, we’re in trouble.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:3",
+      "original": "",
+      "text": "Monsters from the cave",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:4",
+      "original": "",
+      "text": "and attack our village.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:5",
+      "original": "",
+      "text": "Long ago, when Cephiro",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:6",
+      "original": "",
+      "text": "was in great danger, three",
+      "note": "The bitmap supports 大変なこと; this is a context-reviewed correction of OCR 長発.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:7",
+      "original": "",
+      "text": " would appear.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:8",
+      "original": "",
+      "text": "If only such people",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:9",
+      "original": "",
+      "text": "would really come...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:10",
+      "original": "",
+      "text": "What if the ",
+      "note": "A shared/dynamic Magic Knight name is between source runs; English reorders around that control. Checked against the source run and surrounding controls.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:11",
+      "original": "",
+      "text": " really",
+      "note": "Source is only the subject particle が after a dynamic name. This English run supplies the continuation. Checked against the source run and surrounding controls.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:12",
+      "original": "",
+      "text": "appeared? What would you do?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Checked against the source run and surrounding controls.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:13",
+      "original": "",
+      "text": "They must have great power,",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:14",
+      "original": "",
+      "text": "I imagine.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:15",
+      "original": "",
+      "text": "Then they could make a barrier",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:16",
+      "original": "",
+      "text": "stronger than Rukino’s",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:17",
+      "original": "",
+      "text": "to protect the villagers.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:18",
+      "original": "",
+      "text": "Sorry, I never learned",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:19",
+      "original": "",
+      "text": "the magic to make barriers.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:20",
+      "original": "",
+      "text": "Hikaru!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:21",
+      "original": "",
+      "text": "What did you say?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:22",
+      "original": "",
+      "text": "Come to think of it, you three...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:23",
+      "original": "",
+      "text": "Could it be...?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:24",
+      "original": "",
+      "text": "Clef asked us",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:25",
+      "original": "",
+      "text": "to save Cephiro.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:26",
+      "original": "",
+      "text": "The Master Clef?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:27",
+      "original": "",
+      "text": "He asked you to?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:28",
+      "original": "",
+      "text": "Th-this must be true!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:29",
+      "original": "",
+      "text": "But such a little girl...?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:30",
+      "original": "",
+      "text": "And she can’t even make barriers?!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:31",
+      "original": "",
+      "text": "Hmmm...?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:32",
+      "original": "",
+      "text": "We can’t make barriers,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:33",
+      "original": "",
+      "text": "but we can go to the cave",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:34",
+      "original": "",
+      "text": "and defeat the monsters, right?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:35",
+      "original": "",
+      "text": "Y-you’d do that for us?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:36",
+      "original": "",
+      "text": "Hikaru! What are you saying?!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:37",
+      "original": "",
+      "text": "We have to find the Mashin,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:38",
+      "original": "",
+      "text": "remember?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:39",
+      "original": "",
+      "text": "To do that,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:40",
+      "original": "",
+      "text": "we should follow Presea’s advice",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:41",
+      "original": "",
+      "text": "and head for the sea first.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:42",
+      "original": "",
+      "text": "But we can’t abandon people",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:43",
+      "original": "",
+      "text": "who need our help.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:44",
+      "original": "",
+      "text": "But we have to",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:45",
+      "original": "",
+      "text": "keep moving, too...",
+      "note": "Source phrase is “先を急がないと”; translation keeps the sense of needing to hurry onward.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:46",
+      "original": "",
+      "text": "Now, now, Umi.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:47",
+      "original": "",
+      "text": "Finding the Mashin is important,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:48",
+      "original": "",
+      "text": "but Lady Presea",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:49",
+      "original": "",
+      "text": "also told us this:",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:50",
+      "original": "",
+      "text": "To awaken the Mashin,",
+      "note": "Mashin revival wording corrected from OCR 真神世活 based on glyphs/context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:51",
+      "original": "",
+      "text": "our weapons must grow,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:52",
+      "original": "",
+      "text": "and so must our hearts.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:53",
+      "original": "",
+      "text": "Our hearts... must grow...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:54",
+      "original": "",
+      "text": "How do we or our weapons",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:55",
+      "original": "",
+      "text": "are supposed to grow...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:56",
+      "original": "",
+      "text": "But actively meeting",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:57",
+      "original": "",
+      "text": "the people of this world",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:58",
+      "original": "",
+      "text": "might be one way to do it.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:59",
+      "original": "",
+      "text": "Maybe you’re right...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:60",
+      "original": "",
+      "text": "We don’t have any other leads,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:61",
+      "original": "",
+      "text": "Haste makes waste.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:62",
+      "original": "",
+      "text": "So... what do you think?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:63",
+      "original": "",
+      "text": "I don’t know if we can",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:64",
+      "original": "",
+      "text": "meet your expectations, but...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:65",
+      "original": "",
+      "text": "we’ll try, Village Chief.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:66",
+      "original": "",
+      "text": "Is that so!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:67",
+      "original": "",
+      "text": "I’m counting on you!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:68",
+      "original": "",
+      "text": "All right!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:69",
+      "original": "",
+      "text": "Let’s head to the cave",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:94:70",
+      "original": "",
+      "text": "where the monsters appear!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:95:0",
+      "original": "",
+      "text": "The monsters' cave",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:95:1",
+      "original": "",
+      "text": "is northwest of the village. Please,",
+      "note": "OCR of the closing address was weak; read as 諸君 from context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:95:2",
+      "original": "",
+      "text": "I’m counting on you all.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:96:0",
+      "original": "",
+      "text": "No need to say more.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:96:1",
+      "original": "",
+      "text": "I understand. I understand.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:97:0",
+      "original": "",
+      "text": "Hello, everyone.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:97:1",
+      "original": "",
+      "text": "Thanks for the other day.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:97:2",
+      "original": "",
+      "text": "I remember you well.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:98:0",
+      "original": "",
+      "text": "There are logs piled up.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:99:0",
+      "original": "",
+      "text": "There are so many logs.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:99:1",
+      "original": "",
+      "text": "I wonder what they’re for.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:100:0",
+      "original": "",
+      "text": "Maybe they’re firewood",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:100:1",
+      "original": "",
+      "text": "or something like that.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:101:0",
+      "original": "",
+      "text": "A chest of drawers.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:101:1",
+      "original": "",
+      "text": "It belongs to someone else,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:101:2",
+      "original": "",
+      "text": "so we shouldn’t open it.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:102:0",
+      "original": "",
+      "text": "A rather plain-colored dresser.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:102:1",
+      "original": "",
+      "text": "It’s not fancy,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:102:2",
+      "original": "",
+      "text": "but it feels comfortable.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:103:0",
+      "original": "",
+      "text": "Two dressers are lined up.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:104:0",
+      "original": "",
+      "text": "A vanity table.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:105:0",
+      "original": "",
+      "text": "A vanity. I guess",
+      "note": "Bitmap reading 鏡台 is context-supported; OCR draft was 第甘.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:105:1",
+      "original": "",
+      "text": "even Cephiro has mirrors",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:105:2",
+      "original": "",
+      "text": "like our world does.",
+      "note": "OCR read 第; visual/context reading is 鏡.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:106:0",
+      "original": "",
+      "text": "A vanity. What’s in",
+      "note": "Bitmap/context reading 鏡台; OCR draft was 第.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:106:1",
+      "original": "",
+      "text": "that bottle. Is it makeup?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:107:0",
+      "original": "",
+      "text": "There’s a mirror.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:108:0",
+      "original": "",
+      "text": "There’s a mirror.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:108:1",
+      "original": "",
+      "text": "Looks nice and new, huh?",
+      "note": "The first phrase is visually ambiguous; likely 目新しいね.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:109:0",
+      "original": "",
+      "text": "There’s a mirror.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:109:1",
+      "original": "",
+      "text": "It’s been polished nicely.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:110:0",
+      "original": "",
+      "text": "There’s a kitchen.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:110:1",
+      "original": "",
+      "text": "It’s nice and clean.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:111:0",
+      "original": "",
+      "text": "A tidy little kitchen.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:112:0",
+      "original": "",
+      "text": "Spotless. She must be out.",
+      "note": "Long line reviewed against glyphs; it describes the clean kitchen and absent housewife. Shortened after a width check.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:113:0",
+      "original": "",
+      "text": "A stove.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:114:0",
+      "original": "",
+      "text": "A stove and an oven, it seems.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:114:1",
+      "original": "",
+      "text": "With this, even in Cephiro",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:114:2",
+      "original": "",
+      "text": "we could bake a cake!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:115:0",
+      "original": "",
+      "text": "A stove. Life here",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:115:1",
+      "original": "",
+      "text": "seems quite similar to ours.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:116:0",
+      "original": "",
+      "text": "There are plates and cups inside.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:117:0",
+      "original": "",
+      "text": "A dish cabinet.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:117:1",
+      "original": "",
+      "text": "She has quite a lovely",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:117:2",
+      "original": "",
+      "text": "set of dishes.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:118:0",
+      "original": "",
+      "text": "A shelf for dishes.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:119:0",
+      "original": "",
+      "text": "There’s a potted plant.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:120:0",
+      "original": "",
+      "text": "A houseplant.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:120:1",
+      "original": "",
+      "text": "It really changes the mood",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:120:2",
+      "original": "",
+      "text": "of a room, doesn’t it?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:121:0",
+      "original": "",
+      "text": "There are houseplants here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:121:1",
+      "original": "",
+      "text": "They make the room",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:122:0",
+      "original": "",
+      "text": "What a fresh-looking kitchen.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:123:0",
+      "original": "",
+      "text": "A lovely kitchen",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:123:1",
+      "original": "",
+      "text": "that makes you want to cook.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:124:0",
+      "original": "",
+      "text": "A well-maintained",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:124:1",
+      "original": "",
+      "text": "kitchen.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:125:0",
+      "original": "",
+      "text": "The desk is piled with books.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:126:0",
+      "original": "",
+      "text": "The basement desk is filthy.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:126:1",
+      "original": "",
+      "text": "Books are scattered everywhere.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:127:0",
+      "original": "",
+      "text": "The Village Chief seems to love",
+      "note": "Bitmap phrase is likely 長編好き; OCR output 長番好き is uncertain.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:127:1",
+      "original": "",
+      "text": "long novels. But he really",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:127:2",
+      "original": "",
+      "text": "doesn’t like cleaning.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:128:0",
+      "original": "",
+      "text": "There’s a potted plant downstairs.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:128:1",
+      "original": "",
+      "text": "It’s so sad to leave it",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:128:2",
+      "original": "",
+      "text": "in a place like this.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:129:0",
+      "original": "",
+      "text": "Another houseplant.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:130:0",
+      "original": "",
+      "text": "Greenery is important.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:131:0",
+      "original": "",
+      "text": "Is this a trash can?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:132:0",
+      "original": "",
+      "text": "Peeking in the trash",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:132:1",
+      "original": "",
+      "text": "isn’t my idea of fun.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:132:2",
+      "original": "",
+      "text": "Let’s not.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:133:0",
+      "original": "",
+      "text": "They say a person’s character",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:133:1",
+      "original": "",
+      "text": "shows in their trash.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:134:0",
+      "original": "",
+      "text": "That book's about to fall!",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:135:0",
+      "original": "",
+      "text": "The books are stacked",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:135:1",
+      "original": "",
+      "text": "in a precarious balance.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:136:0",
+      "original": "",
+      "text": "Books piled high",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:136:1",
+      "original": "",
+      "text": "in a teetering stack...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:136:2",
+      "original": "",
+      "text": "A true case of “tsundoku.”",
+      "note": "The phrase is a pun on 積ん読; English keeps the Japanese term with a short explanation implied by context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:137:0",
+      "original": "",
+      "text": "An odd bottle on the desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:138:0",
+      "original": "",
+      "text": "Strange liquid. Best leave it.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:139:0",
+      "original": "",
+      "text": "What’s inside this bottle...?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:140:0",
+      "original": "",
+      "text": "A bookshelf with a strange shape.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:141:0",
+      "original": "",
+      "text": "What a bizarrely shaped",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:141:1",
+      "original": "",
+      "text": "bookshelf!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:142:0",
+      "original": "",
+      "text": "An incredibly strange-looking",
+      "note": "Long compound is read as 奇天烈摩訶不思議 from the glyphs; translational tone is approximate.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:142:1",
+      "original": "",
+      "text": "bookshelf.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:143:0",
+      "original": "",
+      "text": "There are books everywhere.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:144:0",
+      "original": "",
+      "text": "Books on magic, perhaps?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:144:1",
+      "original": "",
+      "text": "I can’t read them, though.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:145:0",
+      "original": "",
+      "text": "The chief seems to be",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:145:1",
+      "original": "",
+      "text": "quite a bookworm.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:146:0",
+      "original": "",
+      "text": "Logs are leaning against the wall.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:146:1",
+      "original": "",
+      "text": "Maybe they’re for starting a fire?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:147:0",
+      "original": "",
+      "text": "A thick log.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:147:1",
+      "original": "",
+      "text": "It looks very old, though.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:148:0",
+      "original": "",
+      "text": "A dusty old log.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:148:1",
+      "original": "",
+      "text": "It doesn’t seem to have been",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:148:2",
+      "original": "",
+      "text": "touched in ages...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:149:0",
+      "original": "",
+      "text": "A big jar.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:149:1",
+      "original": "",
+      "text": "I wonder if it’s still used.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:150:0",
+      "original": "",
+      "text": "A jar...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:150:1",
+      "original": "",
+      "text": "Let’s not imagine what’s inside.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:151:0",
+      "original": "",
+      "text": "This jar is ancient.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:151:1",
+      "original": "",
+      "text": "It looks like it could be",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:151:2",
+      "original": "",
+      "text": "quite valuable as an antique.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:152:0",
+      "original": "",
+      "text": "A pile of books on the desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:152:1",
+      "original": "",
+      "text": "Is this... a book about swimming?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:153:0",
+      "original": "",
+      "text": "I can’t read the words,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:153:1",
+      "original": "",
+      "text": "but it has pictures of swimming.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:154:0",
+      "original": "",
+      "text": "The book left open on the desk...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:154:1",
+      "original": "",
+      "text": "judging from the pictures,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:154:2",
+      "original": "",
+      "text": "it’s about swimming.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:155:0",
+      "original": "",
+      "text": "This dresser isn’t exactly",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:155:1",
+      "original": "",
+      "text": "in good shape...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:156:0",
+      "original": "",
+      "text": "Wow, what a faded dresser!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:156:1",
+      "original": "",
+      "text": "It looks ready to fall apart.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:157:0",
+      "original": "",
+      "text": "It’s covered in dust.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:157:1",
+      "original": "",
+      "text": "How long has it been",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:157:2",
+      "original": "",
+      "text": "since anyone cleaned?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:158:0",
+      "original": "",
+      "text": "Whoa...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:158:1",
+      "original": "",
+      "text": "This kitchen is a mess.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:159:0",
+      "original": "",
+      "text": "I don’t want to go near it...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:160:0",
+      "original": "",
+      "text": "The state of this kitchen...",
+      "note": "The kitchen’s 荒れ様 reading is visually supported; wording “state” is approximate.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:160:1",
+      "original": "",
+      "text": "How many days",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:160:2",
+      "original": "",
+      "text": "has it been left like this?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:161:0",
+      "original": "",
+      "text": "Three white bottles",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:162:0",
+      "original": "",
+      "text": "They look like skin toner...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:162:1",
+      "original": "",
+      "text": "or something else?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:163:0",
+      "original": "",
+      "text": "I’m not sure what they are,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:163:1",
+      "original": "",
+      "text": "but it’s a set of",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:163:2",
+      "original": "",
+      "text": "three bottled products.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:164:0",
+      "original": "",
+      "text": "Someone casually left",
+      "note": "OCR was さりけなく; corrected to さりげなく from glyph/context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:164:1",
+      "original": "",
+      "text": "a notebook on the desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:165:0",
+      "original": "",
+      "text": "Her diary? Left out in the open!",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:165:1",
+      "original": "",
+      "text": "They just leave it open.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:166:0",
+      "original": "",
+      "text": "This notebook has been left",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:166:1",
+      "original": "",
+      "text": "out, so it must not be important.",
+      "note": "Long sentence is a tentative reading of the low-confidence OCR run.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:167:0",
+      "original": "",
+      "text": "The drawer",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:167:1",
+      "original": "",
+      "text": "is shut tight.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:168:0",
+      "original": "",
+      "text": "The right side of the desk is clear.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:169:0",
+      "original": "",
+      "text": "Light from the window",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:169:1",
+      "original": "",
+      "text": "falls across the desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:169:2",
+      "original": "",
+      "text": "It’s bright and perfect for studying.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:170:0",
+      "original": "",
+      "text": "There are plates and cups inside.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:171:0",
+      "original": "",
+      "text": "A dish cabinet.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:171:1",
+      "original": "",
+      "text": "Everything is arranged",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:171:2",
+      "original": "",
+      "text": "in a cute style.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:172:0",
+      "original": "",
+      "text": "A shelf for dishes.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:172:1",
+      "original": "",
+      "text": "Everything is neatly organized.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:173:0",
+      "original": "",
+      "text": "I can't see in from here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after a width check.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:174:0",
+      "original": "",
+      "text": "From the side,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:174:1",
+      "original": "",
+      "text": "all I can see is a board.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:175:0",
+      "original": "",
+      "text": "Looking at this won’t",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:175:1",
+      "original": "",
+      "text": "do us any good.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:176:0",
+      "original": "",
+      "text": "A big jar.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:176:1",
+      "original": "",
+      "text": "It’s cracked all over.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:177:0",
+      "original": "",
+      "text": "An old jar.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:177:1",
+      "original": "",
+      "text": "I wonder what’s inside.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:178:0",
+      "original": "",
+      "text": "An aged jar.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:178:1",
+      "original": "",
+      "text": "Maybe it’s here to collect",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:178:2",
+      "original": "",
+      "text": "rainwater.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:179:0",
+      "original": "",
+      "text": "There’s a signpost, but",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:179:1",
+      "original": "",
+      "text": "you can’t read it from the side.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:180:0",
+      "original": "",
+      "text": "From the side,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:180:1",
+      "original": "",
+      "text": "all you can see is its edge.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:181:0",
+      "original": "",
+      "text": "A sign isn’t meant",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:181:1",
+      "original": "",
+      "text": "to be viewed from the side.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:182:0",
+      "original": "",
+      "text": "“Rainbow Uncle’s Shop Ahead”",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:182:1",
+      "original": "",
+      "text": "That’s what the sign says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:183:0",
+      "original": "",
+      "text": "“Rainbow Uncle’s Shop Ahead”",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:183:1",
+      "original": "",
+      "text": "That’s what it says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:184:0",
+      "original": "",
+      "text": "“Rainbow Uncle’s Shop Ahead”",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:184:1",
+      "original": "",
+      "text": "That’s what it says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:185:0",
+      "original": "",
+      "text": "Orange Rainbow Amulet",
+      "note": "A leading glyph varies among orange-amulet messages; OCR candidates were 失/え/そ. Preserved as □ pending a reliable reading.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:185:1",
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:186:0",
+      "original": "",
+      "text": "Orange Rainbow Amulet",
+      "note": "A leading glyph varies among orange-amulet messages; OCR candidates were 失/え/そ. Preserved as □ pending a reliable reading.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:186:1",
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:187:0",
+      "original": "",
+      "text": "Orange Rainbow Amulet",
+      "note": "A leading glyph varies among orange-amulet messages; OCR candidates were 失/え/そ. Preserved as □ pending a reliable reading.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:187:1",
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:188:0",
+      "original": "",
+      "text": "There’s nothing left.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:189:0",
+      "original": "",
+      "text": "I can’t find anything else.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:190:0",
+      "original": "",
+      "text": "Unfortunately,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:190:1",
+      "original": "",
+      "text": "there’s nothing left.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:191:0",
+      "original": "",
+      "text": "Blue Rainbow Amulet",
+      "note": "A leading glyph varies among blue-amulet messages; OCR candidates were 失/え/そ. Preserved as □ pending a reliable reading.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:191:1",
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:192:0",
+      "original": "",
+      "text": "Blue Rainbow Amulet",
+      "note": "A leading glyph varies among blue-amulet messages; OCR candidates were 失/え/そ. Preserved as □ pending a reliable reading.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:192:1",
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:193:0",
+      "original": "",
+      "text": "Blue Rainbow Amulet",
+      "note": "A leading glyph varies among blue-amulet messages; OCR candidates were 失/え/そ. Preserved as □ pending a reliable reading.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/ST090.MSG:193:1",
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}

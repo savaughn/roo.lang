@@ -1,0 +1,36 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE16/EV05C.MSG",
+  "rows": [
+    {
+      "id": "STAGE16/EV05C.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE16/EV05C.MSG:5:0",
+      "original": "",
+      "text": "Damn it!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE16/EV05C.MSG:5:1",
+      "original": "",
+      "text": "Here they come again!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE16/EV05C.MSG:6:0",
+      "original": "",
+      "text": "Nero!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

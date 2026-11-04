@@ -1,0 +1,128 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE01/EV000.MSG",
+  "rows": [
+    {
+      "id": "STAGE01/EV000.MSG:0:0",
+      "original": "",
+      "text": "Flash!",
+      "note": "Glyph 608 visually reads 閃, correcting the OCR draft 関; translation is a draft. OCR draft flagged 1 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 0
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:1",
+      "original": "",
+      "text": "Why are you here?",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 1 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 1
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:2",
+      "original": "",
+      "text": "Is something the matter?",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 1 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 2
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:3",
+      "original": "",
+      "text": "It's my dog.",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 1 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 3
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:4",
+      "original": "",
+      "text": "It's my friend.",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 1 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 4
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:5",
+      "original": "",
+      "text": "When did you follow me?",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 2 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 5
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:6",
+      "original": "",
+      "text": "I have to catch you!",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 1 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 6
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:7",
+      "original": "",
+      "text": "Let me",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 7
+    },
+    {
+      "id": "STAGE01/EV000.MSG:0:8",
+      "original": "",
+      "text": "help you!",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 2 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 0,
+      "line": 8
+    },
+    {
+      "id": "STAGE01/EV000.MSG:1:0",
+      "original": "",
+      "text": "Yes.",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 1,
+      "line": 0
+    },
+    {
+      "id": "STAGE01/EV000.MSG:1:1",
+      "original": "",
+      "text": "What a cute dog.",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft. OCR draft flagged 2 uncertain glyph(s); the bitmap review resolved the source reading.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 1,
+      "line": 1
+    },
+    {
+      "id": "STAGE01/EV000.MSG:1:2",
+      "original": "",
+      "text": "Thank you!",
+      "note": "Glyphs visually reviewed from the saved project; translation is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE01/EV000.MSG",
+      "record": 1,
+      "line": 2
+    }
+  ]
+}

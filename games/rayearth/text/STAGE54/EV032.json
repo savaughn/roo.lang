@@ -1,0 +1,159 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE54/EV032.MSG",
+  "rows": [
+    {
+      "id": "STAGE54/EV032.MSG:0:0",
+      "file": "STAGE54/EV032.MSG",
+      "record": 0,
+      "line": 0,
+      "glyphs": [
+        171,
+        172,
+        173,
+        9,
+        126,
+        174,
+        79
+      ],
+      "original": "",
+      "text": "Magic Knight",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE54/EV032.MSG:5:0",
+      "file": "STAGE54/EV032.MSG",
+      "record": 5,
+      "line": 0,
+      "glyphs": [
+        101,
+        26,
+        28,
+        12
+      ],
+      "original": "",
+      "text": "Look over there!",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE54/EV032.MSG:5:1",
+      "file": "STAGE54/EV032.MSG",
+      "record": 5,
+      "line": 1,
+      "glyphs": [
+        172,
+        278,
+        279,
+        166
+      ],
+      "original": "",
+      "text": "Jimny!",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE54/EV032.MSG:5:2",
+      "file": "STAGE54/EV032.MSG",
+      "record": 5,
+      "line": 2,
+      "glyphs": [
+        137,
+        4,
+        137,
+        81,
+        19,
+        67
+      ],
+      "original": "",
+      "text": "N-no way...",
+      "note": "English is a draft; source OCR is uncertain and has not been visually checked.",
+      "uncertain": 1,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE54/EV032.MSG:5:3",
+      "file": "STAGE54/EV032.MSG",
+      "record": 5,
+      "line": 3,
+      "glyphs": [
+        172,
+        278,
+        279,
+        166,
+        33,
+        -1,
+        70,
+        81,
+        19,
+        24,
+        258,
+        62,
+        42,
+        67,
+        8
+      ],
+      "original": "",
+      "text": "Jimny’s gotten so big...?!",
+      "note": "English is a draft; source OCR is uncertain and has not been visually checked.",
+      "uncertain": 3,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE54/EV032.MSG:5:4",
+      "file": "STAGE54/EV032.MSG",
+      "record": 5,
+      "line": 4,
+      "glyphs": [
+        37,
+        29,
+        98,
+        196,
+        50,
+        29,
+        27,
+        45,
+        77,
+        171,
+        28,
+        19,
+        14,
+        71,
+        4
+      ],
+      "original": "",
+      "text": "There’s no time to chat,",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE54/EV032.MSG:5:5",
+      "file": "STAGE54/EV032.MSG",
+      "record": 5,
+      "line": 5,
+      "glyphs": [
+        37,
+        65,
+        38,
+        39,
+        98,
+        81,
+        32,
+        39,
+        12
+      ],
+      "original": "",
+      "text": "big sisters!",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# GAME_29 translation review — ASR-assisted draft
+
+- Source: original cached `CINEPAK/GAME_29.CPK`, cache key `05ba3317ff9af6422f2da1527158c5aa`; manifest identifies Magic Knight Rayearth (Japan) (4M), revision `GS-9018 V1.007`. Duration 45.523628 s.
+- Extracted from the original cached CPK: mono source-rate PCM at 22,050 Hz (`original.wav`) and a separate mono 16 kHz ASR copy (`speech.wav`).
+- Evidence: local faster-whisper medium, CPU/int8, 2 threads, Japanese word timestamps with VAD disabled, and an independent English translation pass. Raw JSON preserves segment `avg_logprob` and `no_speech_prob`. One focused Japanese retry covers 20–45.4 s; it clarified phrases but reported high no-speech probability throughout that crop. No listening or official-source comparison was performed.
+- 12 draft captions, cue 1, nominal 60 Hz clock. Timings are ASR-assisted. The opening `I know`/name fragment is omitted as unresolved. The trailing English-only `Hinoha...` is omitted because it is an unsupported name-like fragment and Japanese/English passes disagree. See `unresolved-spans.json`.
+- Tentative region: 21.06–40.76 s. The full Japanese pass becomes unreliable here and the focused pass reports high `no_speech_prob` despite producing plausible Japanese; independent English pass broadly agrees. Captions are retained as an explicitly tentative draft, especially the “beauty / does not matter” fragment and the repay/kill lines. Japanese wording `二度とその姿にはなれるし` may have a dropped negative; the rendering “I can never change back” is contextual and uncertain.
+- Format checks: ASCII captions, <=2 lines, <=28 characters per line, <=63 bytes per caption, <=128 records, positive cue, end-exclusive timing, and no same-cue overlap. JSON, reviewed CSV, source CSV, and SRT derive from one row set.
+- No editor synchronization, runtime/pack changes, pack validation, emulator test, or hardware test was performed.

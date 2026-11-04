@@ -1,0 +1,36 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE35/ST358.MSG",
+  "rows": [
+    {
+      "id": "STAGE35/ST358.MSG:89:12",
+      "original": "",
+      "text": "The Sacred Rune statue lies",
+      "note": "Read 通ずる as leading to the statue. Reflowed with the next two runs.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE35/ST358.MSG:89:13",
+      "original": "",
+      "text": "beyond the Mist Maze. The key?",
+      "note": "Likely 霧の迷宮のカギは. Reflowed to preserve the variant split.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE35/ST358.MSG:89:14",
+      "original": "",
+      "text": "I won't give it to you!",
+      "note": "Likely 渡さんぞ.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE35/ST358.MSG:89:15",
+      "original": "",
+      "text": "Hey!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}

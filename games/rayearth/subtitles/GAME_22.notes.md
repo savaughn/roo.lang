@@ -1,0 +1,8 @@
+# GAME_22 translation review — pending audio review
+
+- Source: original cached `CINEPAK/GAME_22.CPK`, cache key `59f13c539ab80b92f09230fd943ebbc3`, from `Magic Knight Rayearth (Japan) (4M)`, Japanese disc revision `GS-9018 V1.007` per the import record. Manifest duration: 28.596644 s.
+- Audio extracted from the cached original CPK (not the browser preview): mono 16-bit PCM, 22,050 Hz, `original.wav`; separate mono 16 kHz recognition input `speech.wav`. Audio is present (mean level -14.7 dBFS).
+- Local `faster-whisper medium`, CPU/int8, two threads. Initial Japanese word-timestamp pass and independent English translation pass returned zero segments (`asr-ja.json`, `asr-en.json`). One capped retry with relaxed silence/log-probability thresholds returned unstable vocalizations only: Japanese `ウッ!` over a dubious 3.44–25.26 s span and `うっ!` at 25.80–27.06 s; independent English retry suggested `Uwaaah!` at 0–1.72 s and `Ah!` at 20.54–21.94 s. Raw retries and metrics are retained separately.
+- These outputs conflict in both wording and timing and do not establish stable spoken Japanese or confirmed silence. No rendered caption rows are approved; the source CSV, reviewed CSV, JSON, and SRT contain zero captions pending direct audio review. ASR gaps are not treated as silence.
+- `subtitled-preview.mp4` is the cached source preview without captions because no caption wording/timing is reliable enough to render. This is a preview artifact, not an editor synchronization or runtime-support result.
+- No audio listening, official dialogue comparison, editor synchronization, pack build/check, emulator test, or hardware test was performed.

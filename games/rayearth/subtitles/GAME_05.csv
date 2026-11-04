@@ -1,0 +1,5 @@
+id,japanese,english,note,cue,start,end
+game05_001,アルシオーネ,Alcyone!,ASR-assisted Japanese. Alcyone / アルシオーネ is inferred from the phonetic ASR output and prior cast-name knowledge; not verified against exact game audio.,1,29,126
+game05_002,はっ!,"Yes, sir!",ASR-assisted Japanese; English phrasing follows the independent translation pass and context.,1,127,180
+game05_003,邪魔な芽は早めに摘むがよかろう,Best to nip it in the bud.,ASR-assisted Japanese. Contextual homophone correction inferred from ASR: 目→芽 and つむ→摘む; wording was not confirmed by listening. English follows this idiomatic reading.,1,362,540
+game05_004,仰せのままに,As you command.,ASR-assisted Japanese; orthography normalized from おうせのままに.,1,705,777

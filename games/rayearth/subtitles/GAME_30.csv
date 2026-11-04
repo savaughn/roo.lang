@@ -1,0 +1,4 @@
+id,japanese,english,note,cue,start,end
+game30_001,ウィンダー!,Windam!,ASR-assisted Japanese call; English pass agrees on “Winder!” but not canonical spelling. Windam is a tentative name normalization from the character shown (Fuu) and prior Rayearth context; not audio- or official-source verified.,1,0,85
+game30_002,セレッ!,Celes!,"Japanese full pass: セレッ!; focused retry instead returned テレー!, and English pass returned “Celeste!” with unstable timing. Celes is a tentative name normalization from the character shown (Umi) and prior Rayearth context; exact spoken form unresolved, not audio- or official-source verified.",1,449,527
+game30_003,レイアース!,Rayearth!,ASR-assisted Japanese call; English pass returned the conflicting “Racer!” and its timing is unreliable. Name normalized to Rayearth from the Japanese phonetic form and character shown (Hikaru); not audio- or official-source verified.,1,850,990

@@ -1,0 +1,8 @@
+# GAME_25 translation review — pending audio review
+
+- Source: original cached `CINEPAK/GAME_25.CPK`, cache key `afc84517454b7a3432f0e22ef1796652`, from `Magic Knight Rayearth (Japan) (4M)`, Japanese disc revision `GS-9018 V1.007` per the import record. Manifest duration: 6.039002 s.
+- Audio extracted from the cached original CPK: mono 16-bit PCM, 22,050 Hz, `original.wav`; separate mono 16 kHz recognition input `speech.wav`.
+- Local `faster-whisper medium`, CPU/int8, two threads. Initial Japanese word-timestamp pass produced no segments (`asr-ja.json`). Independent English translation pass produced only “Thank you for watching!” at 4.76–4.84 s (`asr-en.json`), a likely generic signoff hallucination. One capped Japanese retry with relaxed silence/log-probability thresholds repeated `ボタンを押す` (“press the button”) across 0.00–1.60, 1.60–3.72, and 3.72–5.20 s (`asr-ja-retry.json`). Several word timestamps are zero-length or drift across segment boundaries; no other pass supports this wording. Raw word probabilities and segment metrics are preserved.
+- Because the Japanese retry is repetitive and its timing is unreliable, and the independent English output conflicts, no caption rows are approved pending direct audio review. This is not a finding of silence; ASR may have missed speech.
+- `subtitled-preview.mp4` is the cached source preview without captions because no caption wording/timing is reliable enough to render. This preview does not indicate editor/runtime support.
+- No audio listening, official dialogue comparison, editor synchronization, pack build/check, emulator test, or hardware test was performed.

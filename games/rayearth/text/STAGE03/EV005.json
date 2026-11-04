@@ -1,0 +1,183 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE03/EV005.MSG",
+  "rows": [
+    {
+      "id": "STAGE03/EV005.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Katakana reads “Magic Knight.”",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:1:0",
+      "original": "",
+      "text": "too",
+      "note": "Fragmentary source line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:3:0",
+      "original": "",
+      "text": "only",
+      "note": "Fragmentary source line; OCR reading is uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "Punctuation fragment.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:0",
+      "original": "",
+      "text": "The legendary",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:1",
+      "original": "",
+      "text": " has",
+      "note": "The Japanese subject particle follows control 05 00. The preceding name appears to be inserted by the game. This English auxiliary carries into the next run.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:2",
+      "original": "",
+      "text": "been summoned.",
+      "note": "Glyphs support 召喚; OCR read 召族. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:3",
+      "original": "",
+      "text": "Princess Emeraude, of course.",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:4",
+      "original": "",
+      "text": "Even as a captive,",
+      "note": "OCR is heavily corrupted; glyph reading supports さらわれの身でありながら. Translation follows context. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:5",
+      "original": "",
+      "text": "she could wield such power...!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:6",
+      "original": "",
+      "text": "So, the legendary",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:7",
+      "original": "",
+      "text": "Mashin,",
+      "note": "“Mashin” is glossed as マシン in the source.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:8",
+      "original": "",
+      "text": "are you bringing it back?!",
+      "note": "Kansai-flavored wording; concise English rendering.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:9",
+      "original": "",
+      "text": "Zagato,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:10",
+      "original": "",
+      "text": "what will you do?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:11",
+      "original": "",
+      "text": "What now?!",
+      "note": "Source OCR is uncertain; short exclamation retained.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:12",
+      "original": "",
+      "text": "Lord Zagato will speak!",
+      "note": "OCR 機 corrected to 様 based on the glyph and title context; reading remains tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:13",
+      "original": "",
+      "text": "Those otherworlders",
+      "note": "OCR 長世界 corrected to 異世界 from the glyphs/context. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:14",
+      "original": "",
+      "text": "are still children.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:15",
+      "original": "",
+      "text": "They won't wake the Mashin.",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:16",
+      "original": "",
+      "text": "But now, those girls",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:17",
+      "original": "",
+      "text": "are with Master Clef.",
+      "note": "Source title glyphs are unclear; rendering the established character as Master Clef.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:18",
+      "original": "",
+      "text": "that annoying...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:19",
+      "original": "",
+      "text": "Mage Clef’s place?!",
+      "note": "OCR has unidentified title glyphs; likely references Clef as a mage. Tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE03/EV005.MSG:5:20",
+      "original": "",
+      "text": "That would be a nuisance.",
+      "note": "Casual/Kansai-flavored source phrasing.",
+      "readingStatus": "tentative-inference"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+/* Hallmark · Workbench · Cobalt · utilitarian · anchor hue: 265 */
+:root {
+  --color-paper: oklch(98.5% 0.004 250); --color-surface: oklch(96% 0.006 250);
+  --color-ink: oklch(24% 0.02 258); --color-muted: oklch(47% 0.02 258);
+  --color-rule: oklch(84% 0.012 250); --color-accent: oklch(49% 0.22 265);
+  --color-selected: oklch(92% 0.04 265); --color-screen: oklch(18% 0.012 258);
+  --color-caption: oklch(99% 0 0); --color-caption-shadow: oklch(0% 0 0);
+  --color-danger: oklch(45% 0.18 25); --color-clip: oklch(87% 0.07 265);
+  --font-display: "Avenir Next", "Segoe UI", sans-serif; --font-body: "Helvetica Neue", "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --space-sm: 8px; --space-md: 16px; --space-lg: 24px; --radius-control: 4px;
+}

@@ -1,0 +1,50 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE69/EV046.MSG",
+  "rows": [
+    {
+      "id": "STAGE69/EV046.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Title fragment.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV046.MSG:5:0",
+      "original": "",
+      "text": "There, there.",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV046.MSG:5:1",
+      "original": "",
+      "text": "Were you scared?",
+      "note": "OCR score suggests uncertainty; phrase itself is clear.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV046.MSG:5:2",
+      "original": "",
+      "text": "You’re all right now.",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV046.MSG:5:3",
+      "original": "",
+      "text": "He's like a child...",
+      "note": "OCR 「目人」 likely 「子供」; inferred from phrasing.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV046.MSG:5:4",
+      "original": "",
+      "text": "isn't he?",
+      "note": "Source ending is fragmentary; interpreted as a teasing tag.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

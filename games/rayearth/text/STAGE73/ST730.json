@@ -1,0 +1,2479 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE73/ST730.MSG",
+  "rows": [
+    {
+      "id": "STAGE73/ST730.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:0:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:3:0",
+      "original": "",
+      "text": "?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:58:0.",
+      "readingStatus": "uncertain"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:59:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:5:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Here is Tafron Village."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:5:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. The bitmap supports fisherman/poor fishing/crowd readings; context translation remains a draft.",
+      "readingStatus": "uncertain",
+      "text": "I’m a fisherman."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:5:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The sea has calmed down, but"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:5:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "But now,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:5:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. The bitmap supports fisherman/poor fishing/crowd readings; context translation remains a draft.",
+      "readingStatus": "uncertain",
+      "text": "there are so many people around..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:6:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. The bitmap supports fisherman/poor fishing/crowd readings; context translation remains a draft.",
+      "readingStatus": "uncertain",
+      "text": "Still, fishing is poor, and"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:6:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. The bitmap supports fisherman/poor fishing/crowd readings; context translation remains a draft.",
+      "readingStatus": "uncertain",
+      "text": "with all these people around,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:6:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "something must be going on."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:7:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Wording corrected from OCR using the bitmap and surrounding dialogue.",
+      "readingStatus": "uncertain",
+      "text": "If another monster like that"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:7:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Wording corrected from OCR using the bitmap and surrounding dialogue.",
+      "readingStatus": "uncertain",
+      "text": "were to appear,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:7:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I’d be worried sick!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:8:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The sea has calmed down, but..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:8:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. This repeated sign fragment was visually reviewed; translation is kept consistent with its repeated wording. Reviewed for tile width.",
+      "readingStatus": "uncertain",
+      "text": "but I'm still uneasy."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:8:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. This repeated sign fragment was visually reviewed; translation is kept consistent with its repeated wording.",
+      "readingStatus": "uncertain",
+      "text": "I wonder why."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:9:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Sera moved away."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:9:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Wording corrected from OCR using the bitmap and surrounding dialogue. Reviewed for tile width.",
+      "readingStatus": "uncertain",
+      "text": "She didn't go far."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:9:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Wording corrected from OCR using the bitmap and surrounding dialogue.",
+      "readingStatus": "uncertain",
+      "text": "not that kind of thing."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:9:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Wording corrected from OCR using the bitmap and surrounding dialogue.",
+      "readingStatus": "uncertain",
+      "text": "Kartas came back to the village,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:9:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "and decided to look after her,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:9:5",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "that’s what I heard."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:10:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Kartas took Sera in"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:10:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "and decided they would"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:10:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "live together here."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:10:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Wording corrected from OCR using the bitmap and surrounding dialogue.",
+      "readingStatus": "uncertain",
+      "text": "Have you seen inside? ...It’s funny."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:10:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Wording corrected from OCR using the bitmap and surrounding dialogue.",
+      "readingStatus": "uncertain",
+      "text": "...You’ll laugh."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:11:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I’ve made up my mind."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:11:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I’ll be friends with Sera!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:11:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "And we’ll play together."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:12:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Actually, I can’t swim..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:12:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Could you teach me sometime?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:13:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Princess Emeraude is missing!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:13:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The rumor seems to be true."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:14:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Rainbow Amulet color list/rumor is visually confirmed; translation is tentative in detail. Reviewed for tile width.",
+      "readingStatus": "uncertain",
+      "text": "Been to the next village?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:14:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Rainbow Amulet color list/rumor is visually confirmed; translation is tentative in detail. Reviewed for tile width.",
+      "readingStatus": "uncertain",
+      "text": "They say it's surrounded"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:14:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "by huge waves..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:0",
+      "original": "",
+      "text": "They say all around this world",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:1",
+      "original": "",
+      "text": "Rainbow Amulets are hidden!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:1.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:2",
+      "original": "",
+      "text": "Red, orange, yellow, green,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:3",
+      "original": "",
+      "text": "blue, indigo, violet...",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:3.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:4",
+      "original": "",
+      "text": "each is a different stone!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:4.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:5",
+      "original": "",
+      "text": "If you collect them all,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:5.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:6",
+      "original": "",
+      "text": "something good may happen...",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:6.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:15:7",
+      "original": "",
+      "text": "Do you believe it?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:22:7.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:0",
+      "original": "",
+      "text": "Oh no!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:1",
+      "original": "",
+      "text": "I cannot believe you found me.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:2",
+      "original": "",
+      "text": "I am hiding here, you know.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:3",
+      "original": "",
+      "text": "Don't tell Mom, okay?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:3.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:4",
+      "original": "",
+      "text": "Promise? Promise?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:4.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:5",
+      "original": "",
+      "text": "I will give you this, please!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:5.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:6",
+      "original": "",
+      "text": "Got the Purple Amulet!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:6. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:16:7",
+      "original": "",
+      "text": "Obtained!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:23:7.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:17:0",
+      "original": "",
+      "text": "So peaceful. And cool, too.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:24:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:17:1",
+      "original": "",
+      "text": "Mom sends me on no errands.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:24:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:18:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I’m glad we took Sera in,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:18:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "but..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:18:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. OCR reads 趣味 (taste); translated in the interior-design context.",
+      "readingStatus": "uncertain",
+      "text": "could we do something"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:18:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. OCR reads 趣味 (taste); translated in the interior-design context.",
+      "readingStatus": "uncertain",
+      "text": "about this interior design?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:18:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Sigh..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:19:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Why are men"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:19:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "so unbothered"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:19:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "by living in such a mess?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:19:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I couldn’t stand it,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:19:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "so I cleaned up for him!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:19:5",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looks nice, right?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:20:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Sera has really cheered up."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:20:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Maybe it’s thanks to Kartas?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:21:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Everyone’s playing with Sera!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:21:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "If I don’t play with Sera,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:21:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I’ll be the one"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:21:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "left out!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:22:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Sera has really gotten better,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:22:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "and fits right in with the village."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:22:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Now it seems like"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:22:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "my child is the one"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:22:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "turning green with envy."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:23:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "How funny."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:23:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I am"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:23:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "the elder of Tafron Village."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:24:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing more, nothing less."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:24:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I’m so glad."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:24:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Kartas is looking after Sera"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:24:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. This repeated sign fragment was visually reviewed; translation is kept consistent with its repeated wording.",
+      "readingStatus": "uncertain",
+      "text": "now."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:25:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh, how lively."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:25:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Kartas came back home,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:25:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "didn’t he?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:25:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "And on top of that, he’s"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:25:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "living with a woman?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:25:5",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "He’s quite the sly one!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:26:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The sea."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:26:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Bitmap reads rocky cave/island remains; wording remains a draft.",
+      "readingStatus": "uncertain",
+      "text": "Far away, I can see the remains"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:26:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Bitmap reads rocky cave/island remains; wording remains a draft.",
+      "readingStatus": "uncertain",
+      "text": "of the collapsed rocky cave."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:27:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Bitmap reads rocky cave/island remains; wording remains a draft.",
+      "readingStatus": "uncertain",
+      "text": "Beyond the calm sea,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:27:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Bitmap reads rocky cave/island remains; wording remains a draft. Reviewed for tile width.",
+      "readingStatus": "uncertain",
+      "text": "The rocky island is gone."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:28:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The sea is completely"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:28:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "calm now."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:29:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Jimny name romanization is provisional; 墓 (grave) is confirmed visually.",
+      "readingStatus": "uncertain",
+      "text": "This must be Jimny’s grave."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:30:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Jimny name romanization is provisional; 墓 (grave) is confirmed visually.",
+      "readingStatus": "uncertain",
+      "text": "Jimny’s grave."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:30:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Jimny name romanization is provisional; 墓 (grave) is confirmed visually.",
+      "readingStatus": "uncertain",
+      "text": "Sera must have made it."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:31:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Jimny name romanization is provisional; 墓 (grave) is confirmed visually.",
+      "readingStatus": "uncertain",
+      "text": "This is... Jimny’s"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:31:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Jimny name romanization is provisional; 墓 (grave) is confirmed visually.",
+      "readingStatus": "uncertain",
+      "text": "grave..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:33:0",
+      "original": "",
+      "text": "“The second-best in the world:",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:45:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:33:1",
+      "original": "",
+      "text": "a swordsman's hall with heart.\"",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:45:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:33:2",
+      "original": "",
+      "text": "That’s what the sign says.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:45:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:34:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. This repeated sign fragment was visually reviewed; translation is kept consistent with its repeated wording. Reviewed for tile width.",
+      "readingStatus": "uncertain",
+      "text": "\"Second in the world for heart."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:34:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. This repeated sign fragment was visually reviewed; translation is kept consistent with its repeated wording.",
+      "readingStatus": "uncertain",
+      "text": "swordsman’s hall”...?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:34:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. This repeated sign fragment was visually reviewed; translation is kept consistent with its repeated wording.",
+      "readingStatus": "uncertain",
+      "text": "What is this?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:35:0",
+      "original": "",
+      "text": "“The second-best in the world:",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:47:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:35:1",
+      "original": "",
+      "text": "a swordsman's hall with heart.\"",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:47:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:35:2",
+      "original": "",
+      "text": "That's a common slogan.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:47:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:36:0",
+      "original": "",
+      "text": "A water tank.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:48:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:36:1",
+      "original": "",
+      "text": "It’s full of clean water.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:48:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:37:0",
+      "original": "",
+      "text": "A tank filled with water.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:49:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:38:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There’s water in the tank."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:38:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Maybe it’s collected rainwater?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:39:0",
+      "original": "",
+      "text": "“For your travels!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:51:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:39:1",
+      "original": "",
+      "text": "A fortune shop with heart.\"",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:51:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:39:2",
+      "original": "",
+      "text": "...That’s what it says.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:51:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:40:0",
+      "original": "",
+      "text": "“For your travels!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:52:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:40:1",
+      "original": "",
+      "text": "A fortune shop with heart\"?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:52:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:40:2",
+      "original": "",
+      "text": "This seems kind of shady.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:52:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:41:0",
+      "original": "",
+      "text": "“For your travels! A heartfelt",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:53:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:41:1",
+      "original": "",
+      "text": "fortune shop.\" Even in Cephiro,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:53:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:41:2",
+      "original": "",
+      "text": "people tell fortunes, I see.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:53:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:42:0",
+      "original": "",
+      "text": "What’s this rock?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:54:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:43:0",
+      "original": "",
+      "text": "Beside the tent,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:55:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:43:1",
+      "original": "",
+      "text": "there’s a rock lying here.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:55:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:44:0",
+      "original": "",
+      "note": "OCR has a dangling fragment; rendered with an ellipsis.",
+      "readingStatus": "tentative-inference",
+      "text": "There's a stone at the tent's edge..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:44:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to keep it from blowing away"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:44:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "in the wind, I suppose."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:45:0",
+      "original": "",
+      "text": "Flowers are blooming.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:57:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:45:1",
+      "original": "",
+      "text": "How pretty!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:57:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:46:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A yellow flower."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:46:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Mmm, it smells nice!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:47:0",
+      "original": "",
+      "text": "Petals sway in the breeze,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:43:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:47:1",
+      "original": "",
+      "text": "it has a charm beyond words.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:43:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:48:0",
+      "original": "",
+      "text": "Wow!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:60:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:48:1",
+      "original": "",
+      "text": "What a cute flower!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:60:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:49:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Pretty flowers"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:49:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "decorate the table."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:50:0",
+      "original": "",
+      "text": "The flowers are arranged",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:62:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:50:1",
+      "original": "",
+      "text": "so prettily.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:62:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:50:2",
+      "original": "",
+      "text": "She has a real eye for style.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:62:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:51:0",
+      "original": "",
+      "text": "A big vanity.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:63:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:51:1",
+      "original": "",
+      "text": "I can see my whole outfit!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:63:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:52:0",
+      "original": "",
+      "text": "A must-have for any girl:",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:64:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:52:1",
+      "original": "",
+      "text": "a big full-length mirror.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:64:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:52:2",
+      "original": "",
+      "text": "Let’s see... looking good!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:64:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:53:0",
+      "original": "",
+      "text": "What a huge full-length mirror.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:65:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:53:1",
+      "original": "",
+      "text": "One must always",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:65:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:53:2",
+      "original": "",
+      "text": "take care with one’s appearance...",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:65:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:54:0",
+      "original": "",
+      "text": "A cupboard and a little box?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:66:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:54:1",
+      "original": "",
+      "text": "Everything’s neatly organized.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:66:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:55:0",
+      "original": "",
+      "note": " Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What cute furniture!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:56:0",
+      "original": "",
+      "text": "Even the little boxes and shelves",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:68:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:56:1",
+      "original": "",
+      "text": "are so well cared for.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:68:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:57:0",
+      "original": "",
+      "text": "A clean kitchen",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:69:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:57:1",
+      "original": "",
+      "text": "is always nice to look at.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:69:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:58:0",
+      "original": "",
+      "text": "A kitchen sink.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:70:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:58:1",
+      "original": "",
+      "text": "It’s been polished until it shines.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:70:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:58:2",
+      "original": "",
+      "text": "Can I see my reflection?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:70:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:59:0",
+      "original": "",
+      "text": "Looks like a tap, but is it?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:71:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:59:1",
+      "original": "",
+      "text": "that much is certain.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:71:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:60:0",
+      "original": "",
+      "text": "??",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:72:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:60:1",
+      "original": "",
+      "text": "There’s a strange tool hanging here.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:72:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:61:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "What's this?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:61:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a strange-shaped tool."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:62:0",
+      "original": "",
+      "text": "Could this be a tool",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:74:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:62:1",
+      "original": "",
+      "text": "for cooking?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:74:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:63:0",
+      "original": "",
+      "text": "A dresser.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:75:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:63:1",
+      "original": "",
+      "text": "It belongs to someone else,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:75:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:63:2",
+      "original": "",
+      "text": "so I shouldn’t open it.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:75:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:64:0",
+      "original": "",
+      "text": "An impressive dresser.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:76:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:64:1",
+      "original": "",
+      "text": "It’s polished so smooth,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:76:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:64:2",
+      "original": "",
+      "text": "I can see my face in it.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:76:2. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:65:0",
+      "original": "",
+      "text": "A dresser.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:77:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:65:1",
+      "original": "",
+      "text": "I wonder what",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:77:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:65:2",
+      "original": "",
+      "text": "this relief carving is.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:77:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:66:0",
+      "original": "",
+      "text": "Can't see much from the side.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:78:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:67:0",
+      "original": "",
+      "text": "I can see a board.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:79:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:67:1",
+      "original": "",
+      "text": "That’s because we’re looking",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:79:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:67:2",
+      "original": "",
+      "text": "at the furniture from the side.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:79:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:68:0",
+      "original": "",
+      "text": "It’s not lacquer, but it has",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:80:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:68:1",
+      "original": "",
+      "text": "a beautiful, rich finish.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:80:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:68:2",
+      "original": "",
+      "text": "Whatever coating they used is lovely.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:80:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:69:0",
+      "original": "",
+      "text": "There are lots of books",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:81:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:69:1",
+      "original": "",
+      "text": "that look difficult.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:81:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:70:0",
+      "original": "",
+      "text": "I can’t read the writing... I mean,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:82:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:70:1",
+      "original": "",
+      "text": "that doesn’t mean I’m stupid,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:82:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:70:2",
+      "original": "",
+      "text": "all right!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:82:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:71:0",
+      "original": "",
+      "text": "What an impressive bookcase.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:83:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:71:1",
+      "original": "",
+      "text": "And the books inside",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:83:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:71:2",
+      "original": "",
+      "text": "are just as impressive.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:83:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:72:0",
+      "original": "",
+      "text": "A bottle. Seasoning, maybe?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:84:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:73:0",
+      "original": "",
+      "text": "To be honest,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:85:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:73:1",
+      "original": "",
+      "text": "two jars of white powder,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:85:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:73:2",
+      "original": "",
+      "text": "sitting on the table.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:85:2.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:74:0",
+      "original": "",
+      "text": "They look like salt and pepper,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:86:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:74:1",
+      "original": "",
+      "text": "judging by the powder inside.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:86:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:75:0",
+      "original": "",
+      "text": "What a big bed.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:87:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:76:0",
+      "original": "",
+      "text": "Hmm, a big bed",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:88:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:76:1",
+      "original": "",
+      "text": "with two pillows lined up.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:88:1.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:77:0",
+      "original": "",
+      "text": "It's a double bed.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:89:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:78:0",
+      "original": "",
+      "text": "A little drawer and a shelf.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:90:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:79:0",
+      "original": "",
+      "text": "The furniture in this room",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:91:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:79:1",
+      "original": "",
+      "text": "is all in light colors.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:91:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:80:0",
+      "original": "",
+      "text": "Only the furniture in this room",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:92:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:80:1",
+      "original": "",
+      "text": "is made of pale wood.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:92:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:81:0",
+      "original": "",
+      "text": "A small dark chest of drawers.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:93:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:82:0",
+      "original": "",
+      "text": "A sideboard in",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:94:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:82:1",
+      "original": "",
+      "text": "a subdued color.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:94:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:83:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This room's furniture"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:83:1",
+      "original": "",
+      "note": "OCR 色買; likely 色合い (color scheme). Reviewed for tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "matches the old colors."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:84:0",
+      "original": "",
+      "note": "OCR 甘所; likely 台所 (kitchen).",
+      "readingStatus": "tentative-inference",
+      "text": "That dirty kitchen"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:84:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is so clean now!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:85:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's sparkling!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:85:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "How did they get it"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:85:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "so clean?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:86:0",
+      "original": "",
+      "note": "Name romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "Sera must have been"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:86:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "an incredibly tidy person."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:87:0",
+      "original": "",
+      "note": "OCR 医や; likely 暖炉 (fireplace).",
+      "readingStatus": "tentative-inference",
+      "text": "A fireplace."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:87:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This has been"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:87:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "cleaned up, too."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:88:0",
+      "original": "",
+      "note": "OCR 医や; likely 暖炉 (fireplace).",
+      "readingStatus": "tentative-inference",
+      "text": "A fireplace."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:88:1",
+      "original": "",
+      "note": "OCR 新品同機; likely 新品同様 (like new).",
+      "readingStatus": "tentative-inference",
+      "text": "It looks brand-new!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:89:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's ready"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:89:1",
+      "original": "",
+      "note": "OCR 状感; likely 状態 (condition).",
+      "readingStatus": "tentative-inference",
+      "text": "to be used at any time."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:90:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A fine wardrobe that suits"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:90:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "this room perfectly."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:91:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Even the wardrobe"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:91:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "has been fixed up nicely."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:92:0",
+      "original": "",
+      "note": "Source punctuation/hesitation retained.",
+      "readingStatus": "tentative-inference",
+      "text": "Could this wardrobe..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:92:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "have been repaired"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:92:2",
+      "original": "",
+      "note": "OCR 修理; inferred from context.",
+      "readingStatus": "tentative-inference",
+      "text": "from the one that was here before?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:93:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The table is sparkling, too."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:94:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's a flower arrangement,"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:94:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "and even placemats!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:95:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are flowers on the table..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:95:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A man's sense of style"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:95:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "couldn't manage this."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:96:0",
+      "original": "",
+      "note": "OCR 第; likely 鏡 (mirror). Reviewed for tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "A new full-length mirror!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:97:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "A large mirror."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:97:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Of course Sera is a girl!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:98:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A mirror really is"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:98:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "a must-have for any girl."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:99:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That little trinket box is cute!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:100:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "A colorful trinket box."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:100:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A cute little trinket box."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:101:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A cute emerald-green"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:101:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "trinket box."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:101:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Sera must have chosen it."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:102:0",
+      "original": "",
+      "text": "What a strange plant.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:114:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:102:1",
+      "original": "",
+      "text": "It is all twisty.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:114:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:103:0",
+      "original": "",
+      "text": "It is an ornamental plant,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:115:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:103:1",
+      "original": "",
+      "text": "but its shape is beyond imagination.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:115:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:103:2",
+      "original": "",
+      "text": "How bizarre!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:115:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:104:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I have never seen a plant like this."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:104:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It has such a humorous shape."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:104:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It really does."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:105:0",
+      "original": "",
+      "text": "Beside it is",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:117:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:105:1",
+      "original": "",
+      "text": "a strange, twisting plant.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:117:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:106:0",
+      "original": "",
+      "text": "It is a botanical drawing.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:118:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:106:1",
+      "original": "",
+      "text": "It shows that odd plant",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:118:1.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:106:2",
+      "original": "",
+      "text": "beside it.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:118:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:107:0",
+      "original": "",
+      "text": "An abstract painting,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:119:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:107:1",
+      "original": "",
+      "text": "but it also seems to show",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:119:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:107:2",
+      "original": "",
+      "text": "the plant in this room.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:119:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:108:0",
+      "original": "",
+      "text": "There are plates and cups inside.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:120:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:109:0",
+      "original": "",
+      "text": "A cute little set of dishes.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:121:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:109:1",
+      "original": "",
+      "text": "They look sweet,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:121:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:109:2",
+      "original": "",
+      "text": "all matching.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:121:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:110:0",
+      "original": "",
+      "text": "A shelf for the dishes.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:122:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:110:1",
+      "original": "",
+      "text": "Everything is neatly arranged.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:122:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:113:0",
+      "original": "",
+      "text": "There is nothing to see here,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:125:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:113:1",
+      "original": "",
+      "text": "no good will come of snooping.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:125:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:116:0",
+      "original": "",
+      "text": "On top of the sideboard,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:128:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:116:1",
+      "original": "",
+      "text": "there are flowers in a vase.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:128:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:116:2",
+      "original": "",
+      "text": "They are lovely.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:128:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:117:0",
+      "original": "",
+      "text": "A vase sits here.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:129:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:117:1",
+      "original": "",
+      "text": "Why put a vase",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:129:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:117:2",
+      "original": "",
+      "text": "in the middle of a room?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:129:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:118:0",
+      "original": "",
+      "text": "I want to peek inside the vase,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:130:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:118:1",
+      "original": "",
+      "text": "but my pride",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:130:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:118:2",
+      "original": "",
+      "text": "will not let me.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:130:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:119:0",
+      "original": "",
+      "text": "A vase.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:131:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:119:1",
+      "original": "",
+      "text": "It looks quite fine.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:131:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:120:0",
+      "original": "",
+      "text": "A big shelf full of dishes.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:132:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:120:1",
+      "original": "",
+      "text": "There are so many.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:132:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:121:0",
+      "original": "",
+      "text": "Right behind the kitchen",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:133:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:121:1",
+      "original": "",
+      "text": "is a handy dish cabinet.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:133:1. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:122:0",
+      "original": "",
+      "text": "Such beautiful kitchenware.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:134:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:123:0",
+      "original": "",
+      "text": "What an open, airy kitchen!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:135:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:124:0",
+      "original": "",
+      "text": "I would love to bake a cake",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:136:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:125:0",
+      "original": "",
+      "text": "Beautiful and practical,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:137:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:125:1",
+      "original": "",
+      "text": "a modern fitted kitchen.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:137:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:127:0",
+      "original": "",
+      "text": "I love this open-plan",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:139:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:127:1",
+      "original": "",
+      "text": "kitchen. I want one!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:139:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:127:2",
+      "original": "",
+      "text": "How nice!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:139:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:129:0",
+      "original": "",
+      "text": "A folded blanket",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:141:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:130:0",
+      "original": "",
+      "text": "Why is there a blanket here?",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:142:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:130:1",
+      "original": "",
+      "text": "Oh, right, there is no closet.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:142:1.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:131:0",
+      "original": "",
+      "text": "A strange thing",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:143:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:131:1",
+      "original": "",
+      "text": "sits on the shelf.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:143:1.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:132:0",
+      "original": "",
+      "text": "A small mirror is hanging here.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:144:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:132:1",
+      "original": "",
+      "text": "Hmm, it is a little",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:144:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:132:2",
+      "original": "",
+      "text": "high up, though.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:144:2.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:133:0",
+      "original": "",
+      "text": "Oh, a mirror!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:145:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:133:1",
+      "original": "",
+      "text": "Time for a quick grooming check!",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:145:1.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:134:0",
+      "original": "",
+      "text": "There is a mirror.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:146:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:134:1",
+      "original": "",
+      "text": "Not a single smudge,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:146:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:134:2",
+      "original": "",
+      "text": "it has been polished well.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:146:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:135:0",
+      "original": "",
+      "text": "It is all droopy,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:147:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:135:1",
+      "original": "",
+      "text": "but it does not seem unhealthy.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:147:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:135:2",
+      "original": "",
+      "text": "Maybe this is just how it grows.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:147:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:136:0",
+      "original": "",
+      "text": "And here is",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:148:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:136:1",
+      "original": "",
+      "text": "a rather surreal-looking flower.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:148:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:137:0",
+      "original": "",
+      "text": "A vase on a sturdy table,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:149:0.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:137:1",
+      "original": "",
+      "text": "all twisty and bent.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:149:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:138:0",
+      "original": "",
+      "text": "A painting of a rock floating",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:150:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:138:1",
+      "original": "",
+      "text": "above the mountains and sky...",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:150:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:138:2",
+      "original": "",
+      "text": "a landscape of Cephiro.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:150:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:139:0",
+      "original": "",
+      "text": "Something by the mountain...",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:151:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:139:1",
+      "original": "",
+      "text": "A flying object...",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:151:1.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:139:2",
+      "original": "",
+      "text": "That isn't what this shows.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:151:2.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:140:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A landscape of Cephiro."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:140:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Rocks floating in the sky..."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:140:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It really is a strange sight."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:141:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review. Reviewed for tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "Got the Green Amulet!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:141:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:142:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review. Reviewed for tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "Got the Green Amulet!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:142:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:143:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review. Reviewed for tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "Got the Green Amulet!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:143:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:144:0",
+      "original": "",
+      "text": "There is nothing else.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:156:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:145:0",
+      "original": "",
+      "text": "I cannot find anything else.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:157:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:146:0",
+      "original": "",
+      "text": "Unfortunately,",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:158:0.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:146:1",
+      "original": "",
+      "text": "there is nothing left.",
+      "note": "Matches the Taflon source record at STAGE13/ST130.MSG:158:1.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:147:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "A pile of rocks is stacked up."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:147:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review. Reviewed for tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "Can we break through?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:148:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It is a dead end."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:148:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "But these rocks look"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:148:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "a little different from the others."
+    },
+    {
+      "id": "STAGE73/ST730.MSG:149:1",
+      "original": "",
+      "note": "English is a translation draft. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "When I hit this rock, it makes"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:149:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "a different sound. Maybe"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:149:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "there is something behind it?"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:150:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "There was a hole"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:150:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "behind the rock!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:151:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "It was hollow in back!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:151:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That was unexpected!"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:152:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Just as we thought, the rock"
+    },
+    {
+      "id": "STAGE73/ST730.MSG:152:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "was hollow inside."
+    }
+  ]
+}

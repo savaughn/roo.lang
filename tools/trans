@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build and inspect version-1 SRTR image translation packs."""
+"""Build and inspect SRTR image translation packs (v1 FILE and v2 FMAP)."""
 import argparse
 import csv
 import fnmatch
+import json
 import pathlib
 import re
 import struct
@@ -14,100 +15,24 @@ import zlib
 from toolchain import tool
 
 
-class Disc:
-    def __init__(self, path):
-        self.path = pathlib.Path(path)
-        if self.path.suffix.lower() == '.iso':
-            self.file = self.path
-            self.sector_size = 2048
-            self.base_fad = 150
-        else:
-            cue = self.path.read_text(errors='replace')
-            files = re.findall(r'^FILE\s+"([^"]+)"', cue, re.M | re.I)
-            tracks = re.findall(r'^\s*TRACK\s+\d+\s+(\S+)', cue, re.M | re.I)
-            if not files or not tracks or tracks[0].upper() not in ('MODE1/2352', 'MODE1/2048', 'MODE2/2352'):
-                raise ValueError('unsupported first data track')
-            self.file = self.path.parent / files[0]
-            self.sector_size = int(tracks[0].split('/')[-1])
-            self.base_fad = 150
-        self.fp = self.file.open('rb')
-        self.ip = self.read(150)
-        if not self.ip.startswith(b'SEGA SEGASATURN '):
-            raise ValueError('no Saturn IP header at FAD 150')
-
-    def read(self, fad):
-        self.fp.seek((fad - self.base_fad) * self.sector_size)
-        raw = self.fp.read(self.sector_size)
-        off = 0 if self.sector_size == 2048 else 24 if raw[15] == 2 else 16
-        data = raw[off:off + 2048]
-        if len(data) != 2048:
-            raise ValueError(f'short sector at FAD {fad}')
-        return data
-
-    def file_bytes(self, fad, size):
-        return b''.join(self.read(f) for f in range(fad, fad + (size + 2047) // 2048))[:size]
-
-    def files(self):
-        pvd = self.read(166)
-        if pvd[1:6] != b'CD001':
-            raise ValueError('no ISO9660 PVD')
-        root = pvd[156:190]
-        lba, size = struct.unpack_from('<II', root, 2)[0], struct.unpack_from('<I', root, 10)[0]
-        todo = [('', lba, size)]
-        while todo:
-            prefix, lba, size = todo.pop(0)
-            data = self.file_bytes(lba + 150, size)
-            off = 0
-            while off < len(data):
-                length = data[off]
-                if not length:
-                    off = (off // 2048 + 1) * 2048
-                    continue
-                row = data[off:off + length]
-                if len(row) != length or length < 34:
-                    raise ValueError('invalid ISO directory')
-                name = row[33:33 + row[32]].decode('ascii', 'replace').split(';')[0]
-                extent = struct.unpack_from('<I', row, 2)[0]
-                count = struct.unpack_from('<I', row, 10)[0]
-                if name not in ('\x00', '\x01'):
-                    full = prefix + name
-                    if row[25] & 2:
-                        todo.append((full + '/', extent, count))
-                    else:
-                        yield full, extent + 150, count
-                off += length
-
-    def first(self):
-        # Saturn BIOS takes the first root file, conventionally named "0".
-        return next(self.files())
-
-    def identity(self):
-        return self.ip[0x20:0x30], zlib.crc32(b''.join(self.read(f) for f in range(150, 166)))
+from saturn_disc import Disc
+from eng_fmap import combine_replacements, parse_pack, serialize_pack, validate_replacements
 
 
 def sections_from(data):
-    if len(data) < 12 or data[:4] != b'SRTR':
-        raise ValueError('not an SRTR pack')
-    version, count, total = struct.unpack_from('<HHI', data, 4)
-    if version != 1 or total != len(data) or count > 16 or 12 + count * 12 > len(data):
-        raise ValueError('invalid pack header')
-    sections = {}
-    for i in range(count):
-        tag, off, size = struct.unpack_from('<4sII', data, 12 + i * 12)
-        if off < 12 + count * 12 or size == 0 or off + size > len(data) or tag in sections:
-            raise ValueError('invalid pack section')
-        sections[tag] = data[off:off + size]
-    return sections
+    return parse_pack(data)[1]
 
 
-def make_pack(parts):
-    base = 12 + len(parts) * 12
-    table = bytearray()
-    body = bytearray()
-    for tag, payload in parts:
-        table += struct.pack('<4sII', tag, base + len(body), len(payload))
-        body += payload
-    return struct.pack('<4sHHI', b'SRTR', 1, len(parts), base + len(body)) + table + body
+def movie_file_name(value):
+    """Normalize a movie reference such as CINEPAK/game_00.cpk to GAME_00.CPK."""
+    name = pathlib.PurePosixPath(value.strip().replace('\\', '/')).name.upper()
+    if not name or len(name.encode('ascii')) > 15:
+        raise ValueError(f'invalid movie name: {value!r}')
+    return name
+
+
+def make_pack(parts, version=1):
+    return serialize_pack(dict(parts), version=version)
 
 
 def build(args):
@@ -215,6 +140,11 @@ def build(args):
     elif patches:
         raise ValueError('patch_table_address_offset required for patches')
     subtitle_rows = bytearray()
+    editable_rows = []
+    # A script with a movie column gets a movie index, so the runtime finds
+    # subtitles by file name. Movies with no rows are left out of the index.
+    has_movies = bool(script_rows) and 'movie' in script_rows[0]
+    movies = {}
     for row in script_rows:
         if not row.get('cue'):
             continue
@@ -224,15 +154,28 @@ def build(args):
         if (not cue_id or start < 0 or end <= start or len(english) > 63
                 or len(lines) > 2 or any(len(line) > 28 for line in lines)):
             raise ValueError(f'invalid subtitle row {row["id"]}')
+        movie = (row.get('movie') or '').strip()
+        if has_movies:
+            if not movie:
+                raise ValueError(f'subtitle row {row["id"]} has no movie')
+            name = movie_file_name(movie)
+            if movies.setdefault(cue_id, name) != name:
+                raise ValueError(f'cue {cue_id} is assigned to two movies')
         subtitle_rows += struct.pack('>III64s', cue_id, start, end, english)
+        editable_rows.append(row)
+    subtitle_pointer_offset = None
     if subtitle_rows:
-        if len(subtitle_rows) > 128 * 76:
-            raise ValueError('at most 128 subtitle rows')
+        index = b''
+        if movies:
+            index = struct.pack('>I', len(movies)) + b''.join(
+                struct.pack('>I16s', cue_id, name.encode('ascii'))
+                for cue_id, name in sorted(movies.items()))
         pos = int(manifest['subtitle_table_address_offset'])
+        subtitle_pointer_offset = pos
         if pos < 0 or pos + 4 > len(blob):
             raise ValueError('subtitle_table_address_offset outside BLOB')
         blob[pos:pos + 4] = struct.pack('>I', 0x02800000 + len(blob))
-        blob += struct.pack('>I', len(subtitle_rows) // 76) + subtitle_rows
+        blob += struct.pack('>I', len(subtitle_rows) // 76) + subtitle_rows + index
     mtch = identity + struct.pack('<IIII', ipcrc, zlib.crc32(first), fad, size)
     entr = struct.pack('<IHHI', fad + offset // 2048, offset % 2048, 0, addr + offset) + first[offset:offset + 12]
     parts = [(b'MTCH', mtch), (b'ENTR', entr), (b'BLOB', struct.pack('<II', 0x02800000, len(blob)) + blob)]
@@ -259,13 +202,21 @@ def build(args):
                 raise ValueError('invalid cue range')
             payload += struct.pack('<III', start, end, cid)
         parts.append((b'CUES', payload))
+    if subtitle_rows:
+        # Optional authoring data; the loader ignores unknown sections. Runtime
+        # offsets describe the layout, so editors need no game-name presets.
+        parts.append((b'EDIT', json.dumps({
+            'version': 1, 'layout': 'roo-subtitles-v2' if movies else 'roo-subtitles-v1',
+            'pointer_offset': subtitle_pointer_offset, 'clock_hz': 60,
+            'rows': editable_rows,
+        }, ensure_ascii=False).encode('utf-8')))
     result = make_pack(parts)
     pathlib.Path(args.output).write_bytes(result)
     print(f'{args.output}: {len(result)} bytes, {identity.decode("ascii", "replace").strip()}, first {name} FAD {fad} ({size} bytes)')
 
 
 def check(args):
-    s = sections_from(pathlib.Path(args.pack).read_bytes())
+    version, s = parse_pack(pathlib.Path(args.pack).read_bytes())
     if not all(x in s for x in (b'MTCH', b'ENTR', b'BLOB')):
         raise ValueError('missing required section')
     d = Disc(args.image)
@@ -280,6 +231,7 @@ def check(args):
     efad, off, _, addr = struct.unpack_from('<IHHI', e)
     if d.read(efad)[off:off + 12] != e[12:24]:
         raise ValueError('entry original bytes mismatch')
+    validate_replacements(s, version, d, efad)
     load, length = struct.unpack_from('<II', s[b'BLOB'])
     if load != 0x02800000 or length != len(s[b'BLOB']) - 8:
         raise ValueError('BLOB layout mismatch')
@@ -316,6 +268,31 @@ def check(args):
             if zlib.crc32(d.read(sector_fad)) != before_crc or zlib.crc32(payload) != after_crc:
                 raise ValueError(f'FILE source/replacement CRC mismatch at FAD {sector_fad}')
     print(f'OK: {ident.decode("ascii").strip()}, entry {addr:08x}, FAD {efad}+{off}, BLOB {length} bytes')
+    report = subtitle_report(s[b'BLOB'], json.loads(s[b'EDIT']) if b'EDIT' in s else None)
+    if report:
+        print(report)
+
+
+def subtitle_report(blob, edit):
+    """Summarize subtitles in a pack: row count and, for v2, the movies they cover."""
+    if not edit or edit.get('layout') not in ('roo-subtitles-v1', 'roo-subtitles-v2'):
+        return None
+    runtime = blob[8:]
+    table = struct.unpack_from('>I', runtime, edit['pointer_offset'])[0] - 0x02800000
+    count = struct.unpack_from('>I', runtime, table)[0]
+    rows = {}
+    for i in range(count):
+        cue = struct.unpack_from('>I', runtime, table + 4 + i * 76)[0]
+        rows[cue] = rows.get(cue, 0) + 1
+    if edit['layout'] == 'roo-subtitles-v1':
+        return f'Subtitles: {count} rows (v1 layout, no movie index)'
+    index = table + 4 + count * 76
+    movies = []
+    for i in range(struct.unpack_from('>I', runtime, index)[0]):
+        cue, name = struct.unpack_from('>I16s', runtime, index + 4 + i * 20)
+        text = name.rstrip(b'\0').decode('ascii')
+        movies.append(f'{text} cue {cue} ({rows.get(cue, 0)} rows)')
+    return f'Subtitles: {count} rows for {len(movies)} movies: ' + ', '.join(movies)
 
 
 def dump(args):
@@ -401,8 +378,10 @@ def apply_ips(original, patch):
 
 
 def import_ips(args):
+    version, sections = parse_pack(pathlib.Path(args.pack).read_bytes())
+    if version != 1:
+        raise ValueError('import-ips is v1-only; use the editor combined export to preserve v2 FMAP replacements')
     check(argparse.Namespace(pack=args.pack, image=args.image))
-    sections = sections_from(pathlib.Path(args.pack).read_bytes())
     if b'FILE' in sections:
         raise ValueError('pack already has FILE replacements')
     d = Disc(args.image)
@@ -434,8 +413,38 @@ def import_ips(args):
                              zlib.crc32(new), start + len(payloads))
         payloads += new
     sections[b'FILE'] = bytes(table + payloads)
-    pathlib.Path(args.output).write_bytes(make_pack(list(sections.items())))
+    pathlib.Path(args.output).write_bytes(make_pack(list(sections.items()), version=1))
     print(f'{args.output}: {len(records)} replaced sectors from {target}')
+
+
+def edit_profile(args):
+    """Explicit offsets come from the original runtime symbols, never a scan."""
+    sections = sections_from(pathlib.Path(args.pack).read_bytes())
+    blob = sections[b'BLOB']
+    if len(blob) < 8:
+        raise ValueError('invalid BLOB header')
+    load, length = struct.unpack_from('<II', blob)
+    offset = args.pointer_offset
+    if (load != 0x02800000 or length != len(blob) - 8
+            or offset < 0 or offset % 4 or offset + 4 > length
+            or not 0 < args.clock_hz <= 1000):
+        raise ValueError('invalid runtime or profile values')
+    table = struct.unpack_from('>I', blob, 8 + offset)[0] - load
+    if table < 0 or table % 4 or table + 4 > length:
+        raise ValueError('subtitle table outside BLOB')
+    count = struct.unpack_from('>I', blob, 8 + table)[0]
+    if count > 128 or table + 4 + count * 76 > length:
+        raise ValueError('invalid subtitle table')
+    cues = sorted({struct.unpack_from('>I', blob, 12 + table + i * 76)[0]
+                   for i in range(count)})
+    profile = {'version': 1, 'layout': 'roo-subtitles-v1',
+               'pointer_offset': offset, 'clock_hz': args.clock_hz,
+               'blob_crc32': zlib.crc32(blob), 'cue_ids': cues}
+    target = pathlib.Path(args.output)
+    with target.open('x') as fp:
+        json.dump(profile, fp, indent=2)
+        fp.write('\n')
+    print(target)
 
 
 def main():
@@ -467,6 +476,12 @@ def main():
     imp.add_argument('ips')
     imp.add_argument('-o', '--output', required=True)
     imp.set_defaults(run=import_ips)
+    profile = sub.add_parser('edit-profile', help='describe a known legacy subtitle runtime')
+    profile.add_argument('pack')
+    profile.add_argument('--pointer-offset', required=True, type=lambda s: int(s, 0))
+    profile.add_argument('--clock-hz', type=float, default=60)
+    profile.add_argument('-o', '--output', required=True)
+    profile.set_defaults(run=edit_profile)
     args = p.parse_args()
     try:
         args.run(args)

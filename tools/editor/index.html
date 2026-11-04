@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>roo.lang — Track editor</title>
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header><div class="brand">roo.lang <span>TRACK EDITOR</span></div><nav aria-label="Project actions">
+<button id="new">New project</button><button id="open">Open project</button><button id="save">Save project</button><button id="importGame" class="primary">Import game</button><button id="importPack">Import .eng</button><button id="exportPack" disabled>Export .eng</button>
+</nav></header>
+<div class="projectbar"><label>Project <input id="projectName" value="Untitled project"></label><span id="dirty">No unsaved changes</span><button id="profile">Load runtime profile</button></div>
+<div class="editorTabs" role="tablist" aria-label="Translation workspace"><button id="moviesTab" role="tab" aria-selected="true" aria-controls="moviePanel">Movie subtitles</button><button id="textTab" role="tab" aria-selected="false" aria-controls="textPanel" tabindex="-1">Game text</button></div>
+<main id="moviePanel" role="tabpanel" aria-labelledby="moviesTab">
+<aside class="media"><div class="sectionhead"><h1>Media</h1><button id="importVideo">Add video files</button></div><p class="hint">Import a game to discover its movies automatically. Select a movie to edit its translation tracks.</p><div id="mediaList"></div><button id="attach" disabled>Attach / replace video</button><p id="packInfo" class="hint">Open a project or import a game to begin.</p></aside>
+<section class="viewer" aria-label="Video preview"><div class="screen"><video id="video" controls preload="metadata" playsinline></video><div id="captions" aria-live="off"></div><div id="empty">Import a game to discover its movies.</div></div><p id="videoStatus" class="hint">Game import creates local previews automatically. Original game files remain unchanged.</p></section>
+<aside class="inspector"><h2>Translation</h2><div id="noSelection" class="hint">Add a track, then select or add a subtitle.</div><fieldset id="subtitleForm" disabled>
+<label>Text <textarea id="text" rows="3" placeholder="Translation text"></textarea></label><span class="hint">Use | for a line break.</span>
+<div class="timing"><label>Start frame <input id="start" type="number" min="0" step="1"></label><label>End frame <input id="end" type="number" min="1" step="1"></label></div>
+<div class="pair"><button id="setStart">Start at playhead</button><button id="setEnd">End at playhead</button></div>
+<label>Original text <textarea id="original" rows="2"></textarea></label><label>Notes <textarea id="note" rows="2"></textarea></label><button id="deleteSubtitle">Delete subtitle</button>
+</fieldset></aside>
+<section class="timeline"><div class="sectionhead"><h2>Timeline</h2><div class="pair"><button id="stepBack" aria-label="Previous clock frame">−1 frame</button><output id="time">0.000 s</output><button id="stepForward" aria-label="Next clock frame">+1 frame</button><button id="addTrack">Add translation track</button><button id="addSubtitle" disabled>Add subtitle</button></div></div>
+<input id="scrub" aria-label="Timeline playhead" type="range" min="0" max="60" value="0" step="0.001"><div id="tracks"></div><div id="subtitleList"></div></section>
+</main>
+<section id="textPanel" role="tabpanel" aria-labelledby="textTab" hidden>
+<div class="sectionhead"><h1>Game text</h1><div class="pair"><button id="importText">Import text JSON</button><button id="exportText">Export text JSON</button><button id="exportTextCsv">Export CSV</button></div></div>
+<p class="hint">Import a game to extract supported message files. Japanese readings are OCR drafts; compare with the original glyphs. Save project keeps text and movie tracks together. Export .eng includes nonempty English game text with the enabled movie subtitles. Game text export requires the local host, the matching disc and firmware with v2 FMAP support.</p>
+<div class="textFilters"><label>Source <select id="textSource"></select></label><label>File <select id="textFile"></select></label><label>Search Japanese / translation / notes <input id="textSearch" type="search"></label><label>Show <select id="textState"><option value="all">All lines</option><option value="untranslated">Untranslated</option><option value="translated">Translated</option><option value="uncertain">Uncertain OCR glyphs</option></select></label></div>
+<p id="textSummary" role="status"></p><div class="textWorkbench"><div><table class="textTable"><thead><tr><th>File · record · line</th><th>Japanese (draft)</th><th>English</th></tr></thead><tbody id="textRows"></tbody></table><div class="pair"><button id="textPrevious">Previous</button><span id="textPage"></span><button id="textNext">Next</button></div></div>
+<aside class="textInspector"><h2 id="textSelection">Select a text line</h2><p class="hint">Record and line numbers start at 0. The original glyphs are preserved from the disc. Preview colors separate strokes and shadows for readability; they approximate the game palette.</p><div id="glyphPreview"></div><fieldset id="gameTextForm" disabled><label>Japanese transcription <textarea id="gameOriginal" lang="ja" rows="3"></textarea></label><p id="readingEvidence" class="hint"></p><label>English translation <textarea id="gameEnglish" rows="4"></textarea></label><label>Notes <textarea id="gameNote" rows="3"></textarea></label><details><summary>Original record bytes (controls preserved)</summary><code id="recordBytes"></code></details></fieldset></aside></div>
+<p id="textEmpty" class="hint">No game text imported. Import a supported game or a roo-text JSON dataset. Unsupported games need a text decoder.</p>
+</section>
+<footer><span id="status" role="status">Ready. Files stay on this computer.</span><button id="undo" disabled>Undo</button></footer>
+<dialog id="gameDialog" aria-labelledby="importTitle"><form id="gameForm"><h2 id="importTitle">Import game files</h2><p class="hint">Choose a CUE/BIN, ISO, Redump ZIP, or extracted game folder. Movies are discovered and converted to local previews.</p><div class="pair"><button type="button" id="browseGame">Choose file…</button><button type="button" id="browseFolder">Choose folder…</button></div><label>Game path <input id="gamePath" required autocomplete="off" placeholder="/path/to/game.zip"></label><div class="pair"><button type="submit" class="primary">Scan and import</button><button type="button" id="cancelGame">Cancel</button></div></form><div id="recentGames"></div><div id="gameChoices"></div></dialog>
+<input type="file" id="projectFile" accept=".json,.roo" hidden><input type="file" id="packFile" accept=".eng" hidden><input type="file" id="profileFile" accept=".json" hidden><input type="file" id="videoFiles" accept="video/*,.cpk" multiple hidden><input type="file" id="attachFile" accept="video/*,.cpk" hidden>
+<input type="file" id="textDataFile" accept=".json" hidden>
+<script src="pack.js"></script><script src="text-data.js"></script><script src="editor.js"></script><script src="text-editor.js"></script>
+</body></html>

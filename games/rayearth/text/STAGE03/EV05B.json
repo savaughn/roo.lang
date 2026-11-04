@@ -1,0 +1,70 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE03/EV05B.MSG",
+  "rows": [
+    {
+      "id": "STAGE03/EV05B.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Title read from local glyphs; translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV05B.MSG:1:0",
+      "original": "",
+      "text": "too",
+      "note": "Fragmentary source run translated as written.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV05B.MSG:3:0",
+      "original": "",
+      "text": "?",
+      "note": "Glyph is unclear in the local bitmap; reading and translation are uncertain.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV05B.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "Punctuation preserved.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV05B.MSG:5:0",
+      "original": "",
+      "text": "Hmph... Inouva...",
+      "note": "Name reading is contextual; English spelling is provisional.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE03/EV05B.MSG:6:0",
+      "original": "",
+      "text": "Next, your power...",
+      "note": "Japanese read from local glyphs; English continues in the next source run.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV05B.MSG:6:1",
+      "original": "",
+      "text": "Let me see it.",
+      "note": "Japanese read from local glyphs; English completes the previous source run.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV05B.MSG:7:0",
+      "original": "",
+      "text": "Leave it to me.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    }
+  ]
+}

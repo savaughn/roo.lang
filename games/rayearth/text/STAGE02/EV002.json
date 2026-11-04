@@ -1,0 +1,239 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE02/EV002.MSG",
+  "rows": [
+    {
+      "id": "STAGE02/EV002.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "The source spells out “Magic Knight” in katakana.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:1:0",
+      "original": "",
+      "text": "too",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:3:0",
+      "original": "",
+      "text": "only",
+      "note": "Short fragment; read as け, likely end of a preceding phrase.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:0",
+      "original": "",
+      "text": "Ouch!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:1",
+      "original": "",
+      "text": "I landed on my backside!",
+      "note": "Read the Japanese from the original glyph image and checked the adjacent dialogue for context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:2",
+      "original": "",
+      "text": "That was careless.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:3",
+      "original": "",
+      "text": "A lady must mind her hips.",
+      "note": "Read the Japanese from the original glyph image and checked the adjacent dialogue for context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:4",
+      "original": "",
+      "text": "You know...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:5",
+      "original": "",
+      "text": "But where are we?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:6",
+      "original": "",
+      "text": "What happened?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:7",
+      "original": "",
+      "text": "It seems we have",
+      "note": "Read the Japanese from the original glyph image and checked the adjacent dialogue for context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:8",
+      "original": "",
+      "text": "been whisked away",
+      "note": "Read the Japanese from the original glyph image and checked the adjacent dialogue for context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:9",
+      "original": "",
+      "text": "to another place.",
+      "note": "Read the Japanese from the original glyph image and checked the adjacent dialogue for context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:10",
+      "original": "",
+      "text": "This is not Tokyo.",
+      "note": "The final glyph looks like punctuation/noise in OCR.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:11",
+      "original": "",
+      "text": "When we fell,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:12",
+      "original": "",
+      "text": "I saw a floating mountain.",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:13",
+      "original": "",
+      "text": "and volcanoes in the distance...",
+      "note": "Glyphs visually support 遠くに火山も; OCR’s 適く is a misread.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:14",
+      "original": "",
+      "text": "True. No floating peaks",
+      "note": "Glyphs visually support 確かに; OCR’s 提か is a misread. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:15",
+      "original": "",
+      "text": "or volcanoes in Tokyo.",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:16",
+      "original": "",
+      "text": "Next week,",
+      "note": "Read the Japanese from the original glyph image and checked the adjacent dialogue for context.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:17",
+      "original": "",
+      "text": "I have a fencing match!",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:18",
+      "original": "",
+      "text": "What am I supposed to do?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:19",
+      "original": "",
+      "text": "Shall we introduce ourselves?",
+      "note": "Glyphs visually support 自己紹介でも; transcription corrected from OCR.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:20",
+      "original": "",
+      "text": "Introduce ourselves?",
+      "note": "Glyphs visually support 自己紹介?; transcription corrected from OCR.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:21",
+      "original": "",
+      "text": "From Tokyo Tower,",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:22",
+      "original": "",
+      "text": "only the three of us",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:23",
+      "original": "",
+      "text": "seem to have come here.",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:24",
+      "original": "",
+      "text": "What should we do now?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:25",
+      "original": "",
+      "text": "We must work together.",
+      "note": "OCR reads 留力; likely 協力, visually uncertain but context strongly supports “work together.” Revised for the dialogue box or adjacent line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:26",
+      "original": "",
+      "text": "All three of us.",
+      "note": " Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:27",
+      "original": "",
+      "text": "Hikaru!",
+      "note": "OCR reads 名楽; likely a name call, but exact glyph reading is uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE02/EV002.MSG:6:28",
+      "original": "",
+      "text": "Oh, fine then...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}

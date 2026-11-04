@@ -5,6 +5,7 @@ Usage: python3 build.py --image JP.cue --out /tmp/rayearth-movie
 No firmware or SD-card files are modified.
 """
 import argparse
+import csv
 import json
 from pathlib import Path
 import subprocess
@@ -13,6 +14,30 @@ import sys
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'tools'))
 from toolchain import tool
+
+def combined_script(out):
+    """Merge every movie's subtitle rows into one CSV. Each movie gets cue NN+1
+    (the editor's track numbering) and a movie column for the runtime index.
+    Movies with no rows are skipped, so they get no index entry."""
+    root = ROOT / 'games' / 'rayearth'
+    sources = {0: root / 'script.csv'}
+    for path in (root / 'subtitles').glob('GAME_[0-9][0-9].csv'):
+        sources.setdefault(int(path.stem[5:]), path)
+    fields = ['id', 'japanese', 'english', 'note', 'cue', 'start', 'end', 'movie']
+    rows = []
+    for number, source in sorted(sources.items()):
+        with source.open(newline='', encoding='utf-8') as fp:
+            movie_rows = list(csv.DictReader(fp))
+        for row in movie_rows:
+            row['cue'] = str(number + 1)
+            row['movie'] = f'GAME_{number:02d}.CPK'
+            rows.append({k: row.get(k, '') for k in fields})
+    path = out / 'script-combined.csv'
+    with path.open('w', newline='', encoding='utf-8') as fp:
+        writer = csv.DictWriter(fp, fieldnames=fields)
+        writer.writeheader()
+        writer.writerows(rows)
+    return path
 
 
 def main():
@@ -60,7 +85,7 @@ def main():
         'blob = ' + json.dumps(str(blob)),
         'symbol_elf = ' + json.dumps(str(elf)),
         'overlay_test = true',
-        'script = ' + json.dumps(str(here.parent / 'script.csv')),
+        'script = ' + json.dumps(str(combined_script(out))),
     ]) + '\n'
     for addr, original, symbol in hooks:
         manifest += (f'\n[[patch]]\naddress = "0x{addr:08x}"\n'
@@ -69,8 +94,8 @@ def main():
     config = out / 'movie.toml'
     config.write_text(manifest)
     pack = out / 'rayearth-movie.eng'
-    run(root / 'tools/trans', 'build', config, '-o', pack)
-    run(root / 'tools/trans', 'check', pack, args.image.resolve())
+    run(sys.executable, root / 'tools/trans', 'build', config, '-o', pack)
+    run(sys.executable, root / 'tools/trans', 'check', pack, args.image.resolve())
     print(pack)
 
 

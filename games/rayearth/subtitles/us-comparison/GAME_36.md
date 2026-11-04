@@ -1,0 +1,9 @@
+# GAME_36 US localization comparison
+
+US `CINEPAK/GAME_36.CPK` is a sampled high-confidence match for JP `GAME_36.CPK`: equal 89.4477 s duration and sampled grayscale aHash Hamming 0 at 10/50/90%. This is not exhaustive identity. US CPK SHA-256: `76903b46ec0690096aeb700666c1bb1a292a530ce8652000fc919dda103f0d63`. Decoded source-rate mono s16le PCM at 22,046 Hz differs (JP `e74dd2472ce228a3b522709f8cce45a879db5387c9abcb1619b428b585f5d7c8`; US `f039bdb32df4725a971a2ec5b1ef7657abb6c575380065f89139ac2151aca356`).
+
+US “Mokona, get out of here! It’s too dangerous!” supports the warning but does not resolve the Japanese tail; keep the stable warning and omit the uncertain continuation. US asks how to defeat Emerald’s machine because it is too powerful, broadly supporting adjacent Japanese question/power fragments and the tentative completion “Our power alone isn’t enough!” Japanese ASR spellings `マシン` and `魔神` may be alternate representations of the same spoken mashin. US “machine” supports the referent/mecha context but does not settle original Japanese kanji or preferred translation. “Rune God” remains contextual terminology, explicitly unverified and not official.
+
+Keep `今こそ見せるのだ!` as the imperative “Now show me!” The US declarative “Now is the time to unleash...” is an expanded localization; Japanese grammar controls the translation. Later US power/will/save/mission lines share broad themes but do not literally verify the Japanese legendary 魔神/true-form phrase or each parallel fragment. Preserve Japanese command structure and do not back-translate US-only content.
+
+No replacement rows proposed. No full JP rerun, listening, official terminology/source check, or production/editor change was performed. Raw US ASR metrics and comparison detail are in `build/rayearth-us-comparison/GAME_36/`.

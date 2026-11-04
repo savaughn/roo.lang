@@ -1,0 +1,10 @@
+# GAME_37 translation review — ASR-assisted draft
+
+- Source: original cached `CINEPAK/GAME_37.CPK`, cache key `1ce43ded4ff8f99fcd809ed86e26b429`; manifest identifies Magic Knight Rayearth (Japan) (4M), revision `GS-9018 V1.007`. Duration 77.083594 s.
+- Extracted from original cached CPK: mono source-rate PCM at 22,047 Hz (`original.wav`) and a separate mono 16 kHz ASR input (`speech.wav`).
+- Evidence: local faster-whisper medium, CPU/int8, 2 threads, Japanese word timestamps with VAD disabled, plus independent English translation. Raw JSON preserves `avg_logprob` and `no_speech_prob`. One focused Japanese retry covers 0–9 s to investigate opening English-only lines. No listening or official-source comparison was performed.
+- 14 captions, cue 1, nominal 60 Hz runtime clock. Japanese timings are the default; opening line starts at 0 because the English pass detects speech from clip start while focused Japanese recognizes it at 1.14 s. Caption timing is draft.
+- Tentative wording: `グル!` / English-pass “Kuru!” is rendered “Clef!” as a tentative contextual normalization: retained source frame at 3.8 s shows Clef in close-up immediately before the call. The first line addresses the Magic Knights in the plural; `暗ずるな` is normalized to likely `案ずるな`; `光、海、風` is rendered as character names by contextual inference; the Japanese-only `あなたたちは…` line has collapsed word timing and no English counterpart; final name `エミオード` is normalized to Princess Emeraude based on the repeated address. These uncertainties are also recorded on the respective rows.
+- No recognized words were returned after 43.86 s; the rest of the clip is an unresolved recognition gap, not confirmed silence. See `unresolved-spans.json`.
+- Format checks: printable ASCII captions, <=2 lines, <=28 characters per line, <=63 bytes per caption, <=128 rows, positive cue, end-exclusive times, and no same-cue overlap. JSON, reviewed CSV, source CSV, and SRT derive from the same row set; SRT converts `|` to actual line breaks.
+- No editor synchronization, runtime/pack changes, pack validation, emulator test, or hardware test was performed.

@@ -1,0 +1,7 @@
+# GAME_34 US localization comparison
+
+US `CINEPAK/GAME_34.CPK` is a sampled high-confidence scene match for JP `GAME_34.CPK`: equal 24.929977 s duration and sampled grayscale aHash Hamming 0 at 10/50/90%. This is not exhaustive identity. US CPK SHA-256: `05dc1b717af39581fb1282dd1fd07ff85729083fc2809cad7d3c3355519a936c`. Native decoded mono s16le audio at 22,050 Hz differs (JP `6f18f80f6d756b5cf20bd11629d8ebd5712328fcd59f163c4f0c7cdc226fc579`; US `50660b48c7915de796e816cc66e58a85ff542a7399712877f0e56d7e546e8b88`).
+
+US narration broadly supports that the princess loves Zagato deeply, the world is endangered, she is ashamed, and summons Magic Knights. It omits the Japanese ASR’s explicit comparison with love for Cephiro and adds “betrayed his sacred trust”; do not use these omissions/additions to overwrite Japanese wording. US ASR spellings Zegat/Sephirot/Emerald are not official orthography.
+
+For final `世界の走らたる`, both Japanese passes remain garbled. US full and focused passes call Princess Emerald “the cornerstone of Sephirot,” which supports the broad Pillar relation but cannot prove the exact Japanese `柱たる` or complete the Japanese clause. Keep the existing Pillar reading tentative and flag `game34_006` for Japanese review; no replacement is proposed. No full JP rerun, listening, official check, or production/editor change was made. See `build/rayearth-us-comparison/GAME_34/` for raw ASR, comparison, review, and proposal artifacts.

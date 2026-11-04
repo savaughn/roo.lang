@@ -1,0 +1,92 @@
+[
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe1fc",
+    "text": " Internal System RAM is not ready\\for backup.  Erase all records\\from internal system RAM?\\\\\\\\                  Yes     No"
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe277",
+    "text": " Please go to the Memory Manager\\in the Sega Saturn and erase all\\records from internal system RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe2db",
+    "text": " All records erased from internal\\system RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe309",
+    "text": " Could not erase all records from\\internal system RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe340",
+    "text": " Cartridge RAM is not ready for\\backup.  Erase all records in\\cartridge RAM?\\\\\\\\                  Yes     No"
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe3ad",
+    "text": " All records erased from cartridge\\RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe3d5",
+    "text": " Could not erase all records from\\cartridge RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe406",
+    "text": " Could not read records correctly\\from internal system RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe442",
+    "text": " If game is started now, the results\\cannot be saved.\\\\ Start game anyway?\\\\\\                  Yes     No"
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe4ac",
+    "text": " 80 blocks of free memory are\\necessary to save records for\\this game.  Please free memory\\by erasing other records from\\the Memory Manager screen,\\or copying them to cartridge\\RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe562",
+    "text": " There is not enough free space\\in cartridge RAM, so internal\\system RAM will be used. A ghost\\cannot be saved.\\\\ Start game anyway?\\                  Yes     No"
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe604",
+    "text": " If game is started now, the\\results cannot be saved.\\Also, a ghost cannot be saved.\\\\ Start game anyway?\\\\                  Yes     No"
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe68c",
+    "text": " 80 blocks of free memory are\\necessary to save records for\\this game.  Also, 977 blocks of\\free cartridge RAM are necessary\\to save a ghost.  Please free\\memory by erasing other records\\from the Memory Manager screen,\\or use a different cartridge."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe785",
+    "text": " If game is started now, a ghost\\cannot be saved.\\\\ Start game anyway?\\\\\\                  Yes     No"
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe7eb",
+    "text": " 977 blocks of free memory are\\necessary in the cartridge RAM\\to save a ghost.  Please use\\the Memory Manager screen to\\erase records from other\\games, or use a different\\cartridge."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe8a1",
+    "text": " Could not read records correctly\\from cartridge RAM."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe8d7",
+    "text": " The ghost data could not be read\\correctly."
+  },
+  {
+    "file": "PRGDATA.DAT",
+    "offset": "0xe904",
+    "text": " Please go to the Memory Manager\\in the Sega Saturn and erase all\\records from cartridge RAM."
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE69/EV09F.MSG",
+  "rows": [
+    {
+      "id": "STAGE69/EV09F.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Title fragment.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV09F.MSG:5:0",
+      "original": "",
+      "text": "Heh, you never learn.",
+      "note": "OCR 「ふ、コりない」 likely 「ふ、こりない」 (“you’re persistent”).",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV09F.MSG:5:1",
+      "original": "",
+      "text": "Try all you like.",
+      "note": "OCR grammar slightly uncertain; sense is clear.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV09F.MSG:5:2",
+      "original": "",
+      "text": "It always ends the same.",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV09F.MSG:5:3",
+      "original": "",
+      "text": "If you’re so eager to die,",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE69/EV09F.MSG:5:4",
+      "original": "",
+      "text": "come and get me!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

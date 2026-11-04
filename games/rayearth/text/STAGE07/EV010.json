@@ -1,0 +1,589 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE07/EV010.MSG",
+  "rows": [
+    {
+      "id": "STAGE07/EV010.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:0",
+      "original": "",
+      "text": "When asking someone's name,",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:1",
+      "original": "",
+      "text": "isn't it polite",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:2",
+      "original": "",
+      "text": "to give your own first?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:3",
+      "original": "",
+      "text": "Fair enough.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:4",
+      "original": "",
+      "text": "I'm Ferio.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:5",
+      "original": "",
+      "text": "Thank you",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:6",
+      "original": "",
+      "text": "for saving us.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:7",
+      "original": "",
+      "text": "I'm Fuu Hououji.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:8",
+      "original": "",
+      "text": "Thanks.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:9",
+      "original": "",
+      "text": "I'm Umi Ryuuzaki.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:10",
+      "original": "",
+      "text": "I'm Hikaru Shidou!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:11",
+      "original": "",
+      "text": "This is the Forest of Silence.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:12",
+      "original": "",
+      "text": "Magic doesn't work here.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:13",
+      "original": "",
+      "text": "And it's crawling with monsters.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:14",
+      "original": "",
+      "text": "Unless you're good with a sword,",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:15",
+      "original": "",
+      "text": "you won't get out alive.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:16",
+      "original": "",
+      "text": "Easy for you to say...",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:17",
+      "original": "",
+      "text": "Whatever brought you here,",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:18",
+      "original": "",
+      "text": "it's dangerous to go",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:19",
+      "original": "",
+      "text": "wandering off alone.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:20",
+      "original": "",
+      "text": "Hey, how about",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:21",
+      "original": "",
+      "text": "you hire me",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:22",
+      "original": "",
+      "text": "as your bodyguard?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:23",
+      "original": "",
+      "text": "I'm a hunter.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:24",
+      "original": "",
+      "text": "I know these woods well.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:25",
+      "original": "",
+      "text": "You've seen me fight.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:26",
+      "original": "",
+      "text": "But...",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:27",
+      "original": "",
+      "text": "We don't have any money.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:28",
+      "original": "",
+      "text": "Just feed me.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:29",
+      "original": "",
+      "text": "It's been a while",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:30",
+      "original": "",
+      "text": "since I ate anything decent.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:31",
+      "original": "",
+      "text": "Oh, is that all?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:32",
+      "original": "",
+      "text": "If it's just food,",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:5:33",
+      "original": "",
+      "text": "Mokona can make some...",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:0",
+      "original": "",
+      "text": "Hikaru, wait!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:1",
+      "original": "",
+      "text": "You're way too trusting.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:2",
+      "original": "",
+      "text": "This Ferio fellow",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:3",
+      "original": "",
+      "text": "could be working",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:4",
+      "original": "",
+      "text": "for Zagato, you know.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:5",
+      "original": "",
+      "text": "But he saved us!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:6",
+      "original": "",
+      "text": "It could be a trick",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:7",
+      "original": "",
+      "text": "to get us to trust him.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:8",
+      "original": "",
+      "text": "But we'd be better off",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:6:9",
+      "original": "",
+      "text": "helping each other.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:0",
+      "original": "",
+      "text": "We don't need",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:1",
+      "original": "",
+      "text": "a bodyguard, thank you.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:2",
+      "original": "",
+      "text": "Please be on your way.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:3",
+      "original": "",
+      "text": "You said you're a hunter.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:4",
+      "original": "",
+      "text": "What do you hunt in",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:5",
+      "original": "",
+      "text": "a forest full of monsters?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:6",
+      "original": "",
+      "text": "You got me there.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:7",
+      "original": "",
+      "text": "You were lying?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:8",
+      "original": "",
+      "text": "Okay, I'm no hunter.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:9",
+      "original": "",
+      "text": "I'm a swordsman.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:10",
+      "original": "",
+      "text": "Know a guy named Zagato?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:11",
+      "original": "",
+      "text": "They say he's the creep",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:12",
+      "original": "",
+      "text": "who kidnapped Emeraude.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:13",
+      "original": "",
+      "text": "I tried to get",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:14",
+      "original": "",
+      "text": "the better of him,",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:15",
+      "original": "",
+      "text": "and nearly got caught.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:16",
+      "original": "",
+      "text": "I fled into this forest",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:17",
+      "original": "",
+      "text": "and couldn't find the way out.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:18",
+      "original": "",
+      "text": "Fuu, come on.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:19",
+      "original": "",
+      "text": "Let's let him help.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:20",
+      "original": "",
+      "text": "He's fighting Zagato",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:21",
+      "original": "",
+      "text": "just like we are.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:22",
+      "original": "",
+      "text": "What an entertaining story.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:23",
+      "original": "",
+      "text": "Did it take all night to invent?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:24",
+      "original": "",
+      "text": "Your first story was a lie.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:25",
+      "original": "",
+      "text": "Now you swear this one's true.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:26",
+      "original": "",
+      "text": "I can't take your word for it.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:27",
+      "original": "",
+      "text": "You're a suspicious one.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:28",
+      "original": "",
+      "text": "All right.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:7:29",
+      "original": "",
+      "text": "Forget the job.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:0",
+      "original": "",
+      "text": "A wise choice.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:1",
+      "original": "",
+      "text": "I'll just tag along.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:2",
+      "original": "",
+      "text": "That okay with you?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:3",
+      "original": "",
+      "text": "Huh?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:4",
+      "original": "",
+      "text": "Yay!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:5",
+      "original": "",
+      "text": "Well, we could use",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:6",
+      "original": "",
+      "text": "the extra help.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE07/EV010.MSG:8:7",
+      "original": "",
+      "text": "I don't like this...",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

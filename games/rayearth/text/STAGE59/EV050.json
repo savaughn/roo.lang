@@ -1,0 +1,50 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE59/EV050.MSG",
+  "rows": [
+    {
+      "id": "STAGE59/EV050.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Title fragment.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE59/EV050.MSG:5:0",
+      "original": "",
+      "text": "You came back?",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE59/EV050.MSG:5:1",
+      "original": "",
+      "text": "You never learn!",
+      "note": "OCR punctuation/reading uncertainty; sense is clear.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE59/EV050.MSG:5:2",
+      "original": "",
+      "text": "This time,",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE59/EV050.MSG:5:3",
+      "original": "",
+      "text": "I'll knock you down",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE59/EV050.MSG:5:4",
+      "original": "",
+      "text": "for good!",
+      "note": "Threat phrased naturally.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# GAME_28 — pending audio review
+
+- Source: `build/media-cache/assets/f5060c9c110d9bda4f7dfda78ef27166.cpk`, `CINEPAK/GAME_28.CPK`, image identity `GS-9018 V1.007`, manifest FAD 180857, size 7,186,264 bytes, cache key `f5060c9c110d9bda4f7dfda78ef27166`; duration 26.852608 s. The source-audit SHA256 is `b4a707c9fcfaff515abb8b39f0328ed82d3867fb54a525db3e9e71ba7146d587` and matches the CPK reconstructed from the original disc extent into this work folder. Earlier “cached asset absent” was an incorrect path lookup caused by a cache-key typo.
+- Audio: extracted from original CPK to mono 22,050 Hz `original.wav`; separate mono 16 kHz `speech.wav`.
+- Recognition: cached faster-whisper medium, CPU int8, 2 threads, Japanese word timestamps, no VAD, with independent English translation pass. One focused Japanese retry covered 0–10.5 s. Raw outputs with `avg_logprob`, `no_speech_prob`, and word probabilities are retained as `asr-ja.json`, `asr-en.json`, and `asr-ja-targeted-retry.json`.
+- Japanese output includes repeated gibberish `→※フレーズアフォーランド` (0–10 s), `ブクシ・アンカルト` (16.88–19.16 s), and low-confidence `うわっ!` (19.16–23.32 s). The focused retry instead returned `- エンディング-` for 0–6.3 s. English pass returned “This is the end of this video” at 22.94–26.82 s. These are incompatible/possibly hallucinated; all passes have high no-speech probability (~0.59), and word timings are degenerate.
+- No caption rows are rendered pending direct audio review or independent source evidence. `subtitles.json` is empty; CSV has headers only; SRT is empty. The preview is source-based and uncaptioned.
+- No direct listening, official script comparison, editor synchronization, pack check, emulator test, or hardware test was performed.

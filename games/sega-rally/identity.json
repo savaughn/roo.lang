@@ -1,0 +1,19 @@
+{
+  "source_zip": "Sega Rally Championship (Japan).zip",
+  "cue": "build/sega-rally/disc/Sega Rally Championship (Japan).cue",
+  "track01": "build/sega-rally/disc/Sega Rally Championship (Japan) (Track 01).bin",
+  "track01_sha256": "55bf88fcdd495560ea2d576b4213da9aaed23b0c08444249548fa9f9bd6b684a",
+  "ip": {
+    "product_version": "GS-9047   V1.000",
+    "date": "19951128",
+    "title": "SEGA RALLY CHAMPIONSHIP",
+    "crc32_fad_150_165": "3e145450",
+    "first_read": {
+      "name": "0RALLY.DAT",
+      "fad": 178,
+      "size": 240208,
+      "crc32": "087e094f"
+    },
+    "entry_load_address": "0x06004000"
+  }
+}

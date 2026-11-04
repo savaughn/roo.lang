@@ -1,0 +1,69 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE65/EV073.MSG",
+  "rows": [
+    {
+      "id": "STAGE65/EV073.MSG:0:0",
+      "file": "STAGE65/EV073.MSG",
+      "record": 0,
+      "line": 0,
+      "glyphs": [
+        171,
+        172,
+        173,
+        9,
+        126,
+        174,
+        79
+      ],
+      "original": "",
+      "text": "Magic Knight",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE65/EV073.MSG:5:0",
+      "file": "STAGE65/EV073.MSG",
+      "record": 5,
+      "line": 0,
+      "glyphs": [
+        80,
+        4,
+        80,
+        17,
+        29,
+        32,
+        81,
+        13,
+        8
+      ],
+      "original": "",
+      "text": "Wh-what is it?",
+      "note": "English is a draft; source OCR is uncertain and has not been visually checked.",
+      "uncertain": 1,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE65/EV073.MSG:5:1",
+      "file": "STAGE65/EV073.MSG",
+      "record": 5,
+      "line": 1,
+      "glyphs": [
+        101,
+        26,
+        57,
+        92,
+        27,
+        12
+      ],
+      "original": "",
+      "text": "Look at that!",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

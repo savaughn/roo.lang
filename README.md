@@ -5,11 +5,161 @@ Translation pack sources and build tools for
 Sega Saturn cartridge. Kangaroo loads `.eng` packs; this repository builds
 them. Game-specific code, scripts, timing, fonts, and tests belong here.
 
-The current tools run from the command line. A planned GUI will let
-contributors edit translations and subtitle timing and build packs using
-the same build tools. The GUI is not implemented yet.
+Contributors can edit video translation tracks in an offline editor, modify
+compatible `.eng` packs, or build Rayearth packs using the command-line tools.
 
-### Subtitle overlay to stock jp rom
+For translation work in a new session, read [AGENTS.md](AGENTS.md) and the
+[translation workflow](docs/TRANSLATION_WORKFLOW.md). Routine work defaults to
+lower-cost agents; translation and timing uncertainty must remain visible.
+
+For the current subtitle runtime and the proposed interface for adding games,
+see [Subtitle engine and game adapters](docs/SUBTITLE_ADAPTER_DESIGN.md).
+
+## Translation editor
+
+Launch the offline track editor with Python 3.11+:
+
+```sh
+python3 tools/translation_gui.py
+```
+
+The launcher starts a loopback-only Python host and opens the editor in your
+browser. Keep that process running while editing. Files and conversion stay
+on your computer. FFmpeg (`ffmpeg` and `ffprobe` on PATH) is required for
+automatic game previews. On macOS, `./setup.sh` installs it along with Python
+and Tk; Tk also provides file pickers on Windows and Linux.
+
+Choose **Import game** to open a native file picker for a CUE/BIN, ISO, or
+Redump ZIP. Use **Choose folder…** for an extracted game folder, or enter a
+path manually, then click **Scan and import**. The importer reads the disc filesystem, finds recognizable
+movies/audio by signature or extension, and creates a translation track for
+each item. It extracts ZIPs into the local cache and converts supported media,
+including Saturn Cinepak CPK, into browser-playable previews automatically.
+If a folder contains several images, select the game/disc to import. Reimporting
+the same source reconnects existing media rather than duplicating tracks.
+
+You can also open a game directly from the command line:
+
+```sh
+python3 tools/translation_gui.py --import '/path/to/game.zip'
+```
+
+Cache files live under `build/media-cache/` and are excluded from Git. Use
+`--cache /path/to/cache` to choose another cache. A saved project reconnects
+its imported previews from that cache when reopened. `--project project.roo.json`
+opens a saved project at startup. Original game files are read-only.
+
+The importer currently supports ISO9660 files in cooked 2048-byte images and
+raw MODE1/MODE2 2352-byte CUE/BIN data tracks, ZIP archives up to 2 GiB, and
+extracted folders. It does not yet unpack CHD/7z/custom game archives or import
+CD audio tracks. Unsupported media is listed with its conversion error;
+other movies remain available. Recognizing assets does not create runtime
+hooks or make every game's pack exportable. Message decoding is available only
+for documented game formats such as Rayearth `GS-9018 V1.007`.
+Discovered cue numbers are editing identifiers until mapped to runtime cues.
+
+### Game text and combined packs
+
+For Magic Knight Rayearth `GS-9018 V1.007`, **Import game** decodes the message
+records into a **Game text** workspace with source glyphs, tentative OCR
+Japanese, editable transcription, English, notes, search, filters, and paging.
+Text rows live in the `.roo.json` project alongside movie tracks. Save/Open,
+Undo, `roo-text` JSON import/export, and CSV review are supported. Other games
+need a matching decoder or an imported `roo-text` dataset. See
+[the game text handoff](docs/TEXT_EDITOR.md) for data format and review status.
+
+When the project retains its matching game image and compatible runtime pack,
+**Export .eng** can rebuild authored message files and combine them with movie
+subtitles in one version 2 FMAP pack. The current reviewed artifact contains
+216 translated menu/system rows across `INITMES.BIN` and `WINMSG.BIN`, plus 11
+opening movie captions on cue 1; it replaces 34 sectors in two FMAP runs. It
+was checked against its matching cached disc image. This is a bounded test
+pack, not a full game translation: the other 37,082 extracted lines remain
+untranslated, and the runtime still supports only its existing opening movie
+cue. Older firmware that lacks v2 FMAP support will reject this pack and boot
+the original game. Source control bytes, untranslated Japanese bitmaps, bytes
+after the glyph region, and file allocation are preserved. English is
+normalized to the available Latin font at pack export; multiline game text is
+rejected.
+
+Start a **New project**, then **Import videos**. Each movie gets a media item
+and translation track. Select a movie, play or scrub its preview, then choose
+**Add subtitle**. Edit the text and start/end clock frames, drag blocks to move
+them, or drag an edge to resize. Use `|` for a subtitle line break. Add tracks
+for alternate translations; the **Preview / export** checkbox controls which
+tracks are displayed and exported. Undo restores edits and removed tracks.
+
+**Clock Hz** describes the runtime timing clock, not the video's encoded frame
+rate. The current Rayearth runtime counts nominal 60 Hz vertical blanks. Cue
+IDs identify movies to the runtime; importing a video does not install new
+movie hooks. Browser previews approximate captions, not Saturn font rendering.
+
+**Save project** downloads a `.roo.json` file containing tracks, notes, timing,
+and the original imported pack when present. Videos remain separate. Use
+**Open project** to reconnect cached game previews. Manually added browser
+video files can be reattached with **Attach / replace video**. Browser downloads create output files; the original pack is not
+modified. Save your project to retain edits after exporting a pack.
+
+Use **Import game** for automatic CPK conversion. **Add video files** also
+accepts ordinary browser-playable videos directly; these manually added files
+remain separate from the game cache.
+
+### Import and modify existing .eng packs
+
+Choose **Import .eng**. Packs built by the updated `tools/trans` include an
+optional `EDIT` section describing their subtitle layout, original text, and
+notes. The editor attaches the runtime and imports its subtitles into tracks while
+preserving discovered movies. Use each track's movie selector to connect it
+to the matching imported movie, edit the subtitles, then **Export .eng** to download a revised
+pack. This preserves the source pack's executable code, hooks, font data,
+matching-disc checks, and opaque sections. It appends a new subtitle table and
+updates the runtime's table pointer. It does not rebuild game support.
+
+The supported editing layout is `roo-subtitles-v1`: at most 128 captions,
+printable ASCII, two lines of at most 28 characters each, at most 63 bytes per
+caption. Export requires the runtime's clock rate, supported cue IDs, and no
+overlapping enabled captions for a cue. New projects can be edited and saved
+without runtime support; `.eng` export requires a compatible imported pack.
+A new game supplies its runtime pack independently of the GUI application.
+
+Older packs without editing metadata open for section inspection. To modify
+one, load a runtime profile supplied by its author. An author who knows the
+**actual original runtime's** `subtitle_table_address` symbol offset can create
+an exact-pack profile without changing the pack:
+
+```sh
+python3 tools/trans edit-profile old.eng \
+  --pointer-offset 0xOFFSET --clock-hz 60 -o old.runtime.json
+```
+
+Replace `0xOFFSET` with the byte offset within BLOB's runtime, excluding the
+8-byte BLOB section header. Do not guess it or reuse an offset from a different
+build. The profile includes a BLOB CRC32 to reject mismatched packs. Import
+`old.eng`, then choose **Load runtime profile**. Unsupported runtime layouts
+cannot be edited by guessing where strings reside. `.eng` files generally do
+not contain the source videos or recoverable original Japanese text; attach
+videos separately, and original text is available only if included as metadata.
+
+Validate exported packs against your matching disc image:
+
+```sh
+python3 tools/trans check modified.eng '/path/to/matching.cue'
+```
+
+Host checks (Node.js is needed only for JavaScript development tests):
+
+```sh
+node tests/test_track_editor.js
+python3 tests/test_game_import.py
+python3 tests/test_pack_metadata.py
+python3 tests/test_translation_editor.py
+```
+
+The previous Tk CSV editor remains available as
+`python3 tools/translation_csv_gui.py`. Its existing Rayearth build workflow
+still requires the SH-2 toolchain and a matching local disc image.
+
+### Subtitle overlay to stock Magic Knight Rayearth jp rom
 <img width="330" height="240" alt="mkr-sub" src="https://github.com/user-attachments/assets/32db4c08-ef03-4125-9bb2-58856380823b" />
 
 ## Build the tested Rayearth pack

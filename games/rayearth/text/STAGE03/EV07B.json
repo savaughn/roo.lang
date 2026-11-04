@@ -1,0 +1,99 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE03/EV07B.MSG",
+  "rows": [
+    {
+      "id": "STAGE03/EV07B.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence used by other event files.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:0",
+      "original": "",
+      "text": "Lord Zagato, it's come to this.",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:1",
+      "original": "",
+      "text": "Please restore me",
+      "note": "Checked the extracted source glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:2",
+      "original": "",
+      "text": "to my beast form.",
+      "note": "Checked the extracted source glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:3",
+      "original": "",
+      "text": "Those ",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:4",
+      "original": "",
+      "text": "are growing",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:5",
+      "original": "",
+      "text": "too powerful to ignore.",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:6",
+      "original": "",
+      "text": "We must destroy them",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:7",
+      "original": "",
+      "text": "before they become",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:8",
+      "original": "",
+      "text": "a threat to you!",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:9",
+      "original": "",
+      "text": "But in this form,",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:10",
+      "original": "",
+      "text": "I can't use",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE03/EV07B.MSG:5:11",
+      "original": "",
+      "text": "my full power!",
+      "note": "English draft from the Japanese extraction.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

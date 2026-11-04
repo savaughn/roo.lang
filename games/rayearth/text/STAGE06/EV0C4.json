@@ -1,0 +1,64 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE06/EV0C4.MSG",
+  "rows": [
+    {
+      "id": "STAGE06/EV0C4.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/EV0C4.MSG:5:0",
+      "original": "",
+      "text": "Thanks, Rafaga.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/EV0C4.MSG:5:1",
+      "original": "",
+      "text": "We're heading out.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/EV0C4.MSG:5:2",
+      "original": "",
+      "text": "All right.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/EV0C4.MSG:5:3",
+      "original": "",
+      "text": "I'll be leaving soon, too.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/EV0C4.MSG:5:4",
+      "original": "",
+      "text": "I hope we meet again.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/EV0C4.MSG:5:5",
+      "original": "",
+      "text": "I know we will!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/EV0C4.MSG:5:6",
+      "original": "",
+      "text": "See you!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

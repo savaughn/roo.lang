@@ -1,0 +1,7 @@
+# GAME_31 translation review — no reliable dialogue captions
+
+- Source: original cached `CINEPAK/GAME_31.CPK`, cache key `6a589a4c02c8e858e83e1f0f346831c8`; manifest identifies Magic Knight Rayearth (Japan) (4M), revision `GS-9018 V1.007`. Duration 78.316735 s.
+- Extracted directly from the original cached CPK: mono source-rate PCM at 22,050 Hz (`original.wav`) and separate mono 16 kHz ASR input (`speech.wav`).
+- Evidence: local faster-whisper medium, CPU/int8, 2 threads, Japanese word timestamps with VAD disabled and independent English translation. Raw JSON preserves `avg_logprob` and `no_speech_prob`. One focused Japanese retry on 28–52 s was performed. No listening or official-source comparison was performed.
+- No caption rows were accepted. The full Japanese pass returned only two low-confidence sigh-like segments (32.34–36.08 and 46.80–49.12 s; `avg_logprob=-0.97`, `no_speech_prob=0.89`). The focused retry returned a generic “Thank you for watching” at 44.56–50.92 s with `no_speech_prob=0.69`. The English pass returned generic outro text at 75.80–78.28 s with `no_speech_prob=0.63`, without matching Japanese. These were rejected as unsupported dialogue. This is not confirmation that the remaining audio is silent; see `unresolved-spans.json`.
+- `subtitles.json` is an empty row set; production and reviewed CSVs contain headers only and `GAME_31.srt` is empty. No editor synchronization, runtime/pack changes, pack validation, emulator test, or hardware test was performed.

@@ -1,0 +1,2983 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE16/ST160.MSG",
+  "rows": [
+    {
+      "id": "STAGE16/ST160.MSG:0:0",
+      "original": "",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Magic Knight"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:5:0",
+      "original": "",
+      "note": "Place name romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "This is Requide, but..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:5:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Just now!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:5:2",
+      "original": "",
+      "note": "The source phrase is partly garbled; 'giant monster' is clear from 巨大怪物.",
+      "readingStatus": "tentative-inference",
+      "text": "A giant monster appeared!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:6:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh no!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:6:1",
+      "original": "",
+      "note": "OCR is corrupted around the action; interpreted as Nero making a splash.",
+      "readingStatus": "tentative-inference",
+      "text": "Nero has made a splash and"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:6:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "jumped into the lake!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:6:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "W-what do we do?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:7:0",
+      "original": "",
+      "note": "Source OCR is heavily corrupted; the line appears to contrast the monster's appearance with its frightening impact.",
+      "readingStatus": "tentative-inference",
+      "text": "Whatever it looks like,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:7:1",
+      "original": "",
+      "note": "OCR is corrupted; translated from likely 足音 and 地響き, 'footsteps and tremors.' Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "the steps and shaking are awful."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:8:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I was too scared to go out,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:8:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "but for the first time, I saw"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:8:2",
+      "original": "",
+      "note": "OCR reads 精載; likely 精霊 (spirit), based on the scene and repeated wording.",
+      "readingStatus": "tentative-inference",
+      "text": "the lake spirit!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:8:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It was huge and black..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:8:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It was so scary!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:9:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh, Nero!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:9:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Please!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:9:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Please, Nero!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:10:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nero!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:10:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nero ran off!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:10:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh dear..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:11:0",
+      "original": "",
+      "note": "OCR reads 性 for 鍵; glyphs/context indicate a key with an orb.",
+      "readingStatus": "tentative-inference",
+      "text": "A key with a blue orb on it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:11:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's nighttime, so its color"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:11:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is hard to make out."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:12:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A blue orb..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:12:1",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A streetlamp, but at night"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:12:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "it isn't lit."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:13:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is this a streetlamp?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:13:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks a lot like the one"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:13:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "we saw in Riley."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:14:0",
+      "original": "",
+      "note": "The sign's OCR is imperfect; route directions are tentative. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "\"Cephiro Museum: uphill."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:14:1",
+      "original": "",
+      "note": "The sign's OCR is imperfect; route directions are tentative.",
+      "readingStatus": "tentative-inference",
+      "text": "Inn: down the alley, on the left.'"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:14:2",
+      "original": "",
+      "note": "OCR for 書いて is garbled; translation is inferred.",
+      "readingStatus": "tentative-inference",
+      "text": "That's what it says."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:15:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Cephiro Museum: uphill."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:15:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Inn: down the alley, on the left'..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:15:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Cephiro Museum, huh?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:16:0",
+      "original": "",
+      "note": "OCR for 看板 is garbled; rendered as a directional sign. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "A sign with two directions."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:16:1",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Cephiro Museum: uphill."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:16:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Inn: down the alley, on the left.'"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:17:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "This was a produce shop."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:18:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Since it's nighttime, the fruit"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:18:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is covered with a sheet."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:19:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The shopkeeper isn't here, but"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:19:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "they do cover the goods at night"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:19:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "as you'd expect."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:20:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looking at the shop from the side."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:20:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing unusual here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:21:0",
+      "original": "",
+      "note": "OCR's first character is missing; likely 露店 (street stall).",
+      "readingStatus": "tentative-inference",
+      "text": "A street stall"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:21:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "viewed from the side."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:21:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a little dirty, huh?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:22:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The front may be fine, but the sides"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:22:1",
+      "original": "",
+      "note": "OCR for decorations is corrupted; rendering follows 装飾 and context. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "are hidden, so the decor"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:22:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "are rather slapdash."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:24:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A grocery shop."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:24:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Since it's nighttime, the fruit"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:24:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is covered with a sheet."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:25:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A food shop."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:25:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "At night, they cover the goods"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:25:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "with cloth."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:26:0",
+      "original": "",
+      "note": "OCR says 世報; likely 操作盤 or control for the elevator. Translation is inferred.",
+      "readingStatus": "tentative-inference",
+      "text": "This lever operates the elevator."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:26:1",
+      "original": "",
+      "note": "OCR is corrupted; rendered as the lever's function.",
+      "readingStatus": "tentative-inference",
+      "text": "That's what it's for."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:27:0",
+      "original": "",
+      "note": "OCR for the control is corrupted; lever is inferred from surrounding lines.",
+      "readingStatus": "tentative-inference",
+      "text": "Can this tiny lever really"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:27:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "move the elevator"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:27:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wonder?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:28:0",
+      "original": "",
+      "note": "OCR uses 世報 for elevator control; translation is inferred. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "An elevator lever? Here?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:29:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A red jewel."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:29:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's really big!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:30:0",
+      "original": "",
+      "note": "OCR for 両側 is corrupted; rendered as both sides.",
+      "readingStatus": "tentative-inference",
+      "text": "On both sides"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:30:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "there are big red jewels."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:30:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wonder what they're for?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:31:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Two big jewels"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:31:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "are lined up facing the lake."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:31:2",
+      "original": "",
+      "note": "OCR has a malformed verb; asks whether the jewels are something to ride.",
+      "readingStatus": "tentative-inference",
+      "text": "Are they for riding on?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:32:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Got a Yellow Rainbow Amulet!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:32:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Obtained!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:33:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Got a Yellow Rainbow Amulet!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:33:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Obtained!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:34:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Got a Yellow Rainbow Amulet!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:34:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Obtained!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:35:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A bench."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:36:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a bench."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:36:1",
+      "original": "",
+      "note": "OCR for sitting together is corrupted; romantic bench joke inferred.",
+      "readingStatus": "tentative-inference",
+      "text": "A bench for lovers to sit"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:36:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "on together..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:36:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Just kidding."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:37:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's a bench."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:37:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's nighttime, so sunbathing"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:37:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "isn't an option."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:38:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looking at the bench from the side."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:39:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looking at the bench from the side"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:39:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "isn't much fun."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:40:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Benches are for sunbathing,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:40:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "looking at from the side."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:41:0",
+      "original": "",
+      "note": "OCR reads 医や; likely 暖炉 (fireplace), confirmed by next line mentioning fire.",
+      "readingStatus": "tentative-inference",
+      "text": "A fireplace."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:41:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's no fire in it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:42:0",
+      "original": "",
+      "note": "OCR reads 医や; likely a house with a fireplace, inferred from context.",
+      "readingStatus": "tentative-inference",
+      "text": "A house with a fireplace..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:42:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "How wonderful."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:43:0",
+      "original": "",
+      "note": "OCR for 抽象画 is garbled; glyphs support abstract painting.",
+      "readingStatus": "tentative-inference",
+      "text": "An abstract painting hangs here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:44:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This box is hanging"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:44:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "on the wall. What could it be?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:45:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's a box hanging on the wall."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:45:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I guess it's for storing something."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:46:0",
+      "original": "",
+      "note": "OCR has several corrupted characters; interpreted as a letter holder and its use. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "A rack for important letters?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:46:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to be found if you put them in here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:47:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A round table."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:48:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A round table."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:48:1",
+      "original": "",
+      "note": "The two leading glyphs are unreadable; joke is incomplete in the OCR.",
+      "readingStatus": "tentative-inference",
+      "text": "A Magic Knight of the ____..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:48:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Just kidding."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:49:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A round table."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:49:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It has green felt on it,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:49:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "which makes me think of a casino."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:50:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:50:1",
+      "original": "",
+      "note": "OCR is garbled; likely refers to the lamp going out.",
+      "readingStatus": "tentative-inference",
+      "text": "It'd be a disaster if it went out."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:51:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A very fancy lamp."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:51:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "How stylish."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:52:0",
+      "original": "",
+      "note": "OCR for functionality is corrupted; contrast with interior design is tentative. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "This lamp is mostly for show."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:52:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's clearly chosen for looks."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:53:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:53:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It has a shade"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:53:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "and stands on its own."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:54:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:54:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a familiar shape"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:54:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to us, too."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:55:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:55:1",
+      "original": "",
+      "note": "OCR phrase is corrupted; lampshade translucence is inferred.",
+      "readingStatus": "tentative-inference",
+      "text": "The lampshade is translucent,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:55:2",
+      "original": "",
+      "note": "OCR for light transmission is corrupted; translation is tentative. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "so it lets in lots of light."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:56:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A wardrobe."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:56:1",
+      "original": "",
+      "note": "OCR is garbled; rendered as the house's owner's property.",
+      "readingStatus": "tentative-inference",
+      "text": "It's someone else's property, so"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:56:2",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I shouldn't open it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:57:0",
+      "original": "",
+      "note": "OCR reads Hの育い; likely 立派な/大きな. Rendered as imposing based on visible glyphs and context.",
+      "readingStatus": "tentative-inference",
+      "text": "A very imposing wardrobe."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:57:1",
+      "original": "",
+      "note": "OCR phrase is corrupted; rendered as a strong visual impression.",
+      "readingStatus": "tentative-inference",
+      "text": "It has a heavy, oppressive feel,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:57:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "like it's going to push me away."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:58:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A wardrobe with double doors."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:59:0",
+      "original": "",
+      "note": "OCR reads 真物; likely 本物 (real/authentic).",
+      "readingStatus": "tentative-inference",
+      "text": "A real painting is mounted here!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:60:0",
+      "original": "",
+      "note": "OCR reads 真物; the speaker's 'real art fanatic' joke is tentative. Shortened after checking tile width.",
+      "readingStatus": "tentative-inference",
+      "text": "Real art! I'm a fanatic..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:61:0",
+      "original": "",
+      "note": "OCR reads 真物; likely 本物 (real/authentic).",
+      "readingStatus": "tentative-inference",
+      "text": "A real painting is on display."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:61:1",
+      "original": "",
+      "note": "OCR reads 真物; likely 本物 (real/authentic).",
+      "readingStatus": "tentative-inference",
+      "text": "The owner here is an art collector,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:61:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I see..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:62:0",
+      "original": "",
+      "note": "OCR reads びかびか; likely ピカピカ (sparkling clean).",
+      "readingStatus": "tentative-inference",
+      "text": "A sparkling clean kitchen."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:63:0",
+      "original": "",
+      "note": "OCR is imperfect; rendering follows the likely compact/tidy kitchen description.",
+      "readingStatus": "tentative-inference",
+      "text": "A compact kitchen."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:63:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It feels a little cramped."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:64:0",
+      "original": "",
+      "note": " Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It fits the corner neatly."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:64:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "An expertly designed kitchen."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:64:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It feels a little cramped, though."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:65:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The wallpaper is rather unsettling..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:65:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "with a picture hanging on it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:66:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "An abstract painting."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:66:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "What a strange color scheme."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:67:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "An abstract painting."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:67:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Together with the wallpaper,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:67:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "it makes me feel dizzy."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:68:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "Such lovely flowers."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:69:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Flowers are on display."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:69:1",
+      "original": "",
+      "note": "English is a translation draft. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "In Tokyo, you'd put"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:69:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "a telephone here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:70:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Fresh flowers."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:70:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A thoughtful touch"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:70:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to put people at ease."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:71:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "This is such an open, airy kitchen!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:72:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "What a spacious kitchen!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:72:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "I'd love to bake a cake here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:73:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A very beautiful and functional"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:73:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "built-in kitchen."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:74:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Huh?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:75:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There are lovely flowers on display."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:75:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I cannot help but smile."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:76:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:77:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Now..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:78:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:79:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "For such a big wardrobe,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:79:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "there isn't much room inside."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:79:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder if that is all right?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:80:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A picture of a landscape in Cephiro"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:80:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "is hanging here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:81:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "A landscape. As expected,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:81:1",
+      "original": "",
+      "note": "English is a translation draft. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "floating rocks look strange."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:81:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "How strange!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:82:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A landscape of Cephiro."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:82:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "So this is what Cephiro looked like"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:82:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "back when it was peaceful."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:83:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Is that the inn ledger?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:84:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a notebook left open."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:84:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Could it be the inn ledger?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:85:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A file that looks like an inn ledger"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:85:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "has been left open."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:86:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a vase."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:86:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Why would it be"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:86:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "left here?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:87:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A vase is sitting"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:87:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "on the counter."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:87:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder what it is for?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:88:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "How curious."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:88:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A vase has been placed"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:88:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "in the middle of the counter."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:89:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A thick book with a blue cover."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:90:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "On the counter,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:90:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "a book has been placed."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:90:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder what kind of book it is?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:91:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a book with a blue cover,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:91:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "but you cannot tell what it is about"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:91:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "from the cover alone."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:92:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A large bottle"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:92:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "is sitting on the counter."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:93:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "A big empty bottle."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:93:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder if it is"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:93:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "just for decoration?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:94:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "An empty bottle. What"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:94:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "it is meant to be used for."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:95:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is an enormous crystal."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:95:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It looks as though it"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:95:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "holds some mysterious power."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:96:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "What an incredible gem!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:96:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "If I had one of these at home,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:96:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "I'd keep it as an heirloom."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:97:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a large crystal ball."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:97:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It must be"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:97:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "extremely valuable."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:98:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "\"No entry. Dining: left, rear.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:98:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...That is what the sign says."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:99:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "\"No entry. Dining: left, rear.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:99:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...I see."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:100:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "\"No entry. Dining: left, rear.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:100:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...What an unusual layout."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:101:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A sign with an arrow"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:101:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "is hanging here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:102:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A sign with an arrow pointing left"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:102:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "is hanging here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:103:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A sign with an arrow."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:103:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It means we should go"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:103:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to the end of the hallway on the left."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:104:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "The door will not open. It seems"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:104:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "to be locked from the other side."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:105:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It seems it will not open from here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:106:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The door will not budge."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:106:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It seems impossible"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:106:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to open it from this side."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:107:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A window overlooking the lake."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:107:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It is pitch black outside at night."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:108:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Wow, from the balcony,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:108:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "you can see the lake perfectly."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:108:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "How lovely!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:108:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...That is what I would say, but"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:108:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "it is too dark to see anything."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:109:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "By day, you'd see the whole lake"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:109:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "spread out before you."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:110:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Huh?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:111:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "This kind of window"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:111:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "is called a bay window, right?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:112:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "From this window, the dark"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:112:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "looks even darker."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:113:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "\"Please ask us about meal times.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:113:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...That is what it says."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:114:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "\"Please ask us about meal times.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:114:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...So it says."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:114:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "They take special requests."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:115:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "\"Please ask us about meal times.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:115:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...That is what is written here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:116:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Huh?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:117:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "In the daytime, this would be"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:117:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "a wonderful place to relax!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:118:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "Now I see why they put"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:118:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "the dining room by the lake."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:119:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A cabinet full of dishes."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:119:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "They are neatly arranged."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:120:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Lovely plates in all sorts of colors"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:120:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "are lined up here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:121:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A dish cabinet."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:121:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The translucent plates"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:121:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "are lovely."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:122:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "I can't see much from here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:123:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I can see the side panel."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:123:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That is because we are"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:123:2",
+      "original": "",
+      "note": "English is a translation draft. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "seeing this from the side."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:124:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Unlike lacquer, this is"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:124:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "a lovely wood-grain material"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:124:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "that they have used."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:125:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "A spacious, handy kitchen."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:126:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "What a wonderful kitchen!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:126:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "If only I could borrow it"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:126:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "for just one day!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:127:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Shortened after checking tile width.",
+      "readingStatus": "ocr-draft",
+      "text": "Big batches must crowd it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:128:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A picture of the lake."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:129:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A picture of a lake."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:129:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The blue of the water is vivid."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:130:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lake in shades of blue,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:130:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "making a striking impression."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:131:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A bookcase."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:131:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s full of books."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:132:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are lots of books lined up."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:133:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The spines don't tell us"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:133:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "what they’re about."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:134:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "That’s some amazing armor!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:135:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Gold-colored armor."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:135:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks powerful!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:136:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What impressive armor."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:136:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks very sturdy."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:137:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Magic Knight armor replica.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:138:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Replica Knight armor.\" Wow!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:139:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Replica Knight armor.\" I see."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:140:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Magic Knights\" in silhouette."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:141:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Portrait of the Magic Knights.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:141:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...An artist’s impression?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:141:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "They’re not dinosaurs..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:142:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Portrait of the Magic Knights.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:142:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Three tall, muscular"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:142:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "men are pictured..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:143:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Princess Emeraude’s crystal”..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:143:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s so clear and beautiful!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:144:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Princess Emeraude’s crystal”..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:144:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What an incredible thing to have here."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:144:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is it safe?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:145:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Princess Emeraude’s crystal”..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:145:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Does the palace have"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:145:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "lots of crystals like this?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:146:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“The Crystal Room:"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:146:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "a crystal that sees ahead.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:146:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Huh... Is that true?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:147:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“The Crystal Room:"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:147:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "a crystal that sees ahead.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:147:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can’t see a thing."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:148:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“The Crystal Room:"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:148:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "a crystal that sees ahead.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:148:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "If that’s true, it’s amazing."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:149:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A world map of Cephiro."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:150:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A map of Cephiro."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:150:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It feels kind of small...?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:151:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A map of Cephiro."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:151:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Without a scale, is it big"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:151:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "or small."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:152:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It says “Map of All Cephiro.”"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:153:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Map of All Cephiro”..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:153:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "So this is all of it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:154:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Map of All Cephiro.”"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:154:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...That’s all it says."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:154:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "That doesn’t tell us the scale."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:155:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There’s a brightly colored stone."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:155:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It says “Minerals of Cephiro.”"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:156:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Minerals of Cephiro,” huh?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:156:1",
+      "original": "",
+      "note": "Escudo ore reference inferred from the bitmap and surrounding artifact context; tentative.",
+      "readingStatus": "uncertain",
+      "text": "It’s like a piece of Escudo ore,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:156:2",
+      "original": "",
+      "note": "Escudo ore reference inferred from the bitmap and surrounding artifact context; tentative.",
+      "readingStatus": "uncertain",
+      "text": "I wonder?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:157:0",
+      "original": "",
+      "note": "Small inscription/term on the mineral is difficult to read; name rendered phonetically and tentatively. Shortened after checking tile width.",
+      "readingStatus": "uncertain",
+      "text": "Tiny text: \"Ar, Sly, Kust.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:157:1",
+      "original": "",
+      "note": "Small inscription/term on the mineral is difficult to read; name rendered phonetically and tentatively.",
+      "readingStatus": "uncertain",
+      "text": "Could that be this mineral’s name?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:158:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A diamond-shaped blue stone."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:158:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It has no stand,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:158:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "yet it balances perfectly."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:159:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A sparkling blue ore."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:159:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It reflects my face"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:159:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "like a mirror."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:160:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A blue, glowing octahedral ore."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:161:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A translucent ball."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:162:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can see through this ball."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:162:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What is it?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:163:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Since it’s here,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:163:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "one of Cephiro's treasures?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:164:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A vase."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:164:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is it really that important?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:165:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Inside the glass case"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:165:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "there’s a large vase."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:166:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A vase."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:166:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It must be"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:166:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "a relic of ancient culture."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:167:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s as small as a marshmallow,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:167:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "but it looks like it has writing on it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:168:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A stone with tiny writing"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:168:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "carved into it. It looks"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:168:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "kind of soft, though..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:169:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A stone with writing on it."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:169:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wonder if people long ago"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:169:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "made it to pass something on...?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:170:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks like a necklace...?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:171:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Could it be a necklace?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:171:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "People once wore this."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:172:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A piece of Cephiroan jewelry."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:173:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Gems of every color."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:174:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "These gems look like the ones"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:174:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "that were on the pillar"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:174:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "in this village and in Rairei."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:175:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "This ball bounces well,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:175:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "and as a child, Emeraude"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:175:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "used to play by bouncing it..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:175:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...As if that were true."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:176:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A carved stone tablet."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:177:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can't read this tablet."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:178:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A stone tablet."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:178:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wish I could read it..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:179:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A statue of Emeraude..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:180:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A statue of Princess Emeraude."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:180:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a gentle face."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:181:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A statue of Princess Emeraude."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:181:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "She looks so calm in prayer."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:182:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Emeraude, Pillar of Cephiro.\""
+    },
+    {
+      "id": "STAGE16/ST160.MSG:183:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Pillar Emeraude.\" We must hurry!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:184:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "You can really tell that"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:184:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "the people of Cephiro"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:184:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "cherish her."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:185:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but intended text is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:185:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Whoa!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:185:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Th-this doll... it isn’t moving...?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:186:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but intended text is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:186:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Aah!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:186:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "W-what is this?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:186:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is it...not a doll?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:187:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but intended text is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:187:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What is it?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:188:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "If you look at it as a doll,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:188:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "it’s quite well made."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:189:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The design is a bit tacky,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:189:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "can you?"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:190:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a frightening"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:190:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "little doll..."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:191:0",
+      "original": "",
+      "note": "First glyph in the extracted item name is OCR-corrupted; translated from the repeated Rainbow Amulet (Green) context.",
+      "readingStatus": "uncertain",
+      "text": "Rainbow Amulet (Green)"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:191:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "obtained!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:192:0",
+      "original": "",
+      "note": "First glyph in the extracted item name is OCR-corrupted; translated from the repeated Rainbow Amulet (Green) context.",
+      "readingStatus": "uncertain",
+      "text": "Rainbow Amulet (Green)"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:192:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "obtained!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:193:0",
+      "original": "",
+      "note": "First glyph in the extracted item name is OCR-corrupted; translated from the repeated Rainbow Amulet (Green) context.",
+      "readingStatus": "uncertain",
+      "text": "Rainbow Amulet (Green)"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:193:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "obtained!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:194:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There’s nothing else."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:195:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can’t find anything else."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:196:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Unfortunately,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:196:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "there’s nothing left."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:197:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "We have to save Nero."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:197:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "We can’t go wandering off!"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:198:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nero headed toward the lake."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:198:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "She’s still inside the village."
+    },
+    {
+      "id": "STAGE16/ST160.MSG:199:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "To save Nero,"
+    },
+    {
+      "id": "STAGE16/ST160.MSG:199:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Shortened after checking tile width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "the lake. Let's hurry!"
+    }
+  ]
+}

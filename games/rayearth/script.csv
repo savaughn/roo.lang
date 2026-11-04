@@ -1,17 +1,12 @@
 id,japanese,english,note,cue,start,end
-song_01,,I reach for the road ahead|and guard my dearest hope.,draft paraphrase; timing estimated,1,0,330
-song_02,,The sea burns red below me;|the wind carries me away.,draft paraphrase; timing estimated,1,360,660
-song_03,,I crossed impossible walls|by refusing to give up.,draft paraphrase; timing estimated,1,690,1020
-song_04,,Why can I not reveal|all the strength inside me?,draft paraphrase; timing estimated,1,1050,1260
-song_05,,I run toward tomorrow|and hold fast to my dream.,draft paraphrase; timing estimated,1,1290,1590
-song_06,,My heart keeps its colors;|I lift them to the light.,draft paraphrase; timing estimated,1,1620,1900
-song_07,,How many tears until morning|finally finds me?,draft paraphrase; timing estimated,1,1930,2200
-song_08,,One lonely night showed me|where my limits lie.,draft paraphrase; timing estimated,1,2230,2500
-song_09,,Love can come in an instant|as quick as a heartbeat.,draft paraphrase; timing estimated,1,2530,2800
-song_10,,Along the road after love|I want to learn courage.,draft paraphrase; timing estimated,1,2830,3130
-song_11,,I picture days still to come|and reach beyond my fear.,draft paraphrase; timing estimated,1,3160,3460
-song_12,,I once held back my words;|now I see a gentler way.,draft paraphrase; timing estimated,1,3490,3800
-song_13,,I step across each barrier|though the start scares me.,draft paraphrase; timing estimated,1,3830,4150
-song_14,,I open my heart and reach|toward the days ahead.,draft paraphrase; timing estimated,1,4180,4500
-song_15,,My hope remains in my hands;|its light will guide me on.,draft paraphrase; timing estimated,1,4530,5000
-song_16,,I will keep moving forward|with my wish shining bright.,draft paraphrase; timing estimated,1,5030,5500
+song_01,,Chase the endless future,Medium ASR transcript/translation agree on the phrase; the singing stretches across the full 0-11s span.,1,0,660
+song_02,,Hold close the wish|I will not surrender,Medium ASR transcript/translation agree; translated for natural English rather than word-for-word order.,1,660,1272
+song_03,,The sea turns red,"Wording cross-check: the user-supplied Anime Lyrics page credits Takayama Miyuki transliteration/translation; its romaji and English support the existing reading 海の色 (sea color). Existing Japanese and caption retained. This resolves prior ASR uncertainty by independent wording reference, not audio listening.",1,1943,2237
+song_04,,Weightless... I long|to be swept off by the wind,"Wording cross-check: the user-supplied Anime Lyrics page credits Takayama Miyuki transliteration/translation; its romaji and English support the existing opening 無重力状態 (weightlessness). Existing Japanese and caption retained. This resolves prior ASR uncertainty by independent wording reference, not audio listening.",1,2255,2702
+song_05,,Hurdles I couldn't jump,Clear ASR phrase; translated in context with the following line. Parent review: English keeps the jumping metaphor before the following overcoming/clearing line.,1,2702,2953
+song_06,,"I kept clearing them,|refusing to lose, but...",Two focused segments confirm the phrase and break between 気持ちで and クリア.,1,2953,3256
+song_07,,Whose fault is it|I cannot give my all?,"The Japanese question asks whose fault it is; English keeps the rhetorical question while avoiding a stiff literal rendering. Parent review: English retains the source question about whose fault it is, rather than replacing it with a generic why question.",1,3256,3758
+song_08,,Chase the endless future,Repeated refrain; independently recognized in two passes.,1,3758,4202
+song_09,,Hold close the wish|I will not surrender,Repeated refrain; independently recognized in two passes.,1,4202,4592
+song_10,,An unfading map of my heart,Clear phrase; the map is the object that follows into the next lyric.,1,4592,4890
+song_11,,Raise it to the light,Clear closing phrase. Vocal recognition ends around 83.5s; no captions added over the remaining instrumental tail.,1,4890,5012

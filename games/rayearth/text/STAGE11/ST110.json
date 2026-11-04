@@ -1,0 +1,2983 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE11/ST110.MSG",
+  "rows": [
+    {
+      "id": "STAGE11/ST110.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:5:0",
+      "original": "",
+      "note": "OCR has missing/corrupt kanji; caretaker/residence inferred from context and the repeated 管理人 reference. Reviewed for width.",
+      "readingStatus": "tentative-inference",
+      "text": "We look after this house."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:5:1",
+      "original": "",
+      "note": "OCR is garbled; likely says they maintain the house. Wording is inferred.",
+      "readingStatus": "tentative-inference",
+      "text": "We take care of the place."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:5:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The caretaker is"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:5:3",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "extra careful, which is why"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:5:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "have become so serious!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:6:0",
+      "original": "",
+      "note": "OCR has missing/corrupt kanji; caretaker/residence inferred from context. Reviewed for width.",
+      "readingStatus": "tentative-inference",
+      "text": "We look after this house."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:6:1",
+      "original": "",
+      "note": "OCR is garbled; likely says they maintain the house. Wording is inferred.",
+      "readingStatus": "tentative-inference",
+      "text": "We take care of the place."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:6:2",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "We got yelled at this morning."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:6:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I got chewed out too, and"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:6:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I'm not feeling great about it."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:7:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hey!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:7:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "How did you"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:7:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "get out?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:8:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "You two..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:8:1",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "So you weren't the culprits?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:8:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I knew it"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:8:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "from the start."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:9:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The caretaker"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:9:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "seemed pretty down."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:10:0",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Guests from above, eh?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:10:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Don't cause"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:10:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "any trouble for the caretaker."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:11:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh, what a disaster!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:11:1",
+      "original": "",
+      "note": "OCR phrase is garbled; rendered as a ruined reputation from context.",
+      "readingStatus": "tentative-inference",
+      "text": "Our reputation is ruined..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:12:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hey! Please"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:12:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "just stay put!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:13:0",
+      "original": "",
+      "note": "Original OCR is badly corrupted; likely a dismissal or permission to leave. Translation is tentative.",
+      "readingStatus": "tentative-inference",
+      "text": "All right, you can go."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:14:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I don't know what to say"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:14:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to the caretaker."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:15:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Why are such little kids"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:15:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "in a place like this?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:16:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I don't know all the details yet, but"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:16:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "something awful"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:16:2",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "must have happened last night!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:16:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Maybe I shouldn't"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:16:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "talk to the caretaker today..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:17:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "What did you do?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:17:1",
+      "original": "",
+      "note": "OCR is garbled; interpreted as saying the matter is serious.",
+      "readingStatus": "tentative-inference",
+      "text": "I don't know much, but it's serious."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:18:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh, it's you..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:19:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "What happened here?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:20:0",
+      "original": "",
+      "note": "OCR is corrupted around the object being hidden; 'key to the secret passage' is inferred from the reveal. Reviewed for width.",
+      "readingStatus": "tentative-inference",
+      "text": "The secret passage key"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:20:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is kept... Whoops!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:20:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "J-just pretend"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:20:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "you didn't hear that."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:21:0",
+      "original": "",
+      "note": "OCR is corrupted; context indicates this is where the incident occurred. Reviewed for width.",
+      "readingStatus": "tentative-inference",
+      "text": "It happened here..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:21:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Whoops!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:21:2",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Why make me say that?!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:22:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No, no!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:22:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Don't go near this room."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:23:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "They say the culprit"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:23:1",
+      "original": "",
+      "note": "OCR for the culprit description is corrupted; rendered as 'someone here' tentatively.",
+      "readingStatus": "tentative-inference",
+      "text": "was someone here!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:23:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Who could have"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:23:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "done it?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:24:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This is serious..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:25:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a huge bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:26:0",
+      "original": "",
+      "note": "OCR is corrupted; glyphs indicate a large bookshelf. English wording follows context.",
+      "readingStatus": "tentative-inference",
+      "text": "That's a huge bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:26:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's twice as tall as we are!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:27:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are large-format books"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:27:1",
+      "original": "",
+      "note": "OCR is corrupted; the bookshelf holds large format books.",
+      "readingStatus": "tentative-inference",
+      "text": "lined up on this big bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:28:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:28:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's pretty big, but"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:28:2",
+      "original": "",
+      "note": "OCR is garbled; likely 'nothing stands out.'",
+      "readingStatus": "tentative-inference",
+      "text": "nothing catches my eye."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:29:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looks like an ordinary bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:30:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The bookcase has two layers."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:30:1",
+      "original": "",
+      "note": "OCR is garbled; rendering follows the description of sliding shelves.",
+      "readingStatus": "tentative-inference",
+      "text": "Each shelf slides independently."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:30:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "That way,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:30:3",
+      "original": "",
+      "note": "OCR is garbled around 'dead space'; phrase interpreted from the visible katakana and context.",
+      "readingStatus": "tentative-inference",
+      "text": "the dead space on the left is"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:30:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "made useful."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:30:5",
+      "original": "",
+      "note": "OCR punctuation is corrupted; translated as a skeptical aside.",
+      "readingStatus": "tentative-inference",
+      "text": "Still, nothing seems suspicious..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:30:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No, nothing suspicious here."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:31:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a big bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:31:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing stands out."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:32:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:32:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "We can stop searching"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:32:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "now, right?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:33:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs and context indicate a double-layer bookshelf.",
+      "readingStatus": "tentative-inference",
+      "text": "It's a double-layer bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:36:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are large-format books"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:36:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "lined up on this big bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:37:0",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Pull all these books out,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:37:1",
+      "original": "",
+      "note": "OCR is damaged; the line continues the suspected switch statement. Reviewed for width.",
+      "readingStatus": "tentative-inference",
+      "text": "and there's a switch in back..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:37:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No, there isn't."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:38:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "What an impressive bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:39:0",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The bookcase from the side."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:40:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The side of the bookcase"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:40:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "has no stickers"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:40:2",
+      "original": "",
+      "note": "OCR for markings/labels is corrupted; rendered as markings.",
+      "readingStatus": "tentative-inference",
+      "text": "or markings."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:41:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:41:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "From this angle,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:41:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "we're looking at its side panel."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:42:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Even from the side,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:42:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "nothing looks suspicious..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:43:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Even when I look closely,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:43:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "it's still just an ordinary bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:44:0",
+      "original": "",
+      "note": "OCR says 赤い文字; translated as red writing on the side.",
+      "readingStatus": "tentative-inference",
+      "text": "There isn't a red message"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:44:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "written on the side"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:44:2",
+      "original": "",
+      "note": "OCR is garbled; context suggests a message written by the culprit.",
+      "readingStatus": "tentative-inference",
+      "text": "by the real culprit..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:44:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No, nothing like that."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:45:0",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The bookcase from the side."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:46:0",
+      "original": "",
+      "note": "OCR word is corrupted; likely a label or marking.",
+      "readingStatus": "tentative-inference",
+      "text": "There are no markings"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:46:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "or stickers on"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:46:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "this bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:47:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing is written"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:47:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "on the side of the bookcase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:48:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs indicate a potted plant.",
+      "readingStatus": "tentative-inference",
+      "text": "A potted plant."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:48:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks a little droopy."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:49:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs indicate a houseplant.",
+      "readingStatus": "tentative-inference",
+      "text": "A houseplant."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:49:1",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks sickly and yellow."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:50:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs indicate a houseplant.",
+      "readingStatus": "tentative-inference",
+      "text": "There's a houseplant here."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:51:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This little one's looking droopy."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:51:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It must be because it's"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:51:2",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "inside, away from the sun..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:52:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A houseplant."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:52:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing unusual"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:52:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "stands out."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:53:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs indicate a houseplant.",
+      "readingStatus": "tentative-inference",
+      "text": "A houseplant."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:53:1",
+      "original": "",
+      "note": "OCR is corrupted around the pot's position; interpretation tentative. Reviewed for width.",
+      "readingStatus": "tentative-inference",
+      "text": "On second look, the pot"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:53:2",
+      "original": "",
+      "note": "OCR is corrupted around a sign of moving the plant; interpretation tentative.",
+      "readingStatus": "tentative-inference",
+      "text": "may have been moved..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:53:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No, it hasn't."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:54:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs indicate a potted plant.",
+      "readingStatus": "tentative-inference",
+      "text": "A potted plant."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:54:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks a little droopy."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:54:2",
+      "original": "",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I'd put it out in the sun."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:55:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs indicate a houseplant.",
+      "readingStatus": "tentative-inference",
+      "text": "A houseplant."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:55:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a little yellowish."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:56:0",
+      "original": "",
+      "note": "OCR is garbled; glyphs indicate a houseplant in a pot.",
+      "readingStatus": "tentative-inference",
+      "text": "A potted houseplant."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:57:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A big wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:58:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This wardrobe is quite deep."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:58:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "With one of these, you could buy"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:58:2",
+      "original": "",
+      "note": "OCR says buying many 'dan'; likely clothing/outfits in context of a wardrobe, so wording is inferred.",
+      "readingStatus": "tentative-inference",
+      "text": "as many outfits as you like!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:59:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:59:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's quite old, but"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:59:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "it seems to be well cared for."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:60:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A big wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:60:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hmm... nothing suspicious"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:60:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "catches my eye."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:61:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A deep wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:61:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing unusual"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:61:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "seems to be here..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:62:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:62:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks completely ordinary, but"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:62:2",
+      "original": "",
+      "note": "OCR is garbled at the end; 'hidden' inferred from sentence and context. Reviewed for width.",
+      "readingStatus": "tentative-inference",
+      "text": "the culprit's still inside..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:62:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "Nobody's in there, right?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:63:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A large wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:64:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It is a very deep wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:65:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:65:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It looks quite old, but..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:65:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "it has been well cared for."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:66:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "On top of the wardrobe..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:66:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "three balls have been placed."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:67:0",
+      "original": "",
+      "note": "English is a translation draft. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "Colored balls on the wardrobe..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:67:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "Odd place for decorations."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:68:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Three differently colored"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:68:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "gems are set on the wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:69:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "The balls on top..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:69:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "do not seem unusual."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:70:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I would like to inspect the balls..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:70:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "but the wardrobe is too tall..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:70:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I cannot reach them."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:70:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "My arms aren't too short..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:70:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That is not what I mean, okay?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:71:0",
+      "original": "",
+      "note": "English is a translation draft. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "The three gems' light seems"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:71:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "to draw something from the vent."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:71:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "trickling down..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:71:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That cannot be happening, right?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:72:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "On top of the wardrobe..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:72:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "three balls have been placed."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:73:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Colorful balls"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:73:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "are sitting on the wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:74:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Three differently colored"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:74:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "gems are set on the wardrobe."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:75:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "There are things on the table..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:75:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "like playing cards."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:75:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "They have been left out."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:76:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Three cards are laid out..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:76:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "or rather,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:76:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "left lying around..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:77:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Some kind of cards."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:77:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "They aren't tarot. What are they?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:78:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "There are cards like playing cards."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:78:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "But nothing looks suspicious."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:79:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Three cards are laid out..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:79:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "They do not seem to hide"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:79:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "any secrets."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:80:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "Odd symbols on these cards..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:80:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "might be a clue!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:80:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...Probably not."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:81:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "What are the cards on the table"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:81:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "anyway?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:82:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "What are these cards"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:82:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "even for?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:83:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "These cards..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:83:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "might just have been"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:83:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "left lying around?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:84:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "On top of the small wardrobe..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:84:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "sits a large lamp."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:85:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "What a huge light!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:85:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "As decoration,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:85:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "it is quite impressive."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:86:0",
+      "original": "",
+      "note": "English is a translation draft. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "A glowing round lamp..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:86:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "and casts its light."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:87:0",
+      "original": "",
+      "note": "English is a translation draft. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "A normal lamp and wardrobe..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:87:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "at a glance."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:88:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Even this very decorative lamp..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:88:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "does not seem suspicious."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:89:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Actually, the key was not stolen..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:89:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "hidden under the lamp base..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:89:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...that cannot be true, can it?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:90:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A large lamp."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:91:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:91:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "It dwarfs the wardrobe..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:91:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It really feels oversized."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:92:0",
+      "original": "",
+      "note": "English is a translation draft. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "A glowing round lamp..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:92:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "and casts its light."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:93:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A large sofa."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:93:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It looks comfortable to sit on."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:94:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "What a big sofa!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:94:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I want to lie down on it!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:95:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A spacious sofa."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:95:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It looks very comfortable."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:96:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Just a sofa."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:96:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Nothing strange about it."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:97:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The backrest folds down..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:97:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It might turn into a sofa bed..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:97:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "but it does not seem to."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:98:0",
+      "original": "",
+      "note": "English is a translation draft. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "Give the sofa a good shove..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:98:1",
+      "original": "",
+      "note": "English is a translation draft. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "and see what's underneath..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:98:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "is a staircase to a secret room..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:98:3",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Heave-ho, heave-ho."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:98:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It will not budge at all."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:99:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It looks comfortable to sit on..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:99:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A sofa."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:100:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I want to flop down on it..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:100:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "and lie back..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:100:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "on this sofa!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:101:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A spacious, fluffy..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:101:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "sofa."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:102:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "An open book."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:103:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "On the sofa..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:103:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "a book has been left open."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:103:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "How careless."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:104:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Some book is open."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:104:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "Someone was reading it..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:104:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "just now?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:105:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "The book is open."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:105:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "The handwriting is awful,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:105:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "but otherwise looks normal."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:106:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "The book is conspicuously open..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:106:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "but I do not see"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:106:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "anything unusual."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:107:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Actually, the key could be hidden..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:107:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "inside this hollow book."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:107:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "Might the thief come back?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:107:3",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Even if I flip through the book,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:107:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I find nothing inside."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:108:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "An open book."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:109:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "On the sofa..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:109:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "there is a book left open."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:110:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The book is open."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:110:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "How long has this book..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:110:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "been left open?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:111:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A side view of the dish cabinet."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:112:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Beside the dish cabinet..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:112:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "there are fork scratches..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:112:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "but no sign of prying."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:113:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A dish cabinet."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:113:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "From the side,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:113:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "this is the side panel."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:114:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Even from the side..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:114:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "it looks ordinary."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:115:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Even if I look closely..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:115:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "it is just a dish cabinet."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:116:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. Reviewed for width.",
+      "readingStatus": "ocr-draft",
+      "text": "The culprit left no confession..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:116:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to the side panel with a knife..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:116:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "...did they?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:117:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A side view of the dish cabinet."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:118:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There are fork scratches..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:118:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "but no signs of tampering."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:119:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Nothing is written on the face..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:119:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "of the cabinet side."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:120:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A large dish cabinet."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:121:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Quite a large dish cabinet."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:121:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The cups are so high up,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:121:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can barely reach them."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:122:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:122:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A cupboard for dishes."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:122:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks quite old,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:122:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "but it seems to be kept clean."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:123:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A big dish cupboard."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:123:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hmm... Nothing suspicious"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:123:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "so far..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:124:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "That’s a tall dish cupboard."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:124:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing looks out of place"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:124:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "at a glance..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:125:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There’s a fire!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:125:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...I shout,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:125:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "and the real culprit bursts out"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:125:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "of the room behind the shelves..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:125:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...but of course no one comes out."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:126:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A large dish cupboard."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:127:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Quite a tall dish cupboard."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:128:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A cupboard for dishes."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:128:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks quite old,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:128:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "fine dishes are lined up inside."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:129:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:129:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:129:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There’s a vase here."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:129:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "These flowers..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:129:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...look a little droopy."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:130:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:130:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Flowers are arranged in a vase."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:130:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Are they wilting?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:131:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:131:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:131:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Some flowers are on display."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:132:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The flowers look a little wilted,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:132:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "nothing else seems strange."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:133:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing in particular looks unusual."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:133:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Just ordinary flowers, right?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:134:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "If I move this vase,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:134:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "the room will react to it,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:134:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "and turn itself upside down..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:134:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...as if that would happen!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:135:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The flowers look a little droopy."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:136:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Some flowers."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:136:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wish they’d perk up a little."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:137:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Some flowers are on display."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:138:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:138:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:138:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s set up like a counter."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:139:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:139:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:139:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks like a bar."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:139:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wonder if people drink here?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:140:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:140:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:140:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Bottles and glasses sit on it."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:140:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "This counter looks used"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:140:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "quite recently."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:141:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Glasses and liquor bottles,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:141:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "but no clues to the culprit."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:142:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Barkeep, the usual."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:142:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...Even if I say that,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:142:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "it won’t get me anywhere."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:143:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "This counter actually"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:143:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "opens up with a flap,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:143:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "so even if the thief hid here..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:143:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...after hiding,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:143:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "they couldn’t put glasses and bottles"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:143:5",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "on top of the counter."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:144:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A counter."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:144:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wonder if men like"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:144:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "drinking in places like this?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:145:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:145:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "all sorts of things on the counter."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:146:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A counter."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:146:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s been polished clean."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:147:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:147:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can’t really tell"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:147:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "what this picture shows."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:148:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:148:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "An abstract painting is hanging here."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:149:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:149:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "An abstract painting."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:149:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s painted in monochrome."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:150:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The painting has fallen down."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:150:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is there a key here...?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:151:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The abstract art is gone..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:151:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is there a key behind it...?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:152:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The picture frame..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:152:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The key was behind"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:152:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "the frame of the abstract painting..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:153:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:153:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:153:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "That’s an enormous fireplace."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:153:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It must be"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:153:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "very warm when lit."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:154:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:154:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:154:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a huge fireplace!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:154:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It must take a lot of fuel,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:154:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "more than an ordinary amount."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:155:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:155:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:155:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a huge fireplace."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:155:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It could easily heat"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:155:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "this whole big room."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:156:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing about the fireplace"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:156:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "seems unusual, though?"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:157:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A big fireplace."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:157:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...It doesn’t look"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:157:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "text": "particularly suspicious."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:158:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A fireplace."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:158:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing unusual"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:158:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Ah!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:159:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a huge fireplace."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:160:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A big, stylish fireplace."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:160:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...But I never want"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:160:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "to climb up a chimney again."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:161:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A fireplace."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:161:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The footprints have disappeared."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:162:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:162:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:162:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "This is the dresser from the side."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:163:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:163:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:163:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "That’s the dresser’s side view."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:163:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "You can really see"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:163:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "how deep it is."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:164:0",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:164:1",
+      "original": "",
+      "note": "Isolated glyph fragment in the extracted row; bitmap reviewed, but the intended phrase is unclear. Translated as an ellipsis where no reliable English reading is available.",
+      "readingStatus": "uncertain",
+      "text": "..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:164:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A dresser."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:164:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Seen from the side,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:164:4",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "this must be the side panel."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:165:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Even from the side,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:165:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "the dresser looks ordinary..."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:166:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Even if I peer at it closely,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:166:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "it’s still just a dresser."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:167:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A reversible dresser,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:167:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "with two usable faces,"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:167:2",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap. Reviewed for width.",
+      "readingStatus": "glyph-reviewed",
+      "text": "that can swing right around."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:167:3",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...as if!"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:168:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "This is the dresser from the side."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:169:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a deep dresser."
+    },
+    {
+      "id": "STAGE11/ST110.MSG:170:0",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing unusual"
+    },
+    {
+      "id": "STAGE11/ST110.MSG:170:1",
+      "original": "",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR reading corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed",
+      "text": "about the side of this dresser."
+    }
+  ]
+}

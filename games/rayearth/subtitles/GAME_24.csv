@@ -1,0 +1,21 @@
+id,japanese,english,note,cue,start,end
+game24_001,どいつもこいつも、役に立とう。,All of you are useless!,"Japanese ASR wording is uncertain: it renders 役に立とう, while the independent English pass interprets the line as ""are useless."" Draft translation; review Japanese wording.",1,53,286
+game24_002,やめろー!,Stop it!,Japanese and independent English ASR agree; draft phrase timing.,1,321,396
+game24_003,お前、お前だけは,You... you alone...,Japanese ASR; phrase split at the following pause. English rendering is draft.,1,888,1106
+game24_004,許さない!,I won't forgive you!,Japanese ASR and English pass agree on the phrase; timing follows Japanese ASR.,1,1135,1192
+game24_005,ひかるの剣が……!,Hikaru's sword!,One focused Japanese retry places this phrase at 28.84–30.50 s; full-pass timing was misaligned. The Japanese trails off.,1,1730,1830
+game24_006,少しはやるようになったということか……,You've improved a little.,Japanese ASR phrase; independent English pass supports the meaning. Draft timing and translation.,1,2574,2774
+game24_007,ひかるー!,Hikaru!,Japanese and English ASR agree.,1,2774,2908
+game24_008,ひかるー!,Hikaru!,Japanese and English ASR agree.,1,2947,2990
+game24_009,すまなかったな、ヒカル。,"I'm sorry, Hikaru.",Phrase boundary at the pause before 迷惑をかけて; Japanese and English passes support the apology.,1,3325,3511
+game24_010,迷惑をかけて。,I caused you trouble.,"Fragment; Japanese and English passes support the sense, with English wording normalized.",1,3568,3655
+game24_011,ラファーガ!,Lafarga!,Japanese and English ASR agree on the name.,1,3702,3724
+game24_012,死んじゃダメだ!,You can't die!,Japanese and English ASR agree.,1,3758,3823
+game24_013,ラファーガ!,Lafarga!,Japanese and English ASR agree on the name.,1,3845,3899
+game24_014,ラファーガさん!,Mr. Lafarga!,Japanese honorific rendered in English; phrase and timing are ASR-assisted.,1,3928,3990
+game24_015,ラファーガ!,Lafarga!,Japanese and English ASR agree on the name.,1,4021,4069
+game24_016,頼む、エメロード姫を。,Please... Princess Emeraude.,"Japanese source is an incomplete request with the object omitted from the English rendering; tentative fragment. English ASR supports ""Please, Princess Emerald.""",1,4104,4296
+game24_017,お前たちなら。,If it's you...,Incomplete phrase; English ASR suggests “If it’s you...” Japanese お前たち refers to the group. Wording remains tentative.,1,4372,4429
+game24_018,何を話して?,What are you talking about?,Japanese and English ASR support this question; draft timing.,1,6611,6786
+game24_019,あっ!,Ah!,"Japanese ASR phrase; English translation pass instead gives ""Oh, no!"" Keep the short Japanese exclamation literal.",1,6937,7030
+game24_020,そ、そんな!,N-no way!,"Japanese ASR supports this line; the English ASR merged the ending as ""Oh, no!"" Draft rendering.",1,7030,7250

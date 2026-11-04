@@ -1,0 +1,57 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE17/EV0A1.MSG",
+  "rows": [
+    {
+      "id": "STAGE17/EV0A1.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE17/EV0A1.MSG:5:0",
+      "original": "",
+      "text": "Umi,",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE17/EV0A1.MSG:5:1",
+      "original": "",
+      "text": "so you may gain new power,",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE17/EV0A1.MSG:5:2",
+      "original": "",
+      "text": "I will pray as well.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE17/EV0A1.MSG:5:3",
+      "original": "",
+      "text": "Your new spell: Azure Tornado!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE17/EV0A1.MSG:5:4",
+      "original": "",
+      "text": "A great rush of water",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE17/EV0A1.MSG:5:5",
+      "original": "",
+      "text": "will swallow your foes.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

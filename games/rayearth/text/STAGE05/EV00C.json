@@ -1,0 +1,764 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE05/EV00C.MSG",
+  "rows": [
+    {
+      "id": "STAGE05/EV00C.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "Punctuation fragment.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:0",
+      "original": "",
+      "text": "Wow!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:1",
+      "original": "",
+      "text": "You made all this,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:2",
+      "original": "",
+      "text": "Miss Presea,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:3",
+      "original": "",
+      "text": "didn't you?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:4",
+      "original": "",
+      "text": "Of course.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:5",
+      "original": "",
+      "text": "Go ahead, choose one.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:6",
+      "original": "",
+      "text": "How lovely!",
+      "note": "Source glyphs support 素敵; OCR had 氷切.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:7",
+      "original": "",
+      "text": "We get weapons for free?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:8",
+      "original": "",
+      "text": "They're not free.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:9",
+      "original": "",
+      "text": "Huh?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:10",
+      "original": "",
+      "text": "You're charging us?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:11",
+      "original": "",
+      "text": "The world really",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:12",
+      "original": "",
+      "text": "isn't that kind, is it?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:13",
+      "original": "",
+      "text": "I don't need money.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:14",
+      "original": "",
+      "text": "What?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:15",
+      "original": "",
+      "text": "But you said they weren't free...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:16",
+      "original": "",
+      "text": "Pick any weapon you like,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:17",
+      "original": "",
+      "text": "but they're only on loan.",
+      "note": "OCR あける corrected to あげる.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:18",
+      "original": "",
+      "text": "Each weapon I make",
+      "note": "Source glyphs support 作る; OCR read 前る.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:19",
+      "original": "",
+      "text": "is for one person only.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:20",
+      "original": "",
+      "text": "Your weapons",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:21",
+      "original": "",
+      "text": "I'll make them next.",
+      "note": "Source glyphs support 作る; OCR read 前る.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:22",
+      "original": "",
+      "text": "for you alone.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:23",
+      "original": "",
+      "text": "But...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:24",
+      "original": "",
+      "text": "So, choose from these...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:25",
+      "original": "",
+      "text": "is what you mean?",
+      "note": "Glyphs support 選べ; OCR read 過べ.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:26",
+      "original": "",
+      "text": "Going to Eterna",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:27",
+      "original": "",
+      "text": "empty-handed",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:28",
+      "original": "",
+      "text": "would be dangerous.",
+      "note": "Glyphs support 危険; OCR read 色除.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:29",
+      "original": "",
+      "text": "Eterna?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:30",
+      "original": "",
+      "text": "For your sake,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:31",
+      "original": "",
+      "text": "I'll make the finest weapons.",
+      "note": "Glyphs support 最強; OCR read 最育.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:32",
+      "original": "",
+      "text": "But first...",
+      "note": "Glyphs support 作る; OCR read 前る.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:33",
+      "original": "",
+      "text": "Gather your own materials!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:34",
+      "original": "",
+      "text": "What?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:35",
+      "original": "",
+      "text": "I see... no fee,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:36",
+      "original": "",
+      "text": "but not free either.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:37",
+      "original": "",
+      "text": "Now I get it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:38",
+      "original": "",
+      "text": "Exactly. You must go",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:39",
+      "original": "",
+      "text": "to Eterna, the legendary spring,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:40",
+      "original": "",
+      "text": "and bring back Escudo ore.",
+      "note": "Glyphs support 鉱物; OCR read 拡物.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:41",
+      "original": "",
+      "text": "Escudo?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:42",
+      "original": "",
+      "text": "Cephiro's only",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:43",
+      "original": "",
+      "text": "mineral that makes weapons grow.",
+      "note": "Glyphs support 作れる; OCR read 前れる.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:44",
+      "original": "",
+      "text": "Weapons made from Escudo",
+      "note": "Glyphs support 作った; OCR read 前った.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:45",
+      "original": "",
+      "text": "grow with their owner's skill",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:46",
+      "original": "",
+      "text": "and level up.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:47",
+      "original": "",
+      "text": "What a bargain!",
+      "note": "Glyphs likely read お得; OCR read お思.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:48",
+      "original": "",
+      "text": "We won't need to replace them,",
+      "note": "Glyphs support 買い替え; OCR uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:49",
+      "original": "",
+      "text": "then!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:50",
+      "original": "",
+      "text": "But if you don't improve,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:51",
+      "original": "",
+      "text": "neither will your weapon.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:52",
+      "original": "",
+      "text": "Buying a new weapon",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:53",
+      "original": "",
+      "text": "makes you stronger anyway,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:54",
+      "original": "",
+      "text": "so that's easier, I suppose.",
+      "note": "Glyphs support 楽; OCR read 菜.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:55",
+      "original": "",
+      "text": "Either way, you need",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:56",
+      "original": "",
+      "text": "a weapon made from Escudo",
+      "note": "Glyphs support 作った; OCR read 前った.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:57",
+      "original": "",
+      "text": "to keep growing.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:58",
+      "original": "",
+      "text": "Escudo weapons",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:59",
+      "original": "",
+      "text": "are a key to reviving",
+      "note": "Source glyphs support 魔神; OCR read 真神.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:60",
+      "original": "",
+      "text": "the Mashin.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:61",
+      "original": "",
+      "text": "The Mashin...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:62",
+      "original": "",
+      "text": "Master Clef said the same.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:63",
+      "original": "",
+      "text": "Just what is a Mashin?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:64",
+      "original": "",
+      "text": "It's gigantic and powerful.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:65",
+      "original": "",
+      "text": "I don't know the details.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:66",
+      "original": "",
+      "text": "For now, first...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:67",
+      "original": "",
+      "text": "go fetch Escudo.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:68",
+      "original": "",
+      "text": "Visit Eterna, legendary spring!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:69",
+      "original": "",
+      "text": "The road runs through",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:70",
+      "original": "",
+      "text": "the Forest of Silence,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:71",
+      "original": "",
+      "text": "where magic can't be used.",
+      "note": "Glyphs support 魔法 and 不思議; OCR read 真法/不思養.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:72",
+      "original": "",
+      "text": "So choose any",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:73",
+      "original": "",
+      "text": "weapon you like.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:74",
+      "original": "",
+      "text": "So...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:75",
+      "original": "",
+      "text": "Are there scary monsters?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:76",
+      "original": "",
+      "text": "A few.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:77",
+      "original": "",
+      "text": "A few?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:78",
+      "original": "",
+      "text": "How many?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:79",
+      "original": "",
+      "text": "Many knights went to Eterna,",
+      "note": "Glyphs support 騎士; OCR read 難士.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:80",
+      "original": "",
+      "text": "but not one returned",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:81",
+      "original": "",
+      "text": "from there.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:82",
+      "original": "",
+      "text": "Whaaaat?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:83",
+      "original": "",
+      "text": "That's why,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:84",
+      "original": "",
+      "text": "you must take a weapon,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:85",
+      "original": "",
+      "text": "that's what I'm saying.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:86",
+      "original": "",
+      "text": "Look closely at the weapons.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:87",
+      "original": "",
+      "text": "You'll know which one",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:88",
+      "original": "",
+      "text": "suits you now.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:89",
+      "original": "",
+      "text": "The right weapon",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:5:90",
+      "original": "",
+      "text": "will call out to you.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:0",
+      "original": "",
+      "text": "At school, I was in archery.",
+      "note": "Glyphs support 弓道部; OCR read 日道部.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:1",
+      "original": "",
+      "text": "My family's dojo is for kendo,",
+      "note": "Glyphs support 剣道; OCR read 刻道.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:2",
+      "original": "",
+      "text": "so I've practiced it",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:3",
+      "original": "",
+      "text": "since I was little.",
+      "note": "Glyphs support 剣道; OCR read 刻道.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:4",
+      "original": "",
+      "text": "And I am in",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:5",
+      "original": "",
+      "text": "the fencing club.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:6",
+      "original": "",
+      "text": "I see.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:7",
+      "original": "",
+      "text": "These weapons",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:8",
+      "original": "",
+      "text": "fit us perfectly.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:9",
+      "original": "",
+      "text": "Right?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:10",
+      "original": "",
+      "text": "As for Eterna,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:11",
+      "original": "",
+      "text": "how do we get there?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:12",
+      "original": "",
+      "text": "Mokona will count for us.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:13",
+      "original": "",
+      "text": "Take Mokona along.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV00C.MSG:6:14",
+      "original": "",
+      "text": "Bububoo!",
+      "note": "Mokona sound effect; rendered phonetically.",
+      "readingStatus": "tentative-inference"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE41/EV088.MSG",
+  "rows": [
+    {
+      "id": "STAGE41/EV088.MSG:5:0",
+      "original": "",
+      "text": "We did it!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV088.MSG:5:1",
+      "original": "",
+      "text": "We defeated Zagato!",
+      "note": "OCR word is garbled; translated as “defeated High Priest Zagato” from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV088.MSG:5:2",
+      "original": "",
+      "text": "Now all that’s left is",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV088.MSG:5:3",
+      "original": "",
+      "text": "to save Emeraude.",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE41/EV088.MSG:5:4",
+      "original": "",
+      "text": "Right. Let’s hurry!",
+      "note": "OCR is uncertain; likely an urgent “let’s hurry.”",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

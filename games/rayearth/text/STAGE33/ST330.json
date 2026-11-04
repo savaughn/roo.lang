@@ -1,0 +1,4306 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE33/ST330.MSG",
+  "rows": [
+    {
+      "id": "STAGE33/ST330.MSG:0:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:0:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Magic Knight"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:5:0",
+      "original": "",
+      "note": "Place-name romanization follows existing translation convention.",
+      "readingStatus": "tentative-inference",
+      "text": "This is Requide."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:5:1",
+      "original": "",
+      "note": "OCR 湖厚; likely 湖畔 (lakeside).",
+      "readingStatus": "tentative-inference",
+      "text": "A village by the lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:5:2",
+      "original": "",
+      "note": "OCR ナゾ; rendered as mysterious.",
+      "readingStatus": "tentative-inference",
+      "text": "A huge monster appeared"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:5:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "in the lake, and it's causing trouble."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:6:0",
+      "original": "",
+      "note": "Place-name romanization follows existing translation convention.",
+      "readingStatus": "tentative-inference",
+      "text": "This is Requide."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:6:1",
+      "original": "",
+      "note": "OCR 湖厚; likely 湖畔 (lakeside).",
+      "readingStatus": "tentative-inference",
+      "text": "A village by the lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:6:2",
+      "original": "",
+      "note": "OCR says 実は; rendered as the island itself being the Lake Spirit.",
+      "readingStatus": "tentative-inference",
+      "text": "That island... It turns out"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:6:3",
+      "original": "",
+      "note": "OCR 精載; likely 精霊 (spirit).",
+      "readingStatus": "tentative-inference",
+      "text": "it was the Lake Spirit!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:6:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can't believe it!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:7:0",
+      "original": "",
+      "note": "OCR 可; likely 城 (castle).",
+      "readingStatus": "tentative-inference",
+      "text": "Did you know there's a castle"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:7:1",
+      "original": "",
+      "note": "Floating rock/castle description is garbled.",
+      "readingStatus": "tentative-inference",
+      "text": "on that floating rock up there?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:7:2",
+      "original": "",
+      "note": "OCR 空中居■; likely Sky Palace.",
+      "readingStatus": "tentative-inference",
+      "text": "We call it the Sky Palace,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:7:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "and they say it houses"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:7:4",
+      "original": "",
+      "note": "OCR 巨大なル; likely 巨大な竜 (giant dragon).",
+      "readingStatus": "tentative-inference",
+      "text": "a giant dragon statue"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:7:5",
+      "original": "",
+      "note": "OCR 居■; likely palace/building.",
+      "readingStatus": "tentative-inference",
+      "text": "worshipped as the guardian"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:7:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "of the palace."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:8:0",
+      "original": "",
+      "note": "OCR 空中居■; likely Sky Palace.",
+      "readingStatus": "tentative-inference",
+      "text": "I'd love to"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:8:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "visit the Sky Palace someday."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:9:0",
+      "original": "",
+      "note": "OCR 精載; likely 精霊 (spirit).",
+      "readingStatus": "tentative-inference",
+      "text": "A spirit lives in the lake,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:9:1",
+      "original": "",
+      "note": "OCR 精載のH; likely spirit's ship.",
+      "readingStatus": "tentative-inference",
+      "text": "and long ago people rode"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:9:2",
+      "original": "",
+      "note": "OCR 空中居■; likely Sky Palace.",
+      "readingStatus": "tentative-inference",
+      "text": "its ship to the Sky Palace."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:9:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "That was a long time ago."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:10:0",
+      "original": "",
+      "note": "OCR 精載; likely 精霊.",
+      "readingStatus": "tentative-inference",
+      "text": "Now, just like in the old days,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:10:1",
+      "original": "",
+      "note": "OCR 空中居■; likely Sky Palace.",
+      "readingStatus": "tentative-inference",
+      "text": "the Lake Spirit can take us"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:10:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to the Sky Palace again."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:11:0",
+      "original": "",
+      "note": "Phrase is colloquial and a little uncertain.",
+      "readingStatus": "tentative-inference",
+      "text": "When I was asleep last night,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:11:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I heard heavy footsteps."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:11:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No, not my mom's"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:11:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "footsteps!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:11:4",
+      "original": "",
+      "note": "OCR 精載; likely spirit.",
+      "readingStatus": "tentative-inference",
+      "text": "They say it's the Lake Spirit..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:11:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "But is that really true?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:12:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Last night I was asleep when"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:12:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I heard those thumping footsteps."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:12:2",
+      "original": "",
+      "note": "OCR 精載; likely spirit.",
+      "readingStatus": "tentative-inference",
+      "text": "I thought, 'The Spirit's back!'"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:12:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "But then..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:12:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "they were really my mom's"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:12:5",
+      "original": "",
+      "note": "OCR も is stray punctuation; omitted.",
+      "readingStatus": "tentative-inference",
+      "text": "footsteps after all..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:13:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I saw it!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:13:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Late at night, a giant monster"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:13:2",
+      "original": "",
+      "note": "OCR 是体; likely 地面 (ground).",
+      "readingStatus": "tentative-inference",
+      "text": "came stomping through the village!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:13:3",
+      "original": "",
+      "note": "OCR source phrasing garbled; rendered as shaking ground.",
+      "readingStatus": "tentative-inference",
+      "text": "It shook the whole ground!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:13:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Then it went into"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:13:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "the lake and disappeared."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:13:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I'm telling the truth!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:14:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I saw it!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:14:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A woman flew in from the east"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:14:2",
+      "original": "",
+      "note": "OCR 空中居■; likely Sky Palace.",
+      "readingStatus": "tentative-inference",
+      "text": "toward the Sky Palace!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:14:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I'm telling the truth!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:14:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I swear!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:15:0",
+      "original": "",
+      "note": "OCR 精載; likely spirit.",
+      "readingStatus": "tentative-inference",
+      "text": "The Lake Spirit is causing a stir,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:15:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "but strangely, it hasn't hurt"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:15:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "the villagers or their homes."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:15:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "As for Nero's family,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:15:4",
+      "original": "",
+      "note": "Nero is a name; romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "I suppose his mother"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:15:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is the only one who got hurt."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:16:0",
+      "original": "",
+      "note": "OCR 精載; likely spirit.",
+      "readingStatus": "tentative-inference",
+      "text": "The Lake Spirit crossed town"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:16:1",
+      "original": "",
+      "note": "OCR H中; likely 体中 (body).",
+      "readingStatus": "tentative-inference",
+      "text": "to shake the dirt off its body!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:16:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "So it was just cleaning itself."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:16:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Then I bet"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:16:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "it was careful to avoid"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:16:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "people and houses."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:17:0",
+      "original": "",
+      "note": "Name romanization follows project convention.",
+      "readingStatus": "tentative-inference",
+      "text": "Have you heard of Zagato?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:17:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Yes"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:17:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:18:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This is just between us..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:18:1",
+      "original": "",
+      "note": "OCR 長常気象 and 天発地長; likely abnormal weather and earthquakes.",
+      "readingStatus": "tentative-inference",
+      "text": "The storms and quakes began"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:18:2",
+      "original": "",
+      "note": "Name romanization follows project convention.",
+      "readingStatus": "tentative-inference",
+      "text": "because Princess Emeraude"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:18:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "was kidnapped!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:18:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "And the one who kidnapped her"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:18:5",
+      "original": "",
+      "note": "OCR 神白; likely 神官 (high priest).",
+      "readingStatus": "tentative-inference",
+      "text": "is High Priest Zagato!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:18:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Could that really be true?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:19:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Speaking of Zagato..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:19:1",
+      "original": "",
+      "note": "OCR 域; likely palace/court.",
+      "readingStatus": "tentative-inference",
+      "text": "He's Emeraude's High Priest,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:19:2",
+      "original": "",
+      "note": "OCR 力がある; translated as most powerful after the princess.",
+      "readingStatus": "tentative-inference",
+      "text": "second in power only to her."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:19:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "You didn't know that?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:20:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "So the Lake Spirit incident"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:20:1",
+      "original": "",
+      "note": "Name romanization follows project convention.",
+      "readingStatus": "tentative-inference",
+      "text": "had nothing to do"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:20:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "with Zagato's scheme after all."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:21:0",
+      "original": "",
+      "note": "OCR 特愛; likely 特徴 (feature).",
+      "readingStatus": "tentative-inference",
+      "text": "The special thing about this lake"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:21:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is the big island in the middle."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:21:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "That's pretty unusual!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:22:0",
+      "original": "",
+      "note": "OCR 特愛; likely 特徴 (feature).",
+      "readingStatus": "tentative-inference",
+      "text": "What's special about this lake...?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:22:1",
+      "original": "",
+      "note": "OCR says island disappeared; translated literally.",
+      "readingStatus": "tentative-inference",
+      "text": "The big island is gone now, but"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:22:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "and so is having a Lake Spirit!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:23:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I hear there's a village nearby"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:23:1",
+      "original": "",
+      "note": "OCR 真力/真衛師; likely powerful magic user/warrior.",
+      "readingStatus": "tentative-inference",
+      "text": "with a powerful magic warrior"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:23:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "who protects it with a barrier!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:23:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It must be wonderful"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:23:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to have someone so dependable."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:24:0",
+      "original": "",
+      "note": "OCR 人盛がせ; likely 人騒がせ (causing a commotion).",
+      "readingStatus": "tentative-inference",
+      "text": "That Lake Spirit is a pain!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:25:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh, did I scare you?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:25:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Don't worry."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:25:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's just a doll."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:25:3",
+      "original": "",
+      "note": "OCR 真物; likely 本物 (lifelike/real).",
+      "readingStatus": "tentative-inference",
+      "text": "I'm obsessed with making"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:25:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "lifelike dolls."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:25:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hahahaha!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:26:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hahaha! Maybe next time"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:26:1",
+      "original": "",
+      "note": "OCR 一分の一; rendered as life-size.",
+      "readingStatus": "tentative-inference",
+      "text": "I'll make a life-size"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:26:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Lake Spirit!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:0",
+      "original": "",
+      "note": "OCR ことさら; rendered as recently/increasingly.",
+      "readingStatus": "tentative-inference",
+      "text": "Lately, that monster's"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "been stomping around"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:2",
+      "original": "",
+      "note": "OCR はけしく; likely 激しく (violently).",
+      "readingStatus": "tentative-inference",
+      "text": "more and more violently."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The innkeeper's wife"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:4",
+      "original": "",
+      "note": "OCR 地員; likely 地震 (earthquake/shaking).",
+      "readingStatus": "tentative-inference",
+      "text": "was hurt when the shaking"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:5",
+      "original": "",
+      "note": "Source trails off into sound effects.",
+      "readingStatus": "tentative-inference",
+      "text": "knocked things off the shelves..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "She didn't die or anything,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:27:7",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "but she hurt her arm."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:28:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "At least we don't have to spend"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:28:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "our nights trembling"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:28:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "anymore."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:29:0",
+      "original": "",
+      "note": "Nero name romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "Nero lives at the edge of town."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:29:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is quite a handful."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:29:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "On his own, he'll go looking"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:29:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "for the monster and jump in the lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:30:0",
+      "original": "",
+      "note": "Nero name romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "Nero, that kid at the edge of town,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:30:1",
+      "original": "",
+      "note": "OCR 無鉄恩; likely 無鉄砲 (reckless).",
+      "readingStatus": "tentative-inference",
+      "text": "is reckless, but"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:30:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "he's got a good heart."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:30:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "He tried to defeat the Lake Spirit"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:30:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "because he cares about"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:30:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "his mother."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:31:0",
+      "original": "",
+      "note": "Nero name romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "Nero says he's going to defeat"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:31:1",
+      "original": "",
+      "note": "OCR 精載; likely spirit.",
+      "readingStatus": "tentative-inference",
+      "text": "the Lake Spirit that hurt his mom."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:31:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I understand how he feels, but..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:31:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's no way"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:31:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "he can do that,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:31:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "can he?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:32:0",
+      "original": "",
+      "note": "Nero name romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "Nero charged at the Lake Spirit"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:32:1",
+      "original": "",
+      "note": "OCR 精載; likely spirit.",
+      "readingStatus": "tentative-inference",
+      "text": "without thinking..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:32:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Honestly, what a fool!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:0",
+      "original": "",
+      "note": "OCR 急子; likely 息子 (son).",
+      "readingStatus": "tentative-inference",
+      "text": "Oh, this injury?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:1",
+      "original": "",
+      "note": "OCR 怪物; likely monster.",
+      "readingStatus": "tentative-inference",
+      "text": "Its footsteps shook the shelves"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "and something fell on me. But"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "it's nothing serious."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:4",
+      "original": "",
+      "note": "OCR 急子; likely 息子 (son).",
+      "readingStatus": "tentative-inference",
+      "text": "Still, my son Nero"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "felt awful about it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "He swears he'll beat it..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:7",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I just hope he doesn't do"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:33:8",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "anything reckless."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:34:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Oh, you girls..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:34:1",
+      "original": "",
+      "note": "Nero is a name; romanization is provisional.",
+      "readingStatus": "tentative-inference",
+      "text": "Thank you so much"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:34:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "for saving Nero."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:0",
+      "original": "",
+      "note": "OCR 湖の怪物; rendered as Lake Monster.",
+      "readingStatus": "tentative-inference",
+      "text": "That monster! I'll make it pay!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It hurt my mom..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:2",
+      "original": "",
+      "note": "A phrase is missing/corrupt in the source.",
+      "readingStatus": "tentative-inference",
+      "text": "Speaking of which, I heard"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:3",
+      "original": "",
+      "note": "Legendary Magic Knight is inferred from context; original is incomplete.",
+      "readingStatus": "tentative-inference",
+      "text": "the legendary Magic Knights"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "really appeared..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Could you take me"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "as your apprentice?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:7",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Then I'd get stronger"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:8",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "and avenge my mom!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:9",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hmm..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:10",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I'm taking no apprentices."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:11",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hikaru!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:12",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Huh...?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:13",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Eh...?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:14",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Well..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:15",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Liar!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:16",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "People like you"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:17",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "could never be heroes!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:18",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Oh dear."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:19",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Anyway,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:20",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "you should not even think about"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:21",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "trying to defeat the lake monster."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:22",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Your mother"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:23",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "is worried sick about you."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:24",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That is none of your business!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:25",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "I will definitely"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:26",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "defeat that monster!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:35:27",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Just you wait!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:36:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That monster..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:36:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "If it comes back again...!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:37:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The lake spirit..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:37:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "How long was it"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:37:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "standing there like that?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:37:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Compared to it,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:37:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "I am so small..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Young Nero"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "has quite an imagination!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "He believes every rumor,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "no matter how outrageous,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "and will not listen."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:5",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "If you have time, could you"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:6",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "talk to him for a while and"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:38:7",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "help him calm down?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Nero is such a stubborn boy"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "and never listens"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to anyone. Sorry about that."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:3",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "By the way, if you like,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:4",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "I can give you a discount,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:5",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "so stay the night."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:6",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Yes"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:7",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "No"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:39:8",
+      "original": "",
+      "note": "English is a translation draft; this isolated source fragment is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "too"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:40:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "Is that so?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:40:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Come by"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:40:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "whenever you change your mind!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:41:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Great!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:41:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Make yourselves at home."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:42:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "I am glad."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:42:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Most of all,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:42:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Nero is safe."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:43:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "A pole with a lovely blue orb."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:44:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A streetlamp with a blue orb?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:44:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Riley has"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:44:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "one like this too."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:45:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:13:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is this a streetlamp?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:45:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:13:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks a lot like the one"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:45:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:13:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "we saw in Riley."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:46:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:14:0.",
+      "readingStatus": "tentative-inference",
+      "text": "\"Cephiro Museum: uphill."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:46:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:14:1.",
+      "readingStatus": "tentative-inference",
+      "text": "Inn: down the alley, on the left.'"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:46:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:14:2.",
+      "readingStatus": "tentative-inference",
+      "text": "That's what it says."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:47:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:15:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Cephiro Museum: uphill."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:47:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:15:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Inn: down the alley, on the left'..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:47:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:15:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Cephiro Museum, huh?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:48:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:16:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A sign with two directions."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:48:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:16:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Cephiro Museum: uphill."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:48:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:16:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Inn: down the alley, on the left.'"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:49:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A fruit and vegetable shop."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:49:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "All the colorful produce looks lovely."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:50:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is lots of fruit here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:50:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "Is this a shop where"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:50:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "you pay and help yourself?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:51:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is no shopkeeper."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:51:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The villagers must"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:51:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "trust one another."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:52:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:20:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looking at the shop from the side."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:52:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:20:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Nothing unusual here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:53:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:21:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A street stall"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:53:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:21:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "viewed from the side."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:53:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:21:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a little dirty, huh?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:54:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:22:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The front may be fine, but the sides"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:54:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:22:1.",
+      "readingStatus": "tentative-inference",
+      "text": "are hidden, so the decor"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:54:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:22:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "are rather slapdash."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:55:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Lake"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:56:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A grocery shop."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:56:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The fruit looks fresh and delicious."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:57:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A food shop."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:57:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "The people in this village"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:57:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "seem to have plenty to eat."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:58:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:26:0.",
+      "readingStatus": "tentative-inference",
+      "text": "This lever operates the elevator."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:58:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:26:1.",
+      "readingStatus": "tentative-inference",
+      "text": "That's what it's for."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:59:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:27:0.",
+      "readingStatus": "tentative-inference",
+      "text": "Can this tiny lever really"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:59:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:27:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "move the elevator"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:59:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:27:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wonder?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:60:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:28:0.",
+      "readingStatus": "tentative-inference",
+      "text": "An elevator lever? Here?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:61:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:29:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A red jewel."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:61:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:29:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's really big!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:62:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:30:0.",
+      "readingStatus": "tentative-inference",
+      "text": "On both sides"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:62:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:30:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "there are big red jewels."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:62:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:30:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I wonder what they're for?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:63:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:31:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Two big jewels"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:63:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:31:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "are lined up facing the lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:63:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:31:2.",
+      "readingStatus": "tentative-inference",
+      "text": "Are they for riding on?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:64:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:34:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Got a Yellow Rainbow Amulet!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:64:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:34:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Obtained!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:65:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:34:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Got a Yellow Rainbow Amulet!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:65:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:34:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Obtained!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:66:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:34:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Got a Yellow Rainbow Amulet!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:66:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:34:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Obtained!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:67:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:35:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A bench."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:68:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:36:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a bench."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:68:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:36:1.",
+      "readingStatus": "tentative-inference",
+      "text": "A bench for lovers to sit"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:68:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:36:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "on together..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:68:3",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:36:3.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Just kidding."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:69:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a bench."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:69:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It makes me want"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:69:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to sit in the sun."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:70:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:38:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looking at the bench from the side."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:71:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:39:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Looking at the bench from the side"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:71:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:39:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "isn't much fun."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:72:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:40:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Benches are for sunbathing,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:72:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:40:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "looking at from the side."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:73:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:41:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A fireplace."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:73:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:41:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's no fire in it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:74:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:42:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A house with a fireplace..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:74:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:42:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "How wonderful."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:75:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:43:0.",
+      "readingStatus": "tentative-inference",
+      "text": "An abstract painting hangs here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:76:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:44:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "This box is hanging"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:76:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:44:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "on the wall. What could it be?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:77:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:45:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's a box hanging on the wall."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:77:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:45:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I guess it's for storing something."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:78:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:46:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A rack for important letters?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:78:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:46:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "to be found if you put them in here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:79:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:47:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A round table."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:80:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:48:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A round table."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:80:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:48:1.",
+      "readingStatus": "tentative-inference",
+      "text": "A Magic Knight of the ____..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:80:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:48:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Just kidding."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:81:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:49:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A round table."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:81:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:49:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It has green felt on it,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:81:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:49:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "which makes me think of a casino."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:82:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:50:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:82:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:50:1.",
+      "readingStatus": "tentative-inference",
+      "text": "It'd be a disaster if it went out."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:83:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:51:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A very fancy lamp."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:83:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:51:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "How stylish."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:84:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A lamp. At this point,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:84:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "style seems to matter"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:84:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "more than how useful it is."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:85:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:53:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:85:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:53:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It has a shade"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:85:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:53:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "and stands on its own."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:86:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:54:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:86:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:54:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's a familiar shape"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:86:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:54:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "to us, too."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:87:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:55:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lamp."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:87:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:55:1.",
+      "readingStatus": "tentative-inference",
+      "text": "The lampshade is translucent,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:87:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:55:2.",
+      "readingStatus": "tentative-inference",
+      "text": "so it lets in lots of light."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:88:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:56:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A wardrobe."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:88:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:56:1.",
+      "readingStatus": "tentative-inference",
+      "text": "It's someone else's property, so"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:88:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:56:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I shouldn't open it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:89:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:57:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A very imposing wardrobe."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:89:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:57:1.",
+      "readingStatus": "tentative-inference",
+      "text": "It has a heavy, oppressive feel,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:89:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:57:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "like it's going to push me away."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:90:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:58:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A wardrobe with double doors."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:91:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:59:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A real painting is mounted here!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:92:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:60:0.",
+      "readingStatus": "tentative-inference",
+      "text": "Real art! I'm a fanatic..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:93:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:61:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A real painting is on display."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:93:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:61:1.",
+      "readingStatus": "tentative-inference",
+      "text": "The owner here is an art collector,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:93:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:61:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I see..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:94:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:62:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A sparkling clean kitchen."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:95:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:63:0.",
+      "readingStatus": "tentative-inference",
+      "text": "A compact kitchen."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:95:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:63:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It feels a little cramped."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:96:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:64:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It fits the corner neatly."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:96:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:64:1.",
+      "readingStatus": "ocr-draft",
+      "text": "An expertly designed kitchen."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:96:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:64:2.",
+      "readingStatus": "ocr-draft",
+      "text": "It feels a little cramped, though."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:97:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:65:0.",
+      "readingStatus": "ocr-draft",
+      "text": "The wallpaper is rather unsettling..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:97:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:65:1.",
+      "readingStatus": "ocr-draft",
+      "text": "with a picture hanging on it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:98:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:66:0.",
+      "readingStatus": "ocr-draft",
+      "text": "An abstract painting."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:98:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:66:1.",
+      "readingStatus": "ocr-draft",
+      "text": "What a strange color scheme."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:99:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:67:0.",
+      "readingStatus": "ocr-draft",
+      "text": "An abstract painting."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:99:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:67:1.",
+      "readingStatus": "ocr-draft",
+      "text": "Together with the wallpaper,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:99:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:67:2.",
+      "readingStatus": "ocr-draft",
+      "text": "it makes me feel dizzy."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:100:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:68:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Such lovely flowers."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:101:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:69:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Flowers are on display."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:101:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:69:1.",
+      "readingStatus": "ocr-draft",
+      "text": "In Tokyo, you'd put"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:101:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:69:2.",
+      "readingStatus": "ocr-draft",
+      "text": "a telephone here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:102:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:70:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Fresh flowers."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:102:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:70:1.",
+      "readingStatus": "ocr-draft",
+      "text": "A thoughtful touch"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:102:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:70:2.",
+      "readingStatus": "ocr-draft",
+      "text": "to put people at ease."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:103:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:71:0.",
+      "readingStatus": "ocr-draft",
+      "text": "This is such an open, airy kitchen!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:104:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:72:0.",
+      "readingStatus": "ocr-draft",
+      "text": "What a spacious kitchen!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:104:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:72:1.",
+      "readingStatus": "ocr-draft",
+      "text": "I'd love to bake a cake here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:105:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:73:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A very beautiful and functional"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:105:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:73:1.",
+      "readingStatus": "ocr-draft",
+      "text": "built-in kitchen."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:106:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Call out"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:107:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:75:0.",
+      "readingStatus": "ocr-draft",
+      "text": "There are lovely flowers on display."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:107:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:75:1.",
+      "readingStatus": "ocr-draft",
+      "text": "I cannot help but smile."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:108:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Too"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:109:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Up"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:110:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "OK"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:111:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:79:0.",
+      "readingStatus": "ocr-draft",
+      "text": "For such a big wardrobe,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:111:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:79:1.",
+      "readingStatus": "ocr-draft",
+      "text": "there isn't much room inside."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:111:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:79:2.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder if that is all right?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:112:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:80:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A picture of a landscape in Cephiro"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:112:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:80:1.",
+      "readingStatus": "ocr-draft",
+      "text": "is hanging here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:113:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:81:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A landscape. As expected,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:113:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:81:1.",
+      "readingStatus": "ocr-draft",
+      "text": "floating rocks look strange."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:113:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:81:2.",
+      "readingStatus": "ocr-draft",
+      "text": "How strange!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:114:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:82:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A landscape of Cephiro."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:114:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:82:1.",
+      "readingStatus": "ocr-draft",
+      "text": "So this is what Cephiro looked like"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:114:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:82:2.",
+      "readingStatus": "ocr-draft",
+      "text": "back when it was peaceful."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:115:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:83:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Is that the inn ledger?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:116:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:84:0.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a notebook left open."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:116:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:84:1.",
+      "readingStatus": "ocr-draft",
+      "text": "Could it be the inn ledger?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:117:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:85:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A file that looks like an inn ledger"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:117:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:85:1.",
+      "readingStatus": "ocr-draft",
+      "text": "has been left open."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:118:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:86:0.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a vase."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:118:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:86:1.",
+      "readingStatus": "ocr-draft",
+      "text": "Why would it be"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:118:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:86:2.",
+      "readingStatus": "ocr-draft",
+      "text": "left here?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:119:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:87:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A vase is sitting"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:119:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:87:1.",
+      "readingStatus": "ocr-draft",
+      "text": "on the counter."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:119:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:87:2.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder what it is for?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:120:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:88:0.",
+      "readingStatus": "ocr-draft",
+      "text": "How curious."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:120:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:88:1.",
+      "readingStatus": "ocr-draft",
+      "text": "A vase has been placed"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:120:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:88:2.",
+      "readingStatus": "ocr-draft",
+      "text": "in the middle of the counter."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:121:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:89:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A thick book with a blue cover."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:122:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:90:0.",
+      "readingStatus": "ocr-draft",
+      "text": "On the counter,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:122:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:90:1.",
+      "readingStatus": "ocr-draft",
+      "text": "a book has been placed."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:122:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:90:2.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder what kind of book it is?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:123:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:91:0.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a book with a blue cover,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:123:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:91:1.",
+      "readingStatus": "ocr-draft",
+      "text": "but you cannot tell what it is about"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:123:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:91:2.",
+      "readingStatus": "ocr-draft",
+      "text": "from the cover alone."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:124:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:92:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A large bottle"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:124:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:92:1.",
+      "readingStatus": "ocr-draft",
+      "text": "is sitting on the counter."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:125:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:93:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A big empty bottle."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:125:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:93:1.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder if it is"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:125:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:93:2.",
+      "readingStatus": "ocr-draft",
+      "text": "just for decoration?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:126:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:94:0.",
+      "readingStatus": "ocr-draft",
+      "text": "An empty bottle. What"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:126:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:94:1.",
+      "readingStatus": "ocr-draft",
+      "text": "it is meant to be used for."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:127:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:95:0.",
+      "readingStatus": "ocr-draft",
+      "text": "There is an enormous crystal."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:127:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:95:1.",
+      "readingStatus": "ocr-draft",
+      "text": "It looks as though it"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:127:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:95:2.",
+      "readingStatus": "ocr-draft",
+      "text": "holds some mysterious power."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:128:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:96:0.",
+      "readingStatus": "ocr-draft",
+      "text": "What an incredible gem!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:128:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:96:1.",
+      "readingStatus": "ocr-draft",
+      "text": "If I had one of these at home,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:128:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:96:2.",
+      "readingStatus": "ocr-draft",
+      "text": "I'd keep it as an heirloom."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:129:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:97:0.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a large crystal ball."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:129:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:97:1.",
+      "readingStatus": "ocr-draft",
+      "text": "It must be"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:129:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:97:2.",
+      "readingStatus": "ocr-draft",
+      "text": "extremely valuable."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:130:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:98:0.",
+      "readingStatus": "ocr-draft",
+      "text": "\"No entry. Dining: left, rear.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:130:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:98:1.",
+      "readingStatus": "ocr-draft",
+      "text": "...That is what the sign says."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:131:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:99:0.",
+      "readingStatus": "ocr-draft",
+      "text": "\"No entry. Dining: left, rear.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:131:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:99:1.",
+      "readingStatus": "ocr-draft",
+      "text": "...I see."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:132:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:100:0.",
+      "readingStatus": "ocr-draft",
+      "text": "\"No entry. Dining: left, rear.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:132:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:100:1.",
+      "readingStatus": "ocr-draft",
+      "text": "...What an unusual layout."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:133:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:101:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A sign with an arrow"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:133:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:101:1.",
+      "readingStatus": "ocr-draft",
+      "text": "is hanging here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:134:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:102:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A sign with an arrow pointing left"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:134:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:102:1.",
+      "readingStatus": "ocr-draft",
+      "text": "is hanging here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:135:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:103:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A sign with an arrow."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:135:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:103:1.",
+      "readingStatus": "ocr-draft",
+      "text": "It means we should go"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:135:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:103:2.",
+      "readingStatus": "ocr-draft",
+      "text": "to the end of the left hall."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:136:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:104:0.",
+      "readingStatus": "ocr-draft",
+      "text": "The door will not open. It seems"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:136:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:104:1.",
+      "readingStatus": "ocr-draft",
+      "text": "to be locked from the other side."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:137:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:105:0.",
+      "readingStatus": "ocr-draft",
+      "text": "It seems it will not open from here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:138:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:106:0.",
+      "readingStatus": "ocr-draft",
+      "text": "The door will not budge."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:138:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:106:1.",
+      "readingStatus": "ocr-draft",
+      "text": "It seems impossible"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:138:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:106:2.",
+      "readingStatus": "ocr-draft",
+      "text": "to open it from this side."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:139:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A window overlooking the lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:139:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "What a beautiful view!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:140:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Wow, from the balcony,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:140:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "you can see the lake perfectly."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:140:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "How lovely!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:141:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The whole lake is visible from here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:141:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "What a wonderful view."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:142:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Feelings"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:143:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:111:0.",
+      "readingStatus": "ocr-draft",
+      "text": "This kind of window"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:143:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:111:1.",
+      "readingStatus": "ocr-draft",
+      "text": "is called a bay window, right?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:144:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "The lake view from the window"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:144:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "looks even more beautiful."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:145:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:113:0.",
+      "readingStatus": "ocr-draft",
+      "text": "\"Please ask us about meal times.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:145:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:113:1.",
+      "readingStatus": "ocr-draft",
+      "text": "...That is what it says."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:146:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:114:0.",
+      "readingStatus": "ocr-draft",
+      "text": "\"Please ask us about meal times.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:146:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:114:1.",
+      "readingStatus": "ocr-draft",
+      "text": "...So it says."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:146:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:114:2.",
+      "readingStatus": "ocr-draft",
+      "text": "They take special requests."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:147:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:115:0.",
+      "readingStatus": "ocr-draft",
+      "text": "\"Please ask us about meal times.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:147:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:115:1.",
+      "readingStatus": "ocr-draft",
+      "text": "...That is what is written here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:148:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Feelings"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:149:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It would be lovely"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:149:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to eat while looking at this view!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:150:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:118:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Now I see why they put"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:150:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:118:1.",
+      "readingStatus": "ocr-draft",
+      "text": "the dining room by the lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:151:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:119:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A cabinet full of dishes."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:151:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:119:1.",
+      "readingStatus": "ocr-draft",
+      "text": "They are neatly arranged."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:152:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:120:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Lovely plates in all sorts of colors"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:152:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:120:1.",
+      "readingStatus": "ocr-draft",
+      "text": "are lined up here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:153:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:121:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A dish cabinet."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:153:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:121:1.",
+      "readingStatus": "ocr-draft",
+      "text": "The translucent plates"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:153:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:121:2.",
+      "readingStatus": "ocr-draft",
+      "text": "are lovely."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:154:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:122:0.",
+      "readingStatus": "ocr-draft",
+      "text": "I can't see much from here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:155:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:123:0.",
+      "readingStatus": "ocr-draft",
+      "text": "I can see the side panel."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:155:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:123:1.",
+      "readingStatus": "ocr-draft",
+      "text": "That is because we are"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:155:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:123:2.",
+      "readingStatus": "ocr-draft",
+      "text": "seeing this from the side."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:156:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:124:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Unlike lacquer, this is"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:156:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:124:1.",
+      "readingStatus": "ocr-draft",
+      "text": "a lovely wood-grain material"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:156:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:124:2.",
+      "readingStatus": "ocr-draft",
+      "text": "that they have used."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:157:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:125:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A spacious, handy kitchen."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:158:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:126:0.",
+      "readingStatus": "ocr-draft",
+      "text": "What a wonderful kitchen!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:158:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:126:1.",
+      "readingStatus": "ocr-draft",
+      "text": "If only I could borrow it"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:158:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:126:2.",
+      "readingStatus": "ocr-draft",
+      "text": "for just one day!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:159:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:127:0.",
+      "readingStatus": "ocr-draft",
+      "text": "Big batches must crowd it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:160:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:128:0.",
+      "readingStatus": "ocr-draft",
+      "text": "A picture of the lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:161:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:129:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A picture of a lake."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:161:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:129:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The blue of the water is vivid."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:162:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:130:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A lake in shades of blue,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:162:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:130:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "making a striking impression."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:163:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:131:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A bookcase."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:163:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:131:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s full of books."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:164:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:132:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are lots of books lined up."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:165:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:133:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "The spines don't tell us"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:165:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:133:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "what they’re about."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:166:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:134:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "That’s some amazing armor!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:167:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:135:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Gold-colored armor."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:167:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:135:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks powerful!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:168:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:136:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What impressive armor."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:168:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:136:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It looks very sturdy."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:169:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:137:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Magic Knight armor replica.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:170:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:138:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Replica Knight armor.\" Wow!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:171:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:139:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Replica Knight armor.\" I see."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:172:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:140:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Magic Knights\" in silhouette."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:173:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:141:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Portrait of the Magic Knights.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:173:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:141:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...An artist’s impression?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:173:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:141:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "They’re not dinosaurs..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:174:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:142:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Portrait of the Magic Knights.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:174:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:142:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Three tall, muscular"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:174:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:142:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "men are pictured..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:175:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:143:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Princess Emeraude’s crystal”..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:175:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:143:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It’s so clear and beautiful!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:176:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:144:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Princess Emeraude’s crystal”..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:176:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:144:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What an incredible thing to have here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:176:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:144:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is it safe?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:177:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:145:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Princess Emeraude’s crystal”..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:177:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:145:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Does the palace have"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:177:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:145:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "lots of crystals like this?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:178:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:146:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“The Crystal Room:"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:178:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:146:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "a crystal that sees ahead.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:178:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:146:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Huh... Is that true?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:179:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:147:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“The Crystal Room:"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:179:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:147:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "a crystal that sees ahead.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:179:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:147:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can’t see a thing."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:180:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "\"The Crystal Room:"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:180:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "a ball that sees the future!\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:181:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:149:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A world map of Cephiro."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:182:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:150:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A map of Cephiro."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:182:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:150:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It feels kind of small...?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:183:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:151:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A map of Cephiro."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:183:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:151:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Without a scale, is it big"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:183:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:151:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "or small."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:184:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:152:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It says “Map of All Cephiro.”"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:185:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:153:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Map of All Cephiro”..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:185:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:153:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "So this is all of it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:186:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:154:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Map of All Cephiro.”"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:186:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:154:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "...That’s all it says."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:186:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:154:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "That doesn’t tell us the scale."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:187:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:155:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There’s a brightly colored stone."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:187:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:155:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It says “Minerals of Cephiro.”"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:188:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:156:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "“Minerals of Cephiro,” huh?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:188:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:156:1.",
+      "readingStatus": "uncertain",
+      "text": "It’s like a piece of Escudo ore,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:188:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:156:2.",
+      "readingStatus": "uncertain",
+      "text": "I wonder?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:189:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:157:0.",
+      "readingStatus": "uncertain",
+      "text": "Tiny text: \"Ar, Sly, Kust.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:189:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:157:1.",
+      "readingStatus": "uncertain",
+      "text": "Could that be this mineral’s name?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:190:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:158:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A diamond-shaped blue stone."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:190:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:158:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It has no stand,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:190:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:158:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "yet it balances perfectly."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:191:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:159:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A sparkling blue ore."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:191:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:159:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "It reflects my face"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:191:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:159:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "like a mirror."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:192:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:160:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A blue, glowing octahedral ore."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:193:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "A transparent ball."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:194:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:162:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can see through this ball."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:194:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:162:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What is it?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:195:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "Since it is here,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:195:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "this must be something important"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:195:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "to Cephiro, right?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:196:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:164:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A vase."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:196:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:164:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Is it really that important?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:197:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:165:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Inside the glass case"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:197:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:165:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "there’s a large vase."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:198:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "There is a vase."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:198:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "It must be something"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:198:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "that"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:198:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "passes down ancient knowledge."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:199:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It is as small as a marshmallow,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:199:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "and it seems to have writing on it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:200:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A tiny"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:200:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "stone with"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:200:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "something written"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:200:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "on it. It looks"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:200:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "soft, somehow..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:201:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "A stone with writing on it."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:201:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "I wonder if people long ago"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:201:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "made it to pass something on."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:202:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It looks like a decoration..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:203:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:171:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Could it be a necklace?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:203:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:171:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "People once wore this."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:204:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:172:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A piece of Cephiroan jewelry."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:205:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:173:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Gems of every color."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:206:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:174:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "These gems look like the ones"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:206:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:174:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "that were on the pillar"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:206:2",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:174:2.",
+      "readingStatus": "glyph-reviewed",
+      "text": "in this village and in Rairei."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:207:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "This is actually a bouncy ball,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:207:1",
+      "original": "",
+      "note": "English is a translation draft. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "and Princess Emeraude"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:207:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "used to bounce it"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:207:3",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "when she was young..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:207:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That cannot be true, can it?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:207:5",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "That cannot be true, can it?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:208:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A stone with a carving."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:208:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "It is a stone."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:209:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A stone"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:209:1",
+      "original": "",
+      "note": "English is a translation draft. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "with"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:209:2",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "something carved"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:209:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "into it. I cannot read"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:209:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "what it says."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:210:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "A stone."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:210:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "There is one here."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:210:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "Something has been carved"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:210:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "into it. I wonder what it"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:210:4",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "means..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:211:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:179:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A statue of Emeraude..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:212:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:180:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "A statue of Princess Emeraude."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:212:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:180:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a gentle face."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:213:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "A statue of Princess Emeraude."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:213:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "She looks so peaceful."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:214:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:182:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "\"Emeraude, Pillar of Cephiro.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:215:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "\"Emeraude, pride of Cephiro.\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:215:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "We have to help her, quickly."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:216:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "The people of Cephiro"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:216:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "truly seem to love her."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:216:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "You can tell."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:217:0",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "\""
+    },
+    {
+      "id": "STAGE33/ST330.MSG:217:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Whoa!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:217:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "Th-this doll... It is not moving...?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:218:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "B-"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:218:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Whoa!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:218:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "W-what is this?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:218:3",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "It is not a doll...?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:219:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "H-"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:219:1",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "What is it?"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:220:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:188:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "If you look at it as a doll,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:220:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:188:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "it’s quite well made."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:221:0",
+      "original": "",
+      "note": "English is a translation draft. OCR reading deserves review.",
+      "readingStatus": "ocr-draft",
+      "text": "Even so,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:221:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "it is hard to say"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:221:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "this is small..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:222:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:190:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "What a frightening"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:222:1",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:190:1.",
+      "readingStatus": "glyph-reviewed",
+      "text": "little doll..."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:223:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Got the Green Rainbow Amulet"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:223:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:224:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Got the Green Rainbow Amulet"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:224:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:225:0",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "Got the Green Rainbow Amulet"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:225:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "!"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:226:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:194:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "There’s nothing else."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:227:0",
+      "original": "",
+      "note": "Same Requide location and matching record glyphs at STAGE16/ST160.MSG:195:0.",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can’t find anything else."
+    },
+    {
+      "id": "STAGE33/ST330.MSG:228:1",
+      "original": "",
+      "note": "English is a translation draft.",
+      "readingStatus": "ocr-draft",
+      "text": "there,"
+    },
+    {
+      "id": "STAGE33/ST330.MSG:228:2",
+      "original": "",
+      "note": "English is a translation draft. Source OCR has uncertain glyphs; wording is tentative.",
+      "readingStatus": "ocr-draft",
+      "text": "there is nothing more."
+    }
+  ]
+}

@@ -1,0 +1,5347 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE06/ST060.MSG",
+  "rows": [
+    {
+      "id": "STAGE06/ST060.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:5:0",
+      "original": "",
+      "text": "This is Rosen Village.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:5:1",
+      "original": "",
+      "text": "The traveling performers",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:5:2",
+      "original": "",
+      "text": "seem to have left.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:6:0",
+      "original": "",
+      "text": "The traveling dancer...",
+      "note": "Glyphs suggest 踊り子; OCR read 用り子.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:6:1",
+      "original": "",
+      "text": "has she left, then?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:6:2",
+      "original": "",
+      "text": "She must have left because of",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:6:3",
+      "original": "",
+      "text": "my irresistible beauty!",
+      "note": "OCR read 進い; glyphs/context support 違いない.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:6:4",
+      "original": "",
+      "text": "Ka-ka-ka!",
+      "note": "Loud villainous laugh.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:7:0",
+      "original": "",
+      "text": "This village sits halfway",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:7:1",
+      "original": "",
+      "text": "a volcano. It might erupt!",
+      "note": "OCR 費火 corrected to 噴火 from context. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:8:0",
+      "original": "",
+      "text": "Long ago, far to the east,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:8:1",
+      "original": "",
+      "text": "a path ran beneath the volcano.",
+      "note": "OCR 温づる corrected to 通じる based on glyphs/context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:8:2",
+      "original": "",
+      "text": "They say it was there...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:8:3",
+      "original": "",
+      "text": "When the volcano grew active,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:8:4",
+      "original": "",
+      "text": "a ground collapse blocked",
+      "note": "OCR 地期れ corrected to 地割れ; precise cause is tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:8:5",
+      "original": "",
+      "text": "the entrance, they say.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:9:0",
+      "original": "",
+      "text": "I feel so incredibly",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:9:1",
+      "original": "",
+      "text": "worn out all over...",
+      "note": "Source glyphs support 全身が重い; OCR is corrupted.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:9:2",
+      "original": "",
+      "text": "but not tired enough",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:9:3",
+      "original": "",
+      "text": "to have worked that hard.",
+      "note": "OCR 美え corrected to 覚え from glyphs.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:9:4",
+      "original": "",
+      "text": "I barely did anything.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:10:0",
+      "original": "",
+      "text": "There used to be a passage",
+      "note": "Glyphs support 通路; OCR read 温路.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:10:1",
+      "original": "",
+      "text": "to the far side of the mountain.",
+      "note": " Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:10:2",
+      "original": "",
+      "text": "I wonder what is over there.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:11:0",
+      "original": "",
+      "text": "That flute stops me cold...",
+      "note": "Poetic line; glyphs/OCR are uncertain. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:11:1",
+      "original": "",
+      "text": "It soothes my sorrow,",
+      "note": "Poetic source reading is tentative. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:11:2",
+      "original": "",
+      "text": "forever...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:11:3",
+      "original": "",
+      "text": "This feeling turns me into a poet.",
+      "note": "OCR 時人 corrected to 詩人 from context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:11:4",
+      "original": "",
+      "text": "Oops, don't fall for me,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:11:5",
+      "original": "",
+      "text": "little lady!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:12:0",
+      "original": "",
+      "text": "My dear Ferio...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:12:1",
+      "original": "",
+      "text": "When did he disappear",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:12:2",
+      "original": "",
+      "text": "without my noticing?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:13:0",
+      "original": "",
+      "text": "Until just a little while ago,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:13:1",
+      "original": "",
+      "text": "this village was not so cold.",
+      "note": "OCR 感い corrected to 寒い.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:13:2",
+      "original": "",
+      "text": "It really was not.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:13:3",
+      "original": "",
+      "text": "It keeps getting colder,",
+      "note": "OCR 感く corrected to 寒く.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:13:4",
+      "original": "",
+      "text": "and the snow keeps piling up...",
+      "note": "OCR 米が張って corrected to 雪が積もって. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:13:5",
+      "original": "",
+      "text": "in the east of the village. See?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:14:0",
+      "original": "",
+      "text": "He touched hearts everywhere,",
+      "note": " Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:14:1",
+      "original": "",
+      "text": "then slipped away unseen...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:14:2",
+      "original": "",
+      "text": "that flute-playing boy.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:14:3",
+      "original": "",
+      "text": "So romantic!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:15:0",
+      "original": "",
+      "text": "Ferio, come back!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:16:0",
+      "original": "",
+      "text": "With the troupe gone...",
+      "note": " Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:16:1",
+      "original": "",
+      "text": "it is back to",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:16:2",
+      "original": "",
+      "text": "this freezing village,",
+      "note": "OCR 感さ corrected to 寒さ.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:16:3",
+      "original": "",
+      "text": "and the same old life.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:17:0",
+      "original": "",
+      "text": "Aw, how boring.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:17:1",
+      "original": "",
+      "text": "If only I had picked up that flute,",
+      "note": "OCR 開いて corrected to 拾って.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:17:2",
+      "original": "",
+      "text": "even my snowbound heart",
+      "note": "OCR 米 likely 雪; uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:17:3",
+      "original": "",
+      "text": "would have warmed right up.",
+      "note": "OCR 医まった corrected to 温まった.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:18:0",
+      "original": "",
+      "text": "So both performers left",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:18:1",
+      "original": "",
+      "text": "the village without a word.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:18:2",
+      "original": "",
+      "text": "At least now the village",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:18:3",
+      "original": "",
+      "text": "is quieter, which is nice...",
+      "note": "OCR いかになって corrected to 静かになって.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:18:4",
+      "original": "",
+      "text": "but I feel lonely, too.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:19:0",
+      "original": "",
+      "text": "Just a moment ago, I was",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:19:1",
+      "original": "",
+      "text": "totally absorbed in something!",
+      "note": "OCR 歯中 corrected to 夢中.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:19:2",
+      "original": "",
+      "text": "I think I was...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:19:3",
+      "original": "",
+      "text": "What was it?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:20:0",
+      "original": "",
+      "text": "I saw him!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:20:1",
+      "original": "",
+      "text": "Ferio ran off as if escaping,",
+      "note": "OCR 適ける corrected to 逃げる.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:20:2",
+      "original": "",
+      "text": "leaving the village!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:20:3",
+      "original": "",
+      "text": "Something must have happened!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:21:0",
+      "original": "",
+      "text": "Ferio? He left ages ago!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:21:1",
+      "original": "",
+      "text": "He is already gone?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:21:2",
+      "original": "",
+      "text": "That is awful!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:21:3",
+      "original": "",
+      "text": "And I have not even",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:21:4",
+      "original": "",
+      "text": "seen him yet!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:22:0",
+      "original": "",
+      "text": "When the dancer vanished,",
+      "note": "OCR 用ってる corrected to 踊ってる. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:22:1",
+      "original": "",
+      "text": "Dad looked so sad.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:22:2",
+      "original": "",
+      "text": "He looked terribly lonely.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:22:3",
+      "original": "",
+      "text": "And Mom is in",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:22:4",
+      "original": "",
+      "text": "the worst mood ever.",
+      "note": "OCR キグン corrected to 機嫌.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:23:0",
+      "original": "",
+      "text": "I don't usually notice pretty girls,",
+      "note": "OCR 美え is likely 見栄/見ない; translated from context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:23:1",
+      "original": "",
+      "text": "but lately I was",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:23:2",
+      "original": "",
+      "text": "dreaming about a dancer.",
+      "note": "OCR 用り子 corrected to 踊り子; 歯中 corrected to 夢中.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:23:3",
+      "original": "",
+      "text": "And she was gorgeous,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:23:4",
+      "original": "",
+      "text": "a super-cute dancer!",
+      "note": "OCR 用り子 corrected to 踊り子.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:23:5",
+      "original": "",
+      "text": "And I said I was not interested...",
+      "note": "OCR 美え corrected to 見栄.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:23:6",
+      "original": "",
+      "text": "I am such an idiot!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:0",
+      "original": "",
+      "text": "At the edge of the village,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:1",
+      "original": "",
+      "text": "a giant named Lafarga",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:2",
+      "original": "",
+      "text": "lives alone.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:3",
+      "original": "",
+      "text": "They say he was once a famous",
+      "note": "OCR 調名 likely 勇名; translated idiomatically.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:4",
+      "original": "",
+      "text": "warrior.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:5",
+      "original": "",
+      "text": "But why would a man like that",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:6",
+      "original": "",
+      "text": "live in such a quiet village,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:24:7",
+      "original": "",
+      "text": "hiding away from the world?",
+      "note": "OCR 是をやつして corrected to 身をやつして; interpretation tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:25:0",
+      "original": "",
+      "text": "This cold is rough",
+      "note": "OCR 感さ corrected to 寒さ.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:25:1",
+      "original": "",
+      "text": "on an old woman like me.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:26:0",
+      "original": "",
+      "text": "The world is full of",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:26:1",
+      "original": "",
+      "text": "strange things, is it not?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:0",
+      "original": "",
+      "text": "Do you want to leave this village?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:1",
+      "original": "",
+      "text": "The nearest place is probably",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:2",
+      "original": "",
+      "text": "the neighboring Aiai Village,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:3",
+      "original": "",
+      "text": "but the tunnel beneath the volcano",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:4",
+      "original": "",
+      "text": "north of here is blocked...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:5",
+      "original": "",
+      "text": "Oh, right! There is a man",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:6",
+      "original": "",
+      "text": "a man named Rafaga.",
+      "note": "Completes the source record; OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:7",
+      "original": "",
+      "text": "Why not ask him?",
+      "note": "Completes the source record; OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:8",
+      "original": "",
+      "text": "He used to be a famous warrior.",
+      "note": "Completes the source record; OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:9",
+      "original": "",
+      "text": "Maybe he knows",
+      "note": "Completes the source record; OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:27:10",
+      "original": "",
+      "text": "another way through.",
+      "note": "Completes the source record; OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:28:0",
+      "original": "",
+      "text": "Did you try",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:28:1",
+      "original": "",
+      "text": "talking to Mr. Rafaga?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:28:2",
+      "original": "",
+      "text": "He lives northeast of town,",
+      "note": " Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:28:3",
+      "original": "",
+      "text": "where blizzards are worst,",
+      "note": "The final source glyph is unidentified; blizzard/snow reading is tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:28:4",
+      "original": "",
+      "text": "all by himself.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:29:0",
+      "original": "",
+      "text": "You met Mr. Rafaga?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:29:1",
+      "original": "",
+      "text": "That is wonderful!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:30:0",
+      "original": "",
+      "text": "I hope we meet again.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:31:0",
+      "original": "",
+      "text": "I live alone at the village's edge,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:31:1",
+      "original": "",
+      "text": "an old woman in seclusion.",
+      "note": "OCR reading of 忍 is tentative; phrasing kept neutral.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:31:2",
+      "original": "",
+      "text": "You found this place...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:31:3",
+      "original": "",
+      "text": "well done, I say.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:31:4",
+      "original": "",
+      "text": "As a reward,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:31:5",
+      "original": "",
+      "text": "have the treasure hidden here.",
+      "note": " Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:31:6",
+      "original": "",
+      "text": "Go ahead and find it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:0",
+      "original": "",
+      "text": "Those who rely on the Pillar,",
+      "note": "The quoted source glyph is OCR-read as 性; “Pillar” is contextual inference.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:1",
+      "original": "",
+      "text": "without questioning anything,",
+      "note": "OCR 疑目 likely means 疑問.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:2",
+      "original": "",
+      "text": "made me sick of them.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:3",
+      "original": "",
+      "text": "That's why I chose",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:4",
+      "original": "",
+      "text": "to live out here.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:5",
+      "original": "",
+      "text": "These monster attacks,",
+      "note": "OCR 真物盛ぎ likely means 魔物騒ぎ.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:6",
+      "original": "",
+      "text": "may be Princess Emeraude's way",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:32:7",
+      "original": "",
+      "text": "of warning us, do you think?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:33:0",
+      "original": "",
+      "text": "Whoa, amazing!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:33:1",
+      "original": "",
+      "text": "Look, it is snow!",
+      "note": "OCR 米 is likely 雪 from scene context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:34:0",
+      "original": "",
+      "text": "A snow sculpture!",
+      "note": "OCR 米 likely means 雪.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:34:1",
+      "original": "",
+      "text": "Could this blizzard have made",
+      "note": "Unidentified glyph is presumed to be snow/blizzard from context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:34:2",
+      "original": "",
+      "text": "something like this?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:35:0",
+      "original": "",
+      "text": "To create such an artful sight...",
+      "note": "OCR 芸衛 is likely 芸術.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:35:1",
+      "original": "",
+      "text": "Nature can do all this,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:35:2",
+      "original": "",
+      "text": "what a mighty force it is.",
+      "note": "OCR 保大 likely means 偉大.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:36:0",
+      "original": "",
+      "text": "A huge boulder blocks the cave.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:36:1",
+      "original": "",
+      "text": "A little effort",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:36:2",
+      "original": "",
+      "text": "won't budge it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:37:0",
+      "original": "",
+      "text": "The large cave entrance",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:37:1",
+      "original": "",
+      "text": "is blocked by a boulder of snow.",
+      "note": "OCR 米 is interpreted as 雪 from context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:38:0",
+      "original": "",
+      "text": "At the cave entrance,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:38:1",
+      "original": "",
+      "text": "a massive snow-covered boulder",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:38:2",
+      "original": "",
+      "text": "is blocking our way.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:39:0",
+      "original": "",
+      "text": "The tunnel out of Rosen!",
+      "note": " Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:39:1",
+      "original": "",
+      "text": "we have to move this rock!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:40:0",
+      "original": "",
+      "text": "To get through the tunnel,",
+      "note": "OCR 温る is likely 通る. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:40:1",
+      "original": "",
+      "text": "this boulder is in the way.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:40:2",
+      "original": "",
+      "text": "Can we do something about it?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:41:0",
+      "original": "",
+      "text": "We have to move this rock",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:41:1",
+      "original": "",
+      "text": "or we will never",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:41:2",
+      "original": "",
+      "text": "make any progress.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:42:0",
+      "original": "",
+      "text": "Let's use Rafaga's",
+      "note": " Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:42:1",
+      "original": "",
+      "text": "Crushing Charge",
+      "note": "The item name 重歯粉神貨 is unresolved in OCR; rendered by function. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:42:2",
+      "original": "",
+      "text": "to smash this rock!",
+      "note": " Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:43:0",
+      "original": "",
+      "text": "With Crushing Charge,",
+      "note": "The item name is unresolved in OCR. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:43:1",
+      "original": "",
+      "text": "a rock like this is nothing!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:43:2",
+      "original": "",
+      "text": "Oh, my...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:43:3",
+      "original": "",
+      "text": "Did I just say something",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:43:4",
+      "original": "",
+      "text": "so vulgar?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:44:0",
+      "original": "",
+      "text": "Crushing Charge will break it,",
+      "note": "The item name is unresolved in OCR. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:44:1",
+      "original": "",
+      "text": "and enter the rumored tunnel",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:44:2",
+      "original": "",
+      "text": "that leads to the next village.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:45:0",
+      "original": "",
+      "text": "A huge stage in a place like this!",
+      "note": "OCR 甘 likely means 舞台.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:46:0",
+      "original": "",
+      "text": "Whoa, what is this stage?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:46:1",
+      "original": "",
+      "text": "So flashy!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:47:0",
+      "original": "",
+      "text": "Is that a stage?",
+      "note": " Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:47:1",
+      "original": "",
+      "text": "Big stand? Small stage?",
+      "note": " Reviewed against the Rafaga training event and surrounding scene. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:48:0",
+      "original": "",
+      "text": "It is the stage Caldina",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:48:1",
+      "original": "",
+      "text": "was using.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:49:0",
+      "original": "",
+      "text": "Caldina fooled the villagers here.",
+      "note": "OCR 用っていた likely means 使っていた. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:49:1",
+      "original": "",
+      "text": "They left it here.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:50:0",
+      "original": "",
+      "text": "Was this stage already here?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:50:1",
+      "original": "",
+      "text": "Maybe it was here all along,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:50:2",
+      "original": "",
+      "text": "this stage...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:51:0",
+      "original": "",
+      "text": "This house's door...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:51:1",
+      "original": "",
+      "text": "It is blocked with snow.",
+      "note": "OCR 米 likely means 雪.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:52:0",
+      "original": "",
+      "text": "An ice door? No, that's silly.",
+      "note": "OCR 米 likely means 雪. Reviewed against the Rafaga training event and surrounding scene. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:52:1",
+      "original": "",
+      "text": "did it get this way?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:53:0",
+      "original": "",
+      "text": "Could the blowing snow and hail",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:53:1",
+      "original": "",
+      "text": "have stuck to the door,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:53:2",
+      "original": "",
+      "text": "causing this?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:0",
+      "original": "",
+      "text": "Wow, what is this?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:1",
+      "original": "",
+      "text": "It's encased in ice.",
+      "note": "OCR 米 is interpreted as 雪. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:2",
+      "original": "",
+      "text": "It looks abandoned.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:3",
+      "original": "",
+      "text": "But the villagers said",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:4",
+      "original": "",
+      "text": "someone named Rafaga",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:5",
+      "original": "",
+      "text": "lived here...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:6",
+      "original": "",
+      "text": "What's all that noise?",
+      "note": " Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:54:7",
+      "original": "",
+      "text": "What do you want?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:55:0",
+      "original": "",
+      "text": "Rafaga's house.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:55:1",
+      "original": "",
+      "text": "He breaks through the ice",
+      "note": "OCR 米の県 likely means 雪の壁. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:55:2",
+      "original": "",
+      "text": "to come and go.",
+      "note": "OCR 奥き磯って likely means 押し退けて.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:56:0",
+      "original": "",
+      "text": "He can smash through the ice!",
+      "note": "OCR 米 and 磯袋 are tentative; translated by context. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:56:1",
+      "original": "",
+      "text": "But now we can do it",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:56:2",
+      "original": "",
+      "text": "too, can we not?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:57:0",
+      "original": "",
+      "text": "Crushing Charge breaks ice,",
+      "note": "The item name and snow glyph are tentative. Reviewed against the Rafaga training event and surrounding scene. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:57:1",
+      "original": "",
+      "text": "ourselves.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:58:0",
+      "original": "",
+      "text": "Rafaga is already",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:58:1",
+      "original": "",
+      "text": "gone from here.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:59:0",
+      "original": "",
+      "text": "Rafaga used to live here.",
+      "note": "OCR 主 likely means owner. Reviewed against the Rafaga training event and surrounding scene.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:60:0",
+      "original": "",
+      "text": "This is Mr. Rafaga's house.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:60:1",
+      "original": "",
+      "text": "No, I should say it was...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:60:2",
+      "original": "",
+      "text": "I suppose.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:61:0",
+      "original": "",
+      "text": "The window is packed with snow.",
+      "note": "OCR 米 likely means 雪.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:62:0",
+      "original": "",
+      "text": "Snow and ice cling to the window.",
+      "note": "Unidentified glyph may refer to snow/ice.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:62:1",
+      "original": "",
+      "text": "I can barely make out",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:62:2",
+      "original": "",
+      "text": "the view outside...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:63:0",
+      "original": "",
+      "text": "In cold regions, room heat",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:63:1",
+      "original": "",
+      "text": "is usually kept from escaping",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:63:2",
+      "original": "",
+      "text": "with double glazing, but...",
+      "note": "OCR 二重物造 likely means 二重構造. Reviewed for tile width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:63:3",
+      "original": "",
+      "text": "perhaps this is strange weather",
+      "note": "OCR 奥然の長常気象 is heavily corrupted.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:63:4",
+      "original": "",
+      "text": "caused by nature?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:64:0",
+      "original": "",
+      "text": "A towel and a shovel.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:64:1",
+      "original": "",
+      "text": "Is the shovel for clearing snow?",
+      "note": "The source glyph for the shovel’s use is unclear.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:65:0",
+      "original": "",
+      "text": "There is a shovel.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:65:1",
+      "original": "",
+      "text": "A towel hangs over it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:65:2",
+      "original": "",
+      "text": "That shovel is well worn!",
+      "note": "OCR 年期 likely means 年季.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:66:0",
+      "original": "",
+      "text": "A towel hangs on the wall",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:66:1",
+      "original": "",
+      "text": "beside the propped-up shovel.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:67:0",
+      "original": "",
+      "text": "Rafaga...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:68:0",
+      "original": "",
+      "text": "The towel and shovel Rafaga used",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:68:1",
+      "original": "",
+      "text": "are still here,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:68:2",
+      "original": "",
+      "text": "just as he left them.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:69:0",
+      "original": "",
+      "text": "Mr. Rafaga's...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:69:1",
+      "original": "",
+      "text": "keepsakes, I suppose.",
+      "note": "OCR 遠品 likely means 遺品; “keepsakes” is tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:69:2",
+      "original": "",
+      "text": "I guess that is what they are...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:70:0",
+      "original": "",
+      "text": "What an enormous bed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:70:1",
+      "original": "",
+      "text": "No wonder, Rafaga!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:71:0",
+      "original": "",
+      "text": "A bed of unimaginable size.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:71:1",
+      "original": "",
+      "text": "For someone built like Rafaga,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:71:2",
+      "original": "",
+      "text": "perhaps this size is necessary.",
+      "note": "OCR 提かに likely means 確かに.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:71:3",
+      "original": "",
+      "text": "Or perhaps he is just",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:71:4",
+      "original": "",
+      "text": "a very restless sleeper.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:72:0",
+      "original": "",
+      "text": "It's Mr. Rafaga's bed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:72:1",
+      "original": "",
+      "text": "It is more than twice",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:72:2",
+      "original": "",
+      "text": "the usual size.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:73:0",
+      "original": "",
+      "text": "The bed Rafaga slept in.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:74:0",
+      "original": "",
+      "text": "That's Rafaga's bed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:74:1",
+      "original": "",
+      "text": "We slept in it for one night,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:74:2",
+      "original": "",
+      "text": "did we not?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:75:0",
+      "original": "",
+      "text": "It's Mr. Rafaga's bed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:75:1",
+      "original": "",
+      "text": "All three of us fit in it",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:75:2",
+      "original": "",
+      "text": "with room to spare, remember?",
+      "note": "OCR 赤格 likely means 余裕; tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:76:0",
+      "original": "",
+      "text": "A side view of the fireplace.",
+      "note": "OCR reads 医や; local glyphs show 暖炉 (fireplace).",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:77:0",
+      "original": "",
+      "text": "Beside the fireplace...",
+      "note": "OCR reads 医や; local glyphs show 暖炉. This run continues below. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:77:1",
+      "original": "",
+      "text": "there is a strange chart.",
+      "note": "Local glyphs read 変な表; translation is contextual. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:77:2",
+      "original": "",
+      "text": "What could it be?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:78:0",
+      "original": "",
+      "text": "Rafaga's daily",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:78:1",
+      "original": "",
+      "text": "training schedule seems to be",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:78:2",
+      "original": "",
+      "text": "posted here.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:79:0",
+      "original": "",
+      "text": "It's a fireplace.",
+      "note": "OCR reads 医や; local glyphs show 暖炉.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:79:1",
+      "original": "",
+      "text": "In weather this cold,",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:79:2",
+      "original": "",
+      "text": "a fireplace is essential.",
+      "note": "OCR reads 医や; local glyphs show 暖炉.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:80:0",
+      "original": "",
+      "text": "It's a fireplace. More than a heater,",
+      "note": "OCR reads 医や; local glyphs show 暖炉. English continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:80:1",
+      "original": "",
+      "text": "it has a quaint charm...",
+      "note": "Local glyphs include the reading おもむき (charm/atmosphere).",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:80:2",
+      "original": "",
+      "text": "so romantic, isn't it?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:81:0",
+      "original": "",
+      "text": "A fireplace.",
+      "note": "OCR reads 医や; local glyphs show 暖炉.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:81:1",
+      "original": "",
+      "text": "But looking closely, lately",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:81:2",
+      "original": "",
+      "text": "there's no sign it's been used.",
+      "note": "Corrected OCR 機子 to 形跡 (sign/evidence) from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:82:0",
+      "original": "",
+      "text": "Firewood for the fireplace.",
+      "note": "OCR reads 医や; local glyphs show 暖炉.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:83:0",
+      "original": "",
+      "text": "Wood to burn in the fireplace.",
+      "note": "OCR reads 医や; local glyphs show 暖炉; wording is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 4
+    },
+    {
+      "id": "STAGE06/ST060.MSG:83:1",
+      "original": "",
+      "text": "There isn't very much.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:84:0",
+      "original": "",
+      "text": "There is some firewood.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:84:1",
+      "original": "",
+      "text": "It looks quite old.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:85:0",
+      "original": "",
+      "text": "A large jar.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:86:0",
+      "original": "",
+      "text": "This jar is awfully old.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:86:1",
+      "original": "",
+      "text": "...What could be inside?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:87:0",
+      "original": "",
+      "text": "It's a jar.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:87:1",
+      "original": "",
+      "text": "It looks quite old.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:87:2",
+      "original": "",
+      "text": "The lid is sealed tight.",
+      "note": "Corrected OCR びったり to ぴったり by local glyph context; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:88:0",
+      "original": "",
+      "text": "A small box covered in dust.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:89:0",
+      "original": "",
+      "text": "An awfully old box.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:89:1",
+      "original": "",
+      "text": "...What could be inside?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:90:0",
+      "original": "",
+      "text": "An antique wooden box.",
+      "note": "Japanese read from local glyphs; 物 is inferred from age context.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:90:1",
+      "original": "",
+      "text": "Could something important",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:90:2",
+      "original": "",
+      "text": "be inside?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:91:0",
+      "original": "",
+      "text": "The campfire is barely burning.",
+      "note": "Corrected OCR 常えて to 燃えて using local glyphs and context.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:92:0",
+      "original": "",
+      "text": "A fire is burning here...",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:92:1",
+      "original": "",
+      "text": "someone lit it.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:93:0",
+      "original": "",
+      "text": "This fire has been kept burning",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:93:1",
+      "original": "",
+      "text": "for a long time.",
+      "note": "Corrected OCR 機子 to 形跡; line means no sign it went out.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:93:2",
+      "original": "",
+      "text": "Could it be a ritual?",
+      "note": "Corrected OCR 世式 to 儀式 from local glyphs/context.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:94:0",
+      "original": "",
+      "text": "An impressive suit of armor.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:95:0",
+      "original": "",
+      "text": "Fine armor is on display.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:95:1",
+      "original": "",
+      "text": "And it's gleaming!",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:96:0",
+      "original": "",
+      "text": "Heavy armor.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:96:1",
+      "original": "",
+      "text": "It's been well cared for...",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:96:2",
+      "original": "",
+      "text": "it still looks ready to use.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:97:0",
+      "original": "",
+      "text": "Something heavy sat here...",
+      "note": "Japanese read from local glyphs; continues below. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:97:1",
+      "original": "",
+      "text": "there is a mark where it sat.",
+      "note": "Corrected OCR 職 to 跡 based on local glyph/context.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:98:0",
+      "original": "",
+      "text": "Only here, the ground",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:98:1",
+      "original": "",
+      "text": "is rounded and sunken.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:98:2",
+      "original": "",
+      "text": "Was something here?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:99:0",
+      "original": "",
+      "text": "The ground is fresh just here.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:99:1",
+      "original": "",
+      "text": "Whatever sat here so long...",
+      "note": "Japanese read from local glyphs; continues below. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:99:2",
+      "original": "",
+      "text": "was moved recently.",
+      "note": "Corrected OCR 通び to 運び by context; reading is likely. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:100:0",
+      "original": "",
+      "text": "The armor that was here...",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:100:1",
+      "original": "",
+      "text": "...is gone!",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:101:0",
+      "original": "",
+      "text": "The gleaming armor",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:101:1",
+      "original": "",
+      "text": "has gone somewhere.",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:101:2",
+      "original": "",
+      "text": "What happened to it?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:102:0",
+      "original": "",
+      "text": "The armor is gone.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:102:1",
+      "original": "",
+      "text": "It was so carefully maintained...",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:102:2",
+      "original": "",
+      "text": "Is it finally time to use it?",
+      "note": "Japanese read from local glyphs; interpretation is tentative.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:103:0",
+      "original": "",
+      "text": "A sword.",
+      "note": "Corrected OCR 刻 to 剣 from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:103:1",
+      "original": "",
+      "text": "I can feel its tremendous power!",
+      "note": "Japanese read from local glyphs; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:104:0",
+      "original": "",
+      "text": "A fine sword is on display.",
+      "note": "Corrected OCR 刻 to 剣 from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:104:1",
+      "original": "",
+      "text": "And it's gleaming!",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:105:0",
+      "original": "",
+      "text": "A large, heavy-looking sword.",
+      "note": "Corrected OCR 刻 to 剣 from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:105:1",
+      "original": "",
+      "text": "The floor is dusty,",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:105:2",
+      "original": "",
+      "text": "but this sword is well kept.",
+      "note": "Corrected OCR 刻 to 剣 from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:106:0",
+      "original": "",
+      "text": "There's nothing in front of me.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:107:0",
+      "original": "",
+      "text": "There's nothing here, is there?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:108:0",
+      "original": "",
+      "text": "There is nothing here.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:109:0",
+      "original": "",
+      "text": "The sword that was here...",
+      "note": "Corrected OCR 刻 to 剣 from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:109:1",
+      "original": "",
+      "text": "...is gone!",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:110:0",
+      "original": "",
+      "text": "The sword that should be here",
+      "note": "Corrected OCR 刻 to 剣 from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:110:1",
+      "original": "",
+      "text": "is gone now.",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:110:2",
+      "original": "",
+      "text": "Who took it, and when?",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:111:0",
+      "original": "",
+      "text": "Sword gone! It was right here!",
+      "note": "Corrected OCR 提か to 確かに from local glyphs/context; shortened for the line limit.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:111:1",
+      "original": "",
+      "text": "I'm sure of it...",
+      "note": "Corrected duplicated OCR のに to a single のに; English completes the previous run.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:112:0",
+      "original": "",
+      "text": "A lamp.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:113:0",
+      "original": "",
+      "text": "It's a lamp.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:113:1",
+      "original": "",
+      "text": "It isn't lit.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:114:0",
+      "original": "",
+      "text": "It's an oil lamp.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:114:1",
+      "original": "",
+      "text": "You light it with oil,",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:114:2",
+      "original": "",
+      "text": "that's the type it is.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:115:0",
+      "original": "",
+      "text": "A washbasin.",
+      "note": "Corrected OCR 洗面甘 to 洗面台 based on local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:115:1",
+      "original": "",
+      "text": "When you come in from outside,",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:115:2",
+      "original": "",
+      "text": "rinse your mouth!",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:116:0",
+      "original": "",
+      "text": "Yeah! Feels good.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:117:0",
+      "original": "",
+      "text": "A washbasin.",
+      "note": "Corrected OCR 洗面甘 to 洗面台 based on local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:117:1",
+      "original": "",
+      "text": "It's certainly clean...",
+      "note": "Japanese read from local glyphs; continues below.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:117:2",
+      "original": "",
+      "text": "they keep it spotless.",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:118:0",
+      "original": "",
+      "text": "A bath!",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:119:0",
+      "original": "",
+      "text": "Wow, what a stylish bath!",
+      "note": "Japanese read from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:120:0",
+      "original": "",
+      "text": "The tub is filled with hot water.",
+      "note": "Corrected OCR 滑曲に to 浴槽に from local glyphs.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 4
+    },
+    {
+      "id": "STAGE06/ST060.MSG:121:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 121,
+      "line": 0,
+      "glyphs": [
+        933,
+        474,
+        25,
+        81,
+        20,
+        443,
+        884,
+        13,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "The inn’s reception desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:122:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 122,
+      "line": 0,
+      "glyphs": [
+        11,
+        184,
+        78,
+        79,
+        13,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "It’s so grand,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:122:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 122,
+      "line": 1,
+      "glyphs": [
+        67,
+        2,
+        41,
+        14,
+        32,
+        42,
+        19,
+        45,
+        42,
+        43,
+        14
+      ],
+      "original": "",
+      "text": "you’d almost call it",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:122:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 122,
+      "line": 2,
+      "glyphs": [
+        87,
+        923,
+        71,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "a hotel front desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:123:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 123,
+      "line": 0,
+      "glyphs": [
+        23,
+        909,
+        50,
+        20,
+        302,
+        664,
+        78,
+        303,
+        166,
+        33
+      ],
+      "original": "",
+      "text": "The stone counter",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:123:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 123,
+      "line": 1,
+      "glyphs": [
+        530,
+        609,
+        105,
+        57,
+        7,
+        3,
+        29,
+        13,
+        29,
+        27,
+        14,
+        30,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "gives it a refined look.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:124:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 124,
+      "line": 0,
+      "glyphs": [
+        933,
+        474,
+        25,
+        81,
+        20,
+        426,
+        193,
+        7,
+        19,
+        8
+      ],
+      "original": "",
+      "text": "Is this the inn’s back door?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:124:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 124,
+      "line": 1,
+      "glyphs": [
+        168,
+        45,
+        20,
+        28,
+        44,
+        119,
+        27,
+        37,
+        70,
+        17,
+        22
+      ],
+      "original": "",
+      "text": "We’d better not go in.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:125:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 125,
+      "line": 0,
+      "glyphs": [
+        70,
+        70,
+        7,
+        43,
+        333,
+        28
+      ],
+      "original": "",
+      "text": "This area is private.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:125:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 125,
+      "line": 1,
+      "glyphs": [
+        53,
+        336,
+        174,
+        435,
+        166,
+        79,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "Guests shouldn’t go in.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:125:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 125,
+      "line": 2,
+      "glyphs": [
+        168,
+        31,
+        39,
+        98,
+        14,
+        94,
+        19,
+        14,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "Let’s stay out.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:126:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 126,
+      "line": 0,
+      "glyphs": [
+        37,
+        934,
+        20,
+        171,
+        126,
+        166,
+        2,
+        29,
+        27,
+        4
+      ],
+      "original": "",
+      "text": "As good guests,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:126:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 126,
+      "line": 1,
+      "glyphs": [
+        70,
+        20,
+        333,
+        24,
+        113,
+        31,
+        27,
+        28
+      ],
+      "original": "",
+      "text": "we shouldn’t go",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:126:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 126,
+      "line": 2,
+      "glyphs": [
+        14,
+        94,
+        30,
+        63,
+        81,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "any farther.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:127:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 127,
+      "line": 0,
+      "glyphs": [
+        60,
+        70,
+        26,
+        8
+      ],
+      "original": "",
+      "text": "What is this?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:127:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 127,
+      "line": 1,
+      "glyphs": [
+        258,
+        62,
+        14,
+        -1,
+        37,
+        64,
+        81,
+        24
+      ],
+      "original": "",
+      "text": "A big bowl",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:127:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 127,
+      "line": 2,
+      "glyphs": [
+        610,
+        33,
+        -1,
+        19,
+        160,
+        19,
+        160,
+        2,
+        168,
+        31,
+        27,
+        14,
+        45,
+        71,
+        22
+      ],
+      "original": "",
+      "text": "filled to the brim with water.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:128:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 128,
+      "line": 0,
+      "glyphs": [
+        30,
+        64,
+        50,
+        234,
+        -1,
+        891,
+        610,
+        13,
+        43,
+        94,
+        13,
+        29,
+        4
+      ],
+      "original": "",
+      "text": "There’s spring water everywhere.",
+      "note": "Glyphs visually reviewed; the water term looks like 湧水, but the first kanji is low-confidence OCR.",
+      "readingStatus": "ocr-draft",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:128:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 128,
+      "line": 1,
+      "glyphs": [
+        70,
+        26,
+        3,
+        -1,
+        3,
+        29,
+        7,
+        29,
+        32,
+        43
+      ],
+      "original": "",
+      "text": "Could this be",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:128:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 128,
+      "line": 2,
+      "glyphs": [
+        891,
+        610,
+        19,
+        20,
+        7,
+        3,
+        8
+      ],
+      "original": "",
+      "text": "spring water, too?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:129:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 129,
+      "line": 0,
+      "glyphs": [
+        137,
+        81,
+        19,
+        24,
+        -1,
+        610,
+        33,
+        935,
+        7,
+        19,
+        499,
+        378,
+        24,
+        3
+      ],
+      "original": "",
+      "text": "This doesn’t look like a place",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:129:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 129,
+      "line": 1,
+      "glyphs": [
+        92,
+        38,
+        30,
+        63,
+        81,
+        33,
+        67,
+        22,
+        70,
+        20,
+        610,
+        28
+      ],
+      "original": "",
+      "text": "with much water, though...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:129:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 129,
+      "line": 2,
+      "glyphs": [
+        80,
+        17,
+        29,
+        27,
+        14,
+        43,
+        31,
+        29,
+        98,
+        45,
+        20,
+        36,
+        29,
+        16,
+        17,
+        8
+      ],
+      "original": "",
+      "text": "Where does it all come from?",
+      "note": "Polite source wording is awkward; rendered as a question about the water source.",
+      "readingStatus": "ocr-draft",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:130:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 130,
+      "line": 0,
+      "glyphs": [
+        62,
+        26,
+        14,
+        19,
+        721,
+        243,
+        13,
+        19,
+        166,
+        12
+      ],
+      "original": "",
+      "text": "What a beautiful kitchen!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:131:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 131,
+      "line": 0,
+      "glyphs": [
+        35,
+        15,
+        43,
+        26,
+        19,
+        14,
+        42,
+        43,
+        14,
+        -1,
+        422,
+        29,
+        14
+      ],
+      "original": "",
+      "text": "What a beautiful kitchen.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:131:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 131,
+      "line": 1,
+      "glyphs": [
+        238,
+        173,
+        85,
+        78,
+        65,
+        22,
+        70,
+        81,
+        19,
+        2,
+        70,
+        46,
+        36
+      ],
+      "original": "",
+      "text": "I’d love to bake",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:131:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 131,
+      "line": 2,
+      "glyphs": [
+        84,
+        166,
+        238,
+        33,
+        847,
+        31,
+        27,
+        160,
+        32,
+        14,
+        19,
+        358,
+        22
+      ],
+      "original": "",
+      "text": "a cake here sometime.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:132:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 132,
+      "line": 0,
+      "glyphs": [
+        421,
+        936,
+        19,
+        360,
+        165,
+        124,
+        278,
+        238,
+        173,
+        85,
+        78,
+        36,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "A spotless modern kitchen.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:132:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 132,
+      "line": 1,
+      "glyphs": [
+        37,
+        61,
+        168,
+        26,
+        33,
+        113,
+        62,
+        926,
+        14,
+        27,
+        14,
+        30,
+        59,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "They take such good care of it.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:133:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 133,
+      "line": 0,
+      "glyphs": [
+        17,
+        64,
+        166,
+        4,
+        303,
+        78,
+        165,
+        44,
+        -1,
+        32,
+        19,
+        33
+      ],
+      "original": "",
+      "text": "Wow, the cabinets and shelves",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:133:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 133,
+      "line": 1,
+      "glyphs": [
+        911,
+        24,
+        17,
+        30,
+        31,
+        27,
+        45,
+        71,
+        22
+      ],
+      "original": "",
+      "text": "are built into the walls!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:134:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 134,
+      "line": 0,
+      "glyphs": [
+        911,
+        17,
+        119,
+        70,
+        160,
+        922,
+        20,
+        56,
+        220,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "Built-in furniture.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:134:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 134,
+      "line": 1,
+      "glyphs": [
+        37,
+        29,
+        98,
+        26,
+        36,
+        -1,
+        7,
+        31,
+        70,
+        14,
+        14,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "So stylish and cool!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:135:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 135,
+      "line": 0,
+      "glyphs": [
+        56,
+        220,
+        28,
+        -1,
+        911,
+        24,
+        937,
+        160,
+        546,
+        81,
+        13,
+        210,
+        24
+      ],
+      "original": "",
+      "text": "The furniture is built into the walls,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:135:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 135,
+      "line": 1,
+      "glyphs": [
+        19,
+        31,
+        27,
+        14,
+        30,
+        59,
+        22,
+        473,
+        474,
+        33,
+        542,
+        42
+      ],
+      "original": "",
+      "text": "making the room feel bigger",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:135:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 135,
+      "line": 2,
+      "glyphs": [
+        150,
+        38,
+        27,
+        4,
+        766,
+        396,
+        222,
+        36,
+        59,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "and more practical.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:136:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 136,
+      "line": 0,
+      "glyphs": [
+        902,
+        919,
+        24,
+        671,
+        195,
+        2,
+        342,
+        33,
+        2,
+        3,
+        31,
+        27,
+        14,
+        45,
+        22
+      ],
+      "original": "",
+      "text": "A bright fire burns in the room.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:136:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 136,
+      "line": 1,
+      "glyphs": [
+        101,
+        32,
+        32,
+        7,
+        14,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "It feels cozy.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:137:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 137,
+      "line": 0,
+      "glyphs": [
+        902,
+        919,
+        13,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "A fireplace.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:137:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 137,
+      "line": 1,
+      "glyphs": [
+        70,
+        17,
+        898,
+        14,
+        2,
+        -1,
+        44,
+        31,
+        235,
+        50
+      ],
+      "original": "",
+      "text": "When it’s this cold,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:137:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 137,
+      "line": 2,
+      "glyphs": [
+        902,
+        938,
+        33,
+        939,
+        29,
+        14,
+        64,
+        71,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "I really miss having one.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 4
+    },
+    {
+      "id": "STAGE06/ST060.MSG:138:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 138,
+      "line": 0,
+      "glyphs": [
+        902,
+        919,
+        20,
+        346,
+        33,
+        -1,
+        118,
+        45,
+        44,
+        7,
+        24
+      ],
+      "original": "",
+      "text": "The fireplace flames gently bring",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:138:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 138,
+      "line": 1,
+      "glyphs": [
+        320,
+        42,
+        3,
+        50,
+        57,
+        -1,
+        473,
+        474,
+        24
+      ],
+      "original": "",
+      "text": "warmth into the room",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:138:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 138,
+      "line": 2,
+      "glyphs": [
+        3,
+        32,
+        43,
+        29,
+        27,
+        14,
+        30,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "for us all.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:139:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 139,
+      "line": 0,
+      "glyphs": [
+        124,
+        166,
+        668,
+        125,
+        20,
+        394,
+        24,
+        28
+      ],
+      "original": "",
+      "text": "There’s a teapot",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:139:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 139,
+      "line": 1,
+      "glyphs": [
+        697,
+        173,
+        79,
+        2,
+        124,
+        199,
+        166,
+        302,
+        173,
+        53,
+        13,
+        22
+      ],
+      "original": "",
+      "text": "and teacup on the table.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:140:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 140,
+      "line": 0,
+      "glyphs": [
+        37,
+        29,
+        98,
+        26,
+        19,
+        124,
+        199,
+        166,
+        54,
+        173,
+        79,
+        13,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "What a lovely tea set.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:140:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 140,
+      "line": 1,
+      "glyphs": [
+        940,
+        941,
+        65,
+        66,
+        22
+      ],
+      "original": "",
+      "text": "So elegant.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:141:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 141,
+      "line": 0,
+      "glyphs": [
+        37,
+        942,
+        20,
+        37,
+        155,
+        229,
+        19,
+        20,
+        36,
+        29,
+        16,
+        17,
+        7,
+        22
+      ],
+      "original": "",
+      "text": "Perhaps it’s tea time.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:141:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 141,
+      "line": 1,
+      "glyphs": [
+        935,
+        7,
+        19,
+        -1,
+        71,
+        14,
+        872,
+        50,
+        33,
+        29,
+        30,
+        59,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "The aroma is so rich and lovely.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:142:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 142,
+      "line": 0,
+      "glyphs": [
+        19,
+        4,
+        19,
+        81,
+        36,
+        -1,
+        70,
+        81,
+        19,
+        2,
+        70,
+        46,
+        24
+      ],
+      "original": "",
+      "text": "W-why is there",
+      "note": "Source glyphs read 聖書 across the following run; opening stammer retained in the English.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:142:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 142,
+      "line": 1,
+      "glyphs": [
+        943,
+        944,
+        33,
+        67,
+        8,
+        8
+      ],
+      "original": "",
+      "text": "a Bible here?!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 5
+    },
+    {
+      "id": "STAGE06/ST060.MSG:143:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 143,
+      "line": 0,
+      "glyphs": [
+        37,
+        71,
+        137,
+        35,
+        15,
+        43,
+        26,
+        19,
+        14,
+        70,
+        2,
+        13,
+        94,
+        80,
+        4
+      ],
+      "original": "",
+      "text": "It’s hard to believe,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:143:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 143,
+      "line": 1,
+      "glyphs": [
+        390,
+        20,
+        271,
+        24,
+        28,
+        -1,
+        186,
+        7,
+        24
+      ],
+      "original": "",
+      "text": "but there really is",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:143:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 143,
+      "line": 2,
+      "glyphs": [
+        943,
+        944,
+        33,
+        101,
+        45,
+        64,
+        67,
+        22
+      ],
+      "original": "",
+      "text": "a Bible right here...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 4
+    },
+    {
+      "id": "STAGE06/ST060.MSG:144:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 144,
+      "line": 0,
+      "glyphs": [
+        54,
+        11,
+        199,
+        166,
+        184,
+        20,
+        430,
+        282,
+        2,
+        14,
+        17,
+        3,
+        20,
+        28
+      ],
+      "original": "",
+      "text": "Cephiro’s culture",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:144:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 144,
+      "line": 1,
+      "glyphs": [
+        64,
+        32,
+        42,
+        29,
+        32,
+        39,
+        2,
+        -1,
+        137,
+        81,
+        19,
+        24
+      ],
+      "original": "",
+      "text": "isn’t all that different",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:144:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 144,
+      "line": 2,
+      "glyphs": [
+        248,
+        64,
+        43,
+        19,
+        14,
+        20,
+        36,
+        29,
+        16,
+        17,
+        7,
+        8
+      ],
+      "original": "",
+      "text": "from ours, after all.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:144:3",
+      "file": "STAGE06/ST060.MSG",
+      "record": 144,
+      "line": 3,
+      "glyphs": [
+        70,
+        20,
+        943,
+        944,
+        43,
+        29,
+        62,
+        3,
+        20,
+        57,
+        92,
+        45,
+        2,
+        4
+      ],
+      "original": "",
+      "text": "Seeing what looks like a Bible",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:144:4",
+      "file": "STAGE06/ST060.MSG",
+      "record": 144,
+      "line": 4,
+      "glyphs": [
+        137,
+        81,
+        19,
+        70,
+        2,
+        57
+      ],
+      "original": "",
+      "text": "makes me",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:144:5",
+      "file": "STAGE06/ST060.MSG",
+      "record": 144,
+      "line": 5,
+      "glyphs": [
+        213,
+        38,
+        27,
+        29,
+        30,
+        14,
+        30,
+        59,
+        64,
+        65,
+        67,
+        22
+      ],
+      "original": "",
+      "text": "think so...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:145:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 145,
+      "line": 0,
+      "glyphs": [
+        104,
+        2,
+        20,
+        863,
+        20,
+        255,
+        62,
+        143,
+        29,
+        28
+      ],
+      "original": "",
+      "text": "You shouldn’t open",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:145:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 145,
+      "line": 1,
+      "glyphs": [
+        544,
+        61,
+        24,
+        219,
+        94,
+        39,
+        98,
+        14,
+        94,
+        19,
+        14,
+        22
+      ],
+      "original": "",
+      "text": "someone else’s desk drawer.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:146:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 146,
+      "line": 0,
+      "glyphs": [
+        863,
+        20,
+        394,
+        24,
+        28,
+        336,
+        78,
+        53,
+        33,
+        820,
+        31,
+        27,
+        45,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "There’s a lamp on the desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:146:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 146,
+      "line": 1,
+      "glyphs": [
+        184,
+        171,
+        78,
+        85,
+        173,
+        9,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "How romantic.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:147:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 147,
+      "line": 0,
+      "glyphs": [
+        70,
+        26,
+        3,
+        945,
+        211,
+        20,
+        14,
+        14,
+        863,
+        36,
+        59,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "This desk gets good sunlight.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:147:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 147,
+      "line": 1,
+      "glyphs": [
+        336,
+        78,
+        53,
+        33,
+        37,
+        14,
+        27,
+        101,
+        45,
+        20,
+        28,
+        4,
+        494,
+        75,
+        33
+      ],
+      "original": "",
+      "text": "Maybe the lamp is here",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:147:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 147,
+      "line": 2,
+      "glyphs": [
+        71,
+        46,
+        29,
+        42,
+        19,
+        14,
+        7,
+        43,
+        36,
+        29,
+        16,
+        17,
+        7,
+        8
+      ],
+      "original": "",
+      "text": "because the weather’s poor.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:148:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 148,
+      "line": 0,
+      "glyphs": [
+        656,
+        160,
+        477,
+        29,
+        20,
+        178,
+        33,
+        101,
+        45,
+        71,
+        22
+      ],
+      "original": "",
+      "text": "There’s a half-read book.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:149:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 149,
+      "line": 0,
+      "glyphs": [
+        863,
+        20,
+        394,
+        28,
+        178,
+        33,
+        219,
+        62,
+        31,
+        235,
+        19,
+        29,
+        13,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "A book was left open.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:149:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 149,
+      "line": 1,
+      "glyphs": [
+        37,
+        217,
+        16,
+        17,
+        217,
+        33,
+        557,
+        14,
+        64,
+        65,
+        66,
+        12
+      ],
+      "original": "",
+      "text": "How messy!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:150:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 150,
+      "line": 0,
+      "glyphs": [
+        665,
+        7,
+        43,
+        -1,
+        211,
+        33,
+        168,
+        45,
+        71,
+        17,
+        24,
+        29,
+        27,
+        101,
+        45,
+        2
+      ],
+      "original": "",
+      "text": "The light comes in from the left,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:150:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 150,
+      "line": 1,
+      "glyphs": [
+        14,
+        17,
+        70,
+        2,
+        28,
+        4,
+        70,
+        20,
+        863,
+        20,
+        175,
+        39,
+        506,
+        28
+      ],
+      "original": "",
+      "text": "so the desk’s owner",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:150:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 150,
+      "line": 2,
+      "glyphs": [
+        666,
+        245,
+        62,
+        24,
+        818,
+        14,
+        101,
+        50,
+        30,
+        63,
+        81,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "must be right-handed.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:151:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 151,
+      "line": 0,
+      "glyphs": [
+        165,
+        124,
+        78,
+        167,
+        719,
+        336,
+        165,
+        13,
+        22
+      ],
+      "original": "",
+      "text": "Stained glass.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:151:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 151,
+      "line": 1,
+      "glyphs": [
+        62,
+        26,
+        14,
+        13,
+        19,
+        166,
+        12
+      ],
+      "original": "",
+      "text": "How pretty!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:152:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 152,
+      "line": 0,
+      "glyphs": [
+        17,
+        64,
+        358,
+        4
+      ],
+      "original": "",
+      "text": "Wow,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:152:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 152,
+      "line": 1,
+      "glyphs": [
+        62,
+        26,
+        14,
+        19,
+        165,
+        124,
+        78,
+        167,
+        719,
+        336,
+        165,
+        12
+      ],
+      "original": "",
+      "text": "what beautiful stained glass!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:153:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 153,
+      "line": 0,
+      "glyphs": [
+        2,
+        27,
+        3,
+        422,
+        29,
+        14
+      ],
+      "original": "",
+      "text": "It’s so beautiful.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:153:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 153,
+      "line": 1,
+      "glyphs": [
+        165,
+        124,
+        78,
+        167,
+        719,
+        336,
+        165,
+        36,
+        59,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "This stained glass",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:153:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 153,
+      "line": 2,
+      "glyphs": [
+        106,
+        33,
+        833,
+        64,
+        26,
+        30,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "is breathtaking.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:154:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 154,
+      "line": 0,
+      "glyphs": [
+        293,
+        70,
+        20,
+        333,
+        -1,
+        677,
+        672,
+        37,
+        15,
+        25,
+        81,
+        20,
+        590,
+        294
+      ],
+      "original": "",
+      "text": "Rainbow Man's Shop Ahead",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:154:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 154,
+      "line": 1,
+      "glyphs": [
+        -1,
+        -1,
+        67,
+        2,
+        480,
+        14,
+        27,
+        101,
+        45,
+        22
+      ],
+      "original": "",
+      "text": "That’s what the sign says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:155:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 155,
+      "line": 0,
+      "glyphs": [
+        293,
+        70,
+        20,
+        333,
+        -1,
+        677,
+        672,
+        37,
+        15,
+        25,
+        81,
+        20,
+        590,
+        294
+      ],
+      "original": "",
+      "text": "Rainbow Man's Shop Ahead",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:155:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 155,
+      "line": 1,
+      "glyphs": [
+        -1,
+        -1,
+        67,
+        43,
+        29,
+        14,
+        64,
+        71,
+        22
+      ],
+      "original": "",
+      "text": "That’s what it says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:156:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 156,
+      "line": 0,
+      "glyphs": [
+        293,
+        70,
+        20,
+        333,
+        -1,
+        677,
+        672,
+        37,
+        15,
+        25,
+        81,
+        20,
+        590,
+        294
+      ],
+      "original": "",
+      "text": "Rainbow Man's Shop Ahead",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:156:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 156,
+      "line": 1,
+      "glyphs": [
+        -1,
+        -1,
+        67,
+        13,
+        137,
+        17,
+        36,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "That’s what the sign says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:157:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 157,
+      "line": 0,
+      "glyphs": [
+        293,
+        55,
+        174,
+        55,
+        174,
+        20,
+        190,
+        207,
+        20,
+        378,
+        375,
+        34,
+        895,
+        294
+      ],
+      "original": "",
+      "text": "Tunnel to Aiai Village",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:157:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 157,
+      "line": 1,
+      "glyphs": [
+        -1,
+        -1,
+        67,
+        2,
+        480,
+        7,
+        26,
+        32,
+        87,
+        27,
+        946,
+        33,
+        101,
+        45,
+        22
+      ],
+      "original": "",
+      "text": "That’s written on the sign.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:158:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 158,
+      "line": 0,
+      "glyphs": [
+        293,
+        55,
+        174,
+        55,
+        174,
+        20,
+        190,
+        207,
+        20,
+        378,
+        375,
+        34,
+        895,
+        294
+      ],
+      "original": "",
+      "text": "Tunnel to Aiai Village",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:158:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 158,
+      "line": 1,
+      "glyphs": [
+        -1,
+        -1,
+        67,
+        2,
+        480,
+        7,
+        26,
+        27,
+        14,
+        45,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "That’s what it says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:159:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 159,
+      "line": 0,
+      "glyphs": [
+        293,
+        55,
+        174,
+        55,
+        174,
+        20,
+        190,
+        207,
+        20,
+        378,
+        375,
+        34,
+        895,
+        294,
+        67
+      ],
+      "original": "",
+      "text": "It says: Tunnel to Aiai Village.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:159:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 159,
+      "line": 1,
+      "glyphs": [
+        2,
+        14,
+        17,
+        946,
+        947,
+        33,
+        87,
+        27,
+        43,
+        26,
+        27,
+        14,
+        30,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "It’s posted here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:160:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 160,
+      "line": 0,
+      "glyphs": [
+        271,
+        692,
+        20,
+        55,
+        678,
+        679,
+        10,
+        173,
+        79,
+        289,
+        674,
+        290,
+        57
+      ],
+      "original": "",
+      "text": "Blue Rainbow Amulet",
+      "note": "The first source glyph varies across 160–162 and OCR drafts 前/米/張; the item is clearly a Blue Rainbow Amulet. Prefix remains unresolved.",
+      "readingStatus": "ocr-draft",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:160:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 160,
+      "line": 1,
+      "glyphs": [
+        61,
+        24,
+        168,
+        26,
+        32,
+        12
+      ],
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:161:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 161,
+      "line": 0,
+      "glyphs": [
+        277,
+        692,
+        20,
+        55,
+        678,
+        679,
+        10,
+        173,
+        79,
+        289,
+        674,
+        290,
+        57
+      ],
+      "original": "",
+      "text": "Blue Rainbow Amulet",
+      "note": "The first source glyph varies across 160–162 and OCR drafts 前/米/張; the item is clearly a Blue Rainbow Amulet. Prefix remains unresolved.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:161:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 161,
+      "line": 1,
+      "glyphs": [
+        61,
+        24,
+        168,
+        26,
+        32,
+        12
+      ],
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:162:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 162,
+      "line": 0,
+      "glyphs": [
+        900,
+        692,
+        20,
+        55,
+        678,
+        679,
+        10,
+        173,
+        79,
+        289,
+        674,
+        290,
+        57
+      ],
+      "original": "",
+      "text": "Blue Rainbow Amulet",
+      "note": "The first source glyph varies across 160–162 and OCR drafts 前/米/張; the item is clearly a Blue Rainbow Amulet. Prefix remains unresolved.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:162:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 162,
+      "line": 1,
+      "glyphs": [
+        61,
+        24,
+        168,
+        26,
+        32,
+        12
+      ],
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:163:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 163,
+      "line": 0,
+      "glyphs": [
+        3,
+        17,
+        -1,
+        60,
+        3,
+        19,
+        14,
+        71,
+        22
+      ],
+      "original": "",
+      "text": "There’s nothing else here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:164:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 164,
+      "line": 0,
+      "glyphs": [
+        3,
+        17,
+        -1,
+        60,
+        3,
+        92,
+        101,
+        32,
+        43,
+        19,
+        14,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "I can’t find anything else.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:165:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 165,
+      "line": 0,
+      "glyphs": [
+        343,
+        497,
+        19,
+        33,
+        43,
+        4
+      ],
+      "original": "",
+      "text": "Unfortunately,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:165:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 165,
+      "line": 1,
+      "glyphs": [
+        3,
+        17,
+        -1,
+        60,
+        3,
+        101,
+        50,
+        30,
+        63,
+        81,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "there’s nothing left.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:166:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 166,
+      "line": 2,
+      "glyphs": [
+        902,
+        919,
+        24,
+        671,
+        195,
+        2,
+        342,
+        33,
+        2,
+        3,
+        31,
+        27,
+        14,
+        45,
+        22
+      ],
+      "original": "",
+      "text": "A bright fire burns in the room.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:166:3",
+      "file": "STAGE06/ST060.MSG",
+      "record": 166,
+      "line": 3,
+      "glyphs": [
+        101,
+        32,
+        32,
+        7,
+        14,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "It feels cozy.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:167:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 167,
+      "line": 2,
+      "glyphs": [
+        902,
+        919,
+        13,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "A fireplace.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:167:3",
+      "file": "STAGE06/ST060.MSG",
+      "record": 167,
+      "line": 3,
+      "glyphs": [
+        70,
+        17,
+        898,
+        14,
+        2,
+        -1,
+        44,
+        31,
+        235,
+        50
+      ],
+      "original": "",
+      "text": "When it’s this cold,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:167:4",
+      "file": "STAGE06/ST060.MSG",
+      "record": 167,
+      "line": 4,
+      "glyphs": [
+        902,
+        938,
+        33,
+        939,
+        29,
+        14,
+        64,
+        71,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "I really miss having one.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 4
+    },
+    {
+      "id": "STAGE06/ST060.MSG:168:2",
+      "file": "STAGE06/ST060.MSG",
+      "record": 168,
+      "line": 2,
+      "glyphs": [
+        902,
+        919,
+        20,
+        346,
+        33,
+        -1,
+        118,
+        45,
+        44,
+        7,
+        24
+      ],
+      "original": "",
+      "text": "The fireplace flames gently bring",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:168:3",
+      "file": "STAGE06/ST060.MSG",
+      "record": 168,
+      "line": 3,
+      "glyphs": [
+        320,
+        42,
+        3,
+        50,
+        57,
+        -1,
+        473,
+        474,
+        24
+      ],
+      "original": "",
+      "text": "warmth into the room",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:168:4",
+      "file": "STAGE06/ST060.MSG",
+      "record": 168,
+      "line": 4,
+      "glyphs": [
+        3,
+        32,
+        43,
+        29,
+        27,
+        14,
+        30,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "for us all.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE06/ST060.MSG:169:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 169,
+      "line": 0,
+      "glyphs": [
+        692,
+        20,
+        55,
+        678,
+        679,
+        10,
+        173,
+        79,
+        289,
+        671,
+        290,
+        57
+      ],
+      "original": "",
+      "text": "Red Rainbow Amulet",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:169:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 169,
+      "line": 1,
+      "glyphs": [
+        61,
+        24,
+        168,
+        26,
+        32,
+        12
+      ],
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:170:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 170,
+      "line": 0,
+      "glyphs": [
+        692,
+        20,
+        55,
+        678,
+        679,
+        10,
+        173,
+        79,
+        289,
+        671,
+        290,
+        57
+      ],
+      "original": "",
+      "text": "Red Rainbow Amulet",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:170:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 170,
+      "line": 1,
+      "glyphs": [
+        61,
+        24,
+        168,
+        26,
+        32,
+        12
+      ],
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:171:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 171,
+      "line": 0,
+      "glyphs": [
+        692,
+        20,
+        55,
+        678,
+        679,
+        10,
+        173,
+        79,
+        289,
+        671,
+        290,
+        57
+      ],
+      "original": "",
+      "text": "Red Rainbow Amulet",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:171:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 171,
+      "line": 1,
+      "glyphs": [
+        61,
+        24,
+        168,
+        26,
+        32,
+        12
+      ],
+      "original": "",
+      "text": "acquired!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:172:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 172,
+      "line": 0,
+      "glyphs": [
+        902,
+        919,
+        24,
+        671,
+        195,
+        2,
+        342,
+        33,
+        2,
+        3,
+        31,
+        27,
+        14,
+        45,
+        22
+      ],
+      "original": "",
+      "text": "A bright fire burns in the room.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:172:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 172,
+      "line": 1,
+      "glyphs": [
+        3,
+        17,
+        -1,
+        60,
+        3,
+        19,
+        14,
+        71,
+        22
+      ],
+      "original": "",
+      "text": "There’s nothing else here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE06/ST060.MSG:173:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 173,
+      "line": 0,
+      "glyphs": [
+        902,
+        919,
+        13,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "A fireplace.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE06/ST060.MSG:173:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 173,
+      "line": 1,
+      "glyphs": [
+        437,
+        24,
+        28,
+        -1,
+        60,
+        3,
+        19,
+        14,
+        64,
+        65,
+        22
+      ],
+      "original": "",
+      "text": "There’s nothing else here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE06/ST060.MSG:174:0",
+      "file": "STAGE06/ST060.MSG",
+      "record": 174,
+      "line": 0,
+      "glyphs": [
+        902,
+        919,
+        20,
+        346,
+        33,
+        -1,
+        28,
+        142,
+        29,
+        14,
+        948,
+        14,
+        36,
+        59,
+        64,
+        22
+      ],
+      "original": "",
+      "text": "The fireplace is roaring.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 6
+    },
+    {
+      "id": "STAGE06/ST060.MSG:174:1",
+      "file": "STAGE06/ST060.MSG",
+      "record": 174,
+      "line": 1,
+      "glyphs": [
+        3,
+        17,
+        70,
+        70,
+        24,
+        28,
+        -1,
+        60,
+        3,
+        19,
+        14,
+        71,
+        17,
+        36,
+        59,
+        22
+      ],
+      "original": "",
+      "text": "Nothing else here, it seems.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for tile width.",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}

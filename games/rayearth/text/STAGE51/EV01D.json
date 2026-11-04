@@ -1,0 +1,78 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE51/EV01D.MSG",
+  "rows": [
+    {
+      "id": "STAGE51/EV01D.MSG:0:0",
+      "file": "STAGE51/EV01D.MSG",
+      "record": 0,
+      "line": 0,
+      "glyphs": [
+        171,
+        172,
+        173,
+        9,
+        126,
+        174,
+        79
+      ],
+      "original": "",
+      "text": "Magic Knight",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE51/EV01D.MSG:5:0",
+      "file": "STAGE51/EV01D.MSG",
+      "record": 5,
+      "line": 0,
+      "glyphs": [
+        107,
+        366,
+        28,
+        732,
+        94,
+        19,
+        14,
+        161,
+        12
+      ],
+      "original": "",
+      "text": "I won’t lose this time!",
+      "note": "English is a draft; source OCR is uncertain and has not been visually checked.",
+      "uncertain": 3,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE51/EV01D.MSG:5:1",
+      "file": "STAGE51/EV01D.MSG",
+      "record": 5,
+      "line": 1,
+      "glyphs": [
+        608,
+        211,
+        20,
+        99,
+        57,
+        122,
+        50,
+        32,
+        44,
+        93,
+        19,
+        81,
+        7,
+        24,
+        12
+      ],
+      "original": "",
+      "text": "Come on, you fake Flash!",
+      "note": "OCR reads 関光; interpreted as Hikaru (光) based on context. Translation is tentative.",
+      "uncertain": 2,
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

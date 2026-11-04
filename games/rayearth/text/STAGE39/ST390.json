@@ -1,0 +1,1072 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE39/ST390.MSG",
+  "rows": [
+    {
+      "id": "STAGE39/ST390.MSG:0:0",
+      "original": "",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed",
+      "text": "Magic Knight"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:5:0",
+      "original": "",
+      "note": "OCR 辺折; likely 辺境 (frontier/edge of town).",
+      "readingStatus": "tentative-inference",
+      "text": "I live alone"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:5:1",
+      "original": "",
+      "note": "OCR 世を思んで; likely 世を忍んで (living in seclusion).",
+      "readingStatus": "tentative-inference",
+      "text": "out here, retired from the world."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:5:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I sit and ponder"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:5:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "as the days go by,"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:5:4",
+      "original": "",
+      "note": "Poetic line translated naturally.",
+      "readingStatus": "tentative-inference",
+      "text": "knowing all things pass."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:0",
+      "original": "",
+      "note": "OCR 奥然; likely 突然 (suddenly).",
+      "readingStatus": "tentative-inference",
+      "text": "Suddenly..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "BOOM!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There was a tremendous crash."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:3",
+      "original": "",
+      "note": "OCR 地員; likely 地震 (earthquakes).",
+      "readingStatus": "tentative-inference",
+      "text": "With all the recent quakes,"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I thought a big one"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "had finally hit."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Then outside, I saw"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:7",
+      "original": "",
+      "note": "OCR 出れてる; likely 倒れている (lying/fallen).",
+      "readingStatus": "tentative-inference",
+      "text": "this huge man lying there."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:8",
+      "original": "",
+      "note": "OCR 是体; likely 身体 (body).",
+      "readingStatus": "tentative-inference",
+      "text": "He's a sturdy fellow."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:9",
+      "original": "",
+      "note": "OCR 命に目状; likely 命に別状はない (not life-threatening).",
+      "readingStatus": "tentative-inference",
+      "text": "His life isn't in danger,"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:6:10",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "but..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "So you know him?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Well..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:2",
+      "original": "",
+      "note": "OCR 記量; likely 記憶 (memory).",
+      "readingStatus": "tentative-inference",
+      "text": "To restore his memory..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:3",
+      "original": "",
+      "note": "Medicine/source text is OCR-corrupted; rendered as medicine made from fruit.",
+      "readingStatus": "tentative-inference",
+      "text": "They say medicine made"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:4",
+      "original": "",
+      "note": "OCR 業; likely 実 (fruit).",
+      "readingStatus": "tentative-inference",
+      "text": "from the Tree of Life fruit"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:5",
+      "original": "",
+      "note": "OCR 万病; rendered as cures all illnesses.",
+      "readingStatus": "tentative-inference",
+      "text": "cures every illness."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Maybe it could restore"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:7",
+      "original": "",
+      "note": "OCR 異る; likely 戻る (return).",
+      "readingStatus": "tentative-inference",
+      "text": "his lost memories."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:8",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The Tree of Life..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:9",
+      "original": "",
+      "note": "OCR 業っぱ; likely 実 (fruit).",
+      "readingStatus": "tentative-inference",
+      "text": "I think we picked"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:10",
+      "original": "",
+      "note": "OCR 業; likely fruit.",
+      "readingStatus": "tentative-inference",
+      "text": "its last fruit."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:11",
+      "original": "",
+      "note": "Name transliteration follows project convention.",
+      "readingStatus": "tentative-inference",
+      "text": "Let's go to the hospital"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:12",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "in Riley Village."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:13",
+      "original": "",
+      "note": "OCR 蒸; likely 薬 (medicine).",
+      "readingStatus": "tentative-inference",
+      "text": "They may have medicine!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:7:14",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Right, let's go!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:8:0",
+      "original": "",
+      "note": "OCR 業; likely fruit.",
+      "readingStatus": "tentative-inference",
+      "text": "If it's fruit from the Tree of Life"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:8:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "in Riley Village,"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:9:0",
+      "original": "",
+      "note": "OCR 蒸; likely medicine.",
+      "readingStatus": "tentative-inference",
+      "text": "Is that the medicine"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:9:1",
+      "original": "",
+      "note": "OCR 業; likely fruit.",
+      "readingStatus": "tentative-inference",
+      "text": "made from the Tree of Life fruit?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:9:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Quick, give it to him!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:10:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "W-what happened?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:10:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Where did that man go?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Lafarga!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "You're alive, Lafarga!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Lafarga...?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Who are you?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Huh?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:6",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Come on, it's Hikaru!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:7",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hi-ka-ru!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:8",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I don't know... Who are you?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:9",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Where am I?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:10",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Who am I?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:11",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Lafarga?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:12",
+      "original": "",
+      "note": "OCR 記量; likely 記憶 (memory).",
+      "readingStatus": "tentative-inference",
+      "text": "My memory..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:13",
+      "original": "",
+      "note": "OCR 記量; likely memory.",
+      "readingStatus": "tentative-inference",
+      "text": "Could he have lost it?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:11:14",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "No way!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:12:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Lafarga! Lafarga!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:12:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Ugh..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:12:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Stop, Hikaru!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Here, Lafarga..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:1",
+      "original": "",
+      "note": "OCR 蒸; likely medicine.",
+      "readingStatus": "tentative-inference",
+      "text": "Drink this medicine..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Lafarga, how do you feel?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Hikaru... is that you?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:4",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "You remembered!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:5",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Look, Umi, Fuu!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:6",
+      "original": "",
+      "note": "OCR 洗画; likely 洗脳 (brainwashed).",
+      "readingStatus": "tentative-inference",
+      "text": "See? He wasn't brainwashed!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:7",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Right, Lafarga?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:8",
+      "original": "",
+      "note": "OCR 洗画; likely 洗脳 (brainwashed).",
+      "readingStatus": "tentative-inference",
+      "text": "Brainwashed... yes..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:9",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "That man in the black cloak..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:10",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Zagato...!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:13:11",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Agh! My head...!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:14:0",
+      "original": "",
+      "note": "OCR お基; likely お墓 (grave).",
+      "readingStatus": "tentative-inference",
+      "text": "A grave."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:14:1",
+      "original": "",
+      "note": "OCR 最要の室; likely 最愛の人 (beloved person).",
+      "readingStatus": "tentative-inference",
+      "text": "'My beloved rests here.'"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:14:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "That's what it says."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:15:0",
+      "original": "",
+      "note": "OCR 最要の室; likely 最愛の人 (beloved person).",
+      "readingStatus": "tentative-inference",
+      "text": "'My beloved rests here'..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:16:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It reads,"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:16:1",
+      "original": "",
+      "note": "OCR 最要の室; likely 最愛の人.",
+      "readingStatus": "tentative-inference",
+      "text": "'My beloved rests here.'"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:16:2",
+      "original": "",
+      "note": "OCR お基; likely grave.",
+      "readingStatus": "tentative-inference",
+      "text": "Fresh flowers have been placed"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:16:3",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "in front of the grave."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:16:4",
+      "original": "",
+      "note": "OCR 要された; likely 愛された (beloved).",
+      "readingStatus": "tentative-inference",
+      "text": "They must have been dearly loved."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:17:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A large jar."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:18:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A jar filled with water."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:19:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are two jars."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:19:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Both are filled with water."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:20:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Wow, beautiful!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:21:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "So many lovely flowers."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:21:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Mmm, they smell wonderful!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:22:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The house is surrounded"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:22:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "by beautiful flowers."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:22:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It feels so peaceful here."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:23:0",
+      "original": "",
+      "note": "OCR 買理; likely 料理 (cooking).",
+      "readingStatus": "tentative-inference",
+      "text": "Tools like a kitchen knife"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:23:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "and a ladle are hanging here."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:24:0",
+      "original": "",
+      "note": "OCR 買理; likely 料理 (cooking).",
+      "readingStatus": "tentative-inference",
+      "text": "Kitchen tools"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:24:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "are hanging on the wall."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:25:0",
+      "original": "",
+      "note": "OCR 買理道具; likely cooking utensils.",
+      "readingStatus": "tentative-inference",
+      "text": "Cooking utensils."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:25:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "They're old, but"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:25:2",
+      "original": "",
+      "note": "OCR 機子; likely 様子 (condition).",
+      "readingStatus": "tentative-inference",
+      "text": "they've been carefully used."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:26:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A jar."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:26:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can't tell"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:26:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "what's inside."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:27:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A small jar."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:27:1",
+      "original": "",
+      "note": "OCR 中是; likely 中身 (contents).",
+      "readingStatus": "tentative-inference",
+      "text": "I don't really want"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:27:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to imagine what's inside."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:28:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A jar."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:28:1",
+      "original": "",
+      "note": "OCR 適巻き; likely 遠巻き (from a distance).",
+      "readingStatus": "tentative-inference",
+      "text": "Let's just admire it"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:28:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "from a distance."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:29:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The fireplace is"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:29:1",
+      "original": "",
+      "note": "OCR 和々; likely 燃え (burning).",
+      "readingStatus": "tentative-inference",
+      "text": "burning brightly."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:30:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "An old-fashioned fireplace."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:30:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "But it's been"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:30:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "well cared for."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:31:0",
+      "original": "",
+      "note": "OCR 買理器具; likely 料理器具 (cooking utensils).",
+      "readingStatus": "tentative-inference",
+      "text": "Pots on a shelf. They live"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:31:1",
+      "original": "",
+      "note": "OCR 買衆; likely 質素 (simple/modest).",
+      "readingStatus": "tentative-inference",
+      "text": "a fairly simple life."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:32:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A rather awkward-looking"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:32:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "shelf."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:32:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Maybe it's handmade?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:33:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A rough-hewn shelf."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:33:1",
+      "original": "",
+      "note": "OCR 日■大工; likely 日曜大工 (DIY).",
+      "readingStatus": "tentative-inference",
+      "text": "It has that DIY"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:34:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A handmade shelf."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:34:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It has a certain"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:34:2",
+      "original": "",
+      "note": "OCR rendering is awkward; 'charm' is interpretive.",
+      "readingStatus": "tentative-inference",
+      "text": "charm to it."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:35:0",
+      "original": "",
+      "note": "OCR 医や; likely 暖炉 (fireplace).",
+      "readingStatus": "tentative-inference",
+      "text": "Firewood for the fireplace."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:35:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "It's been split into tiny pieces."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:36:0",
+      "original": "",
+      "note": "OCR 和かい; likely 細かい (small pieces).",
+      "readingStatus": "tentative-inference",
+      "text": "Small pieces of wood"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:36:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "are stored in a wooden box."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:36:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "For the firewood, I suppose."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:37:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Firewood."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:37:1",
+      "original": "",
+      "note": "OCR 和かく; likely 細かく (finely).",
+      "readingStatus": "tentative-inference",
+      "text": "It's been split quite small."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:37:2",
+      "original": "",
+      "note": "OCR 職装; likely 職人 (craftsperson).",
+      "readingStatus": "tentative-inference",
+      "text": "Is the owner a woodworker?"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:38:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Between the beds"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:38:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "is a wooden chair."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:39:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This chair is a little wobbly."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:39:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Of its four legs,"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:39:2",
+      "original": "",
+      "note": "OCR 地; likely 床 (floor).",
+      "readingStatus": "tentative-inference",
+      "text": "one doesn't touch the floor."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:40:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "This chair looks handmade, too."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:40:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Its rough finish"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:40:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "has a warm feel to it."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:41:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "A sturdy, heavy table."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:41:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Flowers sit on top."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:42:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "The flowers in the vase"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:42:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "add a splash of color"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:42:2",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "to the room."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:43:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There are two chairs"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:43:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "at the table, and two beds..."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:44:0",
+      "original": "",
+      "note": "Source amulet acquisition phrase split over two rows; translated as one message.",
+      "readingStatus": "tentative-inference",
+      "text": "Got the Green Rainbow Amulet"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:44:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "obtained!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:45:0",
+      "original": "",
+      "note": "Source amulet acquisition phrase split over two rows; translated as one message.",
+      "readingStatus": "tentative-inference",
+      "text": "Got the Green Rainbow Amulet"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:45:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "obtained!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:46:0",
+      "original": "",
+      "note": "Source amulet acquisition phrase split over two rows; translated as one message.",
+      "readingStatus": "tentative-inference",
+      "text": "Got the Green Rainbow Amulet"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:46:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "obtained!"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:47:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "There's nothing else."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:48:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "I can't find anything else."
+    },
+    {
+      "id": "STAGE39/ST390.MSG:49:0",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "Unfortunately,"
+    },
+    {
+      "id": "STAGE39/ST390.MSG:49:1",
+      "original": "",
+      "note": "",
+      "readingStatus": "glyph-reviewed",
+      "text": "there's nothing here."
+    }
+  ]
+}

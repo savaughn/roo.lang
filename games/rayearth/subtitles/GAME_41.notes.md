@@ -1,0 +1,9 @@
+# GAME_41 translation review — ASR-assisted draft
+
+- Source: cached original `CINEPAK/GAME_41.CPK`, manifest `build/media-cache/imports/7cd73fcb18b3989695b1b6eb.json`, cache key `3d37b2fd05b92b69dcf07467ebe270f3`; image identity `GS-9018 V1.007`; duration 21.01551 s, size 5,685,784 bytes, SHA256 `61ede793c613e4f2fd2154c3852545fa1c69197b01c6da417e83de3c5be53e00`.
+- Audio: extracted from original cached CPK to mono 22,050 Hz PCM `original.wav`; separate mono 16 kHz `speech.wav`.
+- Recognition used cached faster-whisper medium, CPU int8, 2 threads, Japanese word timestamps, no VAD, plus independent English translation pass. One focused Japanese retry covered 11.4–15.0 s. Raw outputs with confidence and word-timing metrics are retained as `asr-ja.json`, `asr-en.json`, and `asr-ja-targeted-retry.json`.
+- Japanese primary pass and focused retry agree on `イノーヴァ!その姿は!`; retry yields phrase/word boundaries at 11.62–14.32 s, which anchor the draft. English pass gives “Innova! That form!” Name is written “Inouva” to match the existing GAME_19 draft, but the raw spelling here differs and normalization remains tentative. The utterance is incomplete; no completion is inferred.
+- The primary Japanese pass also recognizes `行くぞ!マジックナイトども!` at 15.96–17.90 s; English pass agrees on “Let’s go, Magic Knights!” `ども` is brusque/derogatory. The source frame at 16.8 s shows the speaker shouting toward the Magic Knights; the challenge rendering “Here I come, Magic Knights!” is inferred from that context, not official-source verified.
+- The English-only output “Magic Knight” at 0–2 s lacks Japanese transcript support and is left unresolved. This gap is not confirmed silence. Draft timing uses Japanese word/phrase timestamps at nominal 60 Hz, cue 1. Captions meet ASCII, line/byte limits and do not overlap.
+- ASR-assisted draft only; no direct listening, official script comparison, editor synchronization, pack check, emulator test, or hardware test was performed.

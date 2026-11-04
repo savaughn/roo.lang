@@ -1,0 +1,8 @@
+# GAME_33 translation review — ASR-assisted draft
+
+- Source: cached original `CINEPAK/GAME_33.CPK`, manifest `build/media-cache/imports/7cd73fcb18b3989695b1b6eb.json`, cache key `5d42e4bb4fdbb7445c2638f12f76663c`; image identity `GS-9018 V1.007`; manifest duration 13.598367 s, CPK size 3,066,088 bytes.
+- Audio: extracted from original cached CPK to mono 22,050 Hz PCM `original.wav`; separate mono 16 kHz `speech.wav` was used for ASR.
+- Local recognition used cached faster-whisper medium, CPU int8, 2 threads; Japanese word timestamps, no VAD, and independent English translation pass. One targeted Japanese retry covered 3.2–8.1 s. Raw JSON and `avg_logprob`, `no_speech_prob`, word probability/timing metrics are retained in `asr-ja.json`, `asr-en.json`, and `asr-ja-targeted-retry.json`.
+- Japanese primary and targeted passes agree on `私はエヴェロード`. The targeted retry span 4.26–7.56 s is used for draft timing (cue 1, nominal 60 Hz frames 256–454). English ASR has conflicting snippets (“I'm not a robot” and “I'm an E.V.R.O.D.”); the Japanese wording supports only “I am Everoad.”
+- `Everoad` is a tentative phonetic romanization of エヴェロード; no matching official/US script was checked. Later English-pass output at 12.38–13.50 s (“I'm not a robot”) has no Japanese transcript support and is left unresolved rather than timed from English ASR alone. This gap is not confirmed silence.
+- Draft is ASR-assisted and not audio-reviewed. No official script comparison beyond established in-project name usage, editor synchronization, pack check, emulator test, or hardware test was performed. The caption is printable ASCII and within the documented length/line limits.

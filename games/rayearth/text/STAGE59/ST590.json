@@ -1,0 +1,22 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE59/ST590.MSG",
+  "rows": [
+    {
+      "id": "STAGE59/ST590.MSG:0:0",
+      "original": "",
+      "text": "Tree of Life Fruit!",
+      "note": "OCR reads 業; likely 実 (“fruit”).",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE59/ST590.MSG:0:1",
+      "original": "",
+      "text": "Now for the cure-all!",
+      "note": "OCR reads 蒸; likely 薬 (“medicine”).",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

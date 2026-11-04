@@ -1,0 +1,98 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE35/EV0B1.MSG",
+  "rows": [
+    {
+      "id": "STAGE35/EV0B1.MSG:0:0",
+      "file": "STAGE35/EV0B1.MSG",
+      "record": 0,
+      "line": 0,
+      "glyphs": [
+        171,
+        172,
+        173,
+        9,
+        126,
+        174,
+        79
+      ],
+      "original": "",
+      "text": "Magic Knight",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE35/EV0B1.MSG:5:0",
+      "file": "STAGE35/EV0B1.MSG",
+      "record": 5,
+      "line": 0,
+      "glyphs": [
+        70,
+        17,
+        19,
+        31,
+        32,
+        43,
+        4,
+        60,
+        366,
+        3
+      ],
+      "original": "",
+      "text": "We'll just have to",
+      "note": "OCR fragment 知み込む likely represents 忍び込む (sneak in); translation is tentative.",
+      "uncertain": 1,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE35/EV0B1.MSG:5:1",
+      "file": "STAGE35/EV0B1.MSG",
+      "record": 5,
+      "line": 1,
+      "glyphs": [
+        513,
+        160,
+        546,
+        21,
+        29,
+        7,
+        19,
+        14,
+        71,
+        22
+      ],
+      "original": "",
+      "text": "keep asking.",
+      "note": "OCR fragment 知み込む likely represents 忍び込む (sneak in); translation is tentative.",
+      "uncertain": 1,
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE35/EV0B1.MSG:5:2",
+      "file": "STAGE35/EV0B1.MSG",
+      "record": 5,
+      "line": 2,
+      "glyphs": [
+        30,
+        32,
+        461,
+        380,
+        -1,
+        156,
+        27,
+        160,
+        71,
+        17,
+        12
+      ],
+      "original": "",
+      "text": "Let’s come back tomorrow!",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

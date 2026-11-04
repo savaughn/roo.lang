@@ -1,0 +1,407 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE27/EV04C.MSG",
+  "rows": [
+    {
+      "id": "STAGE27/EV04C.MSG:5:0",
+      "original": "",
+      "text": "Hey, you...",
+      "note": "Line trails off in the source.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:1",
+      "original": "",
+      "text": "Why are you here?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:2",
+      "original": "",
+      "text": "Never mind that...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:3",
+      "original": "",
+      "text": "Hey, did Avenir",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:4",
+      "original": "",
+      "text": "go in up ahead?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:5",
+      "original": "",
+      "text": "I don't know. Anyway,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:6",
+      "original": "",
+      "text": "you can't go any farther!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:7",
+      "original": "",
+      "text": "Up there... Never mind.",
+      "note": "Dialogue is elliptical; rendering follows the hesitant exchange. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:8",
+      "original": "",
+      "text": "Um...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:9",
+      "original": "",
+      "text": "A monster's up there!",
+      "note": "OCR reads 凶景; likely 凶暴 (ferocious). Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:10",
+      "original": "",
+      "text": "But...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:11",
+      "original": "",
+      "text": "We...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:12",
+      "original": "",
+      "text": "have to go.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:13",
+      "original": "",
+      "text": "We have to",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:14",
+      "original": "",
+      "text": "save Avenir!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:15",
+      "original": "",
+      "text": "Why?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:16",
+      "original": "",
+      "text": "He's a stranger!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:17",
+      "original": "",
+      "text": "Just leave him!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:18",
+      "original": "",
+      "text": "Why would you",
+      "note": "OCR reads 地人; likely 他人 (someone else/stranger).",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:19",
+      "original": "",
+      "text": "risk yourself so much",
+      "note": "OCR reads 地人; likely 他人 (someone else/stranger).",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:20",
+      "original": "",
+      "text": "for a stranger?",
+      "note": "OCR reads 粧; likely 犠牲 (sacrifice). Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:21",
+      "original": "",
+      "text": "It's no sacrifice to me.",
+      "note": "OCR reads 粧; likely 犠牲; translated idiomatically. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:22",
+      "original": "",
+      "text": "We follow our own will...",
+      "note": "OCR reads 意志; rendering is concise. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:23",
+      "original": "",
+      "text": "That's all.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:24",
+      "original": "",
+      "text": "Even if it means...",
+      "note": "Source is a fragment continued by the next line.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:25",
+      "original": "",
+      "text": "putting yourself in danger?",
+      "note": "OCR reads 色ない; likely 危ない (dangerous).",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:26",
+      "original": "",
+      "text": "Yeah...",
+      "note": "Source is a fragment; rendered as agreement.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:27",
+      "original": "",
+      "text": "I wonder why...",
+      "note": "Source wording is fragmentary; rendered as a hesitant thought.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:28",
+      "original": "",
+      "text": "At first I just wanted",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:29",
+      "original": "",
+      "text": "to go home...",
+      "note": "OCR reads 異る; likely 戻る (return). Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:30",
+      "original": "",
+      "text": "That's what I thought...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:31",
+      "original": "",
+      "text": "But now it's different!",
+      "note": "OCR reads 進う; likely 違う (different).",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:32",
+      "original": "",
+      "text": "I want to save this land",
+      "note": "Source list trails off; retained ellipsis. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:33",
+      "original": "",
+      "text": "and everyone in it!",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:34",
+      "original": "",
+      "text": "I love Cephiro, too.",
+      "note": "Question phrasing is fragmentary in source. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:35",
+      "original": "",
+      "text": "I wonder if I have?",
+      "note": "Question phrasing is fragmentary in source.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:36",
+      "original": "",
+      "text": "Sorry.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:37",
+      "original": "",
+      "text": "Even if I say this to you,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:38",
+      "original": "",
+      "text": "you probably don't get it.",
+      "note": " Reviewed for width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:39",
+      "original": "",
+      "text": "Thanks for caring.",
+      "note": "OCR reads 心記; likely 心配 (worry). Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:40",
+      "original": "",
+      "text": "But we'll be fine...",
+      "note": "Source trails off.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:41",
+      "original": "",
+      "text": "Could you move aside?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:42",
+      "original": "",
+      "text": "Take me with you!",
+      "note": "Source starts with a pause; retained ellipsis. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:43",
+      "original": "",
+      "text": "No! It's too dangerous!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:44",
+      "original": "",
+      "text": "Why can you go",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:45",
+      "original": "",
+      "text": "but I can't?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:46",
+      "original": "",
+      "text": "Um...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:47",
+      "original": "",
+      "text": "It's really scary, you know?",
+      "note": "OCR is slightly garbled; translated from emphatic wording. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:48",
+      "original": "",
+      "text": "But I...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:49",
+      "original": "",
+      "text": "have something I need",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:50",
+      "original": "",
+      "text": "to do!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:51",
+      "original": "",
+      "text": "There's a story here.",
+      "note": "OCR reads ワケあり; rendered as implying a backstory. Reviewed for width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:52",
+      "original": "",
+      "text": "What's your name?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:53",
+      "original": "",
+      "text": "Uh... I-I'm Alto.",
+      "note": "Stammer is preserved; name reading follows source OCR.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:54",
+      "original": "",
+      "text": "Alto, huh...",
+      "note": "Line trails off.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:55",
+      "original": "",
+      "text": "All right, let's go together!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV04C.MSG:5:56",
+      "original": "",
+      "text": "Thank you!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}

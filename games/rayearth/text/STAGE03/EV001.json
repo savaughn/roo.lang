@@ -1,0 +1,238 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE03/EV001.MSG",
+  "rows": [
+    {
+      "id": "STAGE03/EV001.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Glyphs visually reviewed; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 0,
+      "line": 0
+    },
+    {
+      "id": "STAGE03/EV001.MSG:1:0",
+      "original": "",
+      "text": "too",
+      "note": "Glyphs visually reviewed; this isolated particle is translated tentatively as “too.”",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 1,
+      "line": 0
+    },
+    {
+      "id": "STAGE03/EV001.MSG:3:0",
+      "original": "",
+      "text": "ke",
+      "note": "Glyph bitmap resembles け, but this isolated fragment is contextually unclear; English rendering is tentative.",
+      "readingStatus": "ocr-draft",
+      "file": "STAGE03/EV001.MSG",
+      "record": 3,
+      "line": 0,
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV001.MSG:4:0",
+      "original": "",
+      "text": "!!",
+      "note": "The source bitmap contains a double exclamation; OCR draft showed one.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 4,
+      "line": 0,
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:0",
+      "original": "",
+      "text": "Heh...",
+      "note": "Glyphs visually reviewed; OCR punctuation normalized to an ellipsis.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 0,
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:1",
+      "original": "",
+      "text": "With her last strength,",
+      "note": "Glyphs visually reviewed; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 1,
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:2",
+      "original": "",
+      "text": "she summoned the fabled \"",
+      "note": "The source uses the following control to insert a name. The verb moves ahead of the name for English.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 2
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:3",
+      "original": "",
+      "text": "”",
+      "note": "Closing quote preserved; Japanese object particle is carried by the translated sentence.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 3
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:4",
+      "original": "",
+      "text": "from another world...",
+      "note": "Glyph review corrects OCR 長世界 to 異世界; tentative final ellipsis/questioning cadence retained. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 4,
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:5",
+      "original": "",
+      "text": "The legend came true.",
+      "note": "Glyphs visually reviewed; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 5
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:6",
+      "original": "",
+      "text": "I never imagined it.",
+      "note": "Glyphs visually reviewed; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 6
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:7",
+      "original": "",
+      "text": "Fear nothing.",
+      "note": "Glyph review corrects OCR 楽ずる to 恐れる.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 7,
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:8",
+      "original": "",
+      "text": "They are still children.",
+      "note": "Glyphs visually reviewed; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 8
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:9",
+      "original": "",
+      "text": "They can't save her,",
+      "note": "Glyph review corrects OCR 散う to 救う; name spelling is a draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 9,
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:10",
+      "original": "",
+      "text": "let alone become a true “",
+      "note": "Opening quote preserved for the source name.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 10,
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:11",
+      "original": "",
+      "text": "”",
+      "note": "Closing quote preserved; continuation is rendered in the next source run.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 11
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:12",
+      "original": "",
+      "text": "they will never manage that.",
+      "note": "Glyphs visually reviewed; rendered as the continuation of the preceding sentence.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 12,
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:13",
+      "original": "",
+      "text": "Hah.",
+      "note": "Source glyphs read は。, but the isolated interjection is contextually uncertain.",
+      "readingStatus": "ocr-draft",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 13
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:14",
+      "original": "",
+      "text": "Still, we would be fools",
+      "note": "Glyphs visually reviewed; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 14
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:15",
+      "original": "",
+      "text": "to let our guard down",
+      "note": "Glyphs visually reviewed; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 15
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:16",
+      "original": "",
+      "text": "and underestimate them.",
+      "note": "Glyphs visually reviewed; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 16
+    },
+    {
+      "id": "STAGE03/EV001.MSG:5:17",
+      "original": "",
+      "text": "As you command.",
+      "note": "Glyph review corrects OCR 温り to 通り.",
+      "readingStatus": "glyph-reviewed",
+      "file": "STAGE03/EV001.MSG",
+      "record": 5,
+      "line": 17,
+      "uncertain": 1
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE09/EV02A.MSG",
+  "rows": [
+    {
+      "id": "STAGE09/EV02A.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:5:0",
+      "original": "",
+      "text": "M-m-m...",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:5:1",
+      "original": "",
+      "text": "?!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:5:2",
+      "original": "",
+      "text": "The ones from the legend!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:5:3",
+      "original": "",
+      "text": "You’ll fight a monster?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:5:4",
+      "original": "",
+      "text": "In that cave?!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:5:5",
+      "original": "",
+      "text": "You can't be serious!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:6:0",
+      "original": "",
+      "text": "W-what was that about?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE09/EV02A.MSG:6:1",
+      "original": "",
+      "text": "Who knows?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

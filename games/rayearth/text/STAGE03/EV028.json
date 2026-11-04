@@ -1,0 +1,202 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE03/EV028.MSG",
+  "rows": [
+    {
+      "id": "STAGE03/EV028.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Source title read from local glyph bitmaps; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:1:0",
+      "original": "",
+      "text": "too",
+      "note": "Fragmentary source text; translated as written.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:3:0",
+      "original": "",
+      "text": "?",
+      "note": "Glyph is unclear in the local bitmap; reading and translation are uncertain.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV028.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "Punctuation preserved.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:0",
+      "original": "",
+      "text": "Lord Zagato...",
+      "note": "Corrected OCR 機 to 様 from the local glyph/context; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:1",
+      "original": "",
+      "text": "I beg your forgiveness...",
+      "note": "Corrected OCR 択 to 訳 from the phrase and local glyph context; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:2",
+      "original": "",
+      "text": "But this time...",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:3",
+      "original": "",
+      "text": "I let my guard down.",
+      "note": "Japanese read from local glyphs; English is a translation draft. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:4",
+      "original": "",
+      "text": "Next time, I swear...",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:5",
+      "original": "",
+      "text": "There will be no next time.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:6",
+      "original": "",
+      "text": "No! Lord Zagato...",
+      "note": "Corrected OCR 機 to 様 from the local glyph/context; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:7",
+      "original": "",
+      "text": "Please!",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:8",
+      "original": "",
+      "text": "Give me one more chance!",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:9",
+      "original": "",
+      "text": "... ... ...",
+      "note": "Ellipsis glyphs preserved as pauses.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE03/EV028.MSG:5:10",
+      "original": "",
+      "text": "Lord Zagato!",
+      "note": "Corrected OCR 機 to 様 from the local glyph/context; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:6:0",
+      "original": "",
+      "text": "Noooo!",
+      "note": "Japanese exclamation read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:7:0",
+      "original": "",
+      "text": "Stay there for a while,",
+      "note": "Japanese read from local glyphs; English continues in the next source run.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:7:1",
+      "original": "",
+      "text": "and behave yourself.",
+      "note": "Japanese read from local glyphs; English completes the previous source run.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:7:2",
+      "original": "",
+      "text": "Heh heh heh...",
+      "note": "Japanese laugh read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV028.MSG:8:0",
+      "original": "",
+      "text": "Pathetic, Alcyone.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:8:1",
+      "original": "",
+      "text": "To lose to those",
+      "note": "Japanese read from local glyphs; English continues in the next source runs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:8:2",
+      "original": "",
+      "text": "kids, of all people.",
+      "note": "Japanese read from local glyphs; English completes the previous source runs.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:8:3",
+      "original": "",
+      "text": "Zagato, let me go.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:8:4",
+      "original": "",
+      "text": "Those big sisters...",
+      "note": "Japanese read from local glyphs; English continues in the next source run. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE03/EV028.MSG:8:5",
+      "original": "",
+      "text": "I'd like to play with them.",
+      "note": "Japanese read from local glyphs; English completes the previous source run. Revised for the dialogue box or adjacent line.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE03/EV028.MSG:9:0",
+      "original": "",
+      "text": "...Very well, Ascot.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    }
+  ]
+}

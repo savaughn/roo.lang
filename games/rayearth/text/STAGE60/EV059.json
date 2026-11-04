@@ -1,0 +1,43 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE60/EV059.MSG",
+  "rows": [
+    {
+      "id": "STAGE60/EV059.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Title fragment.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE60/EV059.MSG:5:0",
+      "original": "",
+      "text": "I’ll never forgive you!",
+      "note": "Dialectal 「ゆるさへん」 means “won’t forgive.”",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE60/EV059.MSG:5:1",
+      "original": "",
+      "text": "You lot,",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE60/EV059.MSG:5:2",
+      "original": "",
+      "text": "say what you like,",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE60/EV059.MSG:5:3",
+      "original": "",
+      "text": "I’ll never forgive you!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

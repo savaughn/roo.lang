@@ -1,0 +1,64 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE27/EV0A3.MSG",
+  "rows": [
+    {
+      "id": "STAGE27/EV0A3.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE27/EV0A3.MSG:5:0",
+      "original": "",
+      "text": "Fuu, within you",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE27/EV0A3.MSG:5:1",
+      "original": "",
+      "text": "a voice calls up new power.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE27/EV0A3.MSG:5:2",
+      "original": "",
+      "text": "You can hear it, can't you?",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE27/EV0A3.MSG:5:3",
+      "original": "",
+      "text": "The spell, Call of the Wind!",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE27/EV0A3.MSG:5:4",
+      "original": "",
+      "text": "It damages foes",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE27/EV0A3.MSG:5:5",
+      "original": "",
+      "text": "and lets you retrieve",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE27/EV0A3.MSG:5:6",
+      "original": "",
+      "text": "things out of reach.",
+      "note": "English draft from Japanese extraction. OCR corrections inferred from context.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

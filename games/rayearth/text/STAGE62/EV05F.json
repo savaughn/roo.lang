@@ -1,0 +1,36 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE62/EV05F.MSG",
+  "rows": [
+    {
+      "id": "STAGE62/EV05F.MSG:5:0",
+      "original": "",
+      "text": "Umi, Fuu!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE62/EV05F.MSG:5:1",
+      "original": "",
+      "text": "This time, we’ll",
+      "note": "OCR is uncertain; “this time” is the likely reading.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE62/EV05F.MSG:5:2",
+      "original": "",
+      "text": "save Nero!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE62/EV05F.MSG:5:3",
+      "original": "",
+      "text": "Yeah!",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

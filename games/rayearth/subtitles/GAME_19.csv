@@ -1,0 +1,20 @@
+id,japanese,english,note,cue,start,end
+game19_001,もう、やめよう、カルディナ,"Let's stop, Caldina.","ASR-assisted; name normalization. The intended nuance may be “stop this,” context unverified.",1,0,180
+game19_002,ちきしょ、ちきしょ、ちきしょ,Damn it! Damn it!|Damn it!,ASR-assisted; repeated exclamation.,1,210,450
+game19_003,仲良くしよう,Let's make peace.,ASR-assisted. Literal sense: let us get along.,1,498,600
+game19_004,アスコットの言葉を思い出して,Remember what|Ascot said.,ASR-assisted; translation pass independently returned the same meaning.,1,600,720
+game19_005,そんな、そんな!,No...|it can't be!,ASR-assisted; independent pass says “No way!”,1,1788,1848
+game19_006,今の魔法は、あそこよ!誰?,That magic...|over there! Who?,ASR-assisted; あそこよ retained. Final “who?” subject and speaker boundary uncertain.,1,1962,2142
+game19_007,私は神官ザガート様の副官…イノーバ,"I am Inouva,|Lord Zagato's lieutenant.",ASR output is garbled (私を新刊…インファン). Correction to 神官 and name/role inferred from context; compare US version before locking.,1,2316,2520
+game19_008,どうして、どうして殺したんだ!,Why? Why did you|kill them?,ASR-assisted. Object is implicit; English plural neutralizes unspecified referent.,1,2520,2748
+game19_009,もう役に立たない。,They are no longer|useful.,ASR-assisted; referent unspecified.,1,2790,2922
+game19_010,だから排除したまで。,I simply|eliminated them.,ASR-assisted; wording naturalized.,1,2922,3006
+game19_011,不福か?,Do you object?,"ASR gives 不福か; likely 不服か (“object / dissatisfied?”), character correction inferred.",1,3006,3084
+game19_012,許せない!許せない!,I will never|forgive you!,ASR-assisted; repetition consolidated.,1,3138,3360
+game19_013,炎の!,Flame!,"ASR-assisted, short invocation; exact attack phrase uncertain. Retry focused elsewhere at 70–80s.",1,3678,3750
+game19_014,なんだそれは。,What is that?,ASR-assisted.,1,4014,4116
+game19_015,それがマジックナイトの力か。,Is that the power|of the Magic Knights?,ASR-assisted; number normalized to group.,1,4116,4260
+game19_016,そんな!,No...,ASR-assisted; clipped exclamation.,1,4296,4356
+game19_017,マジナルナイト、未熟!,"Magic Knights,|still inexperienced!",Focused retry at 73.14–75.0 s confirms 未熟 (“inexperienced/immature”). Name phrase ASR phonetic; normalization and insult nuance are draft.,1,4386,4530
+game19_018,アスコット!,Ascot!,Focused retry at 76.7–77.62 s supports アスコット; name normalization.,1,4602,4657
+game19_019,カルディナ!,Caldina!,Focused retry at 78.28–78.96 s supports カルディナ; name normalization.,1,4697,4746

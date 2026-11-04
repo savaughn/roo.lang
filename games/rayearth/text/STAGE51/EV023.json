@@ -1,0 +1,22 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE51/EV023.MSG",
+  "rows": [
+    {
+      "id": "STAGE51/EV023.MSG:5:0",
+      "original": "",
+      "text": "I'll heal later",
+      "note": "",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "STAGE51/EV023.MSG:5:1",
+      "original": "",
+      "text": "with magic!",
+      "note": "OCR 「回世真法」 likely 「回復魔法」 (healing magic); source is uncertain.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

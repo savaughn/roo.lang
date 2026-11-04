@@ -1,0 +1,25 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE45/EV082.MSG",
+  "rows": [
+    {
+      "id": "STAGE45/EV082.MSG:0:0",
+      "file": "STAGE45/EV082.MSG",
+      "record": 0,
+      "line": 0,
+      "glyphs": [
+        160,
+        46,
+        31,
+        12
+      ],
+      "original": "",
+      "text": "Look!",
+      "note": "English is a translation draft; original glyphs have not yet been visually checked.",
+      "uncertain": 0,
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

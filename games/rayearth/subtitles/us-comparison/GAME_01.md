@@ -1,0 +1,7 @@
+# GAME_01 US localization comparison
+
+US `CINEPAK/GAME_01.CPK` is a sampled high-confidence match for JP `GAME_01.CPK`: equal 14.564989 s duration and sampled aHash Hamming 0 at 10/50/90%; this is not exhaustive frame identity. US CPK SHA-256: `dbd4b634062432f28f0781eeac99aa7a00818f0f0d84e080f0069f4322360ee5`. Native decoded 22,050 Hz mono s16le audio differs (JP `72c4a6120da60c658e116775599dcdfa5690aa8040428f2309d9cb9b56f72089`; US `b7fe03fa987ae819a2160e540d116f1c9d59a338f039052aba2b5af84e58a304`).
+
+No user-confirmed English meaning is documented in the current GAME_01 CSV/build README; both rows remain drafts. US ASR’s opening “This land, this place, the Dark Tide must be quelled” broadly shares the world-threat stakes but is a substantial localization rephrase, not a replacement for the Japanese-derived “Please save this world.”
+
+Flag `game01_002` for Japanese particle/continuation review. Raw JP ASR recognizes `伝説のマジックナイトたちを…`; existing English renders it as a direct address and the current note already flags `を` vs vocative `よ`. The US line “I must call them” is compatible with an object/invocation interpretation but cannot establish the Japanese particle or missing predicate. Preserve current draft pending source review; do not back-translate the US sentence. No replacement rows proposed. No direct listening, official-source verification, or production/editor change was performed. Full raw ASR metrics/comparison are under `build/rayearth-us-comparison/GAME_01/`.

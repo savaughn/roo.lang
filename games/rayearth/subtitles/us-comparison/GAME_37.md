@@ -1,0 +1,7 @@
+# GAME_37 US localization comparison
+
+Scene match is close but not frame-exact: sampled aHash distances 2/8/4, with Japanese duration 77.083594 s and US 77.299955 s (+0.216361 s). Account for this offset/edit variation when comparing phrase times. US CPK SHA-256: `16163be0358f42f27022b0d81766f73ae2c3f4c30663b24bc14c44e0b862888f`. Inventory PCM evidence reports different JP/US audio hashes; source US track rate is 22,050 Hz while the JP comparison lane is 22,047 Hz.
+
+US dialogue addresses the Magic Knights plural and calls Clef; this supports existing tentative `グル!` → “Clef!” normalization, though the opening US segment has high no_speech_prob. Japanese-only line `あなたたちは、エメロード姫と一緒に生きているのだ` has collapsed JP word timings. Nearby US says Hikaru/Umi/Fu fulfilled what was asked; it does not say they live with Princess Emeraude. Treat existing `game37_008` as high risk pending Japanese review; do not replace it with the US line or state that localization reinterprets it as established fact.
+
+Later US dialogue about strength/remembrance shares themes with Japanese body/heart/will fragments but expands and reorganizes them. It does not verify the exact Japanese fragments. Ending “But Emerald!” supports the addressee but not exact Japanese phonetics or spelling. No Japanese replacements are proposed. This does not confirm silence. No full JP rerun, listening, official check, or production/editor changes were made. Full evidence and raw metrics are in `build/rayearth-us-comparison/GAME_37/`.

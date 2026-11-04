@@ -1,0 +1,3200 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE13/ST130.MSG",
+  "rows": [
+    {
+      "id": "STAGE13/ST130.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Matches the shared Magic Knight glyph sequence.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:5:0",
+      "original": "",
+      "text": "This is Tafron Village.",
+      "note": "Place-name romanization is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:5:1",
+      "original": "",
+      "text": "I'm a fisherman.",
+      "note": "OCR source is heavily corrupted; fisherman inferred from the sea and fishing context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:5:2",
+      "original": "",
+      "text": "Lately, when I go out to sea,",
+      "note": "OCR ※ likely means 海. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:5:3",
+      "original": "",
+      "text": "I can't catch a thing.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:5:4",
+      "original": "",
+      "text": "What in the world happened?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:6:0",
+      "original": "",
+      "text": "Even when the boats go out,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:6:1",
+      "original": "",
+      "text": "they come back empty. Then,",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:6:2",
+      "original": "",
+      "text": "a huge whirlpool has formed.",
+      "note": "OCR 鍋巻き likely 渦巻き.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:6:3",
+      "original": "",
+      "text": "Even if we try to go out to sea,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:6:4",
+      "original": "",
+      "text": "the waves shove us right back.",
+      "note": "OCR 押し異 likely 押し戻され.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:6:5",
+      "original": "",
+      "text": "What on earth is going on?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:0",
+      "original": "",
+      "text": "From the northern cliff,",
+      "note": "OCR 単壁 is unclear; cliff is inferred.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:1",
+      "original": "",
+      "text": "there's an island out there.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:2",
+      "original": "",
+      "text": "It's made of ice.",
+      "note": "OCR 米 is interpreted as 氷 from context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:3",
+      "original": "",
+      "text": "A giant sleeps beneath it.",
+      "note": "OCR 巨大な色 is unresolved; rendered neutrally. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:4",
+      "original": "",
+      "text": "That is the old legend.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:5",
+      "original": "",
+      "text": "So the story goes.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:6",
+      "original": "",
+      "text": "A giant being...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:7",
+      "original": "",
+      "text": "Could that be what Clef meant,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:8",
+      "original": "",
+      "text": "the Mashin sleeping in the sea?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:9",
+      "original": "",
+      "text": "If so, then we must",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:10",
+      "original": "",
+      "text": "go to that island of ice",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:7:11",
+      "original": "",
+      "text": "and find out.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:0",
+      "original": "",
+      "text": "From the northern cliff,",
+      "note": "OCR 単壁 is unclear; cliff is inferred.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:1",
+      "original": "",
+      "text": "there's an island out there.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:2",
+      "original": "",
+      "text": "It's made of ice.",
+      "note": "OCR 米 is interpreted as 氷 from context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:3",
+      "original": "",
+      "text": "A giant sleeps beneath it.",
+      "note": "OCR 巨大な色 is unresolved; rendered neutrally. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:4",
+      "original": "",
+      "text": "That is the old legend.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:5",
+      "original": "",
+      "text": "So the story goes.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:6",
+      "original": "",
+      "text": "Anyway, to get there,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:7",
+      "original": "",
+      "text": "we have to learn to swim,",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:8:8",
+      "original": "",
+      "text": "or we're stuck here.",
+      "note": "OCR 提認 is uncertain; paraphrased. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:9:0",
+      "original": "",
+      "text": "From the northern cliff,",
+      "note": "OCR 単壁 is unclear; cliff is inferred.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:9:1",
+      "original": "",
+      "text": "there's an island out there.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:9:2",
+      "original": "",
+      "text": "It's made of ice.",
+      "note": "OCR 米 is interpreted as 氷 from context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:9:3",
+      "original": "",
+      "text": "A giant sleeps beneath it.",
+      "note": "OCR 巨大な色 is unresolved; rendered neutrally. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:9:4",
+      "original": "",
+      "text": "That is the old legend.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:9:5",
+      "original": "",
+      "text": "So the story goes.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:10:0",
+      "original": "",
+      "text": "Until a little while ago, the sea",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:10:1",
+      "original": "",
+      "text": "was calm and peaceful...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:11:0",
+      "original": "",
+      "text": "A girl named Sera lives on the hill",
+      "note": "OCR 目 is unclear; hill/location inferred.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:11:1",
+      "original": "",
+      "text": "at the edge of the village.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:11:2",
+      "original": "",
+      "text": "She keeps a strange creature",
+      "note": "OCR 思体 likely 正体.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:11:3",
+      "original": "",
+      "text": "as a pet. It is terrifying.",
+      "note": "OCR 飼って is a straightforward reading.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:11:4",
+      "original": "",
+      "text": "It gives me the creeps!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:12:0",
+      "original": "",
+      "text": "Is this the empty house?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:12:1",
+      "original": "",
+      "text": "A man named Kartas",
+      "note": "Place-name romanization is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:12:2",
+      "original": "",
+      "text": "a remarkably skilled wizard",
+      "note": "OCR 晩きき likely 腕きき; ※師 title uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:12:3",
+      "original": "",
+      "text": "used to live here.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:12:4",
+      "original": "",
+      "text": "Kartas lived over the hill,",
+      "note": "OCR 目 is unclear; location wording provisional. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:12:5",
+      "original": "",
+      "text": "and often looked after Sera.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:12:6",
+      "original": "",
+      "text": "I remember that.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:13:0",
+      "original": "",
+      "text": "Is this the empty house?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:13:1",
+      "original": "",
+      "text": "A man named Kartas",
+      "note": "Place-name romanization is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:13:2",
+      "original": "",
+      "text": "a remarkably skilled wizard",
+      "note": "OCR 晩きき likely 腕きき; ※師 title uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:13:3",
+      "original": "",
+      "text": "used to live here.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:13:4",
+      "original": "",
+      "text": "Who knows?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:13:5",
+      "original": "",
+      "text": "I know he left the village,",
+      "note": "OCR 提か likely 確か.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:13:6",
+      "original": "",
+      "text": "but who knows where he went?",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:14:0",
+      "original": "",
+      "text": "Oh, Kartas...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:14:1",
+      "original": "",
+      "text": "He lived in the next village?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:15:0",
+      "original": "",
+      "text": "Mom says",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:15:1",
+      "original": "",
+      "text": "I should not play with Sera,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:15:2",
+      "original": "",
+      "text": "but...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:15:3",
+      "original": "",
+      "text": "Sera lost both her parents",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:15:4",
+      "original": "",
+      "text": "died.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:15:5",
+      "original": "",
+      "text": "I feel so sorry for her.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:16:0",
+      "original": "",
+      "text": "The sea is so rough,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:16:1",
+      "original": "",
+      "text": "I cannot swim in it at all.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:17:0",
+      "original": "",
+      "text": "You learned to swim",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:17:1",
+      "original": "",
+      "text": "in this rough sea?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:17:2",
+      "original": "",
+      "text": "Amazing!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:18:0",
+      "original": "",
+      "text": "Dark skies and rough seas...",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:18:1",
+      "original": "",
+      "text": "monsters stir in this world.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:18:2",
+      "original": "",
+      "text": "What has become of everything?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:18:3",
+      "original": "",
+      "text": "They say something happened",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:18:4",
+      "original": "",
+      "text": "to Princess Emeraude.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:18:5",
+      "original": "",
+      "text": "Could it really be true?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:18:6",
+      "original": "",
+      "text": "N-no, surely not.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:0",
+      "original": "",
+      "text": "Hey, ladies!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:1",
+      "original": "",
+      "text": "Hello.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:2",
+      "original": "",
+      "text": "We meet again.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:3",
+      "original": "",
+      "text": "Are you traveling too?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:4",
+      "original": "",
+      "text": "Something like that.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:5",
+      "original": "",
+      "text": "If we are headed the same way,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:6",
+      "original": "",
+      "text": "I wanted to ask you along,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:7",
+      "original": "",
+      "text": "but...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:8",
+      "original": "",
+      "text": "Hikaru, our journey is",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:9",
+      "original": "",
+      "text": "to save this world.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:10",
+      "original": "",
+      "text": "It is a life-or-death quest.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:11",
+      "original": "",
+      "text": "Yes.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:12",
+      "original": "",
+      "text": "We cannot drag along",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:13",
+      "original": "",
+      "text": "a boy we barely know.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:14",
+      "original": "",
+      "text": "I know.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:15",
+      "original": "",
+      "text": "Maybe we will meet again",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:16",
+      "original": "",
+      "text": "somewhere!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:17",
+      "original": "",
+      "text": "(T-together?!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:19:18",
+      "original": "",
+      "text": "What a ridiculous thought!)",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:20:0",
+      "original": "",
+      "text": "Hey, you look well.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:20:1",
+      "original": "",
+      "text": "You do too!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:21:0",
+      "original": "",
+      "text": "At the foot of the eastern mountain",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:21:1",
+      "original": "",
+      "text": "there's a nearby village.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:21:2",
+      "original": "",
+      "text": "row across the sea to get there.",
+      "note": "OCR 窓って likely 渡って.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:21:3",
+      "original": "",
+      "text": "But the sea is so rough now,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:21:4",
+      "original": "",
+      "text": "we cannot make the trip.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:0",
+      "original": "",
+      "text": "They say all around this world",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:1",
+      "original": "",
+      "text": "Rainbow Amulets are hidden!",
+      "note": "Item name capitalization is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:2",
+      "original": "",
+      "text": "Red, orange, yellow, green,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:3",
+      "original": "",
+      "text": "blue, indigo, violet...",
+      "note": "The color glyph/reading is uncertain in source.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:4",
+      "original": "",
+      "text": "each is a different stone!",
+      "note": "OCR 無く likely 違う.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:5",
+      "original": "",
+      "text": "If you collect them all,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:6",
+      "original": "",
+      "text": "something good may happen...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:22:7",
+      "original": "",
+      "text": "Do you believe it?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:0",
+      "original": "",
+      "text": "Oh no!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:1",
+      "original": "",
+      "text": "I cannot believe you found me.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:2",
+      "original": "",
+      "text": "I am hiding here, you know.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:3",
+      "original": "",
+      "text": "Don't tell Mom, okay?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:4",
+      "original": "",
+      "text": "Promise? Promise?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:5",
+      "original": "",
+      "text": "I will give you this, please!",
+      "note": "Source meaning is fragmentary; translated as a request tied to the item.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:6",
+      "original": "",
+      "text": "Got the Purple Rainbow Amulet!",
+      "note": "Item name is provisional. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:23:7",
+      "original": "",
+      "text": "Obtained!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:24:0",
+      "original": "",
+      "text": "So peaceful. And cool, too.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:24:1",
+      "original": "",
+      "text": "Mom sends me on no errands.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:0",
+      "original": "",
+      "text": "Everyone talks ill of him,",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:1",
+      "original": "",
+      "text": "but this Jimny",
+      "note": "Creature/name romanization is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:2",
+      "original": "",
+      "text": "is a gentle, good boy.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:3",
+      "original": "",
+      "text": "Why",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:4",
+      "original": "",
+      "text": "will nobody understand?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:5",
+      "original": "",
+      "text": "His name is Jimny,",
+      "note": "Creature/name romanization is provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:6",
+      "original": "",
+      "text": "this little guy...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:7",
+      "original": "",
+      "text": "He is cute!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:8",
+      "original": "",
+      "text": "Huh...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:9",
+      "original": "",
+      "text": "Oh, thank you!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:10",
+      "original": "",
+      "text": "No one has ever said that to me",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:25:11",
+      "original": "",
+      "text": "before...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:26:0",
+      "original": "",
+      "text": "Thank you.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:26:1",
+      "original": "",
+      "text": "You look at Jimny",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:26:2",
+      "original": "",
+      "text": "with an open heart...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:26:3",
+      "original": "",
+      "text": "That makes me so happy!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:27:0",
+      "original": "",
+      "text": "Gubii...",
+      "note": "Creature vocalization rendered phonetically.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:28:0",
+      "original": "",
+      "text": "You mastered the Water Surge,",
+      "note": "The magic name 水流超波新 is uncertain; transliteration/meaning provisional.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:28:1",
+      "original": "",
+      "text": "didn't you?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:28:2",
+      "original": "",
+      "text": "Keep at it!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:29:0",
+      "original": "",
+      "text": "Sera?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:29:1",
+      "original": "",
+      "text": "That girl cannot be our friend!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:29:2",
+      "original": "",
+      "text": "She keeps a strange animal",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:29:3",
+      "original": "",
+      "text": "as a pet, after all.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:30:0",
+      "original": "",
+      "text": "Sera?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:30:1",
+      "original": "",
+      "text": "That girl cannot be our friend!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:30:2",
+      "original": "",
+      "text": "Everyone says it is a monster,",
+      "note": "Fragment continues beyond this assigned source range.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:30:3",
+      "original": "",
+      "text": "I tell her to let it go,",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:30:4",
+      "original": "",
+      "text": "she won’t listen at all.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:30:5",
+      "original": "",
+      "text": "What a brat!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:31:0",
+      "original": "",
+      "text": "Sera has always been",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:31:1",
+      "original": "",
+      "text": "a quiet, well-behaved girl.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:31:2",
+      "original": "",
+      "text": "Until recently, she had",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:31:3",
+      "original": "",
+      "text": "ordinary animals as pets...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:31:4",
+      "original": "",
+      "text": "I do feel sorry for her,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:31:5",
+      "original": "",
+      "text": "but keeping that monster",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:31:6",
+      "original": "",
+      "text": "is just too much...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:32:0",
+      "original": "",
+      "text": "I am",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:32:1",
+      "original": "",
+      "text": "the elder of Tafron Village.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:32:2",
+      "original": "",
+      "text": "Travelers, if there is",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:32:3",
+      "original": "",
+      "text": "anything you do not understand,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:32:4",
+      "original": "",
+      "text": "please ask me anything.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:0",
+      "original": "",
+      "text": "I am",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:1",
+      "original": "",
+      "text": "the elder of Tafron Village.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:2",
+      "original": "",
+      "text": "Travelers, if there is",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:3",
+      "original": "",
+      "text": "anything you do not understand,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:4",
+      "original": "",
+      "text": "please ask me anything.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:5",
+      "original": "",
+      "text": "Hmm, Kartas, you say?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:6",
+      "original": "",
+      "text": "But he left quietly,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:7",
+      "original": "",
+      "text": "without telling anyone.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:8",
+      "original": "",
+      "text": "I don’t think he went",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:33:9",
+      "original": "",
+      "text": "very far, though.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:34:0",
+      "original": "",
+      "text": "I am",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:34:1",
+      "original": "",
+      "text": "the elder of Tafron Village.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:34:2",
+      "original": "",
+      "text": "Kartas went to the next village?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:34:3",
+      "original": "",
+      "text": "Ah, I see.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:35:0",
+      "original": "",
+      "text": "Sera’s old pet",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:35:1",
+      "original": "",
+      "text": "drowned in the sea.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:35:2",
+      "original": "",
+      "text": "Kartas left the village",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:35:3",
+      "original": "",
+      "text": "soon after that.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:0",
+      "original": "",
+      "text": "Cross to that rocky island?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:1",
+      "original": "",
+      "text": "Even boats get pushed back!",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:2",
+      "original": "",
+      "text": "An ordinary swimmer would",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:3",
+      "original": "",
+      "text": "get swept away and drown.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:4",
+      "original": "",
+      "text": "Wait... hold on...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:5",
+      "original": "",
+      "text": "A man once lived here",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:6",
+      "original": "",
+      "text": "until recently—Kartas. If he swims,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:36:7",
+      "original": "",
+      "text": "he might get past the rapids.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:37:0",
+      "original": "",
+      "text": "Hey there, girls.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:37:1",
+      "original": "",
+      "text": "Did you find Kartas?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:38:0",
+      "original": "",
+      "text": "The sea.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:38:1",
+      "original": "",
+      "text": "A strange island lies in the distance.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:39:0",
+      "original": "",
+      "text": "Beyond the rough sea,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:39:1",
+      "original": "",
+      "text": "I can see a large rocky island.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:39:2",
+      "original": "",
+      "text": "What a sinister-looking island!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:40:0",
+      "original": "",
+      "text": "The sea is hardly",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:40:1",
+      "original": "",
+      "text": "calm... and the sky",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:40:2",
+      "original": "",
+      "text": "is covered in black clouds.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:41:0",
+      "original": "",
+      "text": "Flowers are blooming on the hill.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:41:1",
+      "original": "",
+      "text": "How pretty!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:42:0",
+      "original": "",
+      "text": "Pretty flowers are blooming.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:43:0",
+      "original": "",
+      "text": "Petals sway in the breeze,",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:43:1",
+      "original": "",
+      "text": "it has a charm beyond words.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:44:0",
+      "original": "",
+      "text": "Pretty flowers are blooming.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:44:1",
+      "original": "",
+      "text": "Sera's old pet's grave...?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. The final word is お墓 (grave), misread by OCR. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:45:0",
+      "original": "",
+      "text": "“The second-best in the world:",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:45:1",
+      "original": "",
+      "text": "a swordsman's hall with heart.\"",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. The bitmap reads 剣士 (swordsman); OCR shows 前師. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:45:2",
+      "original": "",
+      "text": "That’s what the sign says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:46:0",
+      "original": "",
+      "text": "“The second-best in the world:",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:46:1",
+      "original": "",
+      "text": "a swordsman's hall with heart\"?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. The bitmap reads 剣士 (swordsman); OCR shows 前師. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:46:2",
+      "original": "",
+      "text": "...What is this?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:47:0",
+      "original": "",
+      "text": "“The second-best in the world:",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:47:1",
+      "original": "",
+      "text": "a swordsman's hall with heart.\"",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. The bitmap reads 剣士 (swordsman); OCR shows 前師. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:47:2",
+      "original": "",
+      "text": "That's a common slogan.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:48:0",
+      "original": "",
+      "text": "A water tank.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:48:1",
+      "original": "",
+      "text": "It’s full of clean water.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:49:0",
+      "original": "",
+      "text": "A tank filled with water.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:50:0",
+      "original": "",
+      "text": "There’s water in the tank.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:50:1",
+      "original": "",
+      "text": "Maybe it’s collected rainwater?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:51:0",
+      "original": "",
+      "text": "“For your travels!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:51:1",
+      "original": "",
+      "text": "A fortune shop with heart.\"",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:51:2",
+      "original": "",
+      "text": "...That’s what it says.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:52:0",
+      "original": "",
+      "text": "“For your travels!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:52:1",
+      "original": "",
+      "text": "A fortune shop with heart\"?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:52:2",
+      "original": "",
+      "text": "This seems kind of shady.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:53:0",
+      "original": "",
+      "text": "“For your travels! A heartfelt",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:53:1",
+      "original": "",
+      "text": "fortune shop.\" Even in Cephiro,",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:53:2",
+      "original": "",
+      "text": "people tell fortunes, I see.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:54:0",
+      "original": "",
+      "text": "What’s this rock?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:55:0",
+      "original": "",
+      "text": "Beside the tent,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:55:1",
+      "original": "",
+      "text": "there’s a rock lying here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:56:0",
+      "original": "",
+      "text": "There’s a rock by the tent...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:56:1",
+      "original": "",
+      "text": "It holds the tent down",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:56:2",
+      "original": "",
+      "text": "in the wind, I’m sure.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:57:0",
+      "original": "",
+      "text": "Flowers are blooming.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:57:1",
+      "original": "",
+      "text": "How pretty!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:58:0",
+      "original": "",
+      "text": "?",
+      "note": "Single isolated glyph looks like け; fragment has no clear context, so rendered as a question mark.",
+      "readingStatus": "uncertain"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:59:0",
+      "original": "",
+      "text": "!",
+      "note": "Punctuation-only exclamation fragment; retained as written.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:60:0",
+      "original": "",
+      "text": "Wow!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:60:1",
+      "original": "",
+      "text": "What a cute flower!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:61:0",
+      "original": "",
+      "text": "Pretty flowers",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:61:1",
+      "original": "",
+      "text": "decorate the desk.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:61:2",
+      "original": "",
+      "text": "It’s a girl’s room, all right!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:62:0",
+      "original": "",
+      "text": "The flowers are arranged",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:62:1",
+      "original": "",
+      "text": "so prettily.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:62:2",
+      "original": "",
+      "text": "She has a real eye for style.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:63:0",
+      "original": "",
+      "text": "A big vanity.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:63:1",
+      "original": "",
+      "text": "I can see my whole outfit!",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:64:0",
+      "original": "",
+      "text": "A must-have for any girl:",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:64:1",
+      "original": "",
+      "text": "a big full-length mirror.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:64:2",
+      "original": "",
+      "text": "Let’s see... looking good!",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:65:0",
+      "original": "",
+      "text": "What a huge full-length mirror.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:65:1",
+      "original": "",
+      "text": "One must always",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:65:2",
+      "original": "",
+      "text": "take care with one’s appearance...",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:66:0",
+      "original": "",
+      "text": "A cupboard and a little box?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:66:1",
+      "original": "",
+      "text": "Everything’s neatly organized.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:67:0",
+      "original": "",
+      "text": "What cute furniture!",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:68:0",
+      "original": "",
+      "text": "Even the little boxes and shelves",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:68:1",
+      "original": "",
+      "text": "are so well cared for.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:69:0",
+      "original": "",
+      "text": "A clean kitchen",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:69:1",
+      "original": "",
+      "text": "is always nice to look at.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:70:0",
+      "original": "",
+      "text": "A kitchen sink.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:70:1",
+      "original": "",
+      "text": "It’s been polished until it shines.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:70:2",
+      "original": "",
+      "text": "Can I see my reflection?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. The bitmap reads 顔, not the OCR’s 質. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:71:0",
+      "original": "",
+      "text": "Looks like a tap, but is it?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:71:1",
+      "original": "",
+      "text": "that much is certain.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:72:0",
+      "original": "",
+      "text": "??",
+      "note": "Question marks are the complete extracted source run; retained.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:72:1",
+      "original": "",
+      "text": "There’s a strange tool hanging here.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:73:0",
+      "original": "",
+      "text": "What’s this?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:73:1",
+      "original": "",
+      "text": "What a weird-looking tool.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:74:0",
+      "original": "",
+      "text": "Could this be a tool",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:74:1",
+      "original": "",
+      "text": "for cooking?",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:75:0",
+      "original": "",
+      "text": "A dresser.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:75:1",
+      "original": "",
+      "text": "It belongs to someone else,",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:75:2",
+      "original": "",
+      "text": "so I shouldn’t open it.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:76:0",
+      "original": "",
+      "text": "An impressive dresser.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:76:1",
+      "original": "",
+      "text": "It’s polished so smooth,",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:76:2",
+      "original": "",
+      "text": "It’s shiny enough to reflect my face.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. The bitmap reads 顔, not the OCR’s 質.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:77:0",
+      "original": "",
+      "text": "A dresser.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:77:1",
+      "original": "",
+      "text": "I wonder what",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:77:2",
+      "original": "",
+      "text": "this relief carving is.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:78:0",
+      "original": "",
+      "text": "Can't see much from the side.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:79:0",
+      "original": "",
+      "text": "I can see a board.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:79:1",
+      "original": "",
+      "text": "That’s because we’re looking",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:79:2",
+      "original": "",
+      "text": "at the furniture from the side.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:80:0",
+      "original": "",
+      "text": "It’s not lacquer, but it has",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:80:1",
+      "original": "",
+      "text": "a beautiful, rich finish.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:80:2",
+      "original": "",
+      "text": "Whatever coating they used is lovely.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:81:0",
+      "original": "",
+      "text": "There are lots of books",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:81:1",
+      "original": "",
+      "text": "that look difficult.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:82:0",
+      "original": "",
+      "text": "I can’t read the writing... I mean,",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:82:1",
+      "original": "",
+      "text": "that doesn’t mean I’m stupid,",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:82:2",
+      "original": "",
+      "text": "all right!",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:83:0",
+      "original": "",
+      "text": "What an impressive bookcase.",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:83:1",
+      "original": "",
+      "text": "And the books inside",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:83:2",
+      "original": "",
+      "text": "are just as impressive.",
+      "note": "Japanese glyphs visually reviewed; English is a draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:84:0",
+      "original": "",
+      "text": "A bottle. Seasoning, maybe?",
+      "note": "Japanese glyphs visually reviewed; English is a draft. OCR errors corrected from the bitmap. Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:85:0",
+      "original": "",
+      "text": "To be honest,",
+      "note": "OCR 正提 likely 正直.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:85:1",
+      "original": "",
+      "text": "two jars of white powder,",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:85:2",
+      "original": "",
+      "text": "sitting on the table.",
+      "note": "OCR テープル is likely テーブル.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:86:0",
+      "original": "",
+      "text": "They look like salt and pepper,",
+      "note": "First glyph is unclear; inferred from powder bottles.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:86:1",
+      "original": "",
+      "text": "judging by the powder inside.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:87:0",
+      "original": "",
+      "text": "What a big bed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:88:0",
+      "original": "",
+      "text": "Hmm, a big bed",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:88:1",
+      "original": "",
+      "text": "with two pillows lined up.",
+      "note": "OCR 焼 is likely a pillow; tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:89:0",
+      "original": "",
+      "text": "It's a double bed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:90:0",
+      "original": "",
+      "text": "A little drawer and a shelf.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:91:0",
+      "original": "",
+      "text": "The furniture in this room",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:91:1",
+      "original": "",
+      "text": "is all in light colors.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:92:0",
+      "original": "",
+      "text": "Only the furniture in this room",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:92:1",
+      "original": "",
+      "text": "is made of pale wood.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:93:0",
+      "original": "",
+      "text": "A small dark chest of drawers.",
+      "note": "OCR 小だんす is tentative.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:94:0",
+      "original": "",
+      "text": "A sideboard in",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:94:1",
+      "original": "",
+      "text": "a subdued color.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:95:0",
+      "original": "",
+      "text": "The furniture in this room",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:95:1",
+      "original": "",
+      "text": "matches the dining room.",
+      "note": "OCR 店間/color glyphs are uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:96:0",
+      "original": "",
+      "text": "Whoa!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:96:1",
+      "original": "",
+      "text": "The kitchen is a terrible mess!",
+      "note": "OCR 甘所/状感 likely 台所/状態.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:97:0",
+      "original": "",
+      "text": "Ugh...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:97:1",
+      "original": "",
+      "text": "I don't want to look at it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:98:0",
+      "original": "",
+      "text": "How did it get",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:98:1",
+      "original": "",
+      "text": "so incredibly messy?",
+      "note": "OCR 状感 likely 状態.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:98:2",
+      "original": "",
+      "text": "Unless you count the mess.",
+      "note": "OCR 数えてほしい likely a joke; paraphrased. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:99:0",
+      "original": "",
+      "text": "Yuck.",
+      "note": "OCR 医や likely 嫌や.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:99:1",
+      "original": "",
+      "text": "This is quite a sight.",
+      "note": "OCR 状感 likely 状態.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:100:0",
+      "original": "",
+      "text": "Yuck.",
+      "note": "OCR 医や likely 嫌や.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:100:1",
+      "original": "",
+      "text": "Or rather, it used to be...",
+      "note": "OCR の trailing particle is uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:101:0",
+      "original": "",
+      "text": "This kitchen has been",
+      "note": "OCR 医 likely 台所.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:101:1",
+      "original": "",
+      "text": "left unattended for ages.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:102:0",
+      "original": "",
+      "text": "The old dresser is empty.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:102:1",
+      "original": "",
+      "text": "There is nothing inside.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:103:0",
+      "original": "",
+      "text": "One board from the dresser",
+      "note": "OCR 県 likely 板.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:103:1",
+      "original": "",
+      "text": "has come loose and gone missing.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:104:0",
+      "original": "",
+      "text": "Inside the dresser,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:104:1",
+      "original": "",
+      "text": "there is dust everywhere.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:105:0",
+      "original": "",
+      "text": "A dried-out, ragged",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:105:1",
+      "original": "",
+      "text": "tablecloth.",
+      "note": "OCR 甘ふきん likely 台ふきん.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:106:0",
+      "original": "",
+      "text": "A dust-covered rag...",
+      "note": "OCR そうきん likely ぞうきん.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:107:0",
+      "original": "",
+      "text": "The dishcloth has dried out,",
+      "note": "OCR ふきん is literal.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:107:1",
+      "original": "",
+      "text": "all crumpled up.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:108:0",
+      "original": "",
+      "text": "A brown bottle.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:108:1",
+      "original": "",
+      "text": "It is empty.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:109:0",
+      "original": "",
+      "text": "Drink it and leave the bottle behind.",
+      "note": "Source phrasing is a terse comment.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:110:0",
+      "original": "",
+      "text": "An empty bottle",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:110:1",
+      "original": "",
+      "text": "floating in a sea of dust.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:111:0",
+      "original": "",
+      "text": "What an enormous bed.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:111:1",
+      "original": "",
+      "text": "Dust covers every inch of it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:112:0",
+      "original": "",
+      "text": "The bed has been left alone,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:112:1",
+      "original": "",
+      "text": "a fine layer of dust",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:112:2",
+      "original": "",
+      "text": "covering the whole thing.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:113:0",
+      "original": "",
+      "text": "A sheet made of dust",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:113:1",
+      "original": "",
+      "text": "seems to cover it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:114:0",
+      "original": "",
+      "text": "What a strange plant.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:114:1",
+      "original": "",
+      "text": "It is all twisty.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:115:0",
+      "original": "",
+      "text": "It is an ornamental plant,",
+      "note": "OCR 観業 likely 観賞.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:115:1",
+      "original": "",
+      "text": "but its shape is beyond imagination.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:115:2",
+      "original": "",
+      "text": "How bizarre!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:116:0",
+      "original": "",
+      "text": "I've never seen a plant like this.",
+      "note": "OCR 見たこともない is clear.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:116:1",
+      "original": "",
+      "text": "Its shape is rather comical,",
+      "note": "OCR ユーモラス is likely.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:116:2",
+      "original": "",
+      "text": "is it not?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:117:0",
+      "original": "",
+      "text": "Beside it is",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:117:1",
+      "original": "",
+      "text": "a strange, twisting plant.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:118:0",
+      "original": "",
+      "text": "It is a botanical drawing.",
+      "note": "OCR い物画 likely 植物画.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:118:1",
+      "original": "",
+      "text": "It shows that odd plant",
+      "note": "OCR 弁勉 likely a specimen/plant; tentative. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:118:2",
+      "original": "",
+      "text": "beside it.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:119:0",
+      "original": "",
+      "text": "An abstract painting,",
+      "note": "OCR 抽象画 is likely. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:119:1",
+      "original": "",
+      "text": "but it also seems to show",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:119:2",
+      "original": "",
+      "text": "the plant in this room.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:120:0",
+      "original": "",
+      "text": "There are plates and cups inside.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:121:0",
+      "original": "",
+      "text": "A cute little set of dishes.",
+      "note": "OCR 食器相 is uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:121:1",
+      "original": "",
+      "text": "They look sweet,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:121:2",
+      "original": "",
+      "text": "all matching.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:122:0",
+      "original": "",
+      "text": "A shelf for the dishes.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:122:1",
+      "original": "",
+      "text": "Everything is neatly arranged.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:123:0",
+      "original": "",
+      "text": "or...",
+      "note": "Fragmentary single kana.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:124:0",
+      "original": "",
+      "text": "right?",
+      "note": "Fragmentary single kana.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:125:0",
+      "original": "",
+      "text": "There is nothing to see here,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:125:1",
+      "original": "",
+      "text": "no good will come of snooping.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:126:0",
+      "original": "",
+      "text": "but...",
+      "note": "Fragmentary single particle.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:127:0",
+      "original": "",
+      "text": "in...",
+      "note": "Fragmentary single particle.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:128:0",
+      "original": "",
+      "text": "On top of the sideboard,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:128:1",
+      "original": "",
+      "text": "there are flowers in a vase.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:128:2",
+      "original": "",
+      "text": "They are lovely.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:129:0",
+      "original": "",
+      "text": "A vase sits here.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:129:1",
+      "original": "",
+      "text": "Why put a vase",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:129:2",
+      "original": "",
+      "text": "in the middle of a room?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:130:0",
+      "original": "",
+      "text": "I want to peek inside the vase,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:130:1",
+      "original": "",
+      "text": "but my pride",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:130:2",
+      "original": "",
+      "text": "will not let me.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:131:0",
+      "original": "",
+      "text": "A vase.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:131:1",
+      "original": "",
+      "text": "It looks quite fine.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:132:0",
+      "original": "",
+      "text": "A big shelf full of dishes.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:132:1",
+      "original": "",
+      "text": "There are so many.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:133:0",
+      "original": "",
+      "text": "Right behind the kitchen",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:133:1",
+      "original": "",
+      "text": "is a large dish cabinet... functional.",
+      "note": "OCR 世能的 likely 機能的.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:134:0",
+      "original": "",
+      "text": "Such beautiful kitchenware.",
+      "note": "OCR original is garbled; concise interpretation.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:135:0",
+      "original": "",
+      "text": "What an open, airy kitchen!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:136:0",
+      "original": "",
+      "text": "I would love to bake a cake",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:137:0",
+      "original": "",
+      "text": "Beautiful and practical,",
+      "note": "OCR 世能的 likely 機能的.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:137:1",
+      "original": "",
+      "text": "a modern fitted kitchen.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:138:0",
+      "original": "",
+      "text": "Wow!",
+      "note": "OCR short exclamation is unclear.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:139:0",
+      "original": "",
+      "text": "I love this open-plan",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:139:1",
+      "original": "",
+      "text": "kitchen. I want one!",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:139:2",
+      "original": "",
+      "text": "How nice!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:140:0",
+      "original": "",
+      "text": "Wow!",
+      "note": "OCR short exclamation is unclear.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:141:0",
+      "original": "",
+      "text": "A folded blanket",
+      "note": "Glyphs suggest 毛布; OCR is uncertain.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:142:0",
+      "original": "",
+      "text": "Why is there a blanket here?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:142:1",
+      "original": "",
+      "text": "Oh, right, there is no closet.",
+      "note": "OCR 押入 is clear by context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:143:0",
+      "original": "",
+      "text": "A strange thing",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:143:1",
+      "original": "",
+      "text": "sits on the shelf.",
+      "note": "OCR 蒸品 is unresolved; translated neutrally.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:144:0",
+      "original": "",
+      "text": "A small mirror is hanging here.",
+      "note": "OCR 第 likely 鏡.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:144:1",
+      "original": "",
+      "text": "Hmm, it is a little",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:144:2",
+      "original": "",
+      "text": "high up, though.",
+      "note": "OCR 育い likely 高い.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:145:0",
+      "original": "",
+      "text": "Oh, a mirror!",
+      "note": "OCR 第 likely 鏡.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:145:1",
+      "original": "",
+      "text": "Time for a quick grooming check!",
+      "note": "Source 身だしなみ is inferred from glyph/context.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:146:0",
+      "original": "",
+      "text": "There is a mirror.",
+      "note": "OCR 第 likely 鏡.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:146:1",
+      "original": "",
+      "text": "Not a single smudge,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:146:2",
+      "original": "",
+      "text": "it has been polished well.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:147:0",
+      "original": "",
+      "text": "It is all droopy,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:147:1",
+      "original": "",
+      "text": "but it does not seem unhealthy.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:147:2",
+      "original": "",
+      "text": "Maybe this is just how it grows.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:148:0",
+      "original": "",
+      "text": "And here is",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:148:1",
+      "original": "",
+      "text": "a rather surreal-looking flower.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:149:0",
+      "original": "",
+      "text": "A vase on a sturdy table,",
+      "note": "OCR 甘 likely 台. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:149:1",
+      "original": "",
+      "text": "all twisty and bent.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:150:0",
+      "original": "",
+      "text": "A painting of a rock floating",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:150:1",
+      "original": "",
+      "text": "above the mountains and sky...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:150:2",
+      "original": "",
+      "text": "a landscape of Cephiro.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:151:0",
+      "original": "",
+      "text": "Something by the mountain...",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:151:1",
+      "original": "",
+      "text": "A flying object...",
+      "note": "OCR 未提認 likely 未確認. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:151:2",
+      "original": "",
+      "text": "That isn't what this shows.",
+      "note": " Reviewed for dialogue width.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:152:0",
+      "original": "",
+      "text": "A landscape painting of Cephiro.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:152:1",
+      "original": "",
+      "text": "A rock floating in the sky...",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:152:2",
+      "original": "",
+      "text": "how mysterious.",
+      "note": "OCR 不思養 likely 不思議.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:153:0",
+      "original": "",
+      "text": "Got the Green Rainbow Amulet!",
+      "note": "Item name/color reading is provisional. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:153:1",
+      "original": "",
+      "text": "Obtained!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:154:0",
+      "original": "",
+      "text": "Got the Green Rainbow Amulet!",
+      "note": "Item name/color reading is provisional. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:154:1",
+      "original": "",
+      "text": "Obtained!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:155:0",
+      "original": "",
+      "text": "Got the Green Rainbow Amulet!",
+      "note": "Item name/color reading is provisional. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:155:1",
+      "original": "",
+      "text": "Obtained!",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:156:0",
+      "original": "",
+      "text": "There is nothing else.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:157:0",
+      "original": "",
+      "text": "I cannot find anything else.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:158:0",
+      "original": "",
+      "text": "Unfortunately,",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:158:1",
+      "original": "",
+      "text": "there is nothing left.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:159:0",
+      "original": "",
+      "text": "Rocks are piled up here.",
+      "note": "OCR 岩が積みあがっている is inferred.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:159:1",
+      "original": "",
+      "text": "Can we break it somehow?",
+      "note": "OCR こわせる is tentative. Reviewed for dialogue width.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:160:0",
+      "original": "",
+      "text": "It is a dead end.",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:160:1",
+      "original": "",
+      "text": "But this rock feels",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:160:2",
+      "original": "",
+      "text": "different from the others.",
+      "note": "OCR 感じが進う likely 感じが違う.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:161:0",
+      "original": "",
+      "text": "Tap this rock and it makes a",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:161:1",
+      "original": "",
+      "text": "different sound. Perhaps",
+      "note": "OCR 進います likely 違います.",
+      "readingStatus": "tentative-inference"
+    },
+    {
+      "id": "STAGE13/ST130.MSG:161:2",
+      "original": "",
+      "text": "there is something behind it?",
+      "note": "",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}

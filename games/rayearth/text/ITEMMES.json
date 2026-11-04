@@ -1,0 +1,337 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "ITEMMES.BIN",
+  "rows": [
+    {
+      "id": "ITEMMES.BIN:0:0",
+      "original": "",
+      "text": "Welcome to the magic shop.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered the shop name as 前師; 魔法 is an inference from the glyph line and repeated shop context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:0:1",
+      "original": "",
+      "text": "In exchange for gems,",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:0:2",
+      "original": "",
+      "text": "I’ll sell you some good stuff.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered 売 as 前 and missed っ; corrected from the local glyph line and shop context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:1:0",
+      "original": "",
+      "text": "What would you like?",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:1:1",
+      "original": "",
+      "text": "    Healing Potion    200 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:1:2",
+      "original": "",
+      "text": "    Magic Potion     100 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:1:3",
+      "original": "",
+      "text": "    Nothing, thanks",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:2:0",
+      "original": "",
+      "text": "The Healing Potion, then?",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:2:1",
+      "original": "",
+      "text": "    Yes",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:2:2",
+      "original": "",
+      "text": "    No",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:3:0",
+      "original": "",
+      "text": "The Magic Potion, then?",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:3:1",
+      "original": "",
+      "text": "    Yes",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:3:2",
+      "original": "",
+      "text": "    No",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:5:0",
+      "original": "",
+      "text": "All done!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:5:1",
+      "original": "",
+      "text": "Got a Healing Potion!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:5:2",
+      "original": "",
+      "text": "Use this to fully recover!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered 回復 as 回世; corrected from glyph text and matching Healing Potion description in WINMSG.BIN:32.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:7:0",
+      "original": "",
+      "text": "All done!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:7:1",
+      "original": "",
+      "text": "Got a Magic Potion!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:7:2",
+      "original": "",
+      "text": "Use this to fully restore your MP!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered 回復 as 回世; corrected from glyph text and matching Magic Potion description in WINMSG.BIN:39.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:8:0",
+      "original": "",
+      "text": "Welcome to the magic shop.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered the shop name as 前師; 魔法 is an inference from the glyph line and repeated shop context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:8:1",
+      "original": "",
+      "text": "In exchange for gems,",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:8:2",
+      "original": "",
+      "text": "I’ll sell you some good stuff.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered 売 as 前 and missed っ; corrected from the local glyph line and shop context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:8:3",
+      "original": "",
+      "text": "    Healing Potion    200 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:8:4",
+      "original": "",
+      "text": "    Magic Potion     100 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:8:5",
+      "original": "",
+      "text": "    Heart Jewel      500 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:9:0",
+      "original": "",
+      "text": "The Heart Jewel, then?",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:9:1",
+      "original": "",
+      "text": "    Yes",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:9:2",
+      "original": "",
+      "text": "    No",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:11:0",
+      "original": "",
+      "text": "All done!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:12:0",
+      "original": "",
+      "text": "Welcome to the magic shop.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered the shop name as 前師; 魔法 is an inference from the glyph line and repeated shop context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:12:1",
+      "original": "",
+      "text": "In exchange for gems,",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:12:2",
+      "original": "",
+      "text": "I’ll sell you some good stuff.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered 売 as 前 and missed っ; corrected from the local glyph line and shop context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:12:3",
+      "original": "",
+      "text": "    Healing Potion    200 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:12:4",
+      "original": "",
+      "text": "    Magic Potion     100 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:12:5",
+      "original": "",
+      "text": "    Magic Jewel      700 gems",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:13:0",
+      "original": "",
+      "text": "The Magic Jewel, then?",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:13:1",
+      "original": "",
+      "text": "    Yes",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:13:2",
+      "original": "",
+      "text": "    No",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:15:0",
+      "original": "",
+      "text": "All done!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:16:0",
+      "original": "",
+      "text": "If there’s anything else you want,",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:16:1",
+      "original": "",
+      "text": "come back anytime!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:17:0",
+      "original": "",
+      "text": "You already have one of these.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:17:1",
+      "original": "",
+      "text": "You can’t carry any more.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:18:0",
+      "original": "",
+      "text": "Looks like you don’t have enough gems.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:18:1",
+      "original": "",
+      "text": "Sorry, you can’t afford it.",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft. OCR rendered 残念 as 残恋 and 買えない as 前れない; corrected from the glyph line and purchase context.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:18:2",
+      "original": "",
+      "text": "Collect some more gems,",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    },
+    {
+      "id": "ITEMMES.BIN:18:3",
+      "original": "",
+      "text": "then come back!",
+      "note": "Japanese OCR text reviewed against the local glyph line; English is a translation draft.",
+      "readingStatus": "ocr-draft"
+    }
+  ]
+}

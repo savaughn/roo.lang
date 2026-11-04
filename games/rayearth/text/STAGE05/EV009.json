@@ -1,0 +1,151 @@
+{
+  "format": "roo-translation-batch",
+  "version": 1,
+  "sourceId": "9b3b33977f1b81beb0d995558dba54fa71ecf7537ed0aa95b9b47a68732b82fe",
+  "file": "STAGE05/EV009.MSG",
+  "rows": [
+    {
+      "id": "STAGE05/EV009.MSG:0:0",
+      "original": "",
+      "text": "Magic Knight",
+      "note": "Title read from local glyphs; translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:1:0",
+      "original": "",
+      "text": "too",
+      "note": "Fragmentary source run translated as written.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:3:0",
+      "original": "",
+      "text": "?",
+      "note": "Glyph is unclear in the local bitmap; reading and translation are uncertain.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE05/EV009.MSG:4:0",
+      "original": "",
+      "text": "!",
+      "note": "Punctuation preserved.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE05/EV009.MSG:5:0",
+      "original": "",
+      "text": "Hello? Anyone home?",
+      "note": "Japanese greeting is ごめんください; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:5:1",
+      "original": "",
+      "text": "... ... ...",
+      "note": "Ellipsis glyphs translated as ASCII pauses.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE05/EV009.MSG:5:2",
+      "original": "",
+      "text": "It seems no one is",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:5:3",
+      "original": "",
+      "text": "home.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE05/EV009.MSG:5:4",
+      "original": "",
+      "text": "I wonder if this is the house of",
+      "note": "Name reading follows the game text; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:5:5",
+      "original": "",
+      "text": "someone named Presea?",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 2
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:0",
+      "original": "",
+      "text": "It is open!",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:1",
+      "original": "",
+      "text": "She left it unlocked...",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:2",
+      "original": "",
+      "text": "How careless.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:3",
+      "original": "",
+      "text": "No point waiting here.",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:4",
+      "original": "",
+      "text": "Let's go inside!",
+      "note": "Japanese read from local glyphs; English is a translation draft.",
+      "readingStatus": "glyph-reviewed"
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:5",
+      "original": "",
+      "text": "Without permission?!",
+      "note": "Glyphs read as 地人; translated as a resident/person in context. English is a translation draft.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 4
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:6",
+      "original": "",
+      "text": "In this world, our",
+      "note": "Japanese read from local glyphs; English continues in the next source run.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 1
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:7",
+      "original": "",
+      "text": "Our rules don't apply.",
+      "note": "Corrected OCR 温用 to 通用 from local glyph context; English completes the previous source run.",
+      "readingStatus": "glyph-reviewed",
+      "uncertain": 3
+    },
+    {
+      "id": "STAGE05/EV009.MSG:6:8",
+      "original": "",
+      "text": "No problem!",
+      "note": "Japanese rendered as the English phrase ノープロプレム; draft.",
+      "readingStatus": "glyph-reviewed"
+    }
+  ]
+}
