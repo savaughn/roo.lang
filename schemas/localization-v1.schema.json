@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://roo.lang/schemas/localization-v1.schema.json",
+  "title": "roo.lang localization input v1",
+  "description": "Localization data; game integration is declared separately through the shared adapter interface.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "version", "adapter"],
+  "properties": {
+    "format": { "const": "roo-localization" },
+    "version": { "const": 1 },
+    "adapter": { "type": "string", "minLength": 1 },
+    "subtitles": { "type": "string", "minLength": 1 },
+    "track": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "movie", "path"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$" },
+          "movie": { "type": "string", "minLength": 1 },
+          "path": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "asset": { "$ref": "#/$defs/localizedFile" },
+    "replacement": { "$ref": "#/$defs/localizedFile" }
+  },
+  "oneOf": [
+    { "required": ["track"], "not": { "required": ["subtitles"] } },
+    { "required": ["subtitles"], "not": { "required": ["track"] } },
+    { "not": { "anyOf": [{ "required": ["track"] }, { "required": ["subtitles"] }] } }
+  ],
+  "$defs": {
+    "localizedFile": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "path"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$" },
+          "path": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

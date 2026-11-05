@@ -26,7 +26,7 @@ def sections_from(data):
 def movie_file_name(value):
     """Normalize a movie reference such as CINEPAK/game_00.cpk to GAME_00.CPK."""
     name = pathlib.PurePosixPath(value.strip().replace('\\', '/')).name.upper()
-    if not name or len(name.encode('ascii')) > 15:
+    if not name or len(name.encode('ascii')) > 15 or any(ord(c) < 32 or ord(c) > 126 for c in name):
         raise ValueError(f'invalid movie name: {value!r}')
     return name
 
@@ -35,11 +35,53 @@ def make_pack(parts, version=1):
     return serialize_pack(dict(parts), version=version)
 
 
+NO_DISC_WORD = 0xffffffff
+
+
+def disc_payload(value, blob_len, symbols=None):
+    """DISC section: u32 LE offset of the mode word in BLOB data, or 0xffffffff.
+
+    value is an int, a BLOB symbol name, or 'none'. blob_len is BLOB's data size.
+    """
+    if isinstance(value, str) and value.strip().lower() == 'none':
+        pos = NO_DISC_WORD
+    else:
+        if isinstance(value, str):
+            text = value.strip()
+            try:
+                value = int(text, 0)
+            except ValueError:
+                key = text.lstrip('_')
+                if key not in (symbols or {}):
+                    raise ValueError(f'unknown disc word symbol {text!r}')
+                value = symbols[key]
+        pos = int(value)
+        if pos < 0 or pos + 4 > blob_len:
+            raise ValueError('disc word offset outside BLOB')
+    return struct.pack('<I', pos)
+
+
+def add_disc(args):
+    version, sections = parse_pack(pathlib.Path(args.pack).read_bytes())
+    if b'DISC' in sections:
+        raise ValueError('pack already has DISC')
+    if b'BLOB' not in sections:
+        raise ValueError('missing BLOB section')
+    sections = dict(sections)
+    sections[b'DISC'] = disc_payload(args.word_offset, len(sections[b'BLOB']) - 8)
+    # serialize_pack lays sections out afresh and re-aligns FMAP data.
+    result = make_pack(list(sections.items()), version=version)
+    pathlib.Path(args.output).write_bytes(result)
+    word = struct.unpack('<I', sections[b'DISC'])[0]
+    print(f'{args.output}: {len(result)} bytes, v{version}, DISC word offset '
+          + ('none' if word == NO_DISC_WORD else f'{word:#x}'))
+
+
 def build(args):
     manifest_path = pathlib.Path(args.manifest)
     manifest = tomllib.loads(manifest_path.read_text())
     image = pathlib.Path(args.image) if args.image else manifest_path.parent / manifest['image']
-    d = Disc(image)
+    d = getattr(args, 'disc', None) or Disc(image)
     name, fad, size = d.first()
     first = d.file_bytes(fad, size)
     identity, ipcrc = d.identity()
@@ -52,6 +94,7 @@ def build(args):
     if not blob or len(blob) > 0x800000:
         raise ValueError('BLOB size outside 1..8 MB')
     blob = bytearray(blob)
+    symbols = {}
     if 'symbol_elf' in manifest:
         elf = manifest_path.parent / manifest['symbol_elf']
         nm = tool('nm')
@@ -68,7 +111,9 @@ def build(args):
                             ('patch_table_address_offset', 'patch_table_address'),
                             ('cue_word_address_offset', 'cue_word_address'),
                             ('overlay_enable_offset', 'overlay_enable'),
-                            ('subtitle_table_address_offset', 'subtitle_table_address')]:
+                            ('subtitle_table_address_offset', 'subtitle_table_address'),
+                            ('table_length_offset', 'subtitle_table_length'),
+                            ('blob_size_offset', 'subtitle_blob_size')]:
             if field not in manifest and sym_name in symbols:
                 manifest[field] = symbols[sym_name]
     if manifest.get('overlay_test'):
@@ -145,20 +190,30 @@ def build(args):
     # subtitles by file name. Movies with no rows are left out of the index.
     has_movies = bool(script_rows) and 'movie' in script_rows[0]
     movies = {}
+    movie_sources = {}
+    cue_ranges = {}
     for row in script_rows:
         if not row.get('cue'):
             continue
         cue_id, start, end = (int(row[k]) for k in ('cue', 'start', 'end'))
         english = row['english'].encode('ascii')
         lines = english.split(b'|')
-        if (not cue_id or start < 0 or end <= start or len(english) > 63
+        if (not 0 < cue_id <= 0xffffffff or not 0 <= start < end <= 0xffffffff
+                or any(c < 32 or c > 126 for c in english) or len(english) > 63
                 or len(lines) > 2 or any(len(line) > 28 for line in lines)):
             raise ValueError(f'invalid subtitle row {row["id"]}')
+        for old_start, old_end in cue_ranges.setdefault(cue_id, []):
+            if start < old_end and old_start < end:
+                raise ValueError(f'overlapping subtitle row {row["id"]}')
+        cue_ranges[cue_id].append((start, end))
         movie = (row.get('movie') or '').strip()
         if has_movies:
             if not movie:
                 raise ValueError(f'subtitle row {row["id"]} has no movie')
             name = movie_file_name(movie)
+            source = (cue_id, movie)
+            if movie_sources.setdefault(name, source) != source:
+                raise ValueError(f'movie name collision after normalization: {movie!r}')
             if movies.setdefault(cue_id, name) != name:
                 raise ValueError(f'cue {cue_id} is assigned to two movies')
         subtitle_rows += struct.pack('>III64s', cue_id, start, end, english)
@@ -176,6 +231,20 @@ def build(args):
             raise ValueError('subtitle_table_address_offset outside BLOB')
         blob[pos:pos + 4] = struct.pack('>I', 0x02800000 + len(blob))
         blob += struct.pack('>I', len(subtitle_rows) // 76) + subtitle_rows + index
+    # ABI 1 runtime extents live in BLOB, not only in ignored EDIT metadata.
+    bound_fields = ('table_length_offset', 'blob_size_offset')
+    bounded = any(field in manifest for field in bound_fields)
+    if bounded:
+        if not subtitle_rows or not all(field in manifest for field in bound_fields):
+            raise ValueError('bounded subtitles need rows and both bounds offsets')
+        slots = [subtitle_pointer_offset] + [int(manifest[f]) for f in bound_fields]
+        table_start = len(blob) - (4 + len(subtitle_rows) + len(index))
+        if (len(set(slots)) != 3 or any(p < 0 or p % 4 or p + 4 > table_start for p in slots)):
+            raise ValueError('invalid subtitle bounds offsets')
+        struct.pack_into('>I', blob, slots[1], len(blob) - table_start)
+        struct.pack_into('>I', blob, slots[2], len(blob))
+    if len(blob) > 0x800000:
+        raise ValueError('final BLOB exceeds 8 MiB')
     mtch = identity + struct.pack('<IIII', ipcrc, zlib.crc32(first), fad, size)
     entr = struct.pack('<IHHI', fad + offset // 2048, offset % 2048, 0, addr + offset) + first[offset:offset + 12]
     parts = [(b'MTCH', mtch), (b'ENTR', entr), (b'BLOB', struct.pack('<II', 0x02800000, len(blob)) + blob)]
@@ -202,12 +271,16 @@ def build(args):
                 raise ValueError('invalid cue range')
             payload += struct.pack('<III', start, end, cid)
         parts.append((b'CUES', payload))
+    if 'disc_word_offset' in manifest:
+        parts.append((b'DISC', disc_payload(
+            manifest['disc_word_offset'], len(blob), symbols)))
     if subtitle_rows:
         # Optional authoring data; the loader ignores unknown sections. Runtime
         # offsets describe the layout, so editors need no game-name presets.
         parts.append((b'EDIT', json.dumps({
             'version': 1, 'layout': 'roo-subtitles-v2' if movies else 'roo-subtitles-v1',
             'pointer_offset': subtitle_pointer_offset, 'clock_hz': 60,
+            **({f: int(manifest[f]) for f in bound_fields} if bounded else {}),
             'rows': editable_rows,
         }, ensure_ascii=False).encode('utf-8')))
     result = make_pack(parts)
@@ -219,7 +292,7 @@ def check(args):
     version, s = parse_pack(pathlib.Path(args.pack).read_bytes())
     if not all(x in s for x in (b'MTCH', b'ENTR', b'BLOB')):
         raise ValueError('missing required section')
-    d = Disc(args.image)
+    d = getattr(args, 'disc', None) or Disc(args.image)
     ident, ipcrc = d.identity()
     m = s[b'MTCH']
     e = s[b'ENTR']
@@ -239,6 +312,12 @@ def check(args):
         cue_offset, count = struct.unpack_from('<II', s[b'CUES'])
         if len(s[b'CUES']) != 8 + count * 12 or cue_offset + 8 > length:
             raise ValueError('CUES layout mismatch')
+    if b'DISC' in s:
+        if len(s[b'DISC']) != 4:
+            raise ValueError('DISC layout mismatch')
+        word = struct.unpack('<I', s[b'DISC'])[0]
+        if word != NO_DISC_WORD and word + 4 > length:
+            raise ValueError('DISC word offset outside BLOB')
     if b'PTCH' in s:
         table = s[b'PTCH']
         count = struct.unpack_from('>I', table)[0]
@@ -278,8 +357,41 @@ def subtitle_report(blob, edit):
     if not edit or edit.get('layout') not in ('roo-subtitles-v1', 'roo-subtitles-v2'):
         return None
     runtime = blob[8:]
-    table = struct.unpack_from('>I', runtime, edit['pointer_offset'])[0] - 0x02800000
+    def slot(key):
+        value = edit.get(key)
+        if not isinstance(value, int) or value < 0 or value % 4 or value + 4 > len(runtime):
+            raise ValueError(f'invalid subtitle {key}')
+        return value
+    pointer = slot('pointer_offset')
+    table = struct.unpack_from('>I', runtime, pointer)[0] - 0x02800000
+    if table < 0 or table % 4 or table + 4 > len(runtime):
+        raise ValueError('subtitle pointer outside BLOB')
+    limit = len(runtime)
+    bounded = any(k in edit for k in ('table_length_offset', 'blob_size_offset'))
+    if bounded:
+        length_slot, size_slot = slot('table_length_offset'), slot('blob_size_offset')
+        if len({pointer, length_slot, size_slot}) != 3:
+            raise ValueError('subtitle bounds slots overlap')
+        length = struct.unpack_from('>I', runtime, length_slot)[0]
+        if struct.unpack_from('>I', runtime, size_slot)[0] != len(runtime):
+            raise ValueError('subtitle BLOB size mismatch')
+        limit = table + length
+        if length < 4 or limit > len(runtime):
+            raise ValueError('subtitle table extent outside BLOB')
+        if any(table <= p < limit for p in (pointer, length_slot, size_slot)):
+            raise ValueError('subtitle bounds slots overlap table')
     count = struct.unpack_from('>I', runtime, table)[0]
+    index = table + 4 + count * 76
+    if index > limit:
+        raise ValueError('subtitle rows outside table extent')
+    if edit['layout'] == 'roo-subtitles-v2':
+        if index + 4 > limit:
+            raise ValueError('movie index outside table extent')
+        movies_end = index + 4 + struct.unpack_from('>I', runtime, index)[0] * 20
+        if movies_end > limit or (bounded and movies_end != limit):
+            raise ValueError('movie index extent mismatch')
+    elif bounded and index != limit:
+        raise ValueError('subtitle row extent mismatch')
     rows = {}
     for i in range(count):
         cue = struct.unpack_from('>I', runtime, table + 4 + i * 76)[0]
@@ -295,7 +407,21 @@ def subtitle_report(blob, edit):
     return f'Subtitles: {count} rows for {len(movies)} movies: ' + ', '.join(movies)
 
 
+def dump_pack(data):
+    version, s = parse_pack(data)
+    print(f'Pack version {version}, {len(data)} bytes, sections: '
+          + ', '.join(f'{t.decode()} ({len(v)})' for t, v in s.items()))
+    if b'DISC' in s:
+        word = struct.unpack('<I', s[b'DISC'])[0] if len(s[b'DISC']) == 4 else None
+        text = 'invalid' if word is None else (
+            'none' if word == NO_DISC_WORD else f'{word:#x} (BLOB data offset)')
+        print(f'DISC: physical-disc pack, mode word {text}')
+
+
 def dump(args):
+    head = pathlib.Path(args.image).open('rb').read(4)
+    if head == b'SRTR':
+        return dump_pack(pathlib.Path(args.image).read_bytes())
     d = Disc(args.image)
     ident, crc = d.identity()
     print(f'IP product/version: {ident.decode("ascii", "replace").strip()}')
@@ -450,6 +576,48 @@ def edit_profile(args):
 def main():
     p = argparse.ArgumentParser()
     sub = p.add_subparsers(dest='cmd', required=True)
+    from executable_sdk import compile_program, identify, init_project, pack_program
+    init = sub.add_parser('sdk-init', help='create a contributor-owned executable translation project')
+    init.add_argument('directory')
+    init.add_argument('--image', required=True)
+    init.set_defaults(run=init_project)
+    fingerprint_parser = sub.add_parser('fingerprint', help='record an exact local disc target for an executable project')
+    fingerprint_parser.add_argument('image')
+    fingerprint_parser.add_argument('-o', '--output')
+    fingerprint_parser.set_defaults(run=identify)
+    compiler = sub.add_parser('compile', help='optionally cross-compile a freestanding translation executable')
+    compiler.add_argument('sources', nargs='+')
+    compiler.add_argument('-o', '--output', required=True)
+    compiler.add_argument('--no-startup', action='store_true', help='provide your own _start; do not link SDK startup/helpers')
+    compiler.add_argument('--linker', help='custom linker script (entry must remain 0x02800000)')
+    compiler.set_defaults(run=compile_program)
+    packer = sub.add_parser('pack', help='package any compatible SH-2 ELF; no game adapter required')
+    packer.add_argument('--elf', required=True)
+    packer.add_argument('--image', required=True)
+    packer.add_argument('--target', help='optional recorded fingerprint; starter projects require it')
+    packer.add_argument('--entry-offset', type=lambda s: int(s, 0), default=0)
+    packer.add_argument('--physical-disc', action='store_true')
+    packer.add_argument('--section', action='append', default=[], metavar='TAG=PATH')
+    packer.add_argument('--file', action='append', default=[], metavar='DISC_FILE=PATH')
+    packer.add_argument('-o', '--output', required=True)
+    packer.set_defaults(run=lambda args: pack_program(args, check))
+    req = sub.add_parser('requirements', help='optional legacy adapter workflow: list accepted inputs')
+    req.add_argument('adapter')
+    req.add_argument('--json', action='store_true')
+    def requirements_command(args):
+        from localization import show_requirements
+        return show_requirements(args)
+    req.set_defaults(run=requirements_command)
+    package = sub.add_parser('package', help='optional legacy adapter workflow (use pack for arbitrary executables)')
+    package.add_argument('manifest')
+    package.add_argument('--image', required=True)
+    package.add_argument('--script', help='reviewed subtitle CSV with movie assignments')
+    package.add_argument('--asset', action='append', default=[], metavar='ID=PATH')
+    package.add_argument('-o', '--output', required=True)
+    def package_command(args):
+        from localization import build_package
+        return build_package(args, build, check)
+    package.set_defaults(run=package_command)
     b = sub.add_parser('build')
     b.add_argument('manifest')
     b.add_argument('--image', help='disc image override for portable manifests')
@@ -476,6 +644,13 @@ def main():
     imp.add_argument('ips')
     imp.add_argument('-o', '--output', required=True)
     imp.set_defaults(run=import_ips)
+    ad = sub.add_parser('add-disc', help='add a DISC section (physical-disc pack) to a pack')
+    ad.add_argument('pack')
+    ad.add_argument('output')
+    ad.add_argument('--word-offset', default='none',
+                    type=lambda s: s if s.strip().lower() == 'none' else int(s, 0),
+                    help='BLOB data offset of the mode word (default none)')
+    ad.set_defaults(run=add_disc)
     profile = sub.add_parser('edit-profile', help='describe a known legacy subtitle runtime')
     profile.add_argument('pack')
     profile.add_argument('--pointer-offset', required=True, type=lambda s: int(s, 0))

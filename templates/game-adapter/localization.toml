@@ -1,0 +1,11 @@
+# Localization data and adapter code may be authored by the same contributor.
+# The shared interface still keeps their responsibilities separate.
+format = "roo-localization"
+version = 1
+adapter = "adapter.toml"
+
+# Add the localized inputs declared by your own adapter.
+# [[asset]] / [[replacement]]: id and path to the reviewed localized file.
+# [[track]]: stable id, exact in-game movie name, and path to subtitle CSV.
+# Track CSV requires id,english,start,end; japanese and note are optional.
+# The compiler assigns internal cue IDs. It does not discover movie hooks.

@@ -4,6 +4,6 @@ SECTIONS {
   . = 0x02800000;
   .text : { *(.text*) *(.rodata*) }
   .data : { *(.data*) }
-  .bss : { *(.bss*) }
+  .bss : { *(.bss*) *(COMMON) }
   __runtime_end = .;
 }

@@ -1,6 +1,17 @@
 # Subtitle adapters for additional games
 
+This document concerns an optional shared movie-subtitle implementation.
+Contributors can instead build arbitrary game-specific executables with the
+[SDK](../sdk/README.md); an adapter is not required by firmware or the packager.
+
 ## Purpose and current state
+
+The first Rayearth extraction is now implemented in `runtime/subtitle_core.c`
+and `games/rayearth/movie-runtime/renderer.c`. See the
+[implementation checkpoint](SUBTITLE_ADAPTER_IMPLEMENTATION.md) for the ABI,
+bounds metadata, candidate pack, validation, and remaining work. The baseline
+below describes the implementation from which that extraction started; it is
+not a claim that the complete multi-game design has shipped.
 
 roo.lang packages subtitle rows and runtime code in a disc-matched `.eng` file. The editor can import media, edit rows, preview captions, and preserve compatible pack metadata. It cannot create a movie hook: seeing a movie in the editor, assigning a cue, or exporting rows does not make the game's player call the runtime.
 
@@ -24,7 +35,7 @@ flowchart LR
     D --> E[game.eng]
 ```
 
-This is the proposed build path. The interface contract below still needs to be extracted from the current Rayearth implementation.
+This is the target build path. The first Rayearth extraction implements bounded parsing, a single-player session, and a renderer callback contract; the generic localization build now emits package capability metadata, while a second verified movie adapter/backend remains future work. See the [contributor interface](LOCALIZATION_CONTRACT.md).
 
 Keep game discovery and player lifecycle in a **game adapter**, shared row validation/clock handling in a **subtitle core**, and graphics state/drawing in a **renderer backend**. Keep media decoding and the `.eng` container serializer separate from those runtime components. Cinepak describes compressed video; it does not define a game's player hooks or graphics ownership. The shared core should not include Saturn register addresses, VDP2 assumptions, game hook locations, or font pixel operations.
 

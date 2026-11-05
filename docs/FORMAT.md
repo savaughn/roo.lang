@@ -68,6 +68,17 @@ word. The MCU sets the ID and resets the frame to zero on a matching
 file-sector or CD-audio play event. The pack decides how to use that signal;
 not every pack uses cues.
 
+`DISC` (optional, 4 bytes) marks a pack written to run from a physical disc,
+where the firmware cannot replace sectors or write the cue word. It holds a
+little-endian u32: the byte offset within BLOB's data of a big-endian u32 mode
+word, or `0xffffffff` for no mode word. The builder leaves the word 0 and the
+firmware sets it to 1 on a physical-disc boot. Loaders that do not know `DISC`
+ignore it, so the pack still works on images. `trans build` adds it from the
+manifest key `disc_word_offset` (an offset, a BLOB symbol, or `"none"`), and
+`trans add-disc in.eng out.eng [--word-offset N]` adds it to an existing pack,
+fixing offsets and FMAP alignment. `trans dump` accepts a pack and lists its
+sections.
+
 The roo.lang builder also emits a `PTCH` section for its Saturn runtime.
 Kangaroo does not interpret it: the builder embeds the runtime's patch table
 in BLOB and sets its pointer before packaging. Unknown valid sections are
@@ -119,3 +130,25 @@ aligned data offsets when section lengths move. Check exported packs with
 `tools/trans check` against their disc. Combined game-text export currently
 targets the Rayearth `GS-9018 V1.007` decoder and uses FMAP v2; see
 [`TEXT_EDITOR.md`](TEXT_EDITOR.md) for scope and artifact status.
+
+## Localization adapter metadata
+
+The primary contributor route is the [executable SDK](../sdk/README.md):
+`trans pack --elf` emits MTCH/ENTR/BLOB from an arbitrary fully linked SH-2
+program, with no adapter or localization schema required. The following
+metadata belongs to the optional [adapter workflow](LOCALIZATION_CONTRACT.md).
+`trans package` accepts a `roo-localization` version 1 input referencing a
+separate `roo-game-adapter` version 1 contract. It emits the existing SRTR
+container, with the same MTCH/ENTR/BLOB loader boundary; contributors do not
+provide MCU commands or firmware addresses.
+
+An optional `L10N` section records UTF-8 JSON diagnostics: contract version,
+stable game ID, exact identity, input/adapter hashes, compiled hook facts,
+firmware container and media requirements, and supported feature declarations.
+For subtitle adapters it includes ABI, renderer contract, clock rate, player
+limit, layout and the accepted movie identities. This metadata is ignored by
+the firmware and cannot install hooks or establish emulator/hardware support.
+Subtitle `EDIT.runtime_contract` mirrors that subtitle declaration. The bounded
+runtime uses `EDIT.table_length_offset` and `EDIT.blob_size_offset` to describe
+its two big-endian BLOB bound words; see the
+[implementation checkpoint](SUBTITLE_ADAPTER_IMPLEMENTATION.md).

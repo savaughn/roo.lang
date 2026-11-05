@@ -120,13 +120,25 @@ with the runtime pack's existing movie subtitles as version 2 `FMAP`. Existing
 subtitle BLOB code and opaque pack sections are retained. `EDIT` remains editor
 metadata; the firmware does not interpret game dialogue.
 
-Game text follows the game's existing controls and line breaks. Newlines in the
+Game text follows the game's existing scene controls. For RVW1 proportional
+packs, a single newline directly between translated runs becomes a space, so
+English paragraphs wrap at the live dialogue window's width. Waits, speaker
+changes, inserts, untranslated runs and consecutive newlines remain boundaries.
+Legacy fixed-width exports retain the source line breaks. Newlines in the
 English field are rejected. The pack rebuild normalizes Unicode punctuation to
 available Latin-font glyphs and removes combining accents; the authoring text
 in the project is unchanged. A translation that exceeds the original file's
 allocation fails export. Rows whose layout requires more than about 17 tiles
 are reported for visual review; a successful pack check does not prove that
 those lines fit the game's text box.
+
+RVW2 packs additionally keep each encoded tile inside a word and mark spaces
+in the advance table. The matching renderer measures the remaining word using
+the live window and text scale, then wraps before it when necessary. Exporting
+from an RVW2 source pack preserves this metadata and its renderer; RVW1 packs
+retain their earlier glyph-level wrapping. See the
+[word-wrap correction](RAYEARTH_WORD_WRAP.md) for the tested candidate and
+runtime compatibility details.
 
 The current combined test artifact is
 [`build/combined-export/Rayearth-approved-names.eng`](../build/combined-export/Rayearth-approved-names.eng),

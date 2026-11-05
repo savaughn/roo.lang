@@ -1,3 +1,7 @@
+/* Legacy VBlank/cue experiment only. Production Rayearth movie builds link
+ * runtime/subtitle_core.c and games/rayearth/movie-runtime/renderer.c instead.
+ * This legacy path retains its original unbounded table contract; it must not
+ * be advertised as an ABI 1 adapter or reused as a generic renderer backend. */
 typedef unsigned long u32;
 #include "font_latin.h"
 

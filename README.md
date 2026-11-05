@@ -12,8 +12,23 @@ For translation work in a new session, read [AGENTS.md](AGENTS.md) and the
 [translation workflow](docs/TRANSLATION_WORKFLOW.md). Routine work defaults to
 lower-cost agents; translation and timing uncertainty must remain visible.
 
-For the current subtitle runtime and the proposed interface for adding games,
-see [Subtitle engine and game adapters](docs/SUBTITLE_ADAPTER_DESIGN.md).
+The [executable translation SDK](sdk/README.md) lets contributors compile their
+own game-specific C/assembly and translated assets into a `.eng` program.
+Firmware loads that program through the existing loader; it needs no new game
+registration or per-game update. The SDK offers optional startup/helpers and
+accepts fully linked executables from other build systems. No adapter,
+renderer, or translation-data schema is required.
+
+Start with `tools/trans sdk-init games/my-game --image GAME.cue`, or package
+your own executable with `tools/trans pack --elf PROGRAM.elf --image GAME.cue
+-o OUTPUT.eng`. See [adding a game](docs/ADDING_GAME.md) and the
+[custom-startup Sega Rally example](sdk/examples/sega-rally/README.md).
+
+For optional shared subtitle helpers and earlier design research, see
+[Subtitle engine and game adapters](docs/SUBTITLE_ADAPTER_DESIGN.md).
+
+For the running-state diagram and the division between generic firmware and
+game-specific packs, see [Physical-disc translation](docs/PHYSICAL_DISC_TRANSLATION.md).
 
 ## Translation editor
 

@@ -1,0 +1,27 @@
+# Game-independent interface, filled with facts for ONE exact game revision.
+# These incomplete values deliberately fail validation. Discover and verify
+# them from your own local disc; do not copy another game's addresses/hashes.
+format = "roo-game-adapter"
+version = 1
+
+[game]
+id = "replace-game-id"
+identity = ""                    # Exact 16 ASCII product/version bytes.
+ip_crc32 = -1                    # CRC32 of original IP sectors, as an integer.
+first_read_sha256 = ""            # SHA-256 of the original first-read file.
+
+[target]
+media = ["image"]                # Add physical-disc only with verified support.
+
+[runtime]
+install = "game_install"
+sources = ["adapter.c"]          # Relative to this file; local C and .S files.
+
+# Declare only the integration this game actually needs and you have verified.
+# Localized assets: [[asset]] id, optional source offset/length/alignment.
+# Checked RAM changes: [[hook]] name, address, expected_hex, then exactly one
+# target: symbol (C function), asset (declared asset ID), or bytes_hex.
+# File replacements: [[replacement]] id, exact disc file, source_sha256.
+# Movie subtitles: [subtitles] abi, renderer, clock_hz, max_active_players,
+# and exact movies accepted by this adapter. Implement its lifecycle/renderer.
+# See schemas/game-adapter-v1.schema.json and docs/ADDING_GAME.md for details.

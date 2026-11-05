@@ -11,6 +11,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / 'runtime/vblank.c'
+RAYEARTH_RENDERER = ROOT / 'games/rayearth/movie-runtime/renderer.c'
 
 
 def main():
@@ -208,6 +209,40 @@ int main(void)
         subprocess.run(['cc', '-std=c99', '-Wall', '-Wextra', str(path),
                         '-o', str(binary)], check=True)
         subprocess.run([str(binary)], check=True)
+
+        # Exercise the production Rayearth renderer backend as a second host
+        # build. Replace only its hardware addresses with the same fake memory
+        # used above; lifecycle callbacks and draw/update code remain real.
+        renderer = RAYEARTH_RENDERER.read_text()
+        renderer = renderer.replace('"../../../runtime/font_latin.h"',
+                                    '"' + str(ROOT / 'runtime/font_latin.h') + '"')
+        renderer = renderer.replace('"../../../runtime/subtitle_core.h"',
+                                    '"' + str(ROOT / 'runtime/subtitle_core.h') + '"')
+        for address, buffer in [('0x25e60000u', 'fake_vram'),
+                                ('0x25f00000u', 'fake_cram'),
+                                ('0x25f80000u+off', '((unsigned char *)fake_regs)+off')]:
+            renderer = renderer.replace(address, buffer)
+        renderer_harness = harness.replace(source, renderer)
+        before, after = renderer_harness.split(renderer, 1)
+        after = after.replace('    overlay_prepare();',
+                              '    assert(rayearth_renderer.begin(0));', 1)
+        after = after.replace('    overlay_finish();',
+                              '    rayearth_renderer.end(0);', 1)
+        renderer_harness = before + renderer + after
+        renderer_harness = renderer_harness.replace(
+            'volatile u32 old_vblank, cue_word_address, overlay_enable=1, subtitle_table_address;',
+            'volatile u32 old_vblank, cue_word_address, overlay_enable=1, subtitle_table_address;\n'
+            'static void overlay_frame(unsigned cue, unsigned frame) { (void)frame; '
+            'rayearth_renderer.update(0, cue == 1 ? "Replay" : 0); }')
+        renderer_harness = renderer_harness.replace(
+            '    overlay_enable=0;\n    overlay_frame(1, 0);',
+            '    overlay_enable=0;\n    assert(!rayearth_renderer.begin(0));\n    overlay_frame(1, 0);')
+        renderer_path = Path(directory) / 'rayearth_renderer_host.c'
+        renderer_path.write_text(renderer_harness)
+        renderer_binary = renderer_path.with_suffix('')
+        subprocess.run(['cc', '-std=c99', '-Wall', '-Wextra', '-Werror',
+                        str(renderer_path), '-o', str(renderer_binary)], check=True)
+        subprocess.run([str(renderer_binary)], check=True)
     print('PASS: replay across all three palette modes, same-line recovery, cleanup, and disabled overlay')
 
 

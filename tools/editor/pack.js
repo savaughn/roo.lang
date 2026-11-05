@@ -96,24 +96,51 @@ function profileFor(pack, supplied) {
   requireThat(profile.version === 1 && ['roo-subtitles-v1', 'roo-subtitles-v2'].includes(profile.layout), 'Unsupported subtitle layout. The pack needs a compatible runtime profile.');
   const pointer = profile.pointer_offset, blob = pack.get('BLOB'), runtime = blob.slice(8), view = new DataView(runtime.buffer);
   requireThat(Number.isInteger(pointer) && pointer >= 0 && pointer % 4 === 0 && pointer + 4 <= runtime.length, 'Invalid subtitle pointer offset.');
+  const bounded = profile.table_length_offset !== undefined || profile.blob_size_offset !== undefined;
+  requireThat(!bounded || (Number.isInteger(profile.table_length_offset) && Number.isInteger(profile.blob_size_offset)), 'Subtitle bounds need both metadata offsets.');
+  let tableLength = null;
+  if (bounded) {
+    const lengthOffset = profile.table_length_offset, sizeOffset = profile.blob_size_offset;
+    const validSlot = offset => Number.isInteger(offset) && offset >= 0 && offset % 4 === 0 && offset + 4 <= runtime.length;
+    requireThat(validSlot(lengthOffset) && validSlot(sizeOffset) && lengthOffset !== sizeOffset &&
+      lengthOffset !== pointer && sizeOffset !== pointer, 'Invalid subtitle bounds metadata offsets.');
+    requireThat(view.getUint32(sizeOffset, false) === runtime.length, 'BLOB size metadata does not match the runtime.');
+    tableLength = view.getUint32(lengthOffset, false);
+  }
   const table = view.getUint32(pointer) - 0x02800000;
   requireThat(table >= 0 && table + 4 <= runtime.length && table % 4 === 0, 'Subtitle pointer is outside the runtime.');
   const count = view.getUint32(table);
-  requireThat(table + 4 + count * 76 <= runtime.length && !(pointer >= table && pointer < table + 4 + count * 76), 'Invalid subtitle table.');
+  const tableEnd = bounded ? table + tableLength : runtime.length;
+  requireThat((!bounded || (tableLength >= 4 && tableEnd <= runtime.length)) &&
+    table + 4 + count * 76 <= tableEnd && !(pointer >= table && pointer < (bounded ? tableEnd : table + 4 + count * 76)) &&
+    (!bounded || ![profile.table_length_offset, profile.blob_size_offset].some(o => o >= table && o < tableEnd)), 'Invalid subtitle table.');
   // v2 appends a movie index after the rows: u32 count, then u32 cue and a 16-byte name per movie.
   const indexAt = table + 4 + count * 76;
   const movies = [];
   if (profile.layout === 'roo-subtitles-v2') {
-    requireThat(indexAt + 4 <= runtime.length, 'Invalid movie index.');
+    requireThat(indexAt + 4 <= tableEnd, 'Invalid movie index.');
     const n = view.getUint32(indexAt);
-    requireThat(indexAt + 4 + n * 20 <= runtime.length, 'Invalid movie index.');
+    requireThat(indexAt + 4 + n * 20 <= tableEnd && (!bounded || indexAt + 4 + n * 20 === tableEnd), 'Invalid movie index.');
     for (let i = 0; i < n; i++) {
       const at = indexAt + 4 + i * 20, raw = runtime.slice(at + 4, at + 20), nul = raw.indexOf(0);
       movies.push({cue: view.getUint32(at), name: decoder.decode(nul < 0 ? raw : raw.slice(0, nul))});
     }
+  } else if (bounded) {
+    requireThat(table + 4 + count * 76 === tableEnd, 'Subtitle table extent does not match its rows.');
+  }
+  if (profile.runtime_contract !== undefined) {
+    const contract = profile.runtime_contract;
+    requireThat(contract && contract.abi === 1 && contract.max_active_players === 1 &&
+      contract.layout === profile.layout && contract.clock_hz === profile.clock_hz &&
+      typeof contract.renderer === 'string' && contract.renderer.length > 0 &&
+      Array.isArray(contract.movies) && contract.movies.length > 0 &&
+      contract.movies.every(name => typeof name === 'string' && /^[A-Z0-9_.-]{1,15}$/.test(name)) &&
+      new Set(contract.movies).size === contract.movies.length, 'Invalid subtitle adapter contract.');
+    requireThat(movies.every(movie => contract.movies.includes(movie.name)),
+      'This movie has no declared support in the game adapter.');
   }
   requireThat(Number.isFinite(profile.clock_hz) && profile.clock_hz > 0 && profile.clock_hz <= 1000, 'Invalid runtime clock rate.');
-  return {...profile, table_offset: table, count, movies};
+  return {...profile, table_offset: table, table_length: tableLength, count, movies};
 }
 // One record per movie that has subtitles, named by its file name as the runtime sees it.
 function movieIndex(rows, tracks) {
@@ -121,11 +148,15 @@ function movieIndex(rows, tracks) {
   const cues = [...new Set(rows.map(r => r.cue))].sort((a, b) => a - b);
   const bytes = new Uint8Array(4 + cues.length * 20), view = new DataView(bytes.buffer);
   view.setUint32(0, cues.length);
+  const normalizedNames = new Map();
   cues.forEach((cue, i) => {
     const track = tracks.find(t => t.cue === cue);
     requireThat(track && typeof track.mediaName === 'string', `Cue ${cue} has no movie name.`);
     const name = track.mediaName.replace(/\\/g, '/').split('/').pop().toUpperCase();
-    requireThat(name && encoder.encode(name).length <= 15, `Movie name ${name} is empty or longer than 15 bytes.`);
+    const encodedName = encoder.encode(name);
+    requireThat(name && encodedName.length <= 15 && /^[\x20-\x7e]+$/.test(name), `Movie name ${name} is invalid or longer than 15 bytes.`);
+    requireThat(!normalizedNames.has(name), `Movie name collision after normalization: ${name}.`);
+    normalizedNames.set(name, cue);
     view.setUint32(4 + i * 20, cue);
     bytes.set(encoder.encode(name), 8 + i * 20);
   });
@@ -138,6 +169,12 @@ function validateRows(rows) {
     requireThat(['cue', 'start', 'end'].every(k => Number.isInteger(r[k]) && r[k] >= 0 && r[k] <= 0xffffffff) && r.cue > 0 && r.end > r.start, `${label}: cue and timing must be valid unsigned frame counts.`);
     requireThat(typeof r.text === 'string' && /^[\x20-\x7e]*$/.test(r.text) && r.text.length <= 63 && r.text.split('|').length <= 2 && r.text.split('|').every(line => line.length <= 28), `${label}: use printable ASCII, at most two lines of 28 characters (| separates lines).`);
   });
+  const ordered = rows.slice().sort((a, b) => a.cue - b.cue || a.start - b.start || a.end - b.end);
+  for (let i = 1; i < ordered.length; i++) {
+    const previous = ordered[i - 1], current = ordered[i];
+    requireThat(previous.cue !== current.cue || previous.end <= current.start,
+      'Subtitle rows for the same cue must not overlap.');
+  }
 }
 function importPack(bytes, supplied) {
   const pack = parsePack(bytes), profile = profileFor(pack, supplied);
@@ -167,13 +204,18 @@ function exportPack(source, rows, supplied, tracks) {
   const blob = new Uint8Array(8 + length); blob.set(old);
   const view = new DataView(blob.buffer); view.setUint32(4, length, true);
   view.setUint32(8 + profile.pointer_offset, 0x02800000 + tableAt);
+  if (profile.table_length_offset !== undefined) {
+    const tableLength = length - tableAt;
+    view.setUint32(8 + profile.table_length_offset, tableLength, false);
+    view.setUint32(8 + profile.blob_size_offset, length, false);
+  }
   view.setUint32(8 + tableAt, rows.length);
   rows.forEach((r, i) => { const at = 8 + tableAt + 4 + i * 76; view.setUint32(at, r.cue); view.setUint32(at + 4, r.start); view.setUint32(at + 8, r.end); blob.set(encoder.encode(r.text), at + 12); });
   if (index) blob.set(index, 8 + tableAt + 4 + rows.length * 76);
   const metadata = {...profile, rows: rows.map(r => ({id: r.id, japanese: r.original || '', note: r.note || ''}))};
   metadata.cue_ids = cues;
   delete metadata.blob_crc32;
-  delete metadata.table_offset; delete metadata.count; delete metadata.movies;
+  delete metadata.table_offset; delete metadata.table_length; delete metadata.count; delete metadata.movies;
   if (tracks) metadata.tracks = tracks;
   const parts = pack.parts.filter(p => p.tag !== 'EDIT').map(p => p.tag === 'BLOB' ? {tag: p.tag, data: blob} : p);
   parts.push({tag: 'EDIT', data: encoder.encode(JSON.stringify(metadata))});

@@ -20,8 +20,10 @@ def export_game_text(pack, sources, source_path, cache):
         source = choices[0]
     with Disc(source) as disc:
         sections = parse_pack(pack)[1]
-        proportional = sections.get(b'RVWF') == b'GS-9018 V1.007 RVW1'
-        replacements, files = rebuild_sources(disc, sources, proportional=proportional)
+        marker = sections.get(b'RVWF')
+        proportional = marker in (b'GS-9018 V1.007 RVW1', b'GS-9018 V1.007 RVW2')
+        replacements, files = rebuild_sources(disc, sources, proportional=proportional,
+                                             word_wrap=marker == b'GS-9018 V1.007 RVW2')
         if not replacements:
             raise ValueError('No changed game-text sectors to export.')
         combined = combine_replacements(pack, replacements, disc)

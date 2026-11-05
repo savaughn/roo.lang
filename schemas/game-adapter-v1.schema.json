@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://roo.lang/schemas/game-adapter-v1.schema.json",
+  "title": "roo.lang game adapter v1",
+  "description": "Game-agnostic interface for contributor-authored game and runtime integration.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "version", "game", "runtime", "target"],
+  "properties": {
+    "format": { "const": "roo-game-adapter" },
+    "version": { "const": 1 },
+    "game": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "identity", "ip_crc32", "first_read_sha256"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "identity": { "type": "string", "minLength": 16, "maxLength": 16 },
+        "ip_crc32": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+        "first_read_sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sources", "install"],
+      "properties": {
+        "sources": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "install": { "$ref": "#/$defs/identifier" }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["media"],
+      "properties": {
+        "media": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["image", "physical-disc"] } }
+      }
+    },
+    "subtitles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["abi", "renderer", "clock_hz", "max_active_players", "movies"],
+      "properties": {
+        "abi": { "const": 1 },
+        "renderer": { "type": "string", "minLength": 1 },
+        "clock_hz": { "type": "number", "exclusiveMinimum": 0, "maximum": 1000 },
+        "max_active_players": { "const": 1 },
+        "movies": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[A-Z0-9_.-]{1,15}$" }
+        }
+      }
+    },
+    "asset": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id"],
+        "properties": {
+          "id": { "$ref": "#/$defs/identifier" },
+          "offset": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+          "length": { "type": "integer", "minimum": 1, "maximum": 8388608 },
+          "alignment": { "type": "integer", "minimum": 1, "maximum": 2048 },
+          "sha256": { "$ref": "#/$defs/sha256" }
+        }
+      }
+    },
+    "hook": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "address", "expected_hex"],
+        "properties": {
+          "name": { "$ref": "#/$defs/identifier" },
+          "address": { "type": "integer", "minimum": 100663296, "maximum": 101711871 },
+          "expected_hex": { "type": "string" },
+          "symbol": { "$ref": "#/$defs/identifier" },
+          "asset": { "$ref": "#/$defs/identifier" },
+          "bytes_hex": { "type": "string" },
+          "addend": { "type": "integer", "minimum": -4294967295, "maximum": 4294967295 }
+        },
+        "oneOf": [
+          { "required": ["symbol"], "not": { "anyOf": [{ "required": ["asset"] }, { "required": ["bytes_hex"] }] } },
+          { "required": ["asset"], "not": { "anyOf": [{ "required": ["symbol"] }, { "required": ["bytes_hex"] }] } },
+          { "required": ["bytes_hex"], "not": { "anyOf": [{ "required": ["symbol"] }, { "required": ["asset"] }, { "required": ["addend"] }] } }
+        ]
+      }
+    },
+    "replacement": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "file", "source_sha256"],
+        "properties": {
+          "id": { "$ref": "#/$defs/identifier" },
+          "file": { "type": "string", "minLength": 1 },
+          "source_sha256": { "$ref": "#/$defs/sha256" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "identifier": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

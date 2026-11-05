@@ -3,6 +3,8 @@ const $ = id => document.getElementById(id);
 let project = freshProject(), mediaId = null, trackId = null, subtitleId = null, dirty = false;
 let history = [], sourcePack = null, packProfile = null;
 let exporting = false;
+const MAX_PACK_BYTES = 32 * 1024 * 1024;
+const MAX_PACK_BASE64 = 4 * Math.ceil(MAX_PACK_BYTES / 3);
 const attached = new Map();
 function uid() { return globalThis.crypto?.randomUUID?.() || `${Date.now()}_${Math.random().toString(36).slice(2)}`; }
 function freshProject() { return {format: 'roo-project', version: 1, name: 'Untitled project', media: [], tracks: [], textSources: [], source: null, profile: null}; }
@@ -149,7 +151,7 @@ function validateProject(p) {
     tids.add(t.id); const sids = new Set();
     for (const s of t.subtitles) { if (typeof s.id !== 'string' || sids.has(s.id) || !Number.isInteger(s.start) || !Number.isInteger(s.end) || s.start < 0 || s.end <= s.start || s.end > 0xffffffff || !['text','original','note'].every(k => typeof s[k] === 'string')) throw new Error('Invalid project subtitle.'); sids.add(s.id); }
   }
-  if (p.source != null) { if (typeof p.source !== 'string' || p.source.length > 24 * 1024 * 1024) throw new Error('Invalid source pack.'); EngPack.importPack(base64ToBytes(p.source), p.profile); }
+  if (p.source != null) { if (typeof p.source !== 'string' || p.source.length > MAX_PACK_BASE64) throw new Error('Invalid source pack.'); const bytes = base64ToBytes(p.source); if (bytes.length > MAX_PACK_BYTES) throw new Error('Invalid source pack.'); EngPack.importPack(bytes, p.profile); }
   return p;
 }
 async function fileBytes(file, max) { if (file.size > max) throw new Error('File is too large.'); return new Uint8Array(await file.arrayBuffer()); }
@@ -183,7 +185,7 @@ $('projectName').onchange = () => { checkpoint(); project.name = $('projectName'
 $('projectFile').onchange = run(async e => { const file = e.target.files[0]; e.target.value = ''; if (!file || !canReplace()) return; const p = validateProject(JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(await fileBytes(file,64*1024*1024)))); reset(p); notice('Project opened. Cached game previews reconnected; manually added files may need reattaching.'); });
 $('packFile').onchange = run(async e => {
   const file = e.target.files[0]; e.target.value = ''; if (!file) return;
-  const bytes = await fileBytes(file,16*1024*1024), imported = EngPack.importPack(bytes);
+  const bytes = await fileBytes(file,MAX_PACK_BYTES), imported = EngPack.importPack(bytes);
   if(sourcePack&&!confirm('Replace the attached runtime and its imported translation tracks? Other media and tracks will be kept.'))return;
   attachRuntime(imported,bytes);
   if(project.name==='Untitled project'){project.name=file.name.replace(/\.eng$/i,'');$('projectName').value=project.name;updateActions();}
@@ -210,11 +212,18 @@ $('video').ontimeupdate=()=>tick();
 $('video').onloadedmetadata=()=>{if(media()&&Number.isFinite($('video').duration)&&$('video').duration>0){if(!media().cacheKey&&Math.abs(media().duration-$('video').duration)>.001){checkpoint();media().duration=$('video').duration;}renderTimeline();tick();$('videoStatus').textContent='Drag subtitle blocks to move them; drag their edges to resize. Use clock frames for precise timing.';}};
 $('video').onerror=()=>{if(attached.has(mediaId)){$('empty').hidden=false;$('empty').textContent=media()?.cacheKey?'Cached preview unavailable. Import the game again to regenerate it.':'This browser cannot decode the video. Use Import game on its folder to generate a preview.';}};
 $('undo').onclick=run(()=>{if(!history.length)return;project=JSON.parse(history.pop());sourcePack=project.source?base64ToBytes(project.source):null;packProfile=sourcePack?EngPack.importPack(sourcePack,project.profile).profile:null;dirty=true;$('projectName').value=project.name;if(!media()) {mediaId=project.media[0]?.id||null;loadVideo();}if(!track())trackId=project.tracks.find(t=>t.mediaId===mediaId)?.id||null;render();});
-$('exportPack').onclick=run(async()=>{
+$('exportProgressDialog').addEventListener('cancel',e=>e.preventDefault());
+$('exportPack').onclick=async()=>{
   if(exporting)return;
+  exporting=true;updateActions();$('exportProgressDialog').showModal();
+  try{
+  await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
   const active=project.tracks.filter(t=>t.enabled), rows=[];
   for(const t of active){if(t.clockHz!==packProfile.clock_hz)throw new Error('Track Clock Hz must match the imported runtime before exporting.');for(const s of t.subtitles)rows.push({...s,cue:t.cue});}
   rows.sort((a,b)=>a.cue-b.cue||a.start-b.start);
+  const rowErrors=[];
+  for(const row of rows){try{EngPack.validateRows([row]);}catch(e){rowErrors.push(`Cue ${row.cue}, frame ${row.start}: ${e.message.replace(/^Subtitle 1: /,'')}`);}}
+  if(rowErrors.length)throw new Error(rowErrors.join('\n'));
   for(let i=1;i<rows.length;i++)if(rows[i].cue===rows[i-1].cue&&rows[i].start<rows[i-1].end)throw new Error('Enabled tracks contain overlapping subtitles for the same cue. Disable alternate language tracks before exporting.');
   const metadata=active.filter(t=>t.subtitles.length).map(t=>({cue:t.cue,name:t.name,mediaName:project.media.find(m=>m.id===t.mediaId).name}));
   let result=EngPack.exportPack(sourcePack,rows,project.profile,metadata);
@@ -222,15 +231,13 @@ $('exportPack').onclick=run(async()=>{
   const filename=cleanName(project.name)+'.eng';
   if(hasText){
     if(!project.game?.source)throw new Error('Import the matching game image before exporting game text.');
-    exporting=true;updateActions();notice('Building game text and validating the combined pack against the local disc…');
-    try{
+    notice('Building game text and validating the combined pack against the local disc…');
       const response=await api('export',{pack:bytesToBase64(result),textSources,source:project.game.source});
       result=base64ToBytes(response.pack);EngPack.importPack(result);
       download(filename,result,'application/octet-stream');
       notice(`Combined .eng downloaded: ${rows.length} subtitles and ${response.audit.translatedRows} text rows in ${response.audit.files.length} files. Requires firmware with v2 FMAP support. ${response.audit.longRows} text runs exceed 17 tiles; check in-game layout.`);
-    }finally{exporting=false;updateActions();}
   }else{download(filename,result,'application/octet-stream');notice('Edited .eng download requested. Validate it against the matching disc image before hardware use.');}
-});
+}catch(e){$('exportProgressDialog').close();notice(e.message,true);$('exportErrorDetails').textContent=e.message;$('exportErrorDialog').showModal();}finally{if($('exportProgressDialog').open)$('exportProgressDialog').close();exporting=false;updateActions();}};
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 window.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key==='s'){e.preventDefault();$('save').click();}});
 render();

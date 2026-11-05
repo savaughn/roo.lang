@@ -1,3 +1,6 @@
+#ifndef ROO_INSTALL_SYMBOL
+#define ROO_INSTALL_SYMBOL _vblank_install
+#endif
 	.section .text
 	.global _start
 _start:
@@ -52,6 +55,7 @@ _start:
 	jmp	@r4
 	mov.l	@r15+,r4
 
+#ifndef ROO_NO_VBLANK
 	.global _vblank_handler
 _vblank_handler:
 	mov.l	r14,@-r15
@@ -84,15 +88,18 @@ _vblank_handler:
 	jmp	@r14
 	mov.l	@r15+,r14
 
+#endif
 	.align 2
 ccr_address:
 	.long 0xfffffe92
 patch_apply_address:
 	.long _patch_apply
 vblank_install_address:
-	.long _vblank_install
+	.long ROO_INSTALL_SYMBOL
+#ifndef ROO_NO_VBLANK
 vblank_tick_address:
 	.long _vblank_tick
+#endif
 marker_value:
 	.long 0x53545254
 	.global stub_marker
@@ -140,3 +147,13 @@ _cue_seen_id:
 	.global _cue_seen_frame
 _cue_seen_frame:
 	.long 0
+
+#ifdef ROO_SUBTITLE_BOUNDED
+	/* ABI 1 bounds, patched by the builder and preserved by editor exports. */
+	.global _subtitle_table_length
+_subtitle_table_length:
+	.long 0
+	.global _subtitle_blob_size
+_subtitle_blob_size:
+	.long 0
+#endif

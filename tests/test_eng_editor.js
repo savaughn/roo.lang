@@ -41,7 +41,7 @@ assert.throws(()=>E.importPack(legacy,{...legacyProfile,blob_crc32:0}),/does not
 assert.throws(()=>E.importPack(source,{...legacyProfile,pointer_offset:0xffffff}),/pointer offset/);
 assert.throws(()=>E.exportPack(source,[{...rows[0],cue:2}]),/cue IDs/);
 for(const bad of [{text:'é'},{text:'x'.repeat(29)},{text:'one|two|three'},{text:'bad\ntext'},{end:5},{cue:0},{start:-1},{end:4294967296}])assert.throws(()=>E.exportPack(source,[{...rows[0],...bad}]),/Subtitle/);
-assert.equal(E.importPack(E.exportPack(source,Array(129).fill(rows[0]))).rows.length,129);
+assert.equal(E.importPack(E.exportPack(source,Array.from({length:129},(_,i)=>({...rows[0],start:i*100,end:i*100+50})))).rows.length,129);
 for(const mutate of [
  b=>new DataView(b.buffer).setUint16(4,2,true),
  b=>new DataView(b.buffer).setUint32(8,b.length-1,true),
