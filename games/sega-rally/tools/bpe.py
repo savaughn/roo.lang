@@ -117,10 +117,12 @@ def padding(size):
   out.append(empty_block(s));size-=s
  return b''.join(out)
 
-def replace_blocks(original, replacement, span=None):
+def replace_blocks(original, replacement, span=None, normalize_depth=False):
  """Keep untouched compressed blocks byte for byte, encode changed blocks.
  With span, the result's stored length is exactly span: the changed blocks must
- fit and the remainder is filled with valid empty blocks (fails loudly if not)."""
+ fit and the remainder is filled with valid empty blocks (fails loudly if not).
+ normalize_depth also re-encodes original blocks exceeding MAX_STACK; their
+ decoded bytes remain unchanged. BACKUP.DAT has one such original block."""
  raw,blocks=dec(original)
  if len(raw)!=len(replacement):raise ValueError('decoded allocation changed')
  if span is not None and int.from_bytes(original[:4],'big')!=span:raise ValueError('span differs from original stored length')
@@ -128,7 +130,9 @@ def replace_blocks(original, replacement, span=None):
   pieces=[];p=0
   for start,end,n in blocks:
    chunk=replacement[p:p+n]
-   pieces.append(original[start:end] if chunk==raw[p:p+n] else encode_block(chunk,max_merges=cap))
+   old=original[start:end]
+   deep=normalize_depth and stream_stack_depth(len(old).to_bytes(4,'big')+old)>MAX_STACK
+   pieces.append(old if chunk==raw[p:p+n] and not deep else encode_block(chunk,max_merges=cap))
    p+=n
   return b''.join(pieces)
  body=build(256)

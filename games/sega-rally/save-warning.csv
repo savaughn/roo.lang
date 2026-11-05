@@ -1,0 +1,12 @@
+id,japanese,english,note
+warning_first,このままゲームを開始した場合、記録を保存することができません。,"IF YOU START NOW, RECORDS",First English line; source read from user photo and reproduced SAROO screenshot; paired with warning_second.
+warning_second,,CANNOT BE SAVED.,Second English line completes warning_first; artwork/source bytes verified in BACKUP.DAT.
+question,ゲームを開始しますか？,START GAME ANYWAY?,Reviewed compact translation; not official localization verification.
+yes,はい,YES,Shared artwork; both highlight palettes verified.
+no,いいえ,NO,Shared artwork; both highlight palettes verified.
+capacity_first,このゲームの記録を保存するためには80の空き容量が必要です。,SAVING RECORDS FOR THIS GAME NEEDS,First two English rows translate this sentence; original notice reproduced in SAROO; source bytes verified in BACKUP.DAT.
+capacity_blocks,,80 FREE BLOCKS.,Completes capacity_first.
+capacity_manager,セガサターン本体の保存データ管理画面で他のゲームの記録を消すか、カートリッジRAMにコピーするかして下さい。,USE THE SATURN MEMORY MANAGER TO ERASE,Remaining English regions complete this instruction; manually reviewed game screenshot; not official localization verification.
+capacity_erase,,OTHER GAMES' RECORDS,Left phrase on fourth display line; leaves shared shadow cell untouched.
+capacity_copy,,OR COPY THEM TO,Right phrase on fourth display line after shared shadow cell.
+capacity_cartridge,,CARTRIDGE RAM.,Completes capacity_manager.

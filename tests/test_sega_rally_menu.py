@@ -64,6 +64,21 @@ class PaddingTests(unittest.TestCase):
    stream=len(bpe.encode_block(raw)).to_bytes(4,'big')+bpe.encode_block(raw)
    self.assertLessEqual(bpe.stream_stack_depth(stream),bpe.MAX_STACK)
 
+ def test_normalize_deep_original_preserves_decoded_data(self):
+  # A left-nested chain emits 34 literal zeros with a 34-symbol stack.
+  table=bytearray([255,0,0]) # skip 128; symbol 128 = (0,0)
+  for symbol in range(129,161):table+=bytes([0,symbol-1,0])
+  table+=bytes([127+(256-161)])
+  body=bytes(table)+b'\x00\x01\xa0'
+  original=len(body).to_bytes(4,'big')+body
+  raw=bpe.dec(original)[0]
+  self.assertGreater(bpe.stream_stack_depth(original),bpe.MAX_STACK)
+  with self.assertRaises(ValueError):bpe.replace_blocks(original,raw)
+  rebuilt=bpe.replace_blocks(original,raw,span=len(body),normalize_depth=True)
+  self.assertEqual(bpe.dec(rebuilt)[0],raw)
+  self.assertEqual(len(rebuilt),len(original))
+  self.assertLessEqual(bpe.stream_stack_depth(rebuilt),16)
+
 class MenuMapTests(unittest.TestCase):
  def setUp(self):
   import json

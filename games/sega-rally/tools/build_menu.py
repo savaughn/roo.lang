@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Build the GS-9047 V1.000 SELECT GAME graphics translation.
+"""Build the cumulative GS-9047 V1.000 menu and save-warning translation.
 
 The Japanese lives in three BPE blocks of files/SCRL_SLT.DAT (see menu-map.json
 and build/sega-rally/trace/prove.py). Only the text tiles of those blocks are
 redrawn; every other byte of the file stays identical, every block stays at its
-offset and inside its original stored span.
+offset and inside its original stored span. The proven BACKUP.DAT warning is
+also redrawn; save logic, runtime entry and palette selection are preserved.
 """
 import argparse,collections,csv,hashlib,json,struct,subprocess,sys,zlib
 from pathlib import Path
@@ -17,6 +18,7 @@ from saturn_disc import Disc
 from eng_fmap import serialize_pack,parse_pack,validate_replacements
 from toolchain import tool
 from bpe import dec,replace_blocks,stream_stack_depth,MAX_STACK
+from build_save_warning import build_asset as build_save_warning
 TILE=64 # bytes per 8bpp 8x8 tile
 
 # Indices used by the Japanese art, confirmed against emulator screenshots (1:1 pixel
@@ -262,6 +264,15 @@ def build(args):
   for i in range((size+2047)//2048):
    old=d.read(fad+i);new_sector=bytearray(old);chunk=replacement[i*2048:(i+1)*2048];new_sector[:len(chunk)]=chunk
    if bytes(new_sector)!=old:replacements.append((fad+i,old,bytes(new_sector)))
+  # Cumulative menu/save artwork, without changing save logic or language flags.
+  backup_name,backup_fad,backup_size=next(r for r in d.files() if r[0]=='BACKUP.DAT')
+  backup_source=d.file_bytes(backup_fad,backup_size)
+  backup_edited,backup_audit=build_save_warning(backup_source,Face(font_path,10,.4),out,write_grid,neighbours)
+  for i in range((backup_size+2047)//2048):
+   old=d.read(backup_fad+i);new_sector=bytearray(old)
+   chunk=backup_edited[i*2048:(i+1)*2048];new_sector[:len(chunk)]=chunk
+   if bytes(new_sector)!=old:replacements.append((backup_fad+i,old,bytes(new_sector)))
+  replacements.sort(key=lambda row:row[0])
   n=len(replacements)
   if not 0<n<=256:raise ValueError('FILE replacement count outside v1 bounds')
   table=bytearray(struct.pack('<I',n));data=bytearray()
@@ -270,10 +281,10 @@ def build(args):
   parts[b'FILE']=bytes(table+data)
   pack=serialize_pack(parts);version,sections=parse_pack(pack);validate_replacements(sections,version,d,ffad)
   output=out/'Sega Rally Championship (Japan).eng';output.write_bytes(pack)
-  report={'scope':'SELECT GAME descriptions and shared select/confirm instruction only','product_version':d.identity()[0].decode(),
+  report={'scope':'SELECT GAME descriptions, select/confirm instruction, no-save startup warning, shared YES/NO artwork, and 80-block capacity notice','product_version':d.identity()[0].decode(),
           'asset':asset['name'],'source_sha256':asset['sha256'],'edited_file_sha256':hashlib.sha256(replacement).hexdigest(),
           'pack_sha256':hashlib.sha256(pack).hexdigest(),'replaced_sectors':n,'blocks':audit,'art':audit_art,
-          'font':str(font_path),'font_sha256':hashlib.sha256(font_path.read_bytes()).hexdigest()}
+          'save_warning':backup_audit,'font':str(font_path),'font_sha256':hashlib.sha256(font_path.read_bytes()).hexdigest()}
   (out/'audit.json').write_text(json.dumps(report,indent=2)+'\n');print(output);print(json.dumps(report,indent=2))
 
 if __name__=='__main__':

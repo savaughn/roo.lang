@@ -1,9 +1,197 @@
 # Sega Rally menu translation handoff
 
-Updated November 3, 2026. SELECT GAME English is verified in the **SAROO
-emulator only**. It has not been tested on a physical Saturn. No Japanese was
-seen on the other menu screens reached, but a few screens were not reached and
-the save/error prompts have not been triggered.
+Updated November 4, 2026. The cumulative **v6** pack translates SELECT GAME,
+the no-save startup warning, and its 80-block capacity notice, verified in the
+**SAROO emulator only**. No physical Saturn test or installation of v5 or v6
+was performed.
+v4 has now worked on a physical Saturn from the SD image (user report, 2026-11-04).
+
+
+## Current candidate: v6 80-block capacity notice (November 4)
+
+Resume from `build/sega-rally/menu-v6/Sega Rally Championship (Japan).eng`.
+This cumulative candidate translates the 80-free-block notice reached after
+choosing NO on the no-save warning. The source rows are in
+`games/sega-rally/save-warning.csv`; the pre-v6 source, map, and docs were backed
+up under `build/sega-rally/menu-v6/session-backup/`.
+
+- Pack: **66,248 bytes**, SHA-256
+  `6f61e912b989ff53fc4cf4868995dcade6874b5fcf1c5999dd1c61e8f89d7d67`.
+- The notice reads: `SAVING RECORDS FOR THIS GAME NEEDS` / `80 FREE BLOCKS.` /
+  `USE THE SATURN MEMORY MANAGER TO ERASE` / `OTHER GAMES' RECORDS` /
+  `OR COPY THEM TO` / `CARTRIDGE RAM.` The two phrases beginning `OTHER` and `OR` share the fourth
+  display row, split around shared shadow tile 308; `CARTRIDGE RAM.` is the fifth row. Shared blank tile 37 was
+  excluded from writes.
+- `BACKUP.DAT`'s BPE payload begins at `0x800`: stored length 47,161 bytes,
+  decoded length 112,128 bytes, loaded at VRAM `+0x40`. The source proof found
+  276 new capacity-screen cells using
+  `python3 games/sega-rally/tools/prove_save_warning.py --screen capacity`
+  with `build/sega-rally/capacity-research/source-proof/vram.bin`.
+- Audit: `build/sega-rally/menu-v6/audit.json`. It records unchanged bytes
+  outside the BPE block and unchanged nontext tiles. The v5 runtime sections,
+  `SCRL_SLT.DAT`, and no-save warning/choice artwork are unchanged.
+- Checks passed: matching-disc pack check; nine focused codec tests; prior
+  160-cell warning proof; 276-cell capacity proof; unchanged v5 runtime, SELECT
+  GAME file, and warning/choice tiles; unchanged maps and bytes outside the BPE
+  stream. A second build in `menu-v6/rebuild-check/` is byte-identical.
+- **SAROO No branch:** `menu-v6/emulator-no/shot_066.0.png` shows the English
+  warning with YES highlighted; `shot_069.0.png` shows NO highlighted; C at 70
+  confirms No. `shot_072.0.png` shows all five lines of the English capacity
+  notice, with no clipping or Japanese body text. It remains visible at 84.
+  Exact command and log are `command.txt` and `run.log` in that folder.
+- **SAROO Yes regression:** `menu-v6/emulator-yes/shot_060.0.png` title;
+  `shot_066.0.png` English warning with YES highlighted; Start at 68 accepts;
+  main menu at 73, SELECT GAME at 80, car select at 83, race intro at 88 and
+  gameplay/HUD at 104 and 110. Exact command, log and screenshot notes are
+  `run-command.txt`, `run.log` and `observations.md` in that folder.
+- Original notice capture and exact source-capture command are under
+  `build/sega-rally/capacity-research/source-proof/`. All source-image and
+  revision checks remain GS-9047 V1.000, as recorded below.
+- A few faint dark shadow pixels remain outside the shortened English text:
+  shared tile 308 was preserved. No layout/palette/save logic changed.
+- No v6 hardware test or installation, editor synchronization, commit, or push
+  has been performed. Preserve the existing user-reported v4 physical-Saturn
+  success. Other recovery prompts and unreached menus remain untranslated or
+  unverified.
+
+
+Re-run the capacity source proof with the original source and captured VRAM:
+
+```sh
+python3 games/sega-rally/tools/prove_save_warning.py \
+  --source build/sega-rally/files/BACKUP.DAT \
+  --vram build/sega-rally/capacity-research/source-proof/vram.bin --screen capacity
+```
+
+The old v5 section below is historical; its 80-block notice task is now resolved.
+Next: hardware-test this exact v6 pack; other recovery/error body text and the
+previously unreached screens remain outside this change. No stock-backend test
+was performed. The editor remains untouched; the unrelated saved Rayearth
+project was not changed. Original media, v4/v5 artifacts and unrelated work
+were preserved.
+
+## Previous candidate: v5 save warning (November 4)
+
+Resume from `build/sega-rally/menu-v5/Sega Rally Championship (Japan).eng`.
+The v4 sections below are retained as historical evidence; v5 is cumulative.
+No commit or push was made. The pre-existing uncommitted handoff explanation
+under "Why it was not working, and the fix" was preserved.
+
+- Pack: **51,800 bytes**, SHA-256
+  `c4b814538d0fd2666f228d0741d916420f666ed4f01c337d7d6efb765bbb8f0a`.
+- Exact disc: **GS-9047 V1.000**, same original cached CUE and Track 01 hash
+  listed below. Original media and earlier packs were preserved.
+- Audit and build log: `menu-v5/audit.json` and `menu-v5/build.log` under
+  `build/sega-rally/`. The audit records both source/edited asset hashes.
+- Reviewed source: `games/sega-rally/save-warning.csv` and
+  `save-warning-map.json`; no ASR or official localization check was used.
+- Displayed English: `IF YOU START NOW, RECORDS` / `CANNOT BE SAVED.` /
+  `START GAME ANYWAY?` / `YES` / `NO`.
+- `SCRL_SLT.DAT` is byte-identical to the working v4 replacement.
+  MTCH, ENTR and BLOB sections are also byte-identical to v4.
+  FILE now replaces sectors from **both** SCRL_SLT.DAT and BACKUP.DAT.
+- Sources and the prior handoff were backed up in `menu-v5/session-backup/`.
+  No Sega Rally editor project was found or changed. The freshest saved
+  project found was unrelated `build/rayearth-export-nov03/source.roo.json`;
+  live unsaved editor state was not inspected or modified.
+
+### Reproducing and proving the warning
+
+The warning appears after Start when internal backup memory has insufficient
+free space. A valid full-memory fixture reproduced the user's exact photo;
+this is now emulator evidence, not merely the earlier backup-state inference.
+The fixture is local to `prompt-research/source-proof/.mednafen/sav/` and
+contains one synthetic `ROO-TEST001` save using blocks 2–511 of a 32 KiB
+internal RAM image (64-byte blocks, chained per the Saturn format). No user's
+save was edited. Cartridge is `none`. A zero-filled fixture instead reaches
+the distinct unformatted-RAM recovery prompt; that flow is not the same screen.
+
+The actual Japanese is artwork in **BACKUP.DAT**, not the English ASCII
+warning found earlier at PRGDATA.DAT offset 0xe442. BACKUP.DAT's resource
+payload starts at file offset 0x800 with a u32-length BPE stream:
+
+- Compressed stored length: 47,161 bytes; decoded: 112,128 bytes.
+- Decoded tile bytes load at VDP2 VRAM **+0x40**. There is no direct original
+  file offset = decoded offset mapping through the compression.
+- Every one of the **160 character cells** in the warning, question and choices
+  matches the decoded source bytes; their character IDs also match the source
+  map records. Source row offsets and layouts are in `save-warning-map.json`.
+- `prompt-research/source-proof/shot_066.0.png` and `vram.bin` capture the exact
+  original warning with Yes selected. `prompt-research/no-proof/shot_070.0.png`
+  and `vram.bin` capture No selected. Highlighting changes palette bits while
+  keeping the same choice tiles.
+- Source proof can be rerun with the checked-in script below. The proof was
+  established before the builder was changed.
+
+Only the specified text tiles are redrawn. BACKUP.DAT keeps its size, its u32
+stored length and all bytes outside that BPE stream, including maps, unchanged.
+All nontext decoded tiles remain identical. Shared blank tile 37 and shared
+dark-shadow tile 111 are excluded from writes. The latter leaves a faint dark
+mark to the right of the shortened first line; no shared art was erased.
+One original untouched BPE sub-block has a measured stack requirement of 33;
+`normalize_depth=True` safely re-encodes that block without changing its decoded
+bytes. New encoded blocks use the encoder's 16-symbol bound; the full output
+stream's measured maximum is 10. Other untouched compressed blocks are retained.
+
+### v5 validation and actual test status
+
+All commands ran successfully:
+
+```sh
+python3 games/sega-rally/tools/prove_save_warning.py \
+  --source build/sega-rally/files/BACKUP.DAT \
+  --vram build/sega-rally/prompt-research/source-proof/vram.bin \
+  --alternate-vram build/sega-rally/prompt-research/no-proof/vram.bin
+python3 tools/trans check 'build/sega-rally/menu-v5/Sega Rally Championship (Japan).eng' \
+  'build/sega-rally/disc/Sega Rally Championship (Japan).cue'
+python3 tests/test_sega_rally_menu.py
+git diff --check -- games/sega-rally tests/test_sega_rally_menu.py
+```
+
+- Source proof: 160 cells match original map character IDs and decoded bytes.
+- Disc/pack check: OK. Nine focused tests pass, including normalization of a
+  deep original BPE block while preserving decoded data and stored span.
+- A second build in `menu-v5/rebuild-check/` reproduced the pack byte for byte
+  from the final saved production sources.
+- Independent byte checks: SELECT GAME asset and non-FILE pack sections equal
+  v4; BACKUP.DAT has no changes outside its BPE stream or outside designated
+  text tiles after decoding.
+- **SAROO emulator, Yes branch:** `menu-v5/emulator-yes/shot_066.0.png` shows
+  English warning and highlighted YES; Start at 68 accepts it. Title is clean
+  at 60, main menu at 73, SELECT GAME at 80, car select at 83, race intro at 88,
+  race countdown at 104 and active race at 110. `run-command.txt`, `run.log`,
+  `observations.md` and `montage.png` record the run. The command runs with
+  that directory as CWD (`--out .`). White transition captures at 70, 78 and
+  96 are not evidence of text or a failure.
+- **SAROO emulator, No branch:** `menu-v5/emulator-no/shot_066.0.png` shows
+  English warning with YES highlighted; `shot_069.0.png` shows NO highlighted
+  after Right at 68. C at 70 confirms No. `shot_072.0.png` then shows the
+  Japanese 80-block capacity notice; it remains at 86. Exact command and log
+  are `command.txt` and `run.log` in that folder.
+- No physical Saturn test, installation or stock-backend test of v5 occurred.
+  No subtitle editor synchronization was requested or performed.
+
+### Remaining Japanese and next action
+
+The No result is still Japanese (`menu-v5/emulator-no/shot_072.0.png`):
+
+> このゲームの記録を保存するためには80の空き容量が必要です。
+> セガサターン本体の保存データ管理画面で他のゲームの記録を消すか、
+> カートリッジRAMにコピーするかして下さい。
+
+Meaning: Saving records requires 80 free blocks. Use the Saturn's saved-data
+manager to erase other games' records or copy them to cartridge RAM. The
+matching built-in English text is PRGDATA.DAT offset 0xe4ac, but its displayed
+Japanese artwork has not yet been mapped/proven for patching.
+
+The zero-filled fixture also reaches the Japanese erase-all-records recovery
+question and its success notice, captured under `prompt-research/unformatted/`.
+Only shared YES/NO artwork is translated there by v5; their body text remains
+Japanese. Other save/error conditions, the prior unreached menus, race results,
+game over and continue remain unverified in v5. Tile reuse can make shared
+warning fragments English in other save messages; those complete screens have
+not been reviewed. The 80-block notice was subsequently translated and verified
+in v6 above. A real Saturn test of v6 remains outstanding. Do not use v1–v3.
 
 ## Verified source and screen
 
@@ -44,6 +232,52 @@ The earlier conclusion that the game did not need translation was wrong.
 English title/main/options screens did not cover the next selection screen.
 Japanese BIOS language was also tested; changing that setting does not
 translate the SELECT GAME screen. The Japanese is in the game, not SAROO's UI.
+
+## Why it was not working, and the fix
+
+**Root cause: v1-v3 edited the wrong file.** The SELECT GAME text is loaded from
+`SCRL_SLT.DAT`, but the builder patched `CGDATAAD.DAT` segments 0 and 5. Those
+segments were chosen because their destination range overlapped the VRAM
+addresses of the Japanese tiles, not because their bytes matched. They hold
+unrelated title and attract art. That explains both v3 symptoms: English
+garbage over the title, and an unchanged SELECT GAME screen.
+
+Passing checks hid the error. `tools/trans check`, the codec tests, and the
+sector comparisons confirm a pack is well formed; none of them can show that it
+edits the asset on screen. Only the screenshots could, and they disproved it.
+
+The earlier byte search also could not find the source, because it covered only
+the decoded CG/MD assets. `SCRL_SLT.DAT` does not use their descriptor format. It
+is a palette followed by separate length-prefixed BPE blocks, so each block has
+to be decoded on its own.
+
+**How the source was proven.** Each `SCRL_SLT.DAT` block was decoded and compared
+with captured VRAM byte for byte (`build/sega-rally/trace/prove.py`). A
+frame-level VRAM watch in a local emulator copy (`trace/ssrun-trace`) then showed
+the tiles appearing while the PC was inside the BPE decoder at `0x06015be4`.
+
+**The fix (v4):**
+
+- Retarget `menu-map.json` and `tools/build_menu.py` to the three `SCRL_SLT.DAT`
+  blocks listed below. `CGDATAAD.DAT` is no longer in the pack.
+- Redraw only the text tiles. Logo and checker art tiles and the maps are unchanged.
+- Keep every block at its file offset with its original u32 stored length, since
+  the HWRAM script table addresses blocks by offset. Recompressed blocks are padded
+  to the exact size with valid empty BPE blocks, and the build fails if one
+  does not fit.
+- Cap BPE expansion depth at 16, because the decoder keeps pending symbols in a
+  32-byte stack.
+- Leave shared blank tiles alone and fail the build if English ink would land on
+  them. This is why the footer sits higher and has a gap between its phrases.
+
+**Separate earlier failure.** The v1 black screen was a different bug: recompression
+shrank a `CGDATAAD.DAT` segment across a sector boundary while the next payload
+stayed at its old offset. Empty-block padding fixed that in v2, and v4 uses the
+same technique.
+
+**For the next screen:** prove byte correspondence between the on-screen tiles and
+a source before changing the builder. A matching destination address is not
+evidence, and structural checks cannot replace a screenshot of the target screen.
 
 ## Source asset for SELECT GAME (verified)
 
@@ -101,9 +335,9 @@ startup question was not independently identified.
 
 ## Source and tooling
 
-All new source work is uncommitted under `games/sega-rally/`, plus
-`tests/test_sega_rally_menu.py`. Pre-existing unrelated repository changes
-were preserved. No editor project was changed. The latest saved editor project
+Source work is under `games/sega-rally/`, plus `tests/test_sega_rally_menu.py`,
+committed as `08a0459` on branch `sega-rally-menu-and-rayearth-tools` (not pushed,
+not merged to `main`). No editor project was changed. The latest saved editor project
 found initially was the unrelated `build/rayearth-export-nov03/source.roo.json`;
 live unsaved state was not read.
 
@@ -143,8 +377,8 @@ before resuming. No ASR or audio tools were needed.
 
 ## Pack history
 
-**Do not install v1, v2, or v3.** v4 is the candidate to use for the first
-physical Saturn test; it has not had one yet.
+**Do not install v1, v2, or v3.** v4 has worked on a physical Saturn from the
+SD image (user report, 2026-11-04). The report gave no per-screen detail.
 
 | Folder under `build/sega-rally/` | Outcome |
 | --- | --- |
@@ -152,7 +386,7 @@ physical Saturn test; it has not had one yet.
 | `menu-v1/` | Failed; do not install. Edited the wrong asset (`CGDATAAD.DAT`). Loader accepted it, but the game remained black. Recompression shrank segment 0 across a sector boundary while the next payload stayed at the old offset. |
 | `menu-v2/` | Failed; do not install. Edited the wrong asset (`CGDATAAD.DAT`). Added valid empty BPE blocks to keep each segment's sector count; game booted. Input timings did not reach the intended screen during that run. |
 | `menu-v3/` | Failed; do not install. Edited the wrong asset (`CGDATAAD.DAT`). Used binary artwork masks so palette indices do not interpolate. Game booted, but English graphics appeared over the title and SELECT GAME remained Japanese. |
-| `menu-v4/` | **Current candidate.** Edits `SCRL_SLT.DAT`. SAROO emulator verified; not hardware tested. Not installed. |
+| `menu-v4/` | **Current candidate.** Edits `SCRL_SLT.DAT`. SAROO emulator verified. Physical Saturn: worked from the SD image (user report, 2026-11-04). |
 
 Failed-attempt evidence for v3:
 
@@ -166,6 +400,8 @@ Failed-attempt evidence for v3:
 
 ### Current candidate: v4
 
+- Physical Saturn: v4 worked from the SD image (user report, 2026-11-04). The
+  report gave no per-screen detail, so no per-screen results are recorded.
 - Pack: `build/sega-rally/menu-v4/Sega Rally Championship (Japan).eng`,
   16,712 bytes, SHA-256
   `8c45b456493dd8cc3fff58448aeead372fe8800dec1092794626cca8431011c7`.
@@ -209,7 +445,7 @@ git diff --check -- games/sega-rally tests/test_sega_rally_menu.py
 
 ## Not done
 
-- Physical Saturn test of v4.
+- Per-screen physical Saturn check of v4. Booting from the SD image is done.
 - Stock-backend test of v4.
 - The unreached screens listed under "Other screens".
 - Save and error prompts: not triggered.
@@ -267,11 +503,64 @@ Decoded resources are under `build/sega-rally/cg-research/`, with
 `segments.json`. Some inventory entries store destinations as integers rather
 than strings. Do not blindly use `int(value, 16)` on every row.
 
+## Physical disc
+
+Firmware (saroo-macos, `firmware/REAL_DISC_PACKS.md`, uncommitted): Kangaroo
+can now apply a pack when booting the physical disc. Results on a JP console
+with the GS-9047 disc, 2026-11-04: the hook boot logged `stages 0f`, first-read
+CRC `087e094f`, `pack 00`; the game reached attract with no noticeable
+slowdown. On that path BLOB is copied to `0x02800000` and the entry jump is
+written in RAM after the first read. FILE/FMAP sectors and the CUES word do not
+apply, so v4's SELECT GAME stays Japanese from a disc.
+
+A pack needs a `DISC` section to be applied to a disc:
+`tools/trans add-disc <in> <out> [--word-offset N]`, or the manifest key
+`disc_word_offset`. Value 0xffffffff means no mode word.
+`build/sega-rally/menu-disc-v1/` is v4 with `DISC` added, and that is what is
+now on the user's SD card beside the image, with the old file kept there as
+`.eng.nodisc`. Lookup order: `/SAROO/TRANS/<id>_<version>.eng`, then the `.eng`
+beside any image.
+
+Route for English from the disc: pointer patch, working in the SAROO emulator,
+not tested on hardware. `games/sega-rally/tools/build_disc.py` and `disc_entry.S`
+build `build/sega-rally/menu-disc-v1/Sega Rally Championship (Japan).eng`: 11,924
+bytes, SHA-1 `ac79e45255a5d946fed2133e58ac18c0b011f21f`, BLOB 11,796 bytes (120
+stub, 72 table, 11,604 English blocks from `menu-v4/SCRL_SLT.DAT`), sections
+MTCH, ENTR, BLOB, DISC=0xffffffff, no FILE. The stub restores the entry bytes,
+checks all five originals, writes the new source pointers only if all match, and
+purges the master cache. The originals occur only at the five listed addresses
+in `0RALLY.DAT`.
+
+The pointers are rebased at run time. `add r13,r4` at `0x06022f8e`, with
+r13=`0xFDE40200`, turns `0x02408608` into `0x00248808`, so the decoder doesn't
+read the `0x024xxxxx` window in this run. `SCRL_SLT.DAT` was found in low work
+RAM at `0x00244000`. The first build stored plain BLOB addresses and SELECT GAME
+went black at 63 s. The table now stores BLOB address minus delta (`--delta`,
+default `0xfde40200`), for example `0x049bfec0` reads `0x028000c0`.
+
+Emulator result, original disc image, no sectors replaced
+(`menu-disc-v1/emu3/shot_087.0.png`, `shot_090.0.png`, `emu4/montage.png`):
+SELECT GAME shows WIN EVERY STAGE / BE WORLD CHAMPION, ANY STAGE / PRACTICE SET
+LAPS, and L/R: SELECT / C: CONFIRM; `shot_090` is CAR SELECT; title and a race
+counting down were clean. Frame hashes match the v4 FILE pack's run from 63 s to
+100 s. `tools/trans check` passes. `0x06022030` holds the new pointers at 100 s
+and the BLOB is intact.
+
+Not yet known on a console: r13 is loaded only when bit 4 of byte `0x060aa803` is set (code at `0x06020412`). `0x06004c00` and `0x06004c28` in `0RALLY.DAT` set it with an unconditional `or #16`; which of them runs when wasn't traced. In the SAROO emulator the byte is `0x71` at 88 s with `--cart auto`, `none` and `ram4`, so the emulator's cart setting doesn't change it. If it were clear on a console, the delta would be 0 and these pointers would read the wrong address, likely a black SELECT GAME; `--delta 0` would then be the build to try. This pack doesn't include the v5 save warning, and `BACKUP.DAT` hasn't been traced for this route.
+
+Save warning: `tools/build_save_warning.py` and `menu-v5` exist. An earlier
+`build/sega-rally/menu-v5/build.log` showed the build failed in
+`replace_blocks` with "symbol expansion exceeds the decoder stack". The current
+log records a successful build (pack SHA-256 `c4b81453...`, max stack 10 against
+a limit of 32). BACKUP.DAT would need its own disc route too.
+
 ## Remaining work
 
-1. Physical Saturn test of v4: SELECT GAME, title, main menu, confirmation, and race start.
+1. Per-screen physical Saturn check of v4: SELECT GAME, title, main menu, confirmation, and race start. Booting from the SD image is done; no per-screen results have been recorded.
 2. Stock-backend test of v4.
 3. Check the unreached screens listed under "Other screens", plus race results
    and game over.
 4. Trigger and check the save and error prompts.
 5. Identify the initially reported startup question.
+6. Console test of `menu-disc-v1` from the physical disc: SELECT GAME, title, main menu, race.
+7. Confirm the v5 build: `menu-v5/build.log` now records a successful build, and the earlier `replace_blocks` decoder-stack failure no longer appears in it.

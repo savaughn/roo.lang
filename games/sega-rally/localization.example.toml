@@ -1,0 +1,22 @@
+# Contributor input: reviewed, game-format localized assets.
+# Build these using this game's existing asset tools, or supply alternate files
+# through --asset ID=PATH. The maintained adapter owns offsets and hook facts.
+format = "roo-localization"
+version = 1
+adapter = "adapter.toml"
+
+[[asset]]
+id = "menu_title"
+path = "../../build/sega-rally/menu-v4/SCRL_SLT.DAT"
+
+[[asset]]
+id = "menu_mode"
+path = "../../build/sega-rally/menu-v4/SCRL_SLT.DAT"
+
+[[asset]]
+id = "menu_controls"
+path = "../../build/sega-rally/menu-v4/SCRL_SLT.DAT"
+
+[[asset]]
+id = "save_warning"
+path = "../../build/sega-rally/menu-v6/BACKUP.DAT"

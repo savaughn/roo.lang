@@ -1,0 +1,81 @@
+format = "roo-game-adapter"
+version = 1
+
+[game]
+id = "sega-rally"
+identity = "GS-9047   V1.000"
+ip_crc32 = 0x3e145450
+first_read_sha256 = "795a792c3ca194226bad1e90a9de00b580be32d2c7a5c88991eeb5d0fae1a656"
+
+[target]
+media = ["image", "physical-disc"]
+
+[runtime]
+install = "localization_install"
+sources = ["../../runtime/localization.c"]
+
+[[asset]]
+id = "menu_title"
+offset = 0x4808
+length = 5029
+alignment = 4
+
+[[asset]]
+id = "menu_mode"
+offset = 0x5ff4
+length = 4617
+alignment = 4
+
+[[asset]]
+id = "menu_controls"
+offset = 0xac6c
+length = 1950
+alignment = 4
+
+[[asset]]
+id = "save_warning"
+offset = 0x800
+length = 47165
+alignment = 4
+
+[[hook]]
+name = "title"
+address = 0x0602203c
+expected_hex = "02408608"
+asset = "menu_title"
+addend = -4259578368
+
+[[hook]]
+name = "mode"
+address = 0x06022048
+expected_hex = "02409df4"
+asset = "menu_mode"
+addend = -4259578368
+
+[[hook]]
+name = "controls_1"
+address = 0x06021fb4
+expected_hex = "0240ea6c"
+asset = "menu_controls"
+addend = -4259578368
+
+[[hook]]
+name = "controls_2"
+address = 0x06022300
+expected_hex = "0240ea6c"
+asset = "menu_controls"
+addend = -4259578368
+
+[[hook]]
+name = "controls_3"
+address = 0x060226ec
+expected_hex = "0240ea6c"
+asset = "menu_controls"
+addend = -4259578368
+
+[[hook]]
+name = "backup"
+address = 0x060303d0
+expected_hex = "02882000"
+asset = "save_warning"
+addend = -4254588928
