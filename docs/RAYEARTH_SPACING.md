@@ -78,3 +78,50 @@ and run logs are in the SAROO checkout's
 `emu/mednafen/runs/rayearth-vwf-final/`. This checks the shared rendering path
 in opening gameplay. Later scenes and physical Saturn behavior remain
 unverified. The live editor was not changed during this work.
+
+## Enlarged dialogue correction — November 4, 2026
+
+The user supplied `IMG_1056.HEIC`, showing enlarged, overlapping English in
+Rayearth's dialogue box. The RVW1 renderer stretched each 16×16 source texture
+to the game's requested dimensions, but used the unscaled English advance for
+wrapping and cursor movement. A host harness executing the actual C renderer
+reproduced this: an eight-pixel advance still moved eight pixels at 2× size,
+where it should move 16. This is a pack-side game-code defect.
+
+`games/rayearth/movie-runtime/text.c` now scales nonzero RVW1 advances by the
+destination width divided by 16, rounds to the nearest pixel, and retains at
+least one pixel of advance. Height-only scaling leaves horizontal spacing
+alone. Texture uploads, destination bounds, zero-width metadata, and fonts
+without RVW1 retain their existing behavior. No firmware or format change is
+required.
+
+Candidate:
+`build/rayearth-text-scale-fix/Magic Knight Rayearth (Japan) (4M).eng`.
+SHA-256: `5e1023f5ad64f5991c750af585def7517c0a903e2ad4ddab776c429d9eba8ca1`.
+Source: `build/rayearth-render-fix/spacing-and-movies-fixed.eng`, SHA-256
+`81a5657a12bac80d7c0b54c3930c2bbd07d79f0c7c067233a89077b4e70eb42f`.
+The source pack and original renderer are backed up under
+`build/rayearth-text-scale-fix/source-before/`.
+
+Rebuild with the configured SH-2 toolchain and a fresh output path:
+
+```sh
+python3 games/rayearth/tools/upgrade_spacing_runtime.py \
+  --source build/rayearth-render-fix/spacing-and-movies-fixed.eng \
+  --runtime build/rayearth-render-fix/rayearth-movie.eng \
+  --image 'build/media-cache/archives/7cd73fcb18b3989695b1b6eb/Magic Knight Rayearth (Japan) (4M).cue' \
+  --output 'build/rayearth-text-scale-fix/Magic Knight Rayearth (Japan) (4M).eng'
+```
+
+The matching-disc check passed for GS-9018 V1.007. Assembly retained all 94 movie
+subtitle rows, 20 movie mappings, and 10,846 replacement sectors. The adjacent
+`.audit.json` records hashes and renderer details. The hook address stayed the
+same; the replacement code grew by 28 bytes.
+
+Focused checks are `python3 tests/test_rayearth_text_renderer.py` (actual C
+renderer against host hardware stubs) and `python3 tests/test_rayearth_spacing.py`
+(width encoding, bitmap continuity, and export compatibility). The photographed
+scene has not been reproduced in the emulator, and this candidate has not been
+installed or tested on a physical Saturn. The live editor and saved projects
+were not changed. Next: test this exact pack at the photographed dialogue,
+including normal dialogue and the enlarged effect.

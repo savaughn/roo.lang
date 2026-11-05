@@ -27,7 +27,7 @@ SAVE_LABELS = {
 OPTIONS_FILE = '2NDWIN.BIN'
 OPTIONS_SHA256 = '8b8bad19199a143d5f802a5ec3cdb774fcac79c8f5402c230e15ccaf1cb5f6b0'
 OPTIONS_LABELS = {
-    43: 'Type', 46: 'Text Speed', 47: 'Snd', 48: 'VO', 49: 'Set Controls',
+    43: 'Type', 46: 'Text Speed', 47: 'Sound', 48: 'Output', 49: 'Set Controls',
     50: 'Cartridge', 54: 'Dash', 55: 'Switch Hero', 56: 'Full Map',
     57: 'Select Magic', 58: 'Attack', 61: 'Jump',
 }

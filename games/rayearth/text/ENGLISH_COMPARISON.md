@@ -27,7 +27,7 @@ offset, without adding 12.
 
 | Japanese row | USA record evidence | Finding and suggested review |
 |---|---|---|
-| `WINMSG.BIN:15:0` | Record 15, offset `0x0510`: `Illustrated Diary Writing`. | 絵日記 includes “illustrated/picture diary”; current title `Keep a Diary` omits that nuance. Row `WINMSG.BIN:15:1` currently says `Write down everything that has happened so far`; the separate “illustrated diary” phrase appears at `WINMSG.BIN:16:1`. Consider a title such as `Keep an Illustrated Diary`. |
+| `WINMSG.BIN:15:0` | Record 15, offset `0x0510`: `Illustrated Diary Writing`. | 絵日記 includes “illustrated/picture diary”; current title `Keep a Diary` omits that nuance. Row `WINMSG.BIN:15:1` currently says `Write down what has happened.`; the separate “illustrated diary” phrase appears at `WINMSG.BIN:16:1`. Consider a title such as `Keep an Illustrated Diary`. |
 | `ADV/INITMES.BIN:3:6`–`:3:8` | Record 3, offset `0x02de`: `...or copy some data to the Cartridge RAM, then restart the game.` | Current row-by-row English concatenates as `...or... copy the data to cartridge RAM, then and restart the game.` The Japanese wraps the clause across different rows, so English word order needs a coordinated rewrite. One possible sequence is `...or...` / `copy the data to the cartridge RAM,` / `then` / `restart the game.` Review the row assignment together; do not retain the current stray “and.” |
 | `ADV/INITMES.BIN:44:0` | Record 44, offset `0x0643`: `Earia - The Sky Garden`. | Japanese エアリア is also consistent with the USA spelling `Earia`; current `Aeria` is a spelling variant. Consider it only if it fits the project's chosen name style. |
 

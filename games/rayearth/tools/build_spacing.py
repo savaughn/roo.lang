@@ -35,6 +35,18 @@ def install_renderer(pack, disc, out):
         raise ValueError('This pack already contains a text renderer')
     if disc.identity()[0].decode('ascii').split() != ['GS-9018', 'V1.007']:
         raise ValueError('Spacing renderer only supports GS-9018 V1.007')
+    _, first_fad, first_size = disc.first()
+    executable = disc.file_bytes(first_fad, first_size)
+    # Source-verified interpreter callers: cursor remains at caller @r15;
+    # short and extended glyph calls return to c028 and c088 respectively.
+    for address, expected in (
+        (0x0603c004, '2f32'),
+        (0x0603c014, '84f469e36503655c859d6703859c6603bf0664e3'),
+        (0x0603c064, '84f4600c61f2650375e5451871012f12859d71ff61106703859c611c351c6603bed664e3'),
+    ):
+        offset = address - 0x06004000
+        if executable[offset:offset + len(bytes.fromhex(expected))] != bytes.fromhex(expected):
+            raise ValueError('Word-wrap interpreter caller differs from GS-9018 V1.007')
     load, length = struct.unpack_from('<II', sections[b'BLOB'])
     if load != 0x02800000 or length != len(sections[b'BLOB']) - 8:
         raise ValueError('Invalid runtime BLOB')
@@ -48,7 +60,8 @@ def install_renderer(pack, disc, out):
     elf, binary = out / 'text.elf', out / 'text.bin'
     subprocess.run([str(tool('gcc')), '-m2', '-Os', '-std=c99', '-fno-builtin',
                     '-nostartfiles', '-nostdlib', '-T', str(linker),
-                    str(ROOT / 'games/rayearth/movie-runtime/text.c'), '-o', str(elf)], check=True)
+                    str(ROOT / 'games/rayearth/movie-runtime/text.c'),
+                    str(ROOT / 'games/rayearth/movie-runtime/text_entry.S'), '-o', str(elf)], check=True)
     subprocess.run([str(tool('objcopy')), '-O', 'binary', str(elf), str(binary)], check=True)
     symbols = subprocess.check_output([str(tool('nm')), '-n', str(elf)], text=True)
     address = int(next(line.split()[0] for line in symbols.splitlines()
@@ -59,6 +72,15 @@ def install_renderer(pack, disc, out):
     runtime = runtime.ljust(start - load, b'\0') + code
     if len(runtime) > 0x800000:
         raise ValueError('Renderer exceeds pack RAM')
+    # The movie core's independent loaded-region bound must grow when this
+    # separately linked module is appended. The subtitle table extent stays put.
+    edit = json.loads(sections.get(b'EDIT', b'{}'))
+    if 'blob_size_offset' in edit:
+        pos = edit['blob_size_offset']
+        if not isinstance(pos, int) or pos < 0 or pos % 4 or pos + 4 > length:
+            raise ValueError('Invalid movie BLOB size relocation')
+        runtime = bytearray(runtime)
+        struct.pack_into('>I', runtime, pos, len(runtime))
     sections[b'BLOB'] = struct.pack('<II', load, len(runtime)) + runtime
     sections[b'RVWF'] = PACK_MARKER
     _, first_fad, first_size = disc.first()

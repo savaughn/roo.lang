@@ -14,6 +14,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / 'tools'))
 from toolchain import tool
+from saturn_disc import Disc
 
 def combined_script(out):
     """Merge every movie's subtitle rows into one CSV. Each movie gets cue NN+1
@@ -44,7 +45,15 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--image', type=Path, required=True)
     ap.add_argument('--out', type=Path, required=True)
+    ap.add_argument('--script', type=Path, help='Explicit reviewed CSV with movie assignments')
     args = ap.parse_args()
+    if args.script:
+        with args.script.open(newline='', encoding='utf-8') as fp:
+            if 'movie' not in (csv.DictReader(fp).fieldnames or []):
+                raise ValueError('--script requires verified movie assignments')
+    with Disc(args.image) as disc:
+        if disc.identity()[0].decode('ascii').split() != ['GS-9018', 'V1.007']:
+            raise ValueError('Movie adapter requires Japanese GS-9018 V1.007')
     here = Path(__file__).resolve().parent
     root = ROOT
     runtime = root / 'runtime'
@@ -57,9 +66,10 @@ def main():
 
     objects = []
     for name, source, extra in (
-        ('entry', runtime / 'entry.S', ['-D_vblank_install=_movie_install']),
+        ('entry', runtime / 'entry.S', ['-D_vblank_install=_movie_install', '-DROO_SUBTITLE_BOUNDED']),
         ('patch', runtime / 'patch.c', []),
-        ('overlay', runtime / 'vblank.c', []),
+        ('overlay', here / 'renderer.c', []),
+        ('core', runtime / 'subtitle_core.c', []),
         ('movie', here / 'movie.c', []),
     ):
         obj = out / (name + '.o')
@@ -85,7 +95,7 @@ def main():
         'blob = ' + json.dumps(str(blob)),
         'symbol_elf = ' + json.dumps(str(elf)),
         'overlay_test = true',
-        'script = ' + json.dumps(str(combined_script(out))),
+        'script = ' + json.dumps(str(args.script.resolve() if args.script else combined_script(out))),
     ]) + '\n'
     for addr, original, symbol in hooks:
         manifest += (f'\n[[patch]]\naddress = "0x{addr:08x}"\n'

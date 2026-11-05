@@ -453,3 +453,20 @@ credit rows. The Japanese original SHA-256 is
 The existing menu sprite parser reads the dimensions and pixel offsets.
 The [first 40 credit rows](drafts/staff-000.tsv) are drafted, with
 provisional name readings marked. The credit draft is outside this pack.
+
+## Dialogue line reflow
+
+The [dialogue reflow correction](../../../docs/RAYEARTH_DIALOGUE_REFLOW.md)
+addresses English inheriting short Japanese physical lines, including Fuu's
+"Let me / help you!" and Zagato's opening speech. RVW1 exports now join soft
+line breaks within dialogue and let the game wrap to its live window width.
+Static labels, choice records, waits and speaker changes retain their layout
+controls. The full candidate pack passes the matching-disc and focused checks;
+its gameplay rendering and scrolling still need verification. The linked
+handoff records the exact candidate, source pack, hashes and reproduction.
+
+The follow-up [word-wrap correction](../../../docs/RAYEARTH_WORD_WRAP.md)
+addresses words being split after that reflow (for example, "Watchin / g").
+It adds word-aware RVW2 font metadata and a matching game renderer without
+changing the English wording. Use its full candidate for further runtime
+testing and as the source for subsequent editor exports.

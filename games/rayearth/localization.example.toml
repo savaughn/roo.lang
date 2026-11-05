@@ -1,0 +1,9 @@
+# Contributor input: translations and timing, with no firmware implementation.
+format = "roo-localization"
+version = 1
+adapter = "adapter.toml"
+
+[[track]]
+id = "opening"
+movie = "GAME_00.CPK"
+path = "script.csv"

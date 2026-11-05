@@ -1,0 +1,46 @@
+format = "roo-game-adapter"
+version = 1
+
+[game]
+id = "rayearth"
+identity = "GS-9018   V1.007"
+ip_crc32 = 0x552e82ae
+first_read_sha256 = "f470ea859de03d396e607f6233d373f2574a2c8718d14c96c5d1e6ad9fbe5442"
+
+[target]
+media = ["image"]
+
+[runtime]
+install = "movie_install"
+sources = ["movie-runtime/movie.c", "movie-runtime/renderer.c"]
+
+[subtitles]
+abi = 1
+renderer = "rayearth-nbg0-v1"
+clock_hz = 60
+max_active_players = 1
+movies = ["GAME_00.CPK"]
+
+[[hook]]
+name = "movie_open"
+address = 0x0602d1a0
+expected_hex = "060ac8d4"
+symbol = "movie_open"
+
+[[hook]]
+name = "movie_start"
+address = 0x0602d2d8
+expected_hex = "060ac0d6"
+symbol = "movie_start"
+
+[[hook]]
+name = "movie_status"
+address = 0x0602d2f0
+expected_hex = "060ac3ea"
+symbol = "movie_status"
+
+[[hook]]
+name = "movie_destroy"
+address = 0x0602d2fc
+expected_hex = "060abb84"
+symbol = "movie_destroy"

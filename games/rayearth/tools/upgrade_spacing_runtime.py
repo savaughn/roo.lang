@@ -27,7 +27,8 @@ def main():
         raise ValueError('Output already exists')
     source = args.source.read_bytes()
     version, sections = parse_pack(source)
-    if sections.get(b'RVWF') != PACK_MARKER:
+    spacing_marker = sections.get(b'RVWF')
+    if spacing_marker not in (PACK_MARKER, b'GS-9018 V1.007 RVW2'):
         raise ValueError('Expected the matching RVW1 spacing renderer')
     original_sectors = replacement_sectors(source)
     with Disc(args.image) as disc, tempfile.TemporaryDirectory(dir=args.output.parent) as temp:
@@ -53,6 +54,10 @@ def main():
         subprocess.run(['node', str(ROOT / 'games/rayearth/tools/upgrade_movie_runtime.js'),
                         str(stripped), str(args.runtime), str(upgraded)], check=True)
         result, renderer = install_renderer(upgraded.read_bytes(), disc, temp)
+        if spacing_marker != PACK_MARKER:
+            final_version, marked_sections = parse_pack(result)
+            marked_sections[b'RVWF'] = spacing_marker
+            result = serialize_pack(marked_sections, final_version)
         final_sectors = replacement_sectors(result)
         if set(final_sectors) != set(original_sectors):
             raise ValueError('Replacement sector set changed')
