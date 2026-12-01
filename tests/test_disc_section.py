@@ -33,7 +33,7 @@ class DiscTests(unittest.TestCase):
         self.tmp.cleanup()
 
     def run_add(self, pack, word='none'):
-        src, dst = self.dir / 'in.eng', self.dir / 'out.eng'
+        src, dst = self.dir / 'in.lang', self.dir / 'out.lang'
         src.write_bytes(pack)
         with contextlib.redirect_stdout(io.StringIO()):
             add_disc(src, dst, word)
@@ -91,7 +91,7 @@ class DiscTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             payload('nosuch', 8, {})
         out = self.run_add(source_pack(self.disc), 0)
-        path = self.dir / 'p.eng'
+        path = self.dir / 'p.lang'
         path.write_bytes(out)
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):

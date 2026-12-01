@@ -3,7 +3,7 @@
 The **Game text** workspace authors Japanese transcriptions, English
 translations, and notes beside the original game glyphs. It stores text
 separately from timed movie subtitles and runtime pack data. For the supported
-Rayearth revision, `.eng` export rebuilds authored message files and combines
+Rayearth revision, `.lang` export rebuilds authored message files and combines
 their sectors with the movie subtitle table in one FMAP version 2 pack.
 
 ## Supported import
@@ -107,11 +107,11 @@ project. Import its output with **Import text JSON**, then **Save project**.
 The subset contains original glyphs/raw bytes for identity checks, while rows
 outside the batch keep their current edits.
 
-## Rebuild and combined `.eng` export
+## Rebuild and combined `.lang` export
 
-The editor's **Export .eng** includes nonempty English text rows when all of
+The editor's **Export .lang** includes nonempty English text rows when all of
 these are true: the project retains its original imported game source, a
-compatible runtime `.eng` pack is loaded, and the disc is exactly
+compatible runtime `.lang` pack is loaded, and the disc is exactly
 `GS-9018 V1.007`. The exporter verifies source identity, raw records, source
 glyph sequences, and message-file allocation against that disc. It rebuilds
 only message files with authored English, preserves control bytes, untranslated
@@ -161,7 +161,7 @@ disabled for this pack because the imported runtime only declares cue 1; the
 test project does not add movie hooks or claim cumulative movie support. The
 freshest pre-export editor backup is
 [`build/combined-export/before-approved-names-live.roo.json`](../build/combined-export/before-approved-names-live.roo.json).
-The project's source pack remains the original runtime pack; the combined `.eng`
+The project's source pack remains the original runtime pack; the combined `.lang`
 is separate. `build/combined-export/approved-names.jpg` shows the four approved
 rows in the current editor. The original browser UI export is recorded in
 `build/combined-export/combined-export.jpg`.

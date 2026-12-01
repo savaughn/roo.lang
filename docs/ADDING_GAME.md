@@ -1,13 +1,14 @@
 # Building a translation executable
 
 Contributors own their game's code, translated assets and build process. The
-firmware loads a compiled `.eng` program; it does not need a new game-specific
+firmware loads a compiled `.lang` program; it does not need a new game-specific
 adapter or firmware update. Use any game-specific implementation that fits
 the existing Saturn loader, such as text-pointer patches, replacement
 compressed assets, a font renderer, or movie hooks.
 
 The [SDK guide](../sdk/README.md) documents the executable format and optional
-startup. Start a project from the repository root:
+startup, and [Building a pack](BUILDING_PACKS.md) compares this route with the
+others and covers checking and installing. Start a project from the repository root:
 
 ```sh
 python3 tools/trans sdk-init games/my-game --image '/path/to/game.cue'
@@ -39,7 +40,7 @@ Use sdk/README.md and the existing firmware loader. Own all game-specific
 implementation in my project; do not modify firmware or require an adapter
 framework. Identify the exact revision and trace the relevant content-loading
 and rendering paths before installing any patch. Compile my code and reviewed
-translated assets into an ELF and use tools/trans pack to create the .eng.
+translated assets into an ELF and use tools/trans pack to create the .lang.
 Keep original media and existing packs unchanged. Preserve evidence, source
 hashes, output hashes and build commands. Separate pack checks, emulator
 observations and physical hardware tests, and report unresolved game facts.

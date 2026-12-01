@@ -6,14 +6,14 @@ and [AUDIO_STUTTER_HANDOFF.md](AUDIO_STUTTER_HANDOFF.md) for the validated fix.
 
 This describes the **SD image** path tested with *Magic Knight Rayearth*
 (Japan), `GS-9018 V1.007`, 4M Redump revision. The Japanese Cinepak movie
-and audio remain in the disc image. The `.eng` pack supplies code, a font,
+and audio remain in the disc image. The `.lang` pack supplies code, a font,
 cue data, and text; it does not replace or re-encode the video.
 
 ```text
 script.csv + manifest.toml + SH-2 runtime
                  | trans build
                  v
-    Magic Knight Rayearth (Japan) (4M).eng
+    Magic Knight Rayearth (Japan) (4M).lang
                  | MCU loads and validates at boot
                  v
   8 MB SAROO CS0 RAM at Saturn 0x02800000
@@ -32,7 +32,7 @@ script.csv + manifest.toml + SH-2 runtime
    file cues, sorted by name. `GAME_00.CPK` is cue 1; its first sector is
    FAD 93847 in this disc revision.
 2. When the menu boots that SD image, `firmware/mcu/main.c` asks
-   `firmware/mcu/trans.c` to load the `.eng` file next to the `.cue`. The
+   `firmware/mcu/trans.c` to load the `.lang` file next to the `.cue`. The
    loader checks product/version, the IP sectors, the first-read file,
    the original entry bytes, and the pack layout. It copies the runtime
    BLOB into SAROO CS0 RAM (Saturn `0x02800000`; MCU `0x61800000`). An
@@ -99,7 +99,7 @@ glyph recognition errors. On 2026-10-31, the same SD image and pack
 rendered subtitles on a physical Saturn.
 
 That Saturn test also found a repeated audio stutter of roughly half a
-second every couple of seconds. With the `.eng` file renamed, the same
+second every couple of seconds. With the `.lang` file renamed, the same
 firmware and SD image play without that stutter. The cause within the
 pack is **not yet established**. The renderer writes VDP2 registers on
 active VBlanks and clears/draws bitmap pixels when the selected line

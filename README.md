@@ -2,18 +2,18 @@
 
 Translation pack sources and build tools for
 [Kangaroo](https://github.com/savaughn/kangaroo), the firmware for the SAROO
-Sega Saturn cartridge. Kangaroo loads `.eng` packs; this repository builds
+Sega Saturn cartridge. Kangaroo loads `.lang` packs; this repository builds
 them. Game-specific code, scripts, timing, fonts, and tests belong here.
 
 Contributors can edit video translation tracks in an offline editor, modify
-compatible `.eng` packs, or build Rayearth packs using the command-line tools.
+compatible `.lang` packs, or build Rayearth packs using the command-line tools.
 
 For translation work in a new session, read [AGENTS.md](AGENTS.md) and the
 [translation workflow](docs/TRANSLATION_WORKFLOW.md). Routine work defaults to
 lower-cost agents; translation and timing uncertainty must remain visible.
 
 The [executable translation SDK](sdk/README.md) lets contributors compile their
-own game-specific C/assembly and translated assets into a `.eng` program.
+own game-specific C/assembly and translated assets into a `.lang` program.
 Firmware loads that program through the existing loader; it needs no new game
 registration or per-game update. The SDK offers optional startup/helpers and
 accepts fully linked executables from other build systems. No adapter,
@@ -21,8 +21,10 @@ renderer, or translation-data schema is required.
 
 Start with `tools/trans sdk-init games/my-game --image GAME.cue`, or package
 your own executable with `tools/trans pack --elf PROGRAM.elf --image GAME.cue
--o OUTPUT.eng`. See [adding a game](docs/ADDING_GAME.md) and the
+-o OUTPUT.lang`. See [adding a game](docs/ADDING_GAME.md) and the
 [custom-startup Sega Rally example](sdk/examples/sega-rally/README.md).
+[Building a pack](docs/BUILDING_PACKS.md) lists every build route, the
+`trans build` manifest, and how to check, name and install the result.
 
 For optional shared subtitle helpers and earlier design research, see
 [Subtitle engine and game adapters](docs/SUBTITLE_ADAPTER_DESIGN.md).
@@ -84,7 +86,7 @@ need a matching decoder or an imported `roo-text` dataset. See
 [the game text handoff](docs/TEXT_EDITOR.md) for data format and review status.
 
 When the project retains its matching game image and compatible runtime pack,
-**Export .eng** can rebuild authored message files and combine them with movie
+**Export .lang** can rebuild authored message files and combine them with movie
 subtitles in one version 2 FMAP pack. The current reviewed artifact contains
 216 translated menu/system rows across `INITMES.BIN` and `WINMSG.BIN`, plus 11
 opening movie captions on cue 1; it replaces 34 sectors in two FMAP runs. It
@@ -119,13 +121,13 @@ Use **Import game** for automatic CPK conversion. **Add video files** also
 accepts ordinary browser-playable videos directly; these manually added files
 remain separate from the game cache.
 
-### Import and modify existing .eng packs
+### Import and modify existing .lang packs
 
-Choose **Import .eng**. Packs built by the updated `tools/trans` include an
+Choose **Import .lang**. Packs built by the updated `tools/trans` include an
 optional `EDIT` section describing their subtitle layout, original text, and
 notes. The editor attaches the runtime and imports its subtitles into tracks while
 preserving discovered movies. Use each track's movie selector to connect it
-to the matching imported movie, edit the subtitles, then **Export .eng** to download a revised
+to the matching imported movie, edit the subtitles, then **Export .lang** to download a revised
 pack. This preserves the source pack's executable code, hooks, font data,
 matching-disc checks, and opaque sections. It appends a new subtitle table and
 updates the runtime's table pointer. It does not rebuild game support.
@@ -134,7 +136,7 @@ The supported editing layout is `roo-subtitles-v1`: at most 128 captions,
 printable ASCII, two lines of at most 28 characters each, at most 63 bytes per
 caption. Export requires the runtime's clock rate, supported cue IDs, and no
 overlapping enabled captions for a cue. New projects can be edited and saved
-without runtime support; `.eng` export requires a compatible imported pack.
+without runtime support; `.lang` export requires a compatible imported pack.
 A new game supplies its runtime pack independently of the GUI application.
 
 Older packs without editing metadata open for section inspection. To modify
@@ -143,22 +145,22 @@ one, load a runtime profile supplied by its author. An author who knows the
 an exact-pack profile without changing the pack:
 
 ```sh
-python3 tools/trans edit-profile old.eng \
+python3 tools/trans edit-profile old.lang \
   --pointer-offset 0xOFFSET --clock-hz 60 -o old.runtime.json
 ```
 
 Replace `0xOFFSET` with the byte offset within BLOB's runtime, excluding the
 8-byte BLOB section header. Do not guess it or reuse an offset from a different
 build. The profile includes a BLOB CRC32 to reject mismatched packs. Import
-`old.eng`, then choose **Load runtime profile**. Unsupported runtime layouts
-cannot be edited by guessing where strings reside. `.eng` files generally do
+`old.lang`, then choose **Load runtime profile**. Unsupported runtime layouts
+cannot be edited by guessing where strings reside. `.lang` files generally do
 not contain the source videos or recoverable original Japanese text; attach
 videos separately, and original text is available only if included as metadata.
 
 Validate exported packs against your matching disc image:
 
 ```sh
-python3 tools/trans check modified.eng '/path/to/matching.cue'
+python3 tools/trans check modified.lang '/path/to/matching.cue'
 ```
 
 Host checks (Node.js is needed only for JavaScript development tests):
@@ -196,12 +198,16 @@ python3 games/rayearth/movie-runtime/build.py \
 
 The builder compiles the Saturn C and assembly, packages the font and subtitle
 script, checks the four hook targets against the disc image, and validates
-the resulting `build/rayearth/rayearth-movie.eng`. It targets Japanese
+the resulting `build/rayearth/rayearth-movie.lang`. It targets Japanese
 `GS-9018 V1.007` and was verified on a physical Saturn, including movie
 replays and audio. Wording and subtitle timings remain draft.
 
 To install, copy the result beside the matching `.cue` or `.iso`, with
-exactly the same base name and the `.eng` extension. See
+exactly the same base name and the `.lang` extension. A pack for a physical
+disc goes to `/SAROO/TRANS/<product-id>_<version>.lang` instead. `.lang` is the
+extension for every language; packs named `.eng`, the extension used until
+2026-11-30, still load, and firmware older than that finds only `.eng`
+([file name and location](docs/FORMAT.md#file-name-and-location)). See
 [the Rayearth guide](games/rayearth/README.md) for details.
 
 ## Repository layout
@@ -234,7 +240,7 @@ test results in that game's README. Pack compilation does not prove a new
 game's hooks are safe or its graphics layout is compatible.
 
 Commit source and translation data. Disc images, extracted game data,
-compiler output, and generated `.eng` files are excluded from Git; built
+compiler output, and generated `.lang` files are excluded from Git; built
 packs can be distributed as release assets.
 
 Rayearth's text batches under `games/rayearth/text/` keep each row's id,

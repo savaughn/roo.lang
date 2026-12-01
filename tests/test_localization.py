@@ -227,7 +227,7 @@ path="sub.csv"
         adapter = self.adapter_text().replace('identity = "TEST GAME       "', f'identity = "{identity.decode()}"').replace('ip_crc32 = 0', f'ip_crc32 = {crc}').replace(f'first_read_sha256 = "{sha(b"ENTRY ORIGINAL!!"+bytes(2032))}"', f'first_read_sha256 = "{sha(raw_first)}"')
         self.write_adapter(adapter)
         self.write_manifest()
-        output = self.root / "out.eng"
+        output = self.root / "out.lang"
         class Args: pass
         args = Args(); args.manifest=str(self.manifest_path); args.output=str(output); args.image=str(image); args.asset=[]; args.script=None
         def fake_compile(spec, directory, out):
@@ -262,7 +262,7 @@ path="sub.csv"
             stream.write('\n[[replacement]]\nid="messages"\nfile="MSG.BIN"\nsource_sha256="' + sha(bytes(3300)) + '"\n')
         with self.manifest_path.open("a") as stream:
             stream.write('\n[[replacement]]\nid="messages"\npath="messages.bin"\n')
-        args.output = str(self.root / "files.eng")
+        args.output = str(self.root / "files.lang")
         with mock.patch.object(loc, "compile_runtime", fake_compile), \
              mock.patch.dict(trans["build"].__globals__, {"tool": lambda _name: Path("/usr/bin/true")}), \
              mock.patch("subprocess.check_output", return_value=nm):
@@ -279,7 +279,7 @@ path="sub.csv"
         # Revision mismatch is rejected before either package or audit output is written.
         wrong = self.root / "wrong.iso"
         changed = bytearray(image.read_bytes()); changed[21 * 2048 + 100] ^= 1; wrong.write_bytes(changed)
-        args.image = str(wrong); args.output = str(self.root / "wrong.eng")
+        args.image = str(wrong); args.output = str(self.root / "wrong.lang")
         with mock.patch.object(loc, "compile_runtime", fake_compile), \
              mock.patch.dict(trans["build"].__globals__, {"tool": lambda _name: Path("/usr/bin/true")}), \
              mock.patch("subprocess.check_output", return_value=nm):

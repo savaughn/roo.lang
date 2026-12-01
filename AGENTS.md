@@ -4,7 +4,7 @@ These defaults apply unless the user gives different instructions.
 
 ## Start a translation session
 
-Read [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game README, and `git status` before editing. Inspect the latest live/saved editor project and preserve unrelated user changes. Check that cached media, local models, and generated artifacts still exist; old `/tmp` scripts and localhost URLs are not durable.
+Read [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game README, and `git status` before editing. [docs/BUILDING_PACKS.md](docs/BUILDING_PACKS.md) covers building, checking, naming and installing a pack. Inspect the latest live/saved editor project and preserve unrelated user changes. Check that cached media, local models, and generated artifacts still exist; old `/tmp` scripts and localhost URLs are not durable.
 
 ## Use lower-cost models
 
@@ -15,7 +15,7 @@ Read [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game READ
 
 ## Preserve work and evidence
 
-- Do translation here in the session, manually pack the `.eng`, and synchronize the editor when requested. Do not add automatic translation or per-game presets to the generic editor as part of this workflow.
+- Do translation here in the session, manually pack the `.lang`, and synchronize the editor when requested. Do not add automatic translation or per-game presets to the generic editor as part of this workflow.
 - Keep game audio local by default. Preserve original ROM/media; extract source-rate PCM and a separate ASR copy from the original asset, not a lossy preview when the original is available.
 - Back up source CSVs and the freshest editor project before changes. Keep completed translation sources under `games/`, not only in ignored `build/` output. Generate JSON, CSV, SRT, preview, and pack inputs from one reviewed row set.
 - ASR/VAD can miss speech and hallucinate words. Cap routine retries, mark uncertain words, and escalate a targeted phrase/timestamp when disagreement persists. A recognition gap is not confirmed silence.
@@ -25,6 +25,7 @@ Read [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game READ
 ## Runtime and completion
 
 - Visible media or an editor cue ID does not create movie hooks. Verify the exact game revision, movie, runtime, and profile. Single-movie test packs are not cumulative support.
+- Packs are named `.lang` for every language. Packs built before 2026-11-30 are named `.eng`: same format, and current Kangaroo loads both. Leave existing `.eng` artifacts and the records that name them as they are; do not assume a card or a console's firmware has been updated. See [FORMAT.md](docs/FORMAT.md#file-name-and-location).
 - Preserve unknown pack sections, code, fonts, and identity checks. Never guess offsets from another build. Follow the documented renderer limits and validate against the matching disc.
 - Use relevant checks; add tests when behavior changes warrant them. Caption edits need format/timing validation rather than unrelated test suites.
 - When editor updates are requested, merge without losing other clips and verify timeline/table times and the preview. Numeric input values alone do not prove a change committed; a pack download alone is not editor completion.

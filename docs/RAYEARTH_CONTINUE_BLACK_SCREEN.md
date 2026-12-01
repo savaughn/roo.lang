@@ -30,7 +30,7 @@ verified for this report.
 These are proposed checks, not completed actions:
 
 1. Record the exact console/device, firmware or loader build, disc identity,
-   save slot, installed `.eng` filename and SHA-256, and any available logs.
+   save slot, installed `.lang` filename and SHA-256, and any available logs.
 2. Repeat the same Continue transition with the pack disabled to establish a
    movie-only/original-game baseline; record whether the same screen appears
    and whether the game later recovers.

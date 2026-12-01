@@ -39,7 +39,7 @@ class MetadataTests(unittest.TestCase):
         (root / 'script.csv').write_text(script)
         manifest = root / 'pack.toml'
         manifest.write_text('image="test.iso"\nblob="runtime.bin"\nscript="script.csv"\nsubtitle_table_address_offset=4\n' + manifest_extra)
-        output = root / 'pack.eng'
+        output = root / 'pack.lang'
         TRANS['build'](argparse.Namespace(manifest=manifest, image=None, output=output))
         return output
 

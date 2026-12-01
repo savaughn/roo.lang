@@ -58,7 +58,7 @@ function reviewBadge(status) {
 function render() {
   $('mediaList').replaceChildren();
   project.media.forEach(m => { const b = document.createElement('button'); b.className = 'mediaItem' + (m.id === mediaId ? ' selected' : ''); b.textContent = m.name; const reviews = project.tracks.filter(t => t.mediaId === m.id); const status = reviews.some(t => t.reviewStatus === 'needs-verification') ? 'needs-verification' : reviews.length && reviews.every(t => t.reviewStatus === 'complete') ? 'complete' : 'unmarked'; if(status !== 'unmarked') b.append(reviewBadge(status)); const detail = document.createElement('small'); detail.textContent = attached.has(m.id) ? 'VIDEO ATTACHED' : 'VIDEO NOT ATTACHED'; b.append(detail); b.onclick = () => selectedMedia(m.id); $('mediaList').append(b); });
-  $('packInfo').textContent = sourcePack ? (packProfile ? `Runtime attached · ${packProfile.layout} · ${packProfile.clock_hz} clock frames/s. Export preserves its hooks and other sections.` : 'Pack imported for inspection. No supported editing metadata. Load a matching runtime profile to edit subtitles.') : 'No runtime attached. Save this project for editing, or import a compatible .eng as your runtime starting point.';
+  $('packInfo').textContent = sourcePack ? (packProfile ? `Runtime attached · ${packProfile.layout} · ${packProfile.clock_hz} clock frames/s. Export preserves its hooks and other sections.` : 'Pack imported for inspection. No supported editing metadata. Load a matching runtime profile to edit subtitles.') : 'No runtime attached. Save this project for editing, or import a compatible .lang pack as your runtime starting point.';
   renderTimeline(); renderForm(); updateActions(); tick();
   if (typeof renderText === 'function') renderText();
 }
@@ -188,11 +188,11 @@ $('packFile').onchange = run(async e => {
   const bytes = await fileBytes(file,MAX_PACK_BYTES), imported = EngPack.importPack(bytes);
   if(sourcePack&&!confirm('Replace the attached runtime and its imported translation tracks? Other media and tracks will be kept.'))return;
   attachRuntime(imported,bytes);
-  if(project.name==='Untitled project'){project.name=file.name.replace(/\.eng$/i,'');$('projectName').value=project.name;updateActions();}
+  if(project.name==='Untitled project'){project.name=file.name.replace(/\.(lang|eng)$/i,'');$('projectName').value=project.name;updateActions();}
   notice(imported.profile ? 'Pack attached. Use the track movie selector to connect its subtitles to an imported movie.' : `Pack sections: ${imported.pack.parts.map(s => s.tag).join(', ')}. Load a matching runtime profile to edit.`);
 });
 $('profileFile').onchange = run(async e => {
-  const file = e.target.files[0]; e.target.value = ''; if (!file) return; if (!sourcePack) throw new Error('Import the legacy .eng pack first.');
+  const file = e.target.files[0]; e.target.value = ''; if (!file) return; if (!sourcePack) throw new Error('Import the legacy pack first.');
   if (project.tracks.some(t=>t.runtimeTrack) && !confirm('Reload the runtime translation tracks? Save your project first to keep their edits.')) return;
   const profile = JSON.parse(new TextDecoder().decode(await fileBytes(file,1024*1024))), imported = EngPack.importPack(sourcePack,profile);
   attachRuntime(imported,sourcePack,profile);notice('Matching runtime profile loaded. Choose the matching movie in each imported track’s movie selector.');
@@ -228,15 +228,15 @@ $('exportPack').onclick=async()=>{
   const metadata=active.filter(t=>t.subtitles.length).map(t=>({cue:t.cue,name:t.name,mediaName:project.media.find(m=>m.id===t.mediaId).name}));
   let result=EngPack.exportPack(sourcePack,rows,project.profile,metadata);
   const textSources=project.textSources || [], hasText=textSources.some(s=>s.rows.some(r=>r.text.trim()));
-  const filename=cleanName(project.name)+'.eng';
+  const filename=cleanName(project.name)+'.lang';
   if(hasText){
     if(!project.game?.source)throw new Error('Import the matching game image before exporting game text.');
     notice('Building game text and validating the combined pack against the local disc…');
       const response=await api('export',{pack:bytesToBase64(result),textSources,source:project.game.source});
       result=base64ToBytes(response.pack);EngPack.importPack(result);
       download(filename,result,'application/octet-stream');
-      notice(`Combined .eng downloaded: ${rows.length} subtitles and ${response.audit.translatedRows} text rows in ${response.audit.files.length} files. Requires firmware with v2 FMAP support. ${response.audit.longRows} text runs exceed 17 tiles; check in-game layout.`);
-  }else{download(filename,result,'application/octet-stream');notice('Edited .eng download requested. Validate it against the matching disc image before hardware use.');}
+      notice(`Combined .lang downloaded: ${rows.length} subtitles and ${response.audit.translatedRows} text rows in ${response.audit.files.length} files. Requires firmware with v2 FMAP support. ${response.audit.longRows} text runs exceed 17 tiles; check in-game layout.`);
+  }else{download(filename,result,'application/octet-stream');notice('Edited .lang download requested. Validate it against the matching disc image before hardware use.');}
 }catch(e){$('exportProgressDialog').close();notice(e.message,true);$('exportErrorDetails').textContent=e.message;$('exportErrorDialog').showModal();}finally{if($('exportProgressDialog').open)$('exportProgressDialog').close();exporting=false;updateActions();}};
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 window.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key==='s'){e.preventDefault();$('save').click();}});

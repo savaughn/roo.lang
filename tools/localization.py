@@ -478,7 +478,7 @@ def build_package(args, build_pack, check_pack):
                 values['disc_word_offset'] = 'none'
             config = temp / 'runtime.toml'
             config.write_text(manifest_text(values, patches), encoding='utf-8')
-            intermediate = temp / 'compiled.eng'
+            intermediate = temp / 'compiled.lang'
             build_pack(argparse.Namespace(manifest=config, image=None, output=intermediate, disc=disc))
             data = intermediate.read_bytes()
             sectors, replacement_audit = replacements(spec, directory, disc)
@@ -505,7 +505,7 @@ def build_package(args, build_pack, check_pack):
             # authoritative. Consumers can inspect capabilities without presets.
             sections[b'L10N'] = json.dumps(contract, ensure_ascii=False, sort_keys=True).encode('utf-8')
             data = serialize_pack(sections, version)
-            candidate = temp / 'candidate.eng'
+            candidate = temp / 'candidate.lang'
             candidate.write_bytes(data)
             check_pack(argparse.Namespace(pack=candidate, image=image, disc=disc))
             audit = {'manifest': str(manifest), 'adapter': str(adapter),

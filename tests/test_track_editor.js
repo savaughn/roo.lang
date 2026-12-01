@@ -35,13 +35,13 @@ async function main(){
   get('const imported = EngPack.importPack(fixtureBytes); const p=tracksFromImport(imported);p.source=bytesToBase64(fixtureBytes);reset(p)');
   assert.equal(get('project.tracks[0].subtitles[0].text'),'Original');
   await elements.get('exportPack').onclick();
-  assert.match(elements.get('status').textContent,/Edited .eng download requested/);
+  assert.match(elements.get('status').textContent,/Edited .lang download requested/);
   assert.equal(elements.get('exportProgressDialog').open,false);
   get("project.textSources=[{rows:[{text:'draft'}]}];project.game={source:'/game.cue'};api=()=>new Promise((resolve,reject)=>{globalThis.finishExport=resolve;globalThis.failExport=reject})");
   const pending=elements.get('exportPack').onclick();await Promise.resolve();
   assert.equal(elements.get('exportProgressDialog').open,true);assert.equal(elements.get('exportPack').disabled,true);
   get("finishExport({pack:bytesToBase64(fixtureBytes),audit:{translatedRows:1,files:[{}],longRows:0}})");await pending;
-  assert.equal(elements.get('exportProgressDialog').open,false);assert.match(elements.get('status').textContent,/Combined .eng downloaded/);
+  assert.equal(elements.get('exportProgressDialog').open,false);assert.match(elements.get('status').textContent,/Combined .lang downloaded/);
   const failing=elements.get('exportPack').onclick();await Promise.resolve();get("failExport(new Error('Build failed'))");await failing;
   assert.equal(elements.get('exportProgressDialog').open,false);assert.match(elements.get('exportErrorDetails').textContent,/Build failed/);
   get('project.textSources=[]');
@@ -62,7 +62,7 @@ async function main(){
   assert.equal(get('validateProject(JSON.parse(JSON.stringify(project))).media[0].cacheKey'),'a'.repeat(32));
   if(process.argv[3]){
     const bytes=fs.readFileSync(process.argv[3]);
-    await elements.get('packFile').onchange({target:{files:[{name:'combined.eng',size:bytes.length,arrayBuffer:async()=>bytes}],value:''}});
+    await elements.get('packFile').onchange({target:{files:[{name:'combined.lang',size:bytes.length,arrayBuffer:async()=>bytes}],value:''}});
     assert.match(elements.get('status').textContent,/Pack attached/);
     assert.equal(get('sourcePack.length'),bytes.length);
     get('reset(validateProject(JSON.parse(JSON.stringify(project))))');

@@ -1,6 +1,6 @@
 # Rayearth text proof of concept
 
-Goal: translate the stock Japanese game (`GS-9018 V1.007`) with a `.eng` pack.
+Goal: translate the stock Japanese game (`GS-9018 V1.007`) with a `.lang` pack.
 This note records what has been proved and splits the remaining work between
 Kangaroo firmware and roo.lang.
 

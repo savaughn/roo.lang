@@ -7,7 +7,7 @@ flowchart TB
   Disc["Original Japanese disc<br/>Unchanged game, levels, audio and video"]
 
   subgraph SAROO["SAROO cartridge"]
-    SD["SD card: matching .eng pack<br/>English assets + game-specific patch code"]
+    SD["SD card: matching .lang pack<br/>English assets + game-specific patch code"]
     FW["Generic firmware<br/>Identifies disc and loads the pack"]
     RAM["Cartridge RAM<br/>English text, graphics, fonts<br/>and game-specific runtime code"]
   end
@@ -44,7 +44,7 @@ At runtime, the original game continues to own its normal logic and graphics. If
 
 ## Physical-disc limits and hooks
 
-For a compatible physical-disc boot path, sector replacement through `FILE` or `FMAP` is unavailable, and the runtime cannot rely on MCU cue-word writes. The optional `DISC` section marks a pack's physical-disc behavior and may identify a mode word that firmware sets on physical-disc boot. A `DISC` marker or a mode word by itself does not turn an image-oriented pack into a working physical-disc pack: the runtime and its assumptions must support that mode. The diagram describes the mechanism conceptually, not universal shipped-firmware or hardware validation. These distinctions are defined in [the format reference](FORMAT.md).
+A physical-disc pack is installed as `/SAROO/TRANS/<product-id>_<version>.lang` on the SD card ([file name and location](FORMAT.md#file-name-and-location)). For a compatible physical-disc boot path, sector replacement through `FILE` or `FMAP` is unavailable, and the runtime cannot rely on MCU cue-word writes. The optional `DISC` section marks a pack's physical-disc behavior and may identify a mode word that firmware sets on physical-disc boot. A `DISC` marker or a mode word by itself does not turn an image-oriented pack into a working physical-disc pack: the runtime and its assumptions must support that mode. The diagram describes the mechanism conceptually, not universal shipped-firmware or hardware validation. These distinctions are defined in [the format reference](FORMAT.md).
 
 Redirecting game text or drawing graphics through an existing verified game renderer may be possible without movie subtitles. Subtitles need more: a verified game hook or callback for the movie lifecycle, a usable playback clock and movie identity, and a renderer integration that works for that game revision. Merely importing a movie, adding subtitle rows, assigning a cue ID, or seeing an editor cue does not create any such hook. The adapter design describes these game-specific requirements and the limits of current subtitle support ([subtitle adapter design](SUBTITLE_ADAPTER_DESIGN.md)).
 

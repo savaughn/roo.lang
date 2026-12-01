@@ -13,7 +13,7 @@ bounds metadata, candidate pack, validation, and remaining work. The baseline
 below describes the implementation from which that extraction started; it is
 not a claim that the complete multi-game design has shipped.
 
-roo.lang packages subtitle rows and runtime code in a disc-matched `.eng` file. The editor can import media, edit rows, preview captions, and preserve compatible pack metadata. It cannot create a movie hook: seeing a movie in the editor, assigning a cue, or exporting rows does not make the game's player call the runtime.
+roo.lang packages subtitle rows and runtime code in a disc-matched `.lang` file. The editor can import media, edit rows, preview captions, and preserve compatible pack metadata. It cannot create a movie hook: seeing a movie in the editor, assigning a cue, or exporting rows does not make the game's player call the runtime.
 
 The current movie implementation has two layers in code, but only a partial abstraction in practice:
 
@@ -32,12 +32,12 @@ flowchart LR
     A[Game revision: hooks, clock, display parameters and adapter functions] --> B[Shared subtitle interface]
     C[Reviewed subtitles and movie assignments] --> B
     B --> D[Builder: compile, link, verify and preserve pack components]
-    D --> E[game.eng]
+    D --> E[game.lang]
 ```
 
 This is the target build path. The first Rayearth extraction implements bounded parsing, a single-player session, and a renderer callback contract; the generic localization build now emits package capability metadata, while a second verified movie adapter/backend remains future work. See the [contributor interface](LOCALIZATION_CONTRACT.md).
 
-Keep game discovery and player lifecycle in a **game adapter**, shared row validation/clock handling in a **subtitle core**, and graphics state/drawing in a **renderer backend**. Keep media decoding and the `.eng` container serializer separate from those runtime components. Cinepak describes compressed video; it does not define a game's player hooks or graphics ownership. The shared core should not include Saturn register addresses, VDP2 assumptions, game hook locations, or font pixel operations.
+Keep game discovery and player lifecycle in a **game adapter**, shared row validation/clock handling in a **subtitle core**, and graphics state/drawing in a **renderer backend**. Keep media decoding and the `.lang` container serializer separate from those runtime components. Cinepak describes compressed video; it does not define a game's player hooks or graphics ownership. The shared core should not include Saturn register addresses, VDP2 assumptions, game hook locations, or font pixel operations.
 
 The adapter owns only information that differs by game revision: verified hook locations and expected original bytes, player identity/lifecycle callbacks, movie-name extraction or other movie identity mapping, clock access and reset semantics, pause/skip/end detection, display-state accessors, and any game-specific cleanup. Prefer callbacks where a fact requires runtime observation or action. For example, `get_movie_identity`, `get_playback_clock`, `is_paused`, and `get_display_state` are callbacks. A fixed clock rate, supported filename pattern, maximum player count, and display geometry are parameters when they can be validated as static data. Do not turn callable game behavior into an opaque collection of numeric parameters.
 
@@ -56,7 +56,7 @@ The backend owns graphics resources and rendering. It receives a bounded caption
 
 Keep three versions independent:
 
-- Container version 1/2 describes `.eng` sections and sector replacement (`FILE`/`FMAP`).
+- Container version 1/2 describes `.lang` sections and sector replacement (`FILE`/`FMAP`).
 - Subtitle layout v1/v2 describes rows, with v2 adding the movie-name index.
 - The proposed adapter ABI version describes callbacks, lifecycle, clock, and renderer contract.
 

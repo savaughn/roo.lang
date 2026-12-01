@@ -103,7 +103,7 @@ def main():
                      f'new_hex = "{symbols[symbol]:08x}"\n')
     config = out / 'movie.toml'
     config.write_text(manifest)
-    pack = out / 'rayearth-movie.eng'
+    pack = out / 'rayearth-movie.lang'
     run(sys.executable, root / 'tools/trans', 'build', config, '-o', pack)
     run(sys.executable, root / 'tools/trans', 'check', pack, args.image.resolve())
     print(pack)

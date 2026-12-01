@@ -9,7 +9,7 @@ This guide covers subtitle translation for supported game movies and the related
 3. Ask the lowest-cost capable advertised model to handle routine extraction, ASR, first translation draft, timestamp cleanup, constraints, and artifact assembly. Prefer `gpt-6-luna` if available; otherwise select an advertised fast/affordable model. Do not invent availability or price. Give each agent one bounded clip, avoid duplicating parent/child work, and batch review updates.
 4. Keep ASR and media processing local. Reuse cached tools and models after checking they exist; do not download another model or upload game audio to a cloud service by default.
 5. Back up the source CSV before authorized edits and use a stable reviewed row set to generate JSON, CSV, SRT, preview, and pack inputs.
-6. Review uncertainty and timing, validate constraints, back up the editor project, synchronize reviewed subtitles into the editor, then verify them in the timeline/table and preview. Export and check `.eng` only when the user requested packing or the runtime work requires it.
+6. Review uncertainty and timing, validate constraints, back up the editor project, synchronize reviewed subtitles into the editor, then verify them in the timeline/table and preview. Export and check `.lang` only when the user requested packing or the runtime work requires it.
 
 ## Local media import and editor
 
@@ -37,7 +37,7 @@ The saved project format is JSON:
 }
 ```
 
-`source` is either `null` or a base64 `.eng` source pack; `profile` is its editing profile. Media rows include stable IDs, names, durations, and optional cache keys/import metadata. A track references `mediaId`, has its own cue ID, clock rate, enabled flag, and subtitle rows. Track subtitle rows contain `id`, `start`, `end`, `text`, `original`, and `note`; they omit `cue` because the track owns the cue. Cache keys persist, but ephemeral preview URLs do not. Reopening reconnects cached media if the same cache is present.
+`source` is either `null` or a base64 `.lang` source pack; `profile` is its editing profile. Media rows include stable IDs, names, durations, and optional cache keys/import metadata. A track references `mediaId`, has its own cue ID, clock rate, enabled flag, and subtitle rows. Track subtitle rows contain `id`, `start`, `end`, `text`, `original`, and `note`; they omit `cue` because the track owns the cue. Cache keys persist, but ephemeral preview URLs do not. Reopening reconnects cached media if the same cache is present.
 
 Use the editor's **Save project** to make a backup before changing it. The download can lag unsaved browser state if it was not saved after the latest edits. When synchronizing subtitles, preserve every existing movie and unrelated clip. Prefer the supported UI: import/open a saved merged project, import a compatible pack, save, and reopen as needed. Do not use browser page evaluation to write state. DOM inspection is read-only; a browser automation workflow must use visible UI controls or the editor's supported file import/download. After import, verify the subtitle table and timeline blocks, including their titles and times. Numeric input values alone do not prove the edited row committed; native input/change events may be required. If the tab is lost, say so, recover the freshest saved project or reconstruct from known backed-up state, and never claim to retain unseen edits.
 
@@ -104,7 +104,7 @@ Keep one stable, reviewed row set per clip and derive each format from it so CSV
 - raw ASR JSON/text and any focused-crop results;
 - `subtitles.json`, `script-reviewed.csv`, matching `.srt`, and review notes;
 - a subtitled preview MP4 for visual timing/placement review;
-- `.eng` and audit hashes when packing was requested;
+- `.lang` and audit hashes when packing was requested;
 - a merged `.roo.json` review project when editor synchronization was requested.
 
 Treat `build/` as generated output. It is ignored by Git and may be absent in a new session. Keep completed translation CSVs under `games/<game>/subtitles/<movie>.csv`, or the game's existing production source. Store approval/uncertainty notes there too. Build audio, previews, packs, and temporary helper scripts can be regenerated. Never make ignored build files the only copy of completed translation work.
@@ -125,7 +125,7 @@ The current `roo-subtitles-v1` layout requires printable ASCII captions, at most
 
 Runtime facts for Magic Knight Rayearth are specific to the Japanese 4M disc `GS-9018 V1.007`. Its production movie runtime currently selects `GAME_00.CPK`, uses the game's movie clock, and emits cue 1. The disc contains 42 `GAME_00.CPK` through `GAME_41.CPK` videos. A movie showing in the editor or appearing in the import manifest does not mean the runtime supports it. GAME_01/02 test packs used a distinct filename selector in a source-verified BLOB and reused cue 1, selecting one movie at a time; those are not cumulative movie support. Supporting more movies or cues requires explicit runtime mapping/hook work and validation.
 
-Do not teach blind pointer-offset patching or hardcode a game-specific table in the generic editor. Prefer source-backed runtime configuration and rebuild, or an existing compatible `.eng` with valid editing metadata. `tools/editor/pack.js` exports by preserving opaque pack sections and original runtime bytes, then appending the replacement table. The `EDIT` section is authoring metadata; the loader ignores it. A valid generic layout, imported media, or a parsed pack does not prove that the target game's runtime supports a subtitle table.
+Do not teach blind pointer-offset patching or hardcode a game-specific table in the generic editor. Prefer source-backed runtime configuration and rebuild, or an existing compatible `.lang` with valid editing metadata. `tools/editor/pack.js` exports by preserving opaque pack sections and original runtime bytes, then appending the replacement table. The `EDIT` section is authoring metadata; the loader ignores it. A valid generic layout, imported media, or a parsed pack does not prove that the target game's runtime supports a subtitle table.
 
 Legacy packs without embedded editing metadata need an exact matching runtime profile. `tools/trans edit-profile PACK --pointer-offset OFFSET --clock-hz 60 -o PROFILE.json` records the BLOB CRC and cue IDs for a known compatible pack. Pointer offsets are relative to runtime bytes after the eight-byte BLOB header. Never guess a profile from a similar game or scan arbitrary executable code and call it editable. Preserve unknown sections, code, fonts, and disc identity; verify the original source pack and profile match.
 
@@ -134,7 +134,7 @@ Legacy packs without embedded editing metadata need an exact matching runtime pr
 When packing is authorized, follow the game's documented build or edit an already compatible runtime pack. For `roo-subtitles-v1`, this standalone recipe uses the checked-in pack editor instead of an old `/tmp` helper:
 
 ```sh
-node - SOURCE.eng ROWS.json OUTPUT.eng PROFILE.json <<'JS'
+node - SOURCE.lang ROWS.json OUTPUT.lang PROFILE.json <<'JS'
 const fs = require('node:fs');
 const E = require('./tools/editor/pack.js');
 const [sourcePath, rowsPath, outputPath, profilePath] = process.argv.slice(2);
@@ -157,7 +157,7 @@ Run it from the repository root with real paths. Omit the `PROFILE.json` argumen
 Check the exported pack against the matching disc:
 
 ```sh
-python3 tools/trans check path/to/output.eng path/to/game.cue
+python3 tools/trans check path/to/output.lang path/to/game.cue
 ```
 
 The check confirms disc identity, checksums, entry bytes, and pack layout. It does not prove on-hardware caption timing or every movie/cue hook. Keep separate evidence labels for ASR-assisted transcript, exact Japanese wording reviewed against audio, tentative phonetic inference, editor preview, pack validation, emulator test, and physical hardware test. Never claim hardware verification based only on ASR, text inference, source inspection, pack parsing/structural checks, or preview rendering. Do not say “I listened” unless someone actually listened; do not say official subtitles were verified unless an official source for the matching scene was actually checked. Name the exact pack and test surface behind any hardware claim.
@@ -170,7 +170,7 @@ node tests/test_track_editor.js
 # node tests/test_track_editor.js build/example/review.roo.json
 python3 tests/test_translation_editor.py
 python3 tests/test_pack_metadata.py
-tools/trans check path/to/output.eng path/to/game.cue
+tools/trans check path/to/output.lang path/to/game.cue
 git diff --check
 ```
 
@@ -195,6 +195,6 @@ At handoff, record the exact source image/revision, movie, source CSV, latest sa
 ## Next-clip request template
 
 ```text
-Review and translate GAME_NN.CPK from my supplied local game image. Use the lowest-cost capable advertised model; keep audio local. Use build/<game>-gameNN/ for generated artifacts and save completed translation sources under games/<game>/. Back up the source CSV, extract audio from the original cached CPK, retain raw ASR, time Japanese phrases against the audio, mark uncertain wording, and produce subtitles.json, script-reviewed.csv, SRT, review notes, and a subtitled preview. Build and validate a compatible .eng, then update the current editor project while preserving other clips. If runtime support blocks packing, finish the translation/review artifacts and state the concrete blocker. Do not invent runtime support or claim hardware verification. Ask one targeted question only if an unresolved phrase materially blocks a usable draft.
+Review and translate GAME_NN.CPK from my supplied local game image. Use the lowest-cost capable advertised model; keep audio local. Use build/<game>-gameNN/ for generated artifacts and save completed translation sources under games/<game>/. Back up the source CSV, extract audio from the original cached CPK, retain raw ASR, time Japanese phrases against the audio, mark uncertain wording, and produce subtitles.json, script-reviewed.csv, SRT, review notes, and a subtitled preview. Build and validate a compatible .lang, then update the current editor project while preserving other clips. If runtime support blocks packing, finish the translation/review artifacts and state the concrete blocker. Do not invent runtime support or claim hardware verification. Ask one targeted question only if an unresolved phrase materially blocks a usable draft.
 ```
 

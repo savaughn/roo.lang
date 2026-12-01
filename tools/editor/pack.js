@@ -50,7 +50,7 @@ function rebuildFmap(data, sectionOffset) {
 }
 function parsePack(input) {
   const bytes = new Uint8Array(input), view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
-  requireThat(bytes.length >= 12 && decoder.decode(bytes.slice(0, 4)) === 'SRTR', 'Not an SRTR .eng pack.');
+  requireThat(bytes.length >= 12 && decoder.decode(bytes.slice(0, 4)) === 'SRTR', 'Not an SRTR translation pack.');
   const count = view.getUint16(6, true), base = 12 + count * 12;
   const version = view.getUint16(4, true);
   requireThat((version === 1 || version === 2) && count <= 16 && base <= bytes.length && view.getUint32(8, true) === bytes.length, 'Invalid pack header.');

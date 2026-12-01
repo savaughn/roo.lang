@@ -23,11 +23,11 @@ README, run from the repository root:
 python3 games/rayearth/movie-runtime/build.py \
   --image '/path/to/Magic Knight Rayearth (Japan) (4M).cue' \
   --out build/rayearth
-tools/trans check build/rayearth/rayearth-movie.eng \
+tools/trans check build/rayearth/rayearth-movie.lang \
   '/path/to/Magic Knight Rayearth (Japan) (4M).cue'
 ```
 
-Copy `build/rayearth/rayearth-movie.eng` to the game folder on the SD card
+Copy `build/rayearth/rayearth-movie.lang` to the game folder on the SD card
 and rename it to match the disc image's base name:
 
 ```text

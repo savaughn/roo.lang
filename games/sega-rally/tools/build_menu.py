@@ -280,7 +280,7 @@ def build(args):
    table+=struct.pack('<IIII',f,zlib.crc32(old),zlib.crc32(new_sector),4+n*16+len(data));data+=new_sector
   parts[b'FILE']=bytes(table+data)
   pack=serialize_pack(parts);version,sections=parse_pack(pack);validate_replacements(sections,version,d,ffad)
-  output=out/'Sega Rally Championship (Japan).eng';output.write_bytes(pack)
+  output=out/'Sega Rally Championship (Japan).lang';output.write_bytes(pack)
   report={'scope':'SELECT GAME descriptions, select/confirm instruction, no-save startup warning, shared YES/NO artwork, and 80-block capacity notice','product_version':d.identity()[0].decode(),
           'asset':asset['name'],'source_sha256':asset['sha256'],'edited_file_sha256':hashlib.sha256(replacement).hexdigest(),
           'pack_sha256':hashlib.sha256(pack).hexdigest(),'replaced_sectors':n,'blocks':audit,'art':audit_art,

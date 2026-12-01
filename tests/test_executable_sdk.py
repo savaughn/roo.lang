@@ -147,7 +147,7 @@ class ExecutablePackTests(unittest.TestCase):
         self.image.write_bytes(self.original)
         self.elf = self.root / 'program.elf'
         self.elf.write_bytes(elf32())
-        self.out = self.root / 'translation.eng'
+        self.out = self.root / 'translation.lang'
 
     def args(self, **kw):
         values = dict(output=str(self.out), elf=str(self.elf), image=str(self.image),
@@ -237,14 +237,14 @@ class ExecutablePackTests(unittest.TestCase):
         for index, payload in enumerate(bad_payloads):
             cue_file = self.root / f'bad-cues-{index}.bin'
             cue_file.write_bytes(payload)
-            self.out = self.root / f'bad-{index}.eng'
+            self.out = self.root / f'bad-{index}.lang'
             with self.subTest(payload=payload), self.assertRaises(ValueError):
                 self.pack(section=[f'CUES={cue_file}'])
             self.assertFalse(self.out.exists())
         cue_file = self.root / 'good-cues.bin'
         payload = struct.pack('<IIIII', 0, 1, 5, 9, 0x1234)
         cue_file.write_bytes(payload)
-        self.out = self.root / 'good-cues.eng'
+        self.out = self.root / 'good-cues.lang'
         self.pack(section=[f'CUES={cue_file}'])
         _, parts = eng_fmap.parse_pack(self.out.read_bytes())
         self.assertEqual(parts[b'CUES'], payload)

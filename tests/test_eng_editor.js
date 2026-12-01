@@ -98,6 +98,6 @@ assert.throws(()=>E.exportPack(movieSource, movieRows, undefined, undefined), /t
 assert.throws(()=>E.exportPack(movieSource, [...movieRows, {id:'x',cue:3,start:0,end:9,text:'x',original:'',note:''}], undefined, movieTracks), /no movie name/);
 assert.throws(()=>E.exportPack(movieSource, movieRows, undefined, [{cue:1,mediaName:'CINEPAK/GAME_00.CPK'},{cue:2,mediaName:'CINEPAK/THIS_NAME_IS_TOO_LONG.CPK'}]), /longer than 15/);
 // CLI fixtures for testing explicit legacy profiles and the GUI's import flow.
-if(require.main===module && process.argv[2]) {fs.writeFileSync(process.argv[2],source);fs.writeFileSync(process.argv[2]+'.legacy.eng',legacy);}
-console.log('PASS: .eng round trips, opaque sections, code preservation, legacy profiles, empty tables, limits, and malformed input');
+if(require.main===module && process.argv[2]) {fs.writeFileSync(process.argv[2],source);fs.writeFileSync(process.argv[2]+'.legacy.lang',legacy);}
+console.log('PASS: .lang round trips, opaque sections, code preservation, legacy profiles, empty tables, limits, and malformed input');
 module.exports = {fixture};

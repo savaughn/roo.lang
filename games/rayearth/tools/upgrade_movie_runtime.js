@@ -53,7 +53,7 @@ function orderForExactFmap(parts, originalBytes) {
 function main() {
   const [, , sourcePath, rebuiltPath, outputPath] = process.argv;
   if (!sourcePath || !rebuiltPath || !outputPath || process.argv.length !== 5) {
-    fail('Usage: node games/rayearth/tools/upgrade_movie_runtime.js SOURCE.eng REBUILT_RUNTIME.eng OUTPUT.eng');
+    fail('Usage: node games/rayearth/tools/upgrade_movie_runtime.js SOURCE.lang REBUILT_RUNTIME.lang OUTPUT.lang');
   }
 
   const sourceBytes = fs.readFileSync(sourcePath);

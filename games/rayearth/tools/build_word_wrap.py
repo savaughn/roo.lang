@@ -49,7 +49,7 @@ def main():
         ap.add_argument('--' + name, type=Path, required=True)
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
-    destination = args.out / 'Rayearth-word-wrap.eng'
+    destination = args.out / 'Rayearth-word-wrap.lang'
     audit_path = args.out / 'audit.json'
     if destination.exists() or audit_path.exists():
         raise ValueError('Choose a fresh output directory')
@@ -59,7 +59,7 @@ def main():
     marker = b'GS-9018 V1.007 RVW1'
     if base_sections.get(b'RVWF') != marker:
         raise ValueError('Expected the matching RVW1 dialogue-reflow base pack')
-    runtime_pack_path = args.out / 'runtime' / 'runtime-spaces.eng'
+    runtime_pack_path = args.out / 'runtime' / 'runtime-spaces.lang'
     if not runtime_pack_path.is_file():
         raise ValueError(f'Missing upgraded runtime pack: {runtime_pack_path}')
     upgraded_pack = runtime_pack_path.read_bytes()

@@ -12,7 +12,7 @@ There has been no new emulator or hardware test and no editor synchronization fo
 
 Three version domains remain independent:
 
-- Container version 1/2 identifies `.eng` sections and sector replacement (`FILE`/`FMAP`).
+- Container version 1/2 identifies `.lang` sections and sector replacement (`FILE`/`FMAP`).
 - Subtitle layout v1/v2 identifies rows and optional movie index. V1 is a u32 row count followed by 76-byte rows. V2 appends a u32 movie count and 20-byte cue/name entries.
 - Subtitle adapter ABI 1 identifies the runtime callbacks, lifecycle, clock, and renderer contract. It does not change the container or subtitle layout version.
 

@@ -4,6 +4,24 @@ This documents the v1 and v2 loader contracts at the roo.lang split. The
 canonical implementation and reference remain in
 [Kangaroo](https://github.com/savaughn/kangaroo/blob/main/firmware/TRANSLATION.md).
 
+## File name and location
+
+A pack's file name ends in `.lang`, whatever language it holds. The loader does
+not read a language from the name or the contents; a second language for a game
+is another pack file. For an SD-card image, the pack sits beside the `.cue` or
+`.iso` with the same base name (`Game.cue`, `Game.lang`); other packs in that
+folder can be chosen in Kangaroo's per-game picker. For a physical disc, the
+pack is `/SAROO/TRANS/<product-id>_<version>.lang`, with the product ID and
+version as in the disc's IP header and spaces removed, for example
+`T-20115G_V1.001.lang`, and it needs a `DISC` section.
+
+Until 2026-11-30 the extension was `.eng`. The format did not change. Kangaroo
+built from that date looks for the `.lang` name first and still loads a `.eng`
+when no `.lang` is there; older firmware finds only `.eng`. To move a pack
+between the two, rename the file. The tools here write `.lang`. Build records
+and paths in this repository that name a `.eng` refer to packs built before the
+change, which still exist under those names.
+
 ## Version 1 format contract
 
 Container integers are little-endian. Saturn executable bytes and embedded
@@ -75,7 +93,7 @@ word, or `0xffffffff` for no mode word. The builder leaves the word 0 and the
 firmware sets it to 1 on a physical-disc boot. Loaders that do not know `DISC`
 ignore it, so the pack still works on images. `trans build` adds it from the
 manifest key `disc_word_offset` (an offset, a BLOB symbol, or `"none"`), and
-`trans add-disc in.eng out.eng [--word-offset N]` adds it to an existing pack,
+`trans add-disc in.lang out.lang [--word-offset N]` adds it to an existing pack,
 fixing offsets and FMAP alignment. `trans dump` accepts a pack and lists its
 sections.
 
@@ -104,7 +122,7 @@ of at most 28 characters. `clock_hz` is the runtime clock, not the video FPS.
 
 Layout `roo-subtitles-v2` appends a movie index after the rows: a big-endian
 u32 movie count, then one record per movie of u32 cue ID and a 16-byte
-NUL-padded upper-case file name such as `GAME_00.CPK`. The `.eng` reports the
+NUL-padded upper-case file name such as `GAME_00.CPK`. The `.lang` reports the
 movies it covers: `tools/trans check` prints the row and movie counts, and the
 editor's pack profile lists each movie's cue and name. The runtime finds a
 movie by name and uses its cue ID; movies with no subtitle rows are left out

@@ -145,7 +145,7 @@ before retrying.
 
 ```sh
 PYTHONPATH=.:tools python3 games/rayearth/tools/build_dialogue.py \
-  --project CURRENT.roo.json --pack MENU.eng --image JP.cue --out CHECKPOINT
+  --project CURRENT.roo.json --pack MENU.lang --image JP.cue --out CHECKPOINT
 PYTHONPATH=.:tools python3 tools/trans check CHECKPOINT/Rayearth-dialogue.eng JP.cue
 ```
 

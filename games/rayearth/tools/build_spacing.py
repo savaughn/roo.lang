@@ -139,7 +139,7 @@ def build(args):
             raise ValueError('Project has no translated game text')
         combined = combine_replacements(original, replacements, disc)
         combined, runtime = install_renderer(combined, disc, out)
-    candidate = out / 'candidate.eng'
+    candidate = out / 'candidate.lang'
     with candidate.open('xb') as fp:
         fp.write(combined)
     subprocess.run([sys.executable, str(ROOT / 'tools/trans'), 'check',

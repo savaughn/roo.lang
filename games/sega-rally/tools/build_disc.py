@@ -133,7 +133,7 @@ def main():
     pack = serialize_pack({b'MTCH': mtch, b'ENTR': entr,
                            b'BLOB': struct.pack('<II', BASE, len(blob)) + bytes(blob),
                            b'DISC': struct.pack('<I', 0xffffffff)}, version=1)
-    p = out / 'Sega Rally Championship (Japan).eng'
+    p = out / 'Sega Rally Championship (Japan).lang'
     p.write_bytes(pack)
     print(f'{p}: {len(pack)} bytes, BLOB {len(blob)} (stub {syms["patch_table"]}, table {table_len}, blocks {len(blocks)})')
     for addr, orig, off, src in PATCHES:

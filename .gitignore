@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 *.o
 *.elf
+*.lang
 *.eng
 *.cue
 *.iso

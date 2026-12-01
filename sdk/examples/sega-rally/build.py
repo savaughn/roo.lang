@@ -86,7 +86,7 @@ def main():
     target_path.write_text(json.dumps(target, indent=2) + '\n')
     def run(*argv):
         subprocess.run([str(a) for a in argv], check=True)
-    elf, pack = out / 'translation.elf', out / 'translation.eng'
+    elf, pack = out / 'translation.elf', out / 'translation.lang'
     run(sys.executable, ROOT / 'tools/trans', 'compile', '--no-startup', assembly, '-o', elf)
     run(sys.executable, ROOT / 'tools/trans', 'pack', '--elf', elf,
         '--image', args.image, '--target', target_path, '--physical-disc', '-o', pack)

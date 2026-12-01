@@ -112,7 +112,7 @@ basic form is:
 
 ```sh
 python3 tools/trans pack --elf build/translation.elf \
-  --image /path/to/game.cue --target target.json -o build/translation.eng
+  --image /path/to/game.cue --target target.json -o build/translation.lang
 ```
 
 The pack command validates the image fingerprint when `--target` is given,
@@ -139,7 +139,7 @@ check, emulator run, and hardware test are different kinds of evidence.
 
 ## Install and inspect
 
-For image boot, place the resulting `.eng` beside the matching `.cue` or `.iso`
+For image boot, place the resulting `.lang` beside the matching `.cue` or `.iso`
 with the same base name, using firmware that supports the emitted SRTR version.
 A pack with FMAP requires version 2 loader support. Physical-disc installation
 uses the firmware's physical-disc pack feature and needs a compatible runtime;

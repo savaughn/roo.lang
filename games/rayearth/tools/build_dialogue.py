@@ -153,7 +153,7 @@ def main():
         patches, audit = rebuild_sources(disc, delta)
         pack = combine_replacements(base, patches, disc)
     args.out.mkdir(parents=True, exist_ok=False)
-    (args.out / 'Rayearth-dialogue.eng').write_bytes(pack)
+    (args.out / 'Rayearth-dialogue.lang').write_bytes(pack)
     (args.out / 'Rayearth-dialogue.roo.json').write_text(json.dumps(project, ensure_ascii=False))
     all_rows = [row for source in project['textSources'] for row in source['rows']]
     remaining = Counter(row['file'] for row in all_rows if not row['text'].strip())

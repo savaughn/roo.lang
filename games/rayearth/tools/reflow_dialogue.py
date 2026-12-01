@@ -35,7 +35,7 @@ def main():
         ap.add_argument('--' + name, type=Path, required=True)
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
-    destination = args.out / 'Rayearth-dialogue-reflow.eng'
+    destination = args.out / 'Rayearth-dialogue-reflow.lang'
     if destination.exists():
         raise ValueError('Choose a fresh output directory')
     pack = args.base.read_bytes()

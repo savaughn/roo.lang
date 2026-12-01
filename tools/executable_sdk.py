@@ -226,7 +226,7 @@ subprocess.run([sys.executable, str(roo / 'tools/trans'), 'compile',
 subprocess.run([sys.executable, str(roo / 'tools/trans'), 'pack',
                 '--elf', str(out / 'translation.elf'), '--image', a.image,
                 '--target', str(project / 'target.json'),
-                '-o', str(out / 'translation.eng')], check=True)
+                '-o', str(out / 'translation.lang')], check=True)
 ''')
     (destination / 'README.md').write_text('''# Translation executable project
 
@@ -357,7 +357,7 @@ def pack_program(args, check_pack):
         # adapter, translation table, or SDK symbol is interpreted here.
         target.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(prefix='roo-pack-', dir=target.parent) as temp:
-            candidate = Path(temp) / 'candidate.eng'
+            candidate = Path(temp) / 'candidate.lang'
             candidate.write_bytes(data)
             check_pack(argparse.Namespace(pack=candidate, image=args.image, disc=disc))
         audit = {'format': 'roo-executable-pack', 'version': 1,

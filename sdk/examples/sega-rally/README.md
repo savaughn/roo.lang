@@ -23,7 +23,7 @@ The two input files are reviewed localized game-format assets produced by the
 game's existing tools, not SDK presets or bundled game media. Supply the real
 paths when those generated files are absent. The example verifies the exact
 original executable identity/hash and source pointer bytes. Its generated
-assembly, ELF, target fingerprint, input audit and `.eng` remain in the output
+assembly, ELF, target fingerprint, input audit and `.lang` remain in the output
 directory; an existing directory is never overwritten.
 
 Internally it calls only:
@@ -32,7 +32,7 @@ Internally it calls only:
 python3 tools/trans compile --no-startup /path/to/translation.S -o /path/to/translation.elf
 python3 tools/trans pack --elf /path/to/translation.elf \
   --image '/path/to/Sega Rally Championship (Japan).cue' \
-  --target /path/to/target.json --physical-disc -o /path/to/translation.eng
+  --target /path/to/target.json --physical-disc -o /path/to/translation.lang
 ```
 
 The SDK packager reads the ELF's load segments, zeroes BSS, and wraps the

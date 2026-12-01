@@ -49,7 +49,7 @@ def main():
         # Reset just this hook before recompiling its code at the new address.
         intermediate = combine_replacements(serialize_pack(sections, version),
                                             {hook_fad: bytes(hook_sector)}, disc)
-        stripped, upgraded = temp / 'source.eng', temp / 'upgraded.eng'
+        stripped, upgraded = temp / 'source.lang', temp / 'upgraded.lang'
         stripped.write_bytes(intermediate)
         subprocess.run(['node', str(ROOT / 'games/rayearth/tools/upgrade_movie_runtime.js'),
                         str(stripped), str(args.runtime), str(upgraded)], check=True)
@@ -72,7 +72,7 @@ def main():
         for tag, data in sections.items():
             if tag not in (b'BLOB', b'PTCH', b'EDIT', b'FMAP') and final_sections[tag] != data:
                 raise ValueError(f'Opaque section {tag!r} changed')
-        candidate = temp / 'candidate.eng'
+        candidate = temp / 'candidate.lang'
         candidate.write_bytes(result)
         subprocess.run([sys.executable, str(ROOT / 'tools/trans'), 'check',
                         str(candidate), str(args.image)], check=True)
