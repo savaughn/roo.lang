@@ -237,6 +237,10 @@ Commit source and translation data. Disc images, extracted game data,
 compiler output, and generated `.eng` files are excluded from Git; built
 packs can be distributed as release assets.
 
+Rayearth's text batches under `games/rayearth/text/` keep each row's id,
+English and notes. Their `original` field, the Japanese source line, is left
+empty in this repository; import your own disc in the editor to see it.
+
 ## Relationship to Kangaroo
 
 Kangaroo owns the MCU loader and format compatibility contract. This repo
@@ -244,8 +248,18 @@ owns the code and data that run from a pack. Ordinary translation changes
 do not require a firmware release. Format changes must be coordinated with
 Kangaroo; see [FORMAT.md](docs/FORMAT.md).
 
-Imported from Kangaroo commit `6488038`. Earlier development history remains
-in [Kangaroo](https://github.com/savaughn/kangaroo/commit/6488038).
+Imported from Kangaroo commit `8f4b602`. Earlier development history remains
+in [Kangaroo](https://github.com/savaughn/kangaroo/commit/8f4b602).
 `docs/ORIGINAL_DESIGN.md`, `docs/PROGRESS.md`, and the Rayearth handoff retain
 historical proposals and temporary artifact paths; use the current build
 instructions and format reference for implemented behavior.
+
+## License
+
+roo.lang is licensed under the GNU General Public License, version 3.0 only
+(GPL-3.0-only), the same license as
+[Kangaroo](https://github.com/savaughn/kangaroo) and
+[SAROO](https://github.com/tpunix/SAROO), whose Latin font it ships in
+`runtime/font_latin.h`. See [`LICENSE`](LICENSE) for the full text and
+[`NOTICE`](NOTICE) for third-party components. The games these packs target
+belong to their respective owners and are not covered by the GPL.

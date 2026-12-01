@@ -15,3 +15,25 @@ __pycache__/
 /toolchain/src/
 /toolchain/build/
 /toolchain/sh-elf/
+*.map
+
+# Editor projects embed the source pack and the game's text
+*.roo*.json
+
+# Other disc image formats, and extracted or converted media
+*.chd
+*.7z
+*.ccd
+*.sub
+*.mdf
+*.mds
+*.wav
+*.mp4
+*.cpk
+*.CPK
+*.heic
+*.HEIC
+
+# Working drafts and review backups stay local
+/games/rayearth/text/drafts/
+*.pre-parent-review
