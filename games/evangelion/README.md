@@ -1,5 +1,7 @@
 # Evangelion GS-9051 physical-disc translation runtime
 
+**Hardware, 2026-12-04 (reported by the repository owner):** the pack in the example download (`GS-9051_V1.005.lang`, listed in [release/packs.json](../../release/packs.json)) was tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
+
 ## Authored movie subtitles
 
 The `--subtitles` build path uses Rayearth's proportional Latin font and the shared `runtime/subtitle_core.c` table reader. On each fresh movie frame whose native tick falls inside a caption, the hook saves the original source-buffer pixels under the caption boxes into a 40 KB buffer in BLOB `.bss`, paints one or two centered lines directly into the decoder's 32-bit source buffer in work RAM, lets the game's own transfer callback DMA that buffer to VDP2 unchanged, then waits for SCU level 0 to go idle and restores the saved pixels so the Cinepak delta reference stays clean. The native clock selects the caption. The hook never programs SCU DMA and never CPU-writes VDP2 VRAM; see [hook.md](runtime/hook.md) for the mechanism, the interrupt-context notes and why both are banned. Each CSV is named for the FILM asset, such as `4007.csv` for `4007.CPK`. The builder checks timing against that asset's clock and duration, rejects overlapping captions, and checks line width against the font.

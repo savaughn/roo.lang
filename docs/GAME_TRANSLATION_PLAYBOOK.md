@@ -441,6 +441,9 @@ physical-disc packs that were on the SD card on 2026-12-04, plus Sakura Wars 2
 discs 2 and 3); `tools/make_dist.py --zip` copies them from `build/` after a
 SHA-256 check into `dist/`, with `release/README.md` and a status table.
 Grandia's packs are held back: its fan patch forbids redistribution.
+The repository owner reported on 2026-12-04 that every pack in that list was
+tested on a Saturn from the real disc and from an SD image; the status board
+above predates that.
 
 ## 5. Delegation pattern that worked
 

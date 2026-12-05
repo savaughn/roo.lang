@@ -1,5 +1,7 @@
 # Magic Knight Rayearth (Japan)
 
+**Hardware, 2026-12-04 (reported by the repository owner):** the pack in the example download (`GS-9018.lang`, listed in [release/packs.json](../../release/packs.json)) was tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
+
 The illustrated diary (Travel Memories) has English as of 2026-12-03, in an
 SD-image pack and in a newer real-disc pack for both pressings
 (`build/rayearth/diary/disc-multi-v1/GS-9018.lang`, emulator only, on the card

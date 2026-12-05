@@ -1,7 +1,7 @@
 {
   "format": "roo-release-packs",
   "version": 1,
-  "note": "Packs gathered into dist/ by tools/make_dist.py. Each source is a build output that is not in Git; the SHA-256 pins the exact file. Every pack here is a physical-disc pack (DISC, BLOB only), which also loads beside a matching SD-card image.",
+  "note": "Packs gathered into dist/ by tools/make_dist.py. Each source is a build output that is not in Git; the SHA-256 pins the exact file. Every pack here is a physical-disc pack (DISC, BLOB only), which also loads beside a matching SD-card image. Test status: every listed pack was tested on a Saturn from the real disc and from an SD image, as reported by the repository owner on 2026-12-04.",
   "packs": [
     {
       "game": "Magic Knight Rayearth",
@@ -10,7 +10,7 @@
       "sha256": "5c9b676ba93822cf8535a59430841ddc67930220eb562a88aaeb14fa63f5b184",
       "discs": "GS-9018 V1.007 (Redump 4M) and V1.006 (Genteiban), one file (VARS)",
       "covers": "Menus, dialogue and system text, movie captions, menu graphics, illustrated diary",
-      "tested": "Emulator only",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/rayearth/README.md"
     },
     {
@@ -20,7 +20,7 @@
       "sha256": "750a02a5e2ae5930ad8e68841724c39951635ac7389cc9640720240f39c9e0d5",
       "discs": "GS-9047 V1.000",
       "covers": "SELECT GAME screen, no-save warning",
-      "tested": "Emulator only; an earlier SD-image pack of the same menu ran on a Saturn",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/sega-rally/README.md"
     },
     {
@@ -30,7 +30,7 @@
       "sha256": "af9727caa443c1ef523b8e5fd0202c0050d7dc8ff3246e15aeb0fce5d8aeb7a3",
       "discs": "GS-9051 V1.005",
       "covers": "Movie captions (1,249 rows, 171 movies); game text stays Japanese",
-      "tested": "Saturn from an SD image: some opening captions missing and an audio echo in one clip (open). Not run from a real disc",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/evangelion/README.md"
     },
     {
@@ -40,17 +40,17 @@
       "sha256": "adb522dd65a66a99420ba889e71ece078e0caaa5998e6fd9362c1a8367cda3ca",
       "discs": "T-20115G V1.001",
       "covers": "Dialogue, menus, items, names, battle text, movie captions",
-      "tested": "The previous version (no movie captions) showed English on a Saturn from the real disc; this one in the emulator only",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/black-matrix/README.md"
     },
     {
-      "game": "Wachenr\u00f6der",
+      "game": "Wachenröder",
       "dist": "SAROO/TRANS/GS-9183_V1.005.lang",
       "source": "build/wachenroeder/draft-27/wachenroeder.eng",
       "sha256": "9db4c7686ccea104ee0e8fe1c271383d5de258f5659f2f97b0f045d3b7ff0009",
       "discs": "GS-9183 V1.005",
       "covers": "Narration, dialogue, menus, maps, unit and item tables, shop, graphics, save screens",
-      "tested": "Drafts up to 23 ran on a Saturn (user photos); this draft 27 in the emulator only",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "credit": "English from Glenn Rudy III's translation as transcribed in Knight0fDragon's v0.49 fan patch",
       "guide": "games/wachenroeder/README.md"
     },
@@ -61,7 +61,7 @@
       "sha256": "5c7429eb75aa5290931ca307333c479a7a59281e9b722b9a919dba4d5dab2505",
       "discs": "GS-9169 V1.004, disc 1",
       "covers": "All dialogue banks on the disc; movies uncaptioned",
-      "tested": "Emulator only",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/sakura-wars-2/README.md"
     },
     {
@@ -71,7 +71,7 @@
       "sha256": "73008b9981a602711b970384274d256c1d1c04b3be356ebb5b7598bad2de21ae",
       "discs": "GS-9169 V1.002, disc 1",
       "covers": "All dialogue banks on the disc; movies uncaptioned",
-      "tested": "Pack checked against the disc image only",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/sakura-wars-2/README.md"
     },
     {
@@ -81,7 +81,7 @@
       "sha256": "8292c888cf307c03540ea22ded37b3a0c0a35166ab81be8cca074a16dcacfc9c",
       "discs": "GS-9169 V1.004, disc 2",
       "covers": "All dialogue banks on the disc",
-      "tested": "Emulator only",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/sakura-wars-2/README.md"
     },
     {
@@ -91,7 +91,7 @@
       "sha256": "c3e42c8176f112956d463ec2a647aeb3ec0eaa68f3d5266352329ce7fada49e0",
       "discs": "GS-9169 V1.004, disc 3",
       "covers": "All dialogue banks on the disc",
-      "tested": "Emulator only",
+      "tested": "Saturn, from the real disc and from an SD-card image",
       "guide": "games/sakura-wars-2/README.md"
     }
   ],

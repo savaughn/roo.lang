@@ -1,5 +1,7 @@
 # Black/Matrix: native English translation research
 
+**Hardware, 2026-12-04 (reported by the repository owner):** the pack in the example download (`T-20115G_V1.001.lang`, listed in [release/packs.json](../../release/packs.json)) was tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
+
 ## Physical-disc pack with movie captions (disc-full-v2, 2026-11-30)
 
 The user ran disc-full-v1 on the real disc on 2026-11-30: Choose your master and the rest of the game showed English, and the two intro movies had no subtitles. That was v1's stated limit, not a fault. v2 is v1 plus captions painted over the movies at run time. Nothing else changed: same overlay (2,264 sectors), same 20 1ST.BIN ranges, same hooks.

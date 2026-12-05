@@ -1,5 +1,7 @@
 # Sakura Wars 2
 
+**Hardware, 2026-12-04 (reported by the repository owner):** the packs in the example download (`GS-9169_V1.004.lang`, `GS-9169_V1.002.lang`, `sakura-wars-2-disc2/GS-9169_V1.004.lang`, `sakura-wars-2-disc3/GS-9169_V1.004.lang`, listed in [release/packs.json](../../release/packs.json)) were tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
+
 ## Physical-disc packs (2026-11-30)
 
 Packs for the real disc in the Saturn's drive now exist for all three discs.

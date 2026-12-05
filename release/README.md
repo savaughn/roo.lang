@@ -7,8 +7,8 @@ are not finished translations.
 
 The English was drafted by AI models, with some review by a person, and every
 game has gaps: untranslated screens, guessed readings, wording nobody has
-checked against the game. Most packs have run only in an emulator. The table
-below says how far each one has been tested. The game guides in the
+checked against the game. Every pack here has run on a Saturn, both from
+the original disc and from an SD-card image. The game guides in the
 [roo.lang repository](https://github.com/savaughn/roo.lang) list what is
 known to be missing or wrong, and the source and tools to rebuild every pack.
 

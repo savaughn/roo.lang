@@ -1,5 +1,7 @@
 # Wachenröder (Japan) English translation, GS-9183 V1.005
 
+**Hardware, 2026-12-04 (reported by the repository owner):** the pack in the example download (`GS-9183_V1.005.lang`, listed in [release/packs.json](../../release/packs.json)) was tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
+
 Target: **GS-9183 V1.005**, IP date 1998-07-01, first-read `0`, FAD 184, 404,832 bytes, loaded at `0x06004000`. The identity is in [target.json](target.json); the builder refuses any other disc.
 
 This is a physical-disc pack (`--physical-disc`). Firmware cannot replace sectors on this route, so the BLOB replaces text at the point where the game decompresses it.

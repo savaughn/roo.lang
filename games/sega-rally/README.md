@@ -1,5 +1,7 @@
 # Sega Rally Championship (Japan)
 
+**Hardware, 2026-12-04 (reported by the repository owner):** the pack in the example download (`GS-9047_V1.000.lang`, listed in [release/packs.json](../../release/packs.json)) was tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
+
 Target: **GS-9047 V1.000**, IP date `19951128`.
 
 ## Status

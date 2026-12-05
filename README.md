@@ -10,7 +10,8 @@ translations. Each one needed a different technique: rebuilding the game's own
 message files, repainting compressed artwork, adding glyphs to a fixed-pitch
 font, captioning movies, swapping text in at a decompressor. The English was
 drafted by AI models with some review by a person, so it is incomplete and
-unpolished, and most packs have run only in an emulator. Each game's guide says
+unpolished. The distributed packs have all run on a Saturn, from the original
+disc and from an SD-card image. Each game's guide says
 what is done, what is guessed and what is missing.
 
 ## Try the packs
