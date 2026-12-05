@@ -1,0 +1,1457 @@
+{
+ "file": "SAKURA1/SK0504.BIN",
+ "rows": [
+  {
+   "id": "SK0504.BIN:0",
+   "text": "Good morning, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:1",
+   "text": "Morning. Tomorrow our fun trip is over, huh.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:2",
+   "text": "Today, let's all go to the sea together.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:3",
+   "text": "Alright! Today I'm gonna swim my heart out!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:4",
+   "text": "Reni, let's play together too, okay?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:5",
+   "text": "Still, I'm really surprised Reni turned out to be a girl.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:6",
+   "text": "Ain't that the truth. Why'd ya keep quiet 'bout it till now?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:7",
+   "text": "...Nothing. There was just no need to say it...",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:8",
+   "text": "Captain, didn't you notice at all?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:9",
+   "text": "Of course I noticed.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:10",
+   "text": "I had a vague idea, though.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:11",
+   "text": "I had no clue at all, honestly.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:12",
+   "text": "Yeah, of course I noticed.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:13",
+   "text": "Hmm... so you knew she was a girl and still peeked in the bath?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:14",
+   "text": "Wait! H-hey, Sakura!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:15",
+   "text": "Hmph! I don't want to know anymore!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:16",
+   "text": "Ahahaha! Looks like you're getting scolded~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:17",
+   "text": "I had a vague idea Reni was a girl, though.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:18",
+   "text": "But asking Reni straight out, \"You're a girl, right?\" seemed rude, so...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:19",
+   "text": "Well, Ensign... that is exactly the discreet conduct a captain should have.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:20",
+   "text": "Reni! We're both girls, so let's get along from now on!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:21",
+   "text": "...Yeah.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:22",
+   "text": "I had no clue at all. I thought she was a boy all along...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:23",
+   "text": "Really? You didn't peek in knowing she was a girl, did ya?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:24",
+   "text": "N-no! That's harsh, Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:25",
+   "text": "Ahaha, just kidding, just kidding.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:26",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:27",
+   "text": "You've gone quiet all of a sudden... Mighty suspicious...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:28",
+   "text": "Reni, you must have been startled when the Ensign suddenly came into the bath.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:29",
+   "text": "It's nothing... male or female, there's not much difference.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:30",
+   "text": "Whoa... you're awfully zen about it, huh.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:31",
+   "text": "The sea, huh... Right, let's all have one last blast together!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:32",
+   "text": "Okay, everyone. Once you're ready, gather in the lobby.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:33",
+   "text": "Yes!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:34",
+   "text": "Well then, I'll head back to my room and get ready.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:35",
+   "text": "Let's see, where's my swimsuit...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:36",
+   "text": "Captain, sorry to bother you. It's Maria...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:37",
+   "text": "Oh, Maria. Come in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:38",
+   "text": "...Excuse me.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:39",
+   "text": "Captain, our summer trip has only two days left.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:40",
+   "text": "Shouldn't we update the Imperial Theater on how things are by radio?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:41",
+   "text": "Yeah, right.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:42",
+   "text": "Ugh, what a pain...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:43",
+   "text": "Yeah, right. Well, I'll try getting through to them.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:44",
+   "text": "Yes. Please.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:45",
+   "text": "Ugh, what a pain... I want to get to the beach right away...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:46",
+   "text": "Captain, I understand how you feel, but reporting in matters too.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:47",
+   "text": "Kaede and the others must be worried about us too.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:48",
+   "text": "A-all right. Okay, let's try contacting them.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:49",
+   "text": "...You want to get to the beach too, don't you, Captain?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:50",
+   "text": "Let's finish reporting in first, then go have fun at our leisure.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:51",
+   "text": "...Yeah. All right, let's try the radio.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:52",
+   "text": "...Huh? Captain, where's the Kinematron?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:53",
+   "text": "...Huh? It should be right there on the desk...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:54",
+   "text": "...It's not here? Huh... where'd it go?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:55",
+   "text": "For now, let's search the room. I'll help.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:56",
+   "text": "Yeah, please. Damn it, where could it be?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:57",
+   "text": "That's strange... We've searched this much and still can't find it.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:58",
+   "text": "If the Kinematron's gone missing... that's bad.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:59",
+   "text": "...Yes. We'll have no way to reach the Imperial Theater.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:60",
+   "text": "What should we do, Captain...?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:61",
+   "text": "Let's go tell everyone.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:62",
+   "text": "Let's search a bit longer, just the two of us.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:63",
+   "text": "Let's go tell everyone.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:64",
+   "text": "Let's search a bit longer, just the two of us.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:65",
+   "text": "...Let's just leave it be.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:66",
+   "text": "Let's go tell everyone. This could turn into a big problem.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:67",
+   "text": "...Yes... I suppose so...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:68",
+   "text": "...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:69",
+   "text": "...Maria?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:70",
+   "text": "Let's keep searching, just us two. We might find it soon.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:71",
+   "text": "...Yes, you're right. I don't think we should panic just yet.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:72",
+   "text": "...Forget it, let's leave it. Someone probably just borrowed it.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:73",
+   "text": "Captain! This is no time for jokes!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:74",
+   "text": "The Kinematron is our key radio for reaching the Imperial Theater.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:75",
+   "text": "It's missing, and you say \"let's leave it\"? That's far too irresponsible!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:76",
+   "text": "Y-yeah... sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:77",
+   "text": "Hmm... what should we do...?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:78",
+   "text": "...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:79",
+   "text": "Captain, shall we keep this from the Flower Division?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:80",
+   "text": "Everyone in the Flower Division is looking forward to going to the beach.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:81",
+   "text": "It's our summer holiday, after all... I don't want to worry them needlessly.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:82",
+   "text": "Maria...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:83",
+   "text": "If we talk about it carelessly, it'll only make everyone uneasy, I think.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:84",
+   "text": "Let's search just the two of us a bit longer before we decide.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:85",
+   "text": "...All right. Let's search just the two of us.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:86",
+   "text": "Well, with you here, I feel a lot more reassured.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:87",
+   "text": "Fufu... the same goes for me.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:88",
+   "text": "Then let's search inside the inn.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:89",
+   "text": "Ah... Ogami-san, and Maria...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:90",
+   "text": "You two came at just the right time~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:91",
+   "text": "W-what... you two already changed into swimsuits?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:92",
+   "text": "Orihime insisted we try our swimsuits on right now, so...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:93",
+   "text": "So... we ended up showing each other ours.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:94",
+   "text": "Ensign, which swimsuit do you think looks better~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:95",
+   "text": "O-Orihime!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:96",
+   "text": "Oh, and I won't accept \"they're both good\" as an answer~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:97",
+   "text": "Sakura's swimsuit, I think.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:98",
+   "text": "Orihime's swimsuit, I think.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:99",
+   "text": "Both are nice, I think.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:100",
+   "text": "I... I like Sakura's swimsuit better...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:101",
+   "text": "Ogami-san...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:102",
+   "text": "Ogami-san... thank you. I'm so happy!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:103",
+   "text": "Haah... Ensign, you really don't have an eye for this~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:104",
+   "text": "Well, I wasn't expecting anything from you, Ensign, anyway.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:105",
+   "text": "I... I like Orihime's swimsuit better...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:106",
+   "text": "Hmph... so the Ensign does have an eye after all~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:107",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: silent line; speaker assumed Ogami from the choice branch."
+  },
+  {
+   "id": "SK0504.BIN:108",
+   "text": "Sakura...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:109",
+   "text": "...No, it's fine. Orihime really is wonderful.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:110",
+   "text": "I... I think both are good...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:111",
+   "text": "I said I wouldn't accept \"both are good,\" didn't I~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:112",
+   "text": "B-but you're both good, so what else can I say...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:113",
+   "text": "Honestly... that's why Japanese men are indecisive and untrustworthy~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:114",
+   "text": "Phew...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:115",
+   "text": "Hmm... I just can't give an answer...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:116",
+   "text": "Aah... Japanese men really are indecisive, after all~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:117",
+   "text": "Phew...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:118",
+   "text": "(Captain, let's casually ask them about the Kinematron.)",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: parenthesized aside addressed to the Captain. The brief says parentheses are Ogami's thoughts, but this speaks to him, so it is attributed to Maria."
+  },
+  {
+   "id": "SK0504.BIN:119",
+   "text": "Right...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:120",
+   "text": "Did you see the Kinematron?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:121",
+   "text": "Didn't you come by my room?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:122",
+   "text": "Nice weather today, isn't it?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:123",
+   "text": "Hey, you two... did you see the Kinematron?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:124",
+   "text": "C-Captain! You said we'd ask casually!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:125",
+   "text": "Ah... right, I did say that...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:126",
+   "text": "...?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:127",
+   "text": "The Kinematron... is that radio the Ensign carries around~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:128",
+   "text": "I don't know either... How about you, Sakura?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:129",
+   "text": "Sorry... I haven't seen it either.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:130",
+   "text": "I see...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:131",
+   "text": "Hey, you two... did you come by my room from last night till this morning?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:132",
+   "text": "(Good, Captain. That's a smooth way to ask.)",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: parenthesized aside addressed to the Captain, attributed to Maria as with the earlier aside."
+  },
+  {
+   "id": "SK0504.BIN:133",
+   "text": "Why would I ever go to the Ensign's room? No way~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:134",
+   "text": "I didn't go either...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:135",
+   "text": "I see... hmm.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:136",
+   "text": "Um... nice weather today, isn't it?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:137",
+   "text": "Yes. It's perfect weather for swimming in the sea.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:138",
+   "text": "...You came all the way here just to talk about that~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:139",
+   "text": "Captain... you're changing the subject far too much.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:140",
+   "text": "R-right... sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:141",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:142",
+   "text": "...Captain. Nothing gets figured out if we stay quiet.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:143",
+   "text": "...R-right. I wasn't thinking.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:144",
+   "text": "What have you two been talking about all this time~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:145",
+   "text": "Oh... s-sorry. It's just between us.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:146",
+   "text": "Well, we'll be heading off now. Enjoy yourselves, you two.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:147",
+   "text": "Yes. See you at the sea again, okay?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:148",
+   "text": "I'm looking forward to Maria's swimsuit~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:149",
+   "text": "Hmm... those two don't seem to know anything...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:150",
+   "text": "I'm staying in this room too, but...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:151",
+   "text": "I've never seen the Kinematron in here.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:152",
+   "text": "I see... Right, let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:153",
+   "text": "Oh, Ogami-san and Maria... do you need something again?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:154",
+   "text": "Y-yeah...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:155",
+   "text": "...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:156",
+   "text": "...? You two are looking all around... what's wrong?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:157",
+   "text": "No... it's nothing.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:158",
+   "text": "Captain... looks like it isn't here after all.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:159",
+   "text": "...Yeah, looks like it. Shall we try another room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:160",
+   "text": "You didn't even look at our swimsuits, just the room... weirdos~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:161",
+   "text": "Fufu, sorry. We didn't mean it like that.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:162",
+   "text": "Then, Captain. Let's go.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:163",
+   "text": "Looks like it isn't in this room after all.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:164",
+   "text": "Yeah. Let's try somewhere else.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:165",
+   "text": "Ensign... again and again. What's your business here~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:166",
+   "text": "...Captain. We have no more business in this room.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:167",
+   "text": "Yeah... let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:168",
+   "text": "Honestly... what is this, anyway?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:169",
+   "text": "Hmm... where on earth could it be?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:170",
+   "text": "If only we could find some kind of clue...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:171",
+   "text": "Captain...",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:172",
+   "text": "Oh, Maria! What's wrong?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:173",
+   "text": "N-no, it's nothing, really...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:174",
+   "text": "Iris and Reni, what were you two doing?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:175",
+   "text": "Reni and I were taking a bath together! Right, Reni?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:176",
+   "text": "Yeah.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:177",
+   "text": "Oh... right. You're both girls, after all.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:178",
+   "text": "I see... it's the last day for the hot spring, after all.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:179",
+   "text": "Big Brother, why don't you take a bath in the morning too? It feels good!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:180",
+   "text": "Maria, shall we go in together?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:181",
+   "text": "Shall we all go in together?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:182",
+   "text": "I'm busy right now...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:183",
+   "text": "That'd be nice too... Maria, want to come in with me?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:184",
+   "text": "W-what are you saying?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:185",
+   "text": "Have you already forgotten being scolded for peeking in the bath?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:186",
+   "text": "Ah... right, that's right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:187",
+   "text": "Captain. You should have more important things to do right now.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:188",
+   "text": "This is no time for jokes.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:189",
+   "text": "Y-yeah, right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:190",
+   "text": "...Reni, let's get ready for the beach soon.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:191",
+   "text": "Understood.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:192",
+   "text": "Bye, Big Brother. Bye-bye!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:193",
+   "text": "All right, then let's all go in together!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:194",
+   "text": "C-Captain... what are you saying?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:195",
+   "text": "Just because Reni's a girl, you always say that! ...Big Brother, pervert!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:196",
+   "text": "Reni, let's go! Let's get ready for the beach!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:197",
+   "text": "Understood.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:198",
+   "text": "I'd love to, but I'm busy right now.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:199",
+   "text": "...Really? It feels so good, though.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:200",
+   "text": "Okay then, Reni. Let's get ready for the beach!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:201",
+   "text": "Understood.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:202",
+   "text": "Bye, Big Brother. Bye-bye!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:203",
+   "text": "Thank you, Iris. The Captain's a bit busy right now, so he can't bathe.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:204",
+   "text": "Really? Big Brother, you've got a lot going on, huh?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:205",
+   "text": "Okay then, Reni. Let's get ready for the beach!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:206",
+   "text": "Understood.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:207",
+   "text": "Bye, Big Brother. Bye-bye!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:208",
+   "text": "...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:209",
+   "text": "Looks like Iris and the others had nothing to do with the Kinematron...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:210",
+   "text": "...There's no sign of the Kinematron in this changing room, either...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:211",
+   "text": "No clues, then... Let's check another room.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:212",
+   "text": "Looks like Reni and Iris have already gone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:213",
+   "text": "No sign of the Kinematron, either... Let's head out.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:214",
+   "text": "Really, there's no one here.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:215",
+   "text": "There's no way the Kinematron is here...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:216",
+   "text": "Doesn't look any different from when we came in before.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:217",
+   "text": "Yeah. Let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:218",
+   "text": "Oh, it's Maria and the Captain!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:219",
+   "text": "Hey, Kanna.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:220",
+   "text": "I'm waiting here for everyone. I want us all to go to the beach together.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:221",
+   "text": "You two ready to go yet?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:222",
+   "text": "Yeah, I'm ready.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:223",
+   "text": "No... not yet.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:224",
+   "text": "Yeah, I'm ready.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:225",
+   "text": "You can go on ahead, if you like.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:226",
+   "text": "Yeah, I'm ready. I can head to the beach any time now.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:227",
+   "text": "Captain! We still have important business to finish!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:228",
+   "text": "...R-right. Sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:229",
+   "text": "Important business? What's that supposed to be?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:230",
+   "text": "N-nothing. Don't mind it, Kanna.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:231",
+   "text": "No... not yet.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:232",
+   "text": "Hey... you two, hurry up and get ready.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:233",
+   "text": "Sorry, Kanna. I'll get ready right away.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:234",
+   "text": "No... not yet. Getting ready's going to take a bit longer.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:235",
+   "text": "You can go on ahead, if you want. I'll catch up.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0504.BIN:236",
+   "text": "...Got it. Still, it's taking you two a while to get ready.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:237",
+   "text": "Sorry, Kanna. I'll be there soon.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:238",
+   "text": "...Still getting ready, it's taking a little while. Wait a bit longer, okay?",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: female speech among the Ogami choice rows (code 94). Attributed to Maria from speech style."
+  },
+  {
+   "id": "SK0504.BIN:239",
+   "text": "If we keep you waiting, go on ahead. We'll catch up later.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: female speech among the Ogami choice rows (code 94). Attributed to Maria from speech style; confirm it is not a menu option."
+  },
+  {
+   "id": "SK0504.BIN:240",
+   "text": "...Got it. Still, it's taking you two a while to get ready.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0504.BIN:241",
+   "text": "Sorry, Kanna. I'll be there soon.",
+   "speaker": "Maria",
+   "note": ""
+  }
+ ]
+}

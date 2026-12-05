@@ -1,0 +1,170 @@
+[
+  {
+    "member": 6,
+    "offset": 570,
+    "japanese": "",
+    "english": "Who are you?!",
+    "notes": "Glyph reading is clear in the candidate raster."
+  },
+  {
+    "member": 6,
+    "offset": 804,
+    "japanese": "",
+    "english": "W-who is this girl?!",
+    "notes": "Glyph reading is clear; stammer retained."
+  },
+  {
+    "member": 6,
+    "offset": 838,
+    "japanese": "",
+    "english": "W-wait... Stay calm,\nespecially now. Stay calm.",
+    "notes": "F000 divides the two thoughts."
+  },
+  {
+    "member": 6,
+    "offset": 900,
+    "japanese": "",
+    "english": "This headache... Could it be\ntemporary memory loss\nfrom an injury?",
+    "notes": "The source frames this as a question; the quoted phrase is literally 'confusion of memory.'"
+  },
+  {
+    "member": 6,
+    "offset": 1226,
+    "japanese": "",
+    "english": "The black-winged girl?!",
+    "notes": "The bracketed phrase appears as an in-game character label or descriptor; treating it as a descriptive thought is tentative."
+  },
+  {
+    "member": 6,
+    "offset": 1266,
+    "japanese": "",
+    "english": "Thank goodness!",
+    "notes": "Glyph reading is clear."
+  },
+  {
+    "member": 6,
+    "offset": 1298,
+    "japanese": "",
+    "english": "Honestly...",
+    "notes": "Short interjection; tone is inferred from context."
+  },
+  {
+    "member": 6,
+    "offset": 1328,
+    "japanese": "",
+    "english": "I thought you might\nnever wake up!",
+    "notes": "F000 divides the clause from its conclusion."
+  },
+  {
+    "member": 6,
+    "offset": 1390,
+    "japanese": "",
+    "english": "You had a high fever\nand stayed in bed for\nover ten months!",
+    "notes": "The visible glyphs read 十ヶ月以上 ('over ten months'); the unusual duration is preserved as written. Two F000 controls divide the sentence."
+  },
+  {
+    "member": 6,
+    "offset": 1514,
+    "japanese": "",
+    "english": "[Black-Winged Girl]\nHey, what's wrong?\nDoes it still hurt?",
+    "notes": "The bracketed phrase is rendered as a speaker label; original function is not confirmed. F000 controls separate three spans."
+  },
+  {
+    "member": 6,
+    "offset": 1632,
+    "japanese": "",
+    "english": "[Black-Winged Girl]\nDon't tell me...\nDid you forget me?",
+    "notes": "Speaker label is tentative. F000 controls divide the lines."
+  },
+  {
+    "member": 6,
+    "offset": 1704,
+    "japanese": "",
+    "english": "What?! Don't tell me\nyou forgot yourself, too?",
+    "notes": "F000 divides the reaction from the follow-up question."
+  },
+  {
+    "member": 6,
+    "offset": 1756,
+    "japanese": "",
+    "english": "Hey, what's your name...?",
+    "notes": "F000 follows the opening address; glyph reading is clear."
+  },
+  {
+    "member": 6,
+    "offset": 1988,
+    "japanese": "",
+    "english": "[F101] That's right!\nThank goodness! So glad...",
+    "notes": "The F101 token is a dynamic string reference and is not decoded here. Candidate branch/route response; confirm its runtime value and linkage before use."
+  },
+  {
+    "member": 6,
+    "offset": 2056,
+    "japanese": "",
+    "english": "[F100] ...!",
+    "notes": "F100 is an unresolved dynamic string reference. Likely an alternate response branch; do not treat the placeholder as spoken Japanese."
+  },
+  {
+    "member": 6,
+    "offset": 2096,
+    "japanese": "",
+    "english": "[F101] This is our home.\nThere's no one else here.",
+    "notes": "F101 is unresolved dynamic text. F000 separates the two sentence spans. Candidate branch/route response; exact branch condition is unverified."
+  },
+  {
+    "member": 6,
+    "offset": 2174,
+    "japanese": "",
+    "english": "You were badly hurt\nin an accident! Lightning\nstruck on a rainy day...",
+    "notes": "The Japanese reading is clear. The causal relationship between the accident and lightning is left as the source states it."
+  },
+  {
+    "member": 6,
+    "offset": 2258,
+    "japanese": "",
+    "english": "I treated your wounds,\nbut you kept sleeping...\nI was so worried...",
+    "notes": "The raster's final visible characters are 心配し; the source fragment appears cut off at the record boundary, so the completion is inferred."
+  },
+  {
+    "member": 6,
+    "offset": 2346,
+    "japanese": "",
+    "english": "[F100] ...?!",
+    "notes": "F100 is unresolved dynamic text. This resembles another route response."
+  },
+  {
+    "member": 6,
+    "offset": 2386,
+    "japanese": "",
+    "english": "[F101] The wings\non your back...?",
+    "notes": "F101 is unresolved dynamic text. The quoted phrase is literally 'wings on [one's] back.' Candidate alternate response; branch linkage is unverified."
+  },
+  {
+    "member": 6,
+    "offset": 2432,
+    "japanese": "",
+    "english": "So you really have\nforgotten everything...",
+    "notes": "F000 separates the pause from the conclusion."
+  },
+  {
+    "member": 6,
+    "offset": 2488,
+    "japanese": "",
+    "english": "They grow on everyone—\non you and me, too...",
+    "notes": "Context suggests 'they' refers to the wings; the pronoun is inferred. F000 divides the two clauses."
+  },
+  {
+    "member": 6,
+    "offset": 2560,
+    "japanese": "",
+    "english": "[F100] ...",
+    "notes": "F100 is unresolved dynamic text. It repeats the earlier F100 candidate marker and may be a route response."
+  },
+  {
+    "member": 6,
+    "offset": 2598,
+    "japanese": "",
+    "english": "[F101] Let's remember\nthings one by one: this\nworld, and... us.",
+    "notes": "F101 is unresolved dynamic text. F000 controls divide the thought. The final phrase is elliptical in Japanese; 'us' is a compact contextual rendering."
+  }
+]

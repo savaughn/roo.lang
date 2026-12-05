@@ -1,0 +1,983 @@
+{
+ "file": "SAKURA1/SK0205.BIN",
+ "rows": [
+  {
+   "id": "SK0205.BIN:0",
+   "text": "Whew... a new recruit showed up, then we had a battle. What a rough day...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:1",
+   "text": "(...? Someone's coming.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:2",
+   "text": "Um... it's Sakura. Ogami-san, is it all right if I come in?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:3",
+   "text": "Oh, Sakura. The door's not locked, so come on in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:4",
+   "text": "...Then, excuse me.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:5",
+   "text": "You've had a long day. What is it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:6",
+   "text": "It's about Reni's welcome party...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:7",
+   "text": "The Kokki-kai showed up, so we had to stop partway through, didn't we?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:8",
+   "text": "So I thought we'd finish the welcome party in the salon.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:9",
+   "text": "That's why I came to get you, Ogami-san. I'd like you to join us too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:10",
+   "text": "Right, let's go.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:11",
+   "text": "Ugh, what a pain...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:12",
+   "text": "Right, let's go. It would be a shame to end the welcome party like that.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:13",
+   "text": "Yes. I really do want to give her a proper welcome party, don't you think?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura; no speaker code"
+  },
+  {
+   "id": "SK0205.BIN:14",
+   "text": "Then let's go. Everyone's already gathered in the salon.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:15",
+   "text": "Ugh, what a pain... We already did it earlier, so isn't that enough?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami; code 42 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:16",
+   "text": "Ogami-san. Then Reni will feel so sad, won't she?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura; no speaker code"
+  },
+  {
+   "id": "SK0205.BIN:17",
+   "text": "Come on, let's go. Everyone's already gathered in the salon.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:18",
+   "text": "A-all right, I'm coming, I'm coming.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:19",
+   "text": "...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:20",
+   "text": "I know you're tired, but please, do it for Reni's sake.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:21",
+   "text": "...All right. Let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:22",
+   "text": "Yes. Thank you.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:23",
+   "text": "Hey, sorry to keep you waiting. Shall we pick up the welcome party?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami; code 14 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:24",
+   "text": "Yep! Iris brought some sweets!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:25",
+   "text": "Oh, these are the French Lindt biscuits, right~? Let's dig in!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:26",
+   "text": "Hey, you try some too, Reni!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris from wording; code 1 points to Sakura"
+  },
+  {
+   "id": "SK0205.BIN:27",
+   "text": "...",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content; code 8 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:28",
+   "text": "...How is it? Is it good?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:29",
+   "text": "...Low in nutritional value.",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content; code 8 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:30",
+   "text": "Th-that's just like Reni, huh...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:31",
+   "text": "Iris, where did these sweets come from?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:32",
+   "text": "Well, they came with a letter from Papa!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:33",
+   "text": "So your parents in France sent them. I thought they were unusual sweets.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:34",
+   "text": "Yep! Iris just loves Papa so much!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:35",
+   "text": "...",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:36",
+   "text": "Good for you, Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:37",
+   "text": "Who do you love more, me or Papa?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:38",
+   "text": "Good for you, Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:39",
+   "text": "Who do you love more, me or Papa?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:40",
+   "text": "...Orihime?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no speaker code; treated as Ogami's line"
+  },
+  {
+   "id": "SK0205.BIN:41",
+   "text": "Good for you, Iris. Not only a letter, but sweets too, sent all the way to you.",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede from tone; code 4 (Kanna) does not fit this voice"
+  },
+  {
+   "id": "SK0205.BIN:42",
+   "text": "Yep! Whenever Iris reads Papa's letters, she gets super energized!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:43",
+   "text": "I'm sure your papa is waiting for your letters too, Iris.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:44",
+   "text": "Yep, Iris has to write Papa a letter too!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:45",
+   "text": "So, who do you love more, me or Papa?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:46",
+   "text": "Ummm... lemme see... hmmmm...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:47",
+   "text": "Ogami-san, teasing Iris like that is mean.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:48",
+   "text": "Y-yeah, you're right. Sorry, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:49",
+   "text": "No! Iris loves both Big Brother and Papa so much!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris; code 49 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:50",
+   "text": "...Orihime? What's with that face?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami; code 49 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:51",
+   "text": "...Nothing~. Nothing at all.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:52",
+   "text": "A letter from Papa, huh...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:53",
+   "text": "(Oh... right... Sakura's father has already passed away...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:54",
+   "text": "Oh... sorry, Sakura...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:55",
+   "text": "Oh... don't worry about it. I just thought, that's nice...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:56",
+   "text": "Sorry, Iris. I'm the one who ruined the mood...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:57",
+   "text": "...",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:58",
+   "text": "Honestly, all this 'Papa, Papa' stuff. How stupid~!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:59",
+   "text": "Huh...?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:60",
+   "text": "Orihime...?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:61",
+   "text": "...Hmph.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:62",
+   "text": "Orihime...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:63",
+   "text": "Apologize to Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:64",
+   "text": "Why are you angry?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:65",
+   "text": "Orihime, apologize to Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:66",
+   "text": "Even so, that's going too far.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:67",
+   "text": "Ugh, so annoying. This is just how Japanese men are!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:68",
+   "text": "You think you can just play the righteous hero? Big mistake~!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:69",
+   "text": "Orihime...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:70",
+   "text": "Why are you angry? You were in such a good mood earlier...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:71",
+   "text": "...I'm not angry or anything.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:72",
+   "text": "And I don't want you, Ensign, telling me about my mood!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:73",
+   "text": "Orihime...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:74",
+   "text": "Orihime, don't you think that was a bit harsh?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:75",
+   "text": "Oh? What's wrong with saying what I think?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:76",
+   "text": "Orihime... what's gotten into you all of a sudden?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:77",
+   "text": "Nothing at all~.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:78",
+   "text": "I just think it's silly to get so excited over a letter from Daddy.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:79",
+   "text": "So what? Iris has been waiting forever for Papa's letter!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:80",
+   "text": "You don't like being treated like a child, do you, Iris?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:81",
+   "text": "Don't you think it's about time you cut the apron strings?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:82",
+   "text": "...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:83",
+   "text": "But... but...",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris; code 25 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:84",
+   "text": "Iris just wants to stay with Papa and Mama!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:85",
+   "text": "Everyone... I hate you all!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris; code 14 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:86",
+   "text": "Aaah!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:87",
+   "text": "...W-what is this?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:88",
+   "text": "Oh no! Iris's power...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:89",
+   "text": "Iris! Calm down!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:90",
+   "text": "You don't even know how Iris feels!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:91",
+   "text": "I really hate Orihime!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:92",
+   "text": "Aaaaaah!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:93",
+   "text": "Ogami-san... are you all right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:94",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0205.BIN:95",
+   "text": "...Where's Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:96",
+   "text": "...She ran off by herself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:97",
+   "text": "What was that just now...?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:98",
+   "text": "...Spirit power. And at a very high level.",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content; code 8 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:99",
+   "text": "...Yes, that's right. It's the power that makes the Koubu move...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:100",
+   "text": "When she gets worked up, she can't control that power.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:101",
+   "text": "This happened before, too, in the streets of Asakusa.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:102",
+   "text": "...Ogami-san. Let's go look for Iris.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:103",
+   "text": "She must be somewhere in the theater.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:104",
+   "text": "Go look for Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:105",
+   "text": "Have a word with Orihime.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0205.BIN:106",
+   "text": "Right, let's split up and search.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:107",
+   "text": "Yes!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:108",
+   "text": "Orihime, what's wrong? You've been strange since we talked about Iris!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:109",
+   "text": "I don't think I said anything wrong, though~.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:110",
+   "text": "Everyone has their own circumstances. Iris is no exception.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:111",
+   "text": "Ensign, don't act like you know everything!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:112",
+   "text": "Honestly, I can't put up with this!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content; code 7 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:113",
+   "text": "Oh, Orihime!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:114",
+   "text": "Ogami-san, please look after Iris. She must be somewhere in the theater...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:115",
+   "text": "...Got it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:116",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami; code 62 unidentified"
+  },
+  {
+   "id": "SK0205.BIN:117",
+   "text": "Ogami-san, let's hurry. If we split up and search, we're sure to find her.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:118",
+   "text": "R-right, got it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:119",
+   "text": "One of the Majinki: the Orb. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 魔神器 and 無頼組 transliterated; not in term list"
+  },
+  {
+   "id": "SK0205.BIN:120",
+   "text": "Spirit Sword Arataka. A secret blade passed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 霊剣荒鷹 name transliterated; not in term list"
+  },
+  {
+   "id": "SK0205.BIN:121",
+   "text": "Divine Sword Shirahatori, from Kaede. A Fujieda family secret blade.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 神剣白羽鳥 name transliterated; not in term list"
+  },
+  {
+   "id": "SK0205.BIN:122",
+   "text": "Light Blade Mukei, once owned by Yamazaki Shinnosuke. From Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 光刀無形 transliterated; 一馬 read as Kazuma"
+  },
+  {
+   "id": "SK0205.BIN:123",
+   "text": "Divine Blade Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 神刀滅却 name transliterated; not in term list"
+  },
+  {
+   "id": "SK0205.BIN:124",
+   "text": "Ogami's uniform for the Imperial Theater. Good for both summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:125",
+   "text": "A lighter held for safekeeping by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:126",
+   "text": "Flower wreath Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:127",
+   "text": "Plates for the welcome party. Asked to bring them to Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:128",
+   "text": "Sakura photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:129",
+   "text": "Sakura photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:130",
+   "text": "Sumire photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:131",
+   "text": "Sumire photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:132",
+   "text": "Maria photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:133",
+   "text": "Maria photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:134",
+   "text": "Kanna photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:135",
+   "text": "Kanna photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:136",
+   "text": "Iris photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:137",
+   "text": "Iris photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:138",
+   "text": "Kohran photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:139",
+   "text": "Kohran photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:140",
+   "text": "Orihime photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:141",
+   "text": "Orihime photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:142",
+   "text": "Reni photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:143",
+   "text": "Reni photo card. New Year special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:144",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:145",
+   "text": "Flower vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:146",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:147",
+   "text": "Kinematron. Invented by Kohran so you can talk while seeing a face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:148",
+   "text": "One of the Majinki: the Sword. Retrieved from Oni-ou.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 鬼王 read as Oni-ou; not in term list"
+  },
+  {
+   "id": "SK0205.BIN:149",
+   "text": "One of the Majinki: the Mirror. Retrieved from Oni-ou.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 鬼王 read as Oni-ou; not in term list"
+  },
+  {
+   "id": "SK0205.BIN:150",
+   "text": "Kinematron fragment. An inn child seems to have found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:151",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:152",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:153",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:154",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:155",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:156",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:157",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:158",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:159",
+   "text": "Muffler from Sakura, knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:160",
+   "text": "Muffler from Sakura, knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:161",
+   "text": "Muffler from Sakura, knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0205.BIN:162",
+   "text": "...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation-only string, likely a character test row, not dialogue"
+  }
+ ]
+}

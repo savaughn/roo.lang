@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK0905.BIN",
+ "rows": [
+  {
+   "id": "SK0905.BIN:79",
+   "text": "I shall graciously let you have the lead this time.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording|voice: Sumire haughty"
+  },
+  {
+   "id": "SK0905.BIN:146",
+   "text": "And now, at last... Time to direct our heroine,",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: prefix before the inserted heroine name"
+  },
+  {
+   "id": "SK0905.BIN:147",
+   "text": "the star of the show.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: suffix after the inserted heroine name; draft ignored the runtime name"
+  },
+  {
+   "id": "SK0905.BIN:200",
+   "text": "If you insist, Captain... I'll give it a try.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "wording: stilted"
+  },
+  {
+   "id": "SK0905.BIN:205",
+   "text": "If you insist, Captain... I'll give it a try.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "wording: stilted"
+  },
+  {
+   "id": "SK0905.BIN:219",
+   "text": "...Got it. If you say so, Captain, I'll give it a go.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording: stilted"
+  },
+  {
+   "id": "SK0905.BIN:229",
+   "text": "I'm kinda curious myself how it'll turn out.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning: wrong subject phrasing"
+  },
+  {
+   "id": "SK0905.BIN:264",
+   "text": "Yes, you can do it, Kohran. No need to worry.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: wrong person (third person for 'you')"
+  },
+  {
+   "id": "SK0905.BIN:310",
+   "text": "I know what the word means, so I'll study up on it.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "meaning: singular word"
+  },
+  {
+   "id": "SK0905.BIN:390",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "consistency with rows 388-389"
+  }
+ ]
+}

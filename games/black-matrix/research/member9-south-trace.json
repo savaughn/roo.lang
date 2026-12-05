@@ -1,0 +1,47 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Stock emulator on the unchanged rerelease. Six identical calls at the south NPC event.",
+  "replay_seconds": 1100,
+  "inputs": {
+    "prelude": "Reproduce member13-north-trace.json through 1040 seconds.",
+    "movement": [
+      "1042:down:0.25",
+      "1044:down:0.25",
+      "1046:down:0.25",
+      "1048:down:0.25",
+      "1050:down:0.25",
+      "1052:down:0.25",
+      "1054:down:0.25",
+      "1056:down:0.25",
+      "1058:left:0.25",
+      "1060:left:0.25",
+      "1062:left:0.25"
+    ],
+    "advance": "A every 3 seconds from 1066 through 1099."
+  },
+  "event": {
+    "member": 9,
+    "tile": [
+      7,
+      18
+    ],
+    "event_id": 3
+  },
+  "calls": [
+    {
+      "trace": 98,
+      "offset": 1238,
+      "style": 1,
+      "count": 45,
+      "members": [
+        9,
+        26,
+        43,
+        60,
+        77
+      ],
+      "source_sha256": "ffb14b29f71a9b35d733740d11629760ca561d99391a657073cdc78bde4226de"
+    }
+  ],
+  "observed_repetitions": 6
+}

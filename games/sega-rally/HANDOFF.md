@@ -209,7 +209,7 @@ identity, CRCs, and Track 01 hash.
 - IP CRC32, FAD 150–165: `3e145450`.
 - First read: `0RALLY.DAT`, FAD 178, 240,208 bytes, load address `0x06004000`.
 - First-read CRC32: `087e094f`.
-- Mounted physical disc executable `/Volumes/SEGARALLY_CHAMPIONSHIP/0RALLY.DAT`
+- Mounted physical disc executable `<mounted disc>/0RALLY.DAT`
   matched the ZIP executable byte for byte, SHA-256
   `795a792c3ca194226bad1e90a9de00b580be32d2c7a5c88991eeb5d0fae1a656`.
   The physical disc's raw header could not be read because device access was

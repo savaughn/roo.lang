@@ -1,0 +1,375 @@
+[
+  {
+    "member": 9,
+    "offset": 434,
+    "source_sha256": "c9e95d6611fa171a3a4344118857fe54588c1a9c20eb30d4d6df8cc9635c36e0",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Guard",
+      "Hey!",
+      "You?!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 474,
+    "source_sha256": "a6a5b1016e61b408a402e2818e788f5ab5c48c0de52c0e81fcb5292005264c7b",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Master?"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 500,
+    "source_sha256": "edfd82d102f58f460293fd150134f6fb79bdfd34a8bfc98f5fd27cf91ff73c51",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Enough!",
+      "Show papers!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 556,
+    "source_sha256": "2138a7e21a03040ac2ef5d2f7d475845bdae1fdb85106135e38fc3b19b155bae",
+    "japanese": [
+      "【F100 dynamic name】",
+      ""
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "notes": "Retain F100 dynamic speaker/name and punctuation-only reaction exactly; no lexical English to translate. Verify in scene replay.",
+    "review_status": "retained_native_dynamic_and_reaction_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 594,
+    "source_sha256": "fa7cfc16f05c5eab77d4ba16095be1cae183cbc6a926dfea3e06089d5be102c4",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Guard",
+      "You!",
+      "Runaway slave?!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 668,
+    "source_sha256": "69c1143757e34d3a3933505f1f165681dac46722d84f2728d9304a4a593dfd11",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "You have it!!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 706,
+    "source_sha256": "87e4f59d4a2d47568e58080b7c6342646a73c962d1588dbaa573ee2156b9d5d5",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "What?",
+      "A shot?",
+      "Had one?!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 760,
+    "source_sha256": "e6f63007a32b19200957867dada6438fd2d2ec0a3c6bffc8afd1a2d6f6ef8f75",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "I see...!!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 786,
+    "source_sha256": "2151e832df94fbd447d71e1e96c2f45ee44d3ff521ddee8962841a13b1a68b05",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "You?",
+      "Up there?"
+    ],
+    "notes": "Very compact provisional rendering; line 2 omits the explicit verb “lives” from あの丘の上に住む. Better fit-safe wording remains unresolved; replay/context review pending.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 824,
+    "source_sha256": "95ec109637a641dc1cab2a4e29ea2c2d4f6470482268941079e6c8f4d1c94509",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Occult fan",
+      "keeps a slave?!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 900,
+    "source_sha256": "067df674ed0bd7801762b40cfdad1a70ac276d4823a7ffe6e10716aea757d6a9",
+    "japanese": [
+      "【F100 dynamic name】",
+      "!?"
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "notes": "Retain F100 dynamic speaker/name and punctuation-only reaction exactly; no lexical English to translate. Verify in scene replay.",
+    "review_status": "retained_native_dynamic_and_reaction_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 926,
+    "source_sha256": "7b14164c8e572bc8b7914ff46c3dc0be9aeb2f9b564ea7706763734bc7105d30",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Guard",
+      "Your clothes?",
+      "Weird slave?!"
+    ],
+    "notes": "Draft translated from the Japanese glyphs in the native review sheets; OCR kanji hints were checked against the pixels. English lines fit the native cell budgets. Compact wording where needed. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1042,
+    "source_sha256": "0fa3f41a0bf8141ada556b48460215d507c05e6e92fae98be15797468edec2fd",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "Stop talking!",
+      "I look lazy!"
+    ],
+    "notes": "Speaker label retained. Compact rendering of the objection to being seen as slacking; “I look lazy” is provisional. Replay/context review pending.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1124,
+    "source_sha256": "0b975fafd9d63b712a2df7ad1d42b727f9e2815a4b5598a538c440a24cab0544",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Lucky",
+      "guy!"
+    ],
+    "notes": "Visually checked against sheet-2.png. A short envious reaction; the object of envy is not stated in this record. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1154,
+    "source_sha256": "41e6e4957dba9dd665200cca05adca9d8a2fc2e4074e685df06d2f6940cd9ce0",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Walk tall?",
+      "No scold!"
+    ],
+    "notes": "Provisional compact rendering. Walk tall may suggest confidence rather than upright posture, and “No scold!” is clipped English; wording needs review.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1238,
+    "source_sha256": "ffb14b29f71a9b35d733740d11629760ca561d99391a657073cdc78bde4226de",
+    "japanese": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "Sorry! I hurry",
+      "Master hits",
+      "me if late"
+    ],
+    "notes": "Speaker label retained. Compact provisional rendering of apologizing for hurrying and fear of being beaten by Master if late. Verify naturalness/context on replay.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1372,
+    "source_sha256": "ca6e76ba898db35423070744c3db6ff3cc014abec203cd4fc4267e283865ad63",
+    "japanese": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "Eh?!",
+      "Just slave",
+      "Kneel to speak!"
+    ],
+    "notes": "Speaker label retained. Compact provisional rendering; final line conveys the command not to address him while standing. Replay/context review pending.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1464,
+    "source_sha256": "7fd18127ce61bea9e2564882d623b7c1aae752fb34083ba107a3332d4b0390e8",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Roaming alone?",
+      "A stray slave?!"
+    ],
+    "notes": "Visually checked against sheet-3.png. 野良奴隷 is literally a stray/wandering slave; compact phrasing preserves the insult. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1602,
+    "source_sha256": "5d3c740e77b6f1ec458d978c453b6d9c1edacf5ebb26db6909d2079cf68e1640",
+    "japanese": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Speak to me?",
+      "I am",
+      "Far above your",
+      "Low station!"
+    ],
+    "notes": "Visually checked against sheet-3.png. The speaker's affected 'zamasu' manner is conveyed with haughty wording; line 3 is a fragment completed by line 4. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1792,
+    "source_sha256": "c66f467b9581301e45df84df8534e936c5bae0c8a416e88eac737dc25cb8ea08",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Quiet!!"
+    ],
+    "notes": "Visually checked against sheet-3.png. Colloquial, rude retort. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  },
+  {
+    "member": 9,
+    "offset": 1814,
+    "source_sha256": "d38072e60281cabc9dc65e212767aec103bb54c343c569ba9b075371ae6092a1",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Rotten or not",
+      "No deal",
+      "For you!"
+    ],
+    "notes": "The raster supports 腐っても ('even if [I am] rotten'), rather than the OCR-like 府, and the context is refusing to trade with them. Exact force of the idiom is uncertain; 'down on my luck' is a contextual rendering, not a literal certainty. Replay/context review pending; fit and glyph support checked against native cell widths and latin-glyphs.json.",
+    "evidence": "Japanese wording checked against native review sheets and review.json kanji hints; static review only. No audio, emulator, pack, or hardware review.",
+    "review_status": "draft_fit_checked_replay_pending",
+    "uncertainty": "Translation remains provisional pending replay and contextual review."
+  }
+]

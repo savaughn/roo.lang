@@ -1,5 +1,12 @@
 # Rayearth game-text translation sources
 
+Current user-approved terminology (6 November 2026): **Rafaga, Lairy,
+Caldina, Ceres, Windam, Shidou, Jimny**, and **Mashin**. Keep **elevator**
+and US spelling forms. This instruction supersedes the older Windom
+preference and spelling recommendations recorded below. See the
+[terminology policy](../reviews/2026-11-06-neutral-english/terminology-policy.json)
+and the review (`reviews/2026-11-06-neutral-english/REVIEW.md`, kept local because it quotes the Japanese script).
+
 Preserve the Japanese release's tone, quirks and occasional awkward English.
 For names, prefer source-supported official English spellings (licensed
 English anime/manga or the matching USA game record) over an invented phonetic
@@ -470,3 +477,7 @@ addresses words being split after that reflow (for example, "Watchin / g").
 It adds word-aware RVW2 font metadata and a matching game renderer without
 changing the English wording. Use its full candidate for further runtime
 testing and as the source for subsequent editor exports.
+
+Presea's location uses **Master Smith's workshop** throughout named place
+references. The explicit R011 sentence is also applied. See the
+workshop change log (`reviews/2026-11-06-neutral-english/workshop-change-log.json`, local).

@@ -1,0 +1,580 @@
+[
+  {
+    "offset": 462396,
+    "source_sha256": "13f9cbd10b73f5f529a22604cdf55756139af125bec3f4366a926b4a4936d4da",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Yes",
+      "No"
+    ],
+    "label_cells": [
+      3,
+      3
+    ],
+    "text_layout": "native",
+    "notes": "Town-exit Yes/No choice box: 1ST.BIN counted record, 6 cells [は,blank,い][い,い,え]; found by token scan (は=0x8a, い=0x71, え=0x73), referenced from the literal pool at 0x0604723c. Two 3-cell labels drawn at a 13 px stride (VDP1 X 235/248/261). Native glyph tokens, one character per cell: this box is NOT drawn by the tile-aware bulk renderer. With proportional tile tokens (>= 0x800) it drew garbage glyphs from the font table (full-v4 first attempt), so the tile layout must not be used here. No other Yes/No-style record exists in 1ST.BIN (scan of all counted kana records).",
+    "fit_check": "build_sd.replace_executable_labels, native: ok (Yes = 3 cells, No = 2 + blank)"
+  },
+  {
+    "offset": 464290,
+    "source_sha256": "6bd31ad63e9e80111d5d47d16b7e59a0ec01bddc33da0acd82608295c08092ba",
+    "japanese": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Act",
+      "Item",
+      "Stats",
+      "Wait",
+      "Armr"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "notes": "Unit command menu, five 3-cell labels (6 paired chars). 行動 ACTION, 道具 ITEM, 状態 STATUS, 待機型 (standby type) WAIT, 鎧召喚 (armor summon) ARMOR. UNCERTAIN: 待機型 and 鎧召喚 meaning; alternatives STANDBY (7 chars, too long) / SUMMON. FIT (3 cells = 39 px each, Title case): 'ACTION' -> 'Act', 'STATUS' -> 'Stats', 'ARMOR' (40 px) -> 'Armr'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 464322,
+    "source_sha256": "c9ff2f89cfa5a167317e63780b18b1e836a86aae5d09be800769b950ecab405c",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Move",
+      "Strike",
+      "Magic"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3
+    ],
+    "notes": "Action submenu: 移動 MOVE, 攻撃 ATTACK, 魔法 MAGIC. FIT (3 cells = 39 px): 'ATTACK' (43 px) -> 'Strike'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 464342,
+    "source_sha256": "fa7175a913d27001c7efcfbc58f32e99f909e1f2c9cf59eb0dd4c4885b73625f",
+    "japanese": [
+      "",
+      "",
+      "---",
+      ""
+    ],
+    "english_labels": [
+      "Turn",
+      "Setup",
+      "---",
+      "Retire"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "notes": "ターン TURN (UNCERTAIN: may be END TURN), 設定 CONFIG, --- separator kept, 撤退 RETIRE (RETREAT is 7 chars; UNCERTAIN alt ESCAPE). FIT (3 cells = 39 px): 'CONFIG' -> 'Setup'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 464368,
+    "source_sha256": "0ef1e9e96b2dd199aab140bfd9ef405007904a4e6e31a4d52cd1d8b0153d194d",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Retort",
+      "Guard",
+      "Avoid"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3
+    ],
+    "notes": "Reaction menu: 反撃 counterattack (COUNTER is 7 chars so COUNTR; UNCERTAIN alt RETORT), 防御 GUARD, 回避 DODGE. FIT (3 cells = 39 px): 'COUNTR' -> 'Retort' (UNCERTAIN: 反撃 = counterattack; 'Counter' is 51 px), 'DODGE' (41 px) -> 'Avoid'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 464392,
+    "source_sha256": "a2d8ff068f707ab763adbac032b65493e5fb866a4ae95e236552cb60f6578381",
+    "japanese": [
+      "   ",
+      "",
+      "",
+      "      ",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "",
+      "Para-Toxin",
+      "Status Cure",
+      "",
+      "Petri-Toxin",
+      "Toxic Fog"
+    ],
+    "label_cells": [
+      3,
+      6,
+      6,
+      6,
+      6,
+      5
+    ],
+    "text_layout": "proportional",
+    "spell_slots": [
+      1,
+      2,
+      4,
+      5
+    ],
+    "layout_note": "replaces the five inventory windows 0x71608/0x7164a/0x7169c/0x716e6/0x7172a, which cut ライ|トクロス, ア|ルラウネ, 静 |葯 and 天罰",
+    "notes": "Spell/skill name strip (6-cell slot per name, left aligned; slot k = spell index k, same order as parameter-m6.json slots; strip = 0x71604..0x71783, 32 slots). Window chosen so no name straddles the 32-token record boundary; covered slots [1, 2, 4, 5]. Names kept <= 90 px (slot is 96 px). Blank segments are the original blanks. NOT covered (stay Japanese, no counted record can hold them without cutting): slots 0 (毒怨), 6 (毒竜巻), 13 (アストラル), 14 (ゾンビ乱舞), 26 (気合) - see exec-labels notes. FIT (13 px cells): 'Poison Mist' -> 'Toxic Fog'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok"
+  },
+  {
+    "offset": 464474,
+    "source_sha256": "e435f2fa74d8a0156b2c4918b363d0e275a9ef870176d737e27d840eb607d7ed",
+    "japanese": [
+      "    ",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "",
+      "Zombify",
+      "HP Restore",
+      "Zombie Pop",
+      "Light Cross",
+      "Oni Fire"
+    ],
+    "label_cells": [
+      4,
+      6,
+      6,
+      6,
+      6,
+      4
+    ],
+    "text_layout": "proportional",
+    "spell_slots": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "layout_note": "replaces the five inventory windows 0x71608/0x7164a/0x7169c/0x716e6/0x7172a, which cut ライ|トクロス, ア|ルラウネ, 静 |葯 and 天罰",
+    "notes": "Spell/skill name strip (6-cell slot per name, left aligned; slot k = spell index k, same order as parameter-m6.json slots; strip = 0x71604..0x71783, 32 slots). Window chosen so no name straddles the 32-token record boundary; covered slots [8, 9, 10, 11, 12]. Names kept <= 90 px (slot is 96 px). Blank segments are the original blanks. NOT covered (stay Japanese, no counted record can hold them without cutting): slots 0 (毒怨), 6 (毒竜巻), 13 (アストラル), 14 (ゾンビ乱舞), 26 (気合) - see exec-labels notes. FIT (13 px cells): 'HP Recovery' -> 'HP Restore'. FIT (13 px cells): 'Zombie Burst' -> 'Zombie Pop'. FIT (13 px cells): 'Oni Flare' -> 'Oni Fire'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok"
+  },
+  {
+    "offset": 464568,
+    "source_sha256": "587ab5359db5a7de684a04eafc89b518f4a4001211f9352c0128ff015ca5c9a0",
+    "japanese": [
+      "     ",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "",
+      "Ghost",
+      "Lich",
+      "Alraune",
+      "N. Wraith",
+      "Lilim"
+    ],
+    "label_cells": [
+      5,
+      6,
+      6,
+      6,
+      6,
+      3
+    ],
+    "text_layout": "proportional",
+    "spell_slots": [
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "layout_note": "replaces the five inventory windows 0x71608/0x7164a/0x7169c/0x716e6/0x7172a, which cut ライ|トクロス, ア|ルラウネ, 静 |葯 and 天罰",
+    "notes": "Spell/skill name strip (6-cell slot per name, left aligned; slot k = spell index k, same order as parameter-m6.json slots; strip = 0x71604..0x71783, 32 slots). Window chosen so no name straddles the 32-token record boundary; covered slots [16, 17, 18, 19, 20]. Names kept <= 90 px (slot is 96 px). Blank segments are the original blanks. NOT covered (stay Japanese, no counted record can hold them without cutting): slots 0 (毒怨), 6 (毒竜巻), 13 (アストラル), 14 (ゾンビ乱舞), 26 (気合) - see exec-labels notes. FIT (13 px cells): 'North Wraith' -> 'N. Wraith'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok"
+  },
+  {
+    "offset": 464634,
+    "source_sha256": "0083edf801c213e2530c86218ed5672b28cf363e2a4ec2f75e218a377d7807bc",
+    "japanese": [
+      "  ",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "",
+      "Sandman",
+      "Thanatos",
+      "Ifrit",
+      "Sedative",
+      "Insult"
+    ],
+    "label_cells": [
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "text_layout": "proportional",
+    "spell_slots": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "layout_note": "replaces the five inventory windows 0x71608/0x7164a/0x7169c/0x716e6/0x7172a, which cut ライ|トクロス, ア|ルラウネ, 静 |葯 and 天罰",
+    "notes": "Spell/skill name strip (6-cell slot per name, left aligned; slot k = spell index k, same order as parameter-m6.json slots; strip = 0x71604..0x71783, 32 slots). Window chosen so no name straddles the 32-token record boundary; covered slots [21, 22, 23, 24, 25]. Names kept <= 90 px (slot is 96 px). Blank segments are the original blanks. NOT covered (stay Japanese, no counted record can hold them without cutting): slots 0 (毒怨), 6 (毒竜巻), 13 (アストラル), 14 (ゾンビ乱舞), 26 (気合) - see exec-labels notes.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok"
+  },
+  {
+    "offset": 464706,
+    "source_sha256": "5ab4e5ecc619d9f5c7f9503da78ea45ee496a317b43817eef76247e028660b63",
+    "japanese": [
+      "  ",
+      "",
+      "",
+      "",
+      "",
+      "      "
+    ],
+    "english_labels": [
+      "",
+      "Gunzunrou",
+      "Spirit",
+      "Execution",
+      "Divine Ire",
+      ""
+    ],
+    "label_cells": [
+      2,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "text_layout": "proportional",
+    "spell_slots": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "layout_note": "replaces the five inventory windows 0x71608/0x7164a/0x7169c/0x716e6/0x7172a, which cut ライ|トクロス, ア|ルラウネ, 静 |葯 and 天罰",
+    "notes": "Spell/skill name strip (6-cell slot per name, left aligned; slot k = spell index k, same order as parameter-m6.json slots; strip = 0x71604..0x71783, 32 slots). Window chosen so no name straddles the 32-token record boundary; covered slots [27, 28, 29, 30]. Names kept <= 90 px (slot is 96 px). Blank segments are the original blanks. NOT covered (stay Japanese, no counted record can hold them without cutting): slots 0 (毒怨), 6 (毒竜巻), 13 (アストラル), 14 (ゾンビ乱舞), 26 (気合) - see exec-labels notes. FIT (13 px cells): 'Divine Wrath' -> 'Divine Ire'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok"
+  },
+  {
+    "offset": 468808,
+    "source_sha256": "9d3931efc9362112a179ba87bab250acbb27ce802e0bbecb4c2e7a30bb7ab752",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "Drop"
+    ],
+    "label_cells": [
+      3
+    ],
+    "notes": "捨てる -> DROP (discard item).",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468816,
+    "source_sha256": "adfd000e2f26aa6d53754e513c6cffa3978c02318cab37d37a6c2e001934def7",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "Strip"
+    ],
+    "label_cells": [
+      3
+    ],
+    "notes": "はずす -> REMOVE (unequip), 6 chars. FIT (3 cells = 39 px): 'REMOVE' (51 px) -> 'Strip' (はずす, take off equipment).",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468824,
+    "source_sha256": "95eb7609540810104d49d47d50d5159b76035cad8a79f221886e97856b30cedc",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Equip",
+      "Magic"
+    ],
+    "label_cells": [
+      3,
+      3
+    ],
+    "notes": "Two labels: 装備 EQUIP, 魔法 MAGIC.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468838,
+    "source_sha256": "0b34a10fad66cecf176a76102ab3fd84ccb6fddc6a695672c8a510ee4f9fee1f",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Wake",
+      "Purify"
+    ],
+    "label_cells": [
+      3,
+      3
+    ],
+    "notes": "Two labels: 剣血 (sword blood, i.e. spend BLOOD on a weapon) AWAKEN, 浄化 PURIFY. UNCERTAIN: 剣血 reading; related to m5 slots 30/31 (BLOOD awaken/purify). FIT (3 cells = 39 px): 'AWAKEN' (51 px) -> 'Wake'.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468852,
+    "source_sha256": "ba5c21cbb7c4de1cd0a79cc09a4179b5785768d71333fed841278fe048b91734",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "Is this master OK?"
+    ],
+    "label_cells": [
+      15
+    ],
+    "notes": "Single 15-cell line (guess width 3 x5 is not a label split). UNCERTAIN: ご主人様 = master (glossary 主); which entity is the master is not traced.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468884,
+    "source_sha256": "bca64726104a35c2c6b3270c21261487c3c2d730912609d388f8049f1f6c1613",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_labels": [
+      "SAVE",
+      "LOAD"
+    ],
+    "label_cells": [
+      4,
+      4
+    ],
+    "notes": "Two four-cell labels, native glyphs (one char per cell) like map-save-load.json (english SAVELOAD).",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468918,
+    "source_sha256": "6c4ddb61c4e2ef267af5c79a40606159323752776a4769c7c9ae75a3e3fb61d1",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "HP went up."
+    ],
+    "label_cells": [
+      10
+    ],
+    "notes": "Level-up stat message (research/status-message-table.json draft \"HP rose.\"; 『』 brackets dropped). Native record is 10 cells, paired capacity 20 chars.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468950,
+    "source_sha256": "6db0da1606cbbed9c70cc052317d7bafc6780971df02ed7f24288d4cd48981cc",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "BP went up."
+    ],
+    "label_cells": [
+      10
+    ],
+    "notes": "Level-up stat message (research/status-message-table.json draft \"BP rose.\"; 『』 brackets dropped). Native record is 10 cells, paired capacity 20 chars.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 468982,
+    "source_sha256": "ec52c7a83d0e9ee7414a9dbbcdf5a22b1e1d69ac92cd43574440e331ca5752f7",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "STR went up."
+    ],
+    "label_cells": [
+      11
+    ],
+    "notes": "Level-up stat message (research/status-message-table.json draft \"STR rose.\"; 『』 brackets dropped). Native record is 11 cells, paired capacity 22 chars.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 469014,
+    "source_sha256": "569e29b402116dd15b078d642604545641994d8310bcbddc7f87724206c72e20",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "INT went up."
+    ],
+    "label_cells": [
+      11
+    ],
+    "notes": "Level-up stat message (research/status-message-table.json draft \"INT rose.\"; 『』 brackets dropped). Native record is 11 cells, paired capacity 22 chars.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 469046,
+    "source_sha256": "295ad17a4dd3795ef7d3a296a46c5b102b0c04a75abf4862fc500f9345b74f4c",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "DEX went up."
+    ],
+    "label_cells": [
+      11
+    ],
+    "notes": "Level-up stat message (research/status-message-table.json draft \"DEX rose.\"; 『』 brackets dropped). Native record is 11 cells, paired capacity 22 chars.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 469078,
+    "source_sha256": "6308bb95aa2d016e17306ce1dbc9699f788bf12f27e07482c683dd5bc625ebd1",
+    "japanese": [
+      ""
+    ],
+    "english_labels": [
+      "VIT went up."
+    ],
+    "label_cells": [
+      11
+    ],
+    "notes": "Level-up stat message (research/status-message-table.json draft \"VIT rose.\"; 『』 brackets dropped). Native record is 11 cells, paired capacity 22 chars.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 469836,
+    "source_sha256": "03bf8efb6617a7710a6000df4d51d789d654fbd6b12819f4efb3ecbc6383641b",
+    "japanese": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Equip",
+      "Ritual",
+      "Shop",
+      "Save",
+      "Load",
+      "Setup",
+      "Sortie"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "notes": "Same as town-battle-menu.json (battle route replay pending). 儀式 (ritual) INFUSE; 出撃 DEPLOY. FIT (3 cells = 39 px each): 'INFUSE' -> 'Ritual' (儀式, literal), 'CONFIG' -> 'Setup', 'DEPLOY' (44 px) -> 'Sortie' (出撃; parameter text still says deploy). Title case: capitals are about 10 px wide.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 469880,
+    "source_sha256": "4a19720da634a810722b4ac905dd88cf218ffa1471eb1f4948fa78cc6931db01",
+    "japanese": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Equip",
+      "Ritual",
+      "Shop",
+      "Save",
+      "Load",
+      "Setup",
+      "Exit"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "notes": "Same as town-battle-menu.json (original stock menu loaded this record into VDP1). FIT (3 cells = 39 px each): 'INFUSE' -> 'Ritual' (儀式, literal), 'CONFIG' -> 'Setup'. Title case: capitals are about 10 px wide.",
+    "fit_check": "build_sd.replace_executable_labels, proportional 13 px cells: ok",
+    "text_layout": "proportional"
+  }
+]

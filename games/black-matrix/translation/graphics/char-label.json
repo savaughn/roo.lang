@@ -1,0 +1,33 @@
+{
+  "file": "CHAR.DAT",
+  "member": 0,
+  "japanese": "",
+  "english": "Placement Mode",
+  "width": 112,
+  "height": 16,
+  "bpp": 4,
+  "textures": [
+    {
+      "offset": 14196,
+      "note": "base ramp, CMDCOLR 0x10c4 lookup (VDP1 VRAM 0x8620)",
+      "source_sha256": "39b11898094fa50778375a8babef0f0d8164b4be21926e561a3e24dfdc0bb7e7"
+    },
+    {
+      "offset": 15092,
+      "note": "brightness variant",
+      "source_sha256": "ab299921f03c8030c347e5c5cfabe013bef39883396752952a678f2d78218c94"
+    },
+    {
+      "offset": 15988,
+      "note": "brightness variant",
+      "source_sha256": "2f95d2dc2681898efa8533f99e0691a59a0e9c3614836ea8ab1889ed1038789a"
+    }
+  ],
+  "font": "Arial Bold.ttf",
+  "size": [
+    13,
+    12,
+    11
+  ],
+  "baseline": 12
+}

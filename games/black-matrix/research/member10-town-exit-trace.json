@@ -1,0 +1,339 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Stock Japanese checkpoint replays. Replayed Yes from the native town exit prompt and captured the next scenario.",
+  "route": {
+    "open_menu": "1042:start:0.25",
+    "exit_selection": [
+      "1045:down:0.25",
+      "1047:down:0.25",
+      "1049:down:0.25",
+      "1051:down:0.25",
+      "1053:down:0.25",
+      "1055:down:0.25"
+    ],
+    "select_exit": "1059:a:0.25",
+    "select_yes": "1063:up:0.25",
+    "advance": "A every 3 seconds from 1065 through 1218."
+  },
+  "exit_prompt": {
+    "japanese": "",
+    "file": "PARAMETA.DAT",
+    "member": 5,
+    "slot": 64,
+    "offset": 8192,
+    "source_sha256": "c86e9a6db7f5fa314816590514ed02ab47d895e71549ce6fb5ffb17af17113a9",
+    "ram": "0x2020e000",
+    "initializer_return": "0x06060dec",
+    "style": 0,
+    "count": 7
+  },
+  "story": {
+    "member": 10,
+    "through_seconds": 1220,
+    "observed_calls": 28,
+    "records": [
+      {
+        "trace": 0,
+        "offset": 192,
+        "style": 1,
+        "count": 35,
+        "members": [
+          10,
+          27,
+          44,
+          61,
+          78,
+          95
+        ],
+        "source_sha256": "026ed042ef26808fb5a68a3b2ba659d72036b8b9af836e3bf1d4bd4e8b9ed2c4"
+      },
+      {
+        "trace": 1,
+        "offset": 730,
+        "style": 1,
+        "count": 22,
+        "members": [
+          10,
+          44
+        ],
+        "source_sha256": "9474130a80af717ad529f093a70418055b988ad3b6bf3779d42ab5279f9021e6"
+      },
+      {
+        "trace": 2,
+        "offset": 794,
+        "style": 1,
+        "count": 54,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "a350b69bd66753c219fd8afa86a2080f5f9ea077818c70c0f3fb0a3bd7504418"
+      },
+      {
+        "trace": 3,
+        "offset": 918,
+        "style": 1,
+        "count": 35,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "1c472a1258f2040c17003951d57523c952f17049e36683e3340794bbf97faf1c"
+      },
+      {
+        "trace": 4,
+        "offset": 1120,
+        "style": 1,
+        "count": 36,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "8bd10d5e1d35c34f6b90d16e2b73c2a2b166384eff0a060d7131faaae0b212e6"
+      },
+      {
+        "trace": 5,
+        "offset": 1208,
+        "style": 1,
+        "count": 22,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "5a00fb1db59ce8bb8f4834bfecad94199e02b6e5d528caa22848539253a7225b"
+      },
+      {
+        "trace": 6,
+        "offset": 1272,
+        "style": 1,
+        "count": 7,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "b6ca24e09208eed48be78d7dbdc2094d51b2218c6c4d4aa99d818124244ce293"
+      },
+      {
+        "trace": 7,
+        "offset": 1306,
+        "style": 1,
+        "count": 24,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "f09ae1ecd71d7bce98d2820f99e19ec67a749a80a2edd47c1566c483b3736f8b"
+      },
+      {
+        "trace": 8,
+        "offset": 1370,
+        "style": 1,
+        "count": 29,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "a9ad9d216c22aae9f5a1abd7aecd9da333f890eeeaa2081b3e6f66d1606a269b"
+      },
+      {
+        "trace": 9,
+        "offset": 1444,
+        "style": 1,
+        "count": 28,
+        "members": [
+          10,
+          44,
+          78
+        ],
+        "source_sha256": "8f8db59319ca297af0aac4d2d0d8cab01af08822936d9af3a9e105edbe52a62c"
+      },
+      {
+        "trace": 10,
+        "offset": 1520,
+        "style": 1,
+        "count": 18,
+        "members": [
+          10
+        ],
+        "source_sha256": "d5501db747b70d2e86cf7d67bfe717c16b1b426b396fba8696a7f7e60599ce82"
+      },
+      {
+        "trace": 11,
+        "offset": 1572,
+        "style": 1,
+        "count": 17,
+        "members": [
+          10
+        ],
+        "source_sha256": "b54538b018d095965a92005f1e691027c49fbf179df304783de38f3b82865dbe"
+      },
+      {
+        "trace": 12,
+        "offset": 1626,
+        "style": 1,
+        "count": 35,
+        "members": [
+          10
+        ],
+        "source_sha256": "f9001c32d35188cb32a2168249af81870fb56f9cc9a1529684b06e495ad7c0de"
+      },
+      {
+        "trace": 13,
+        "offset": 1716,
+        "style": 1,
+        "count": 36,
+        "members": [
+          10
+        ],
+        "source_sha256": "4320e50ce770441e362dec5e60f42d3c1d7558753c1ecbfdca9fbc95cafb7708"
+      },
+      {
+        "trace": 14,
+        "offset": 1804,
+        "style": 1,
+        "count": 43,
+        "members": [
+          10
+        ],
+        "source_sha256": "f2ec818206f8961bb031fc41ed0dc61ea08eb59494a06e88b0e44b5e2e06bc1f"
+      },
+      {
+        "trace": 15,
+        "offset": 1910,
+        "style": 1,
+        "count": 11,
+        "members": [
+          10
+        ],
+        "source_sha256": "36e9ad8c1db487b1b36e1752bc1eddad438ea0803279aff31eef34ed6d78d1ee"
+      },
+      {
+        "trace": 16,
+        "offset": 1948,
+        "style": 1,
+        "count": 6,
+        "members": [
+          10
+        ],
+        "source_sha256": "0c94a2aeb68b48741bea2f292c33376a1f6f23c88156a520d5e0fa4ad175b7b6"
+      },
+      {
+        "trace": 17,
+        "offset": 1976,
+        "style": 1,
+        "count": 20,
+        "members": [
+          10
+        ],
+        "source_sha256": "eda9880d199e0a70131f4ef46a39b542ba6e355cd85944987c52d865e26e9071"
+      },
+      {
+        "trace": 18,
+        "offset": 2070,
+        "style": 1,
+        "count": 9,
+        "members": [
+          10
+        ],
+        "source_sha256": "60bb43bf185a3b95e6296e7b96c1cbe85d6bd2514a9cc1d2d6e6d5d27bcb2129"
+      },
+      {
+        "trace": 19,
+        "offset": 2100,
+        "style": 1,
+        "count": 7,
+        "members": [
+          10
+        ],
+        "source_sha256": "067df674ed0bd7801762b40cfdad1a70ac276d4823a7ffe6e10716aea757d6a9"
+      },
+      {
+        "trace": 20,
+        "offset": 2134,
+        "style": 1,
+        "count": 15,
+        "members": [
+          10
+        ],
+        "source_sha256": "75606e1d9cf9adb67da522abf255f4f34042e019a08526ce30d5bc53ae7bc697"
+      },
+      {
+        "trace": 21,
+        "offset": 2176,
+        "style": 1,
+        "count": 13,
+        "members": [
+          10
+        ],
+        "source_sha256": "4a6b41c61a55ea8024e6eaebe8b55d7bea445db650e96217c4059cca2936b194"
+      },
+      {
+        "trace": 22,
+        "offset": 2218,
+        "style": 1,
+        "count": 41,
+        "members": [
+          10
+        ],
+        "source_sha256": "9a9d60ac2115c8225767a8815003605025ccc3e6d53fae67dc36bc657de642e3"
+      },
+      {
+        "trace": 23,
+        "offset": 2312,
+        "style": 1,
+        "count": 10,
+        "members": [
+          10
+        ],
+        "source_sha256": "9b1c824fc4a23739457a6d3b11d56c71fa3ee3f5c33de9547e15644687b6c981"
+      },
+      {
+        "trace": 24,
+        "offset": 2352,
+        "style": 1,
+        "count": 49,
+        "members": [
+          10
+        ],
+        "source_sha256": "768cb1988dd6db54da42e909484c09bba00f36a95481952dfd61973e2afda84c"
+      },
+      {
+        "trace": 25,
+        "offset": 2466,
+        "style": 1,
+        "count": 29,
+        "members": [
+          10
+        ],
+        "source_sha256": "34d030aeaab9d3932ef9298666805f4eec3dd62cc1217f3c57965e0c00b66e6b"
+      },
+      {
+        "trace": 26,
+        "offset": 2540,
+        "style": 1,
+        "count": 34,
+        "members": [
+          10
+        ],
+        "source_sha256": "f85f54733360acf005b966c1c2285a93975625af54a59e8a56688da1981ba7be"
+      },
+      {
+        "trace": 27,
+        "offset": 2620,
+        "style": 1,
+        "count": 10,
+        "members": [
+          10
+        ],
+        "source_sha256": "e28b78d5687bf43f7a358542058366d4dc323b009c75f27828a99660a05eb46c"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "file": "SAKURA1/SK0505.BIN",
+ "rows": [
+  {
+   "id": "SK0505.BIN:8",
+   "text": "Maria, you came all the way to the sea and never swam? How strange you are~.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker set to Orihime from portrait code 7; line logic (Maria at the beach vs. row 7 'couldn't come') unclear",
+   "reason": "speaker (Kasumi is not on the beach trip; code 7 = Orihime) / voice"
+  }
+ ]
+}

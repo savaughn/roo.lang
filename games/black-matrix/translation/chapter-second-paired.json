@@ -1,0 +1,132 @@
+[
+  {
+    "member": 113,
+    "also_members": [],
+    "offset": 626,
+    "trace_call": 43,
+    "style": 0,
+    "source_sha256": "33128a6d1c7243965fb26042a7363f6af2e00ae6ec846c5a6908222c7787b6ec",
+    "trace_members": [
+      113
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "you stood at despair's edge."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact post-arrest-b trace calls 43–48, local scenario-kanji-hints.json, and native glyph review sheet. No audio or emulator screenshots used.",
+    "uncertainty": "Fragment of the narration directly addresses the listener as you. Exact surrounding sentence continuation is outside these six calls."
+  },
+  {
+    "member": 113,
+    "also_members": [],
+    "offset": 672,
+    "trace_call": 44,
+    "style": 0,
+    "source_sha256": "cd521cb52cd48a9c208b9cfde78a1e4bfa9fb9d223677ca437b2460c9e7ccccc",
+    "trace_members": [
+      113
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Branded a rebel slave,"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact post-arrest-b trace calls 43–48, local scenario-kanji-hints.json, and native glyph review sheet. No audio or emulator screenshots used.",
+    "uncertainty": "反抗奴隷 rendered “rebel slave”; exact institutional term is uncertain without broader script context."
+  },
+  {
+    "member": 113,
+    "also_members": [],
+    "offset": 716,
+    "trace_call": 45,
+    "style": 0,
+    "source_sha256": "a9c3af55edc8a05ed5be5396a657ecdbed7d0c6c6a74e795aa15b4d37ae4280c",
+    "trace_members": [
+      113
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "you were taken to the dim prison",
+      "called Golgotha."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact post-arrest-b trace calls 43–48, local scenario-kanji-hints.json, and native glyph review sheet. No audio or emulator screenshots used.",
+    "uncertainty": "ゴルゴダ rendered as Golgotha; the line says the person is taken to a dim prison by that name."
+  },
+  {
+    "member": 113,
+    "also_members": [],
+    "offset": 784,
+    "trace_call": 46,
+    "style": 0,
+    "source_sha256": "3b7cf7e6288b8e58e0106ee194edcefe7967a59ed802c5ea535f8fb9d028d544",
+    "trace_members": [
+      113
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Little did you"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact post-arrest-b trace calls 43–48, local scenario-kanji-hints.json, and native glyph review sheet. No audio or emulator screenshots used.",
+    "uncertainty": "この場所こそが is emphatic: “this very place.”"
+  },
+  {
+    "member": 113,
+    "also_members": [],
+    "offset": 816,
+    "trace_call": 47,
+    "style": 0,
+    "source_sha256": "b7dcca2c6db19532d0f6816d19dd83ed433385d7344dab85cf3f1848e7aea8cf",
+    "trace_members": [
+      113
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "know this place would shape"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact post-arrest-b trace calls 43–48, local scenario-kanji-hints.json, and native glyph review sheet. No audio or emulator screenshots used.",
+    "uncertainty": "過酷な運命 means a harsh/cruel fate; wording is provisional pending wider scene context."
+  },
+  {
+    "member": 113,
+    "also_members": [],
+    "offset": 866,
+    "trace_call": 48,
+    "style": 0,
+    "source_sha256": "a3c8e0ab3eaa185c2abf3928ceca32ac116e410f3303da65abc9fff67356371d",
+    "trace_members": [
+      113
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "your cruel fate and become",
+      "your life's turning point..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact post-arrest-b trace calls 43–48, local scenario-kanji-hints.json, and native glyph review sheet. No audio or emulator screenshots used.",
+    "uncertainty": "Native raster confirms ターニングポイント (“turning point”). Final phrase is an unfinished narration; “without you knowing...” preserves the trailing ellipsis."
+  }
+]

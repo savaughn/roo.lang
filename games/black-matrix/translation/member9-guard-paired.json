@@ -1,0 +1,316 @@
+[
+  {
+    "member": 9,
+    "offset": 434,
+    "source_sha256": "c9e95d6611fa171a3a4344118857fe54588c1a9c20eb30d4d6df8cc9635c36e0",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "uncertainty": "Provisional English; scene-context wording review pending.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 98,
+    "text_layout": "proportional",
+    "speaker": "Guard",
+    "english": "Hey you! Who are you?"
+  },
+  {
+    "member": 9,
+    "offset": 474,
+    "source_sha256": "a6a5b1016e61b408a402e2818e788f5ab5c48c0de52c0e81fcb5292005264c7b",
+    "japanese": [
+      ""
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: reworded from \"Where's your owner?\" to fit proportional layout.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 99,
+    "text_layout": "proportional",
+    "english": "Who's your owner?"
+  },
+  {
+    "member": 9,
+    "offset": 500,
+    "source_sha256": "edfd82d102f58f460293fd150134f6fb79bdfd34a8bfc98f5fd27cf91ff73c51",
+    "japanese": [
+      "",
+      ""
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "uncertainty": "Provisional English; scene-context wording review pending.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 100,
+    "text_layout": "proportional",
+    "english": "Enough of this! Show your slave ID card!"
+  },
+  {
+    "member": 9,
+    "offset": 556,
+    "source_sha256": "2138a7e21a03040ac2ef5d2f7d475845bdae1fdb85106135e38fc3b19b155bae",
+    "japanese": [
+      "【F100 dynamic name】",
+      ""
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "uncertainty": "Provisional English; scene-context wording review pending.",
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 101
+  },
+  {
+    "member": 9,
+    "offset": 594,
+    "source_sha256": "fa7cfc16f05c5eab77d4ba16095be1cae183cbc6a926dfea3e06089d5be102c4",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Guard",
+      "Hey, you...",
+      "you're a runaway slave, huh?!"
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "uncertainty": "Provisional English; scene-context wording review pending.",
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 102
+  },
+  {
+    "member": 9,
+    "offset": 652,
+    "source_sha256": "0081a6c0768c214ade5c37549c755f49be41c3ff1d1bccc9545f49ff73be45bc",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Huh?!"
+    ],
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 103,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 9,
+    "offset": 668,
+    "source_sha256": "69c1143757e34d3a3933505f1f165681dac46722d84f2728d9304a4a593dfd11",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "You've got one after all!!"
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "uncertainty": "Provisional English; scene-context wording review pending.",
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 104
+  },
+  {
+    "member": 9,
+    "offset": 706,
+    "source_sha256": "87e4f59d4a2d47568e58080b7c6342646a73c962d1588dbaa573ee2156b9d5d5",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 105,
+    "text_layout": "proportional",
+    "english": "Let's see. Vaccination already done!"
+  },
+  {
+    "member": 9,
+    "offset": 760,
+    "source_sha256": "e6f63007a32b19200957867dada6438fd2d2ec0a3c6bffc8afd1a2d6f6ef8f75",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Now I get it...!!"
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "uncertainty": "Provisional English; scene-context wording review pending.",
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 106
+  },
+  {
+    "member": 9,
+    "offset": 786,
+    "source_sha256": "2151e832df94fbd447d71e1e96c2f45ee44d3ff521ddee8962841a13b1a68b05",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "So you're from",
+      "up on that hill,"
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77,
+      94
+    ],
+    "trace_call": 107
+  },
+  {
+    "member": 9,
+    "offset": 824,
+    "source_sha256": "95ec109637a641dc1cab2a4e29ea2c2d4f6470482268941079e6c8f4d1c94509",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "that occult-crazy weird girl's",
+      "pet slave, huh!!"
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 108
+  },
+  {
+    "member": 9,
+    "offset": 900,
+    "source_sha256": "067df674ed0bd7801762b40cfdad1a70ac276d4823a7ffe6e10716aea757d6a9",
+    "japanese": [
+      "【F100 dynamic name】",
+      "!?"
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines.",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "uncertainty": "Provisional English; scene-context wording review pending.",
+    "pair_glyphs": true,
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 109
+  },
+  {
+    "member": 9,
+    "offset": 926,
+    "source_sha256": "7b14164c8e572bc8b7914ff46c3dc0be9aeb2f9b564ea7706763734bc7105d30",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Original stock emulator trace on T-20115G. Exact record match for each listed route member.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 110,
+    "text_layout": "proportional",
+    "speaker": "Guard",
+    "english": "No wonder you're dressed! I knew you were an odd one!"
+  }
+]

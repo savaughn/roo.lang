@@ -1,0 +1,778 @@
+{
+ "method": "ENDING_A-F, PROLOGUE, CHAP02-10 and EPILOGUE extracted from rerelease Track 2 (raw 2352 sectors, 2048 bytes at +24, Form 1); ffmpeg frames every 0.5 s; contact sheets of every clip viewed (PROLOGUE and all six endings in full at 0.5 s; CHAP03-09 title cards viewed at 4.0 s and 8.5 s plus pixel-energy timeline per 0.5 s frame; EPILOGUE sheet in full). Japanese is read from the frames by eye, not OCR; English is proposed, not reviewed.",
+ "clips": [
+  {
+   "name": "OPDEMO",
+   "fad": 149100,
+   "sector": 225,
+   "file_size": 33549604,
+   "extent_sectors": 16382,
+   "extent_bytes": 33550336
+  },
+  {
+   "name": "OPENING",
+   "fad": 165482,
+   "sector": 16607,
+   "file_size": 7689750,
+   "extent_sectors": 3755,
+   "extent_bytes": 7690240
+  },
+  {
+   "name": "PROLOGUE",
+   "fad": 169237,
+   "sector": 20362,
+   "file_size": 29282198,
+   "extent_sectors": 14298,
+   "extent_bytes": 29282304
+  },
+  {
+   "name": "CHAP02",
+   "fad": 183535,
+   "sector": 34660,
+   "file_size": 2890588,
+   "extent_sectors": 1412,
+   "extent_bytes": 2891776
+  },
+  {
+   "name": "CHAP03",
+   "fad": 184947,
+   "sector": 36072,
+   "file_size": 2866152,
+   "extent_sectors": 1400,
+   "extent_bytes": 2867200
+  },
+  {
+   "name": "CHAP04",
+   "fad": 186347,
+   "sector": 37472,
+   "file_size": 2853580,
+   "extent_sectors": 1394,
+   "extent_bytes": 2854912
+  },
+  {
+   "name": "CHAP05",
+   "fad": 187741,
+   "sector": 38866,
+   "file_size": 2904296,
+   "extent_sectors": 1419,
+   "extent_bytes": 2906112
+  },
+  {
+   "name": "CHAP06",
+   "fad": 189160,
+   "sector": 40285,
+   "file_size": 3033544,
+   "extent_sectors": 1482,
+   "extent_bytes": 3035136
+  },
+  {
+   "name": "CHAP07",
+   "fad": 190642,
+   "sector": 41767,
+   "file_size": 2896290,
+   "extent_sectors": 1415,
+   "extent_bytes": 2897920
+  },
+  {
+   "name": "CHAP08",
+   "fad": 192057,
+   "sector": 43182,
+   "file_size": 2883284,
+   "extent_sectors": 1408,
+   "extent_bytes": 2883584
+  },
+  {
+   "name": "CHAP09",
+   "fad": 193465,
+   "sector": 44590,
+   "file_size": 2850740,
+   "extent_sectors": 1392,
+   "extent_bytes": 2850816
+  },
+  {
+   "name": "CHAP10",
+   "fad": 194857,
+   "sector": 45982,
+   "file_size": 2914116,
+   "extent_sectors": 1423,
+   "extent_bytes": 2914304
+  },
+  {
+   "name": "EPILOGUE",
+   "fad": 196280,
+   "sector": 47405,
+   "file_size": 1946242,
+   "extent_sectors": 951,
+   "extent_bytes": 1947648
+  },
+  {
+   "name": "STAFF",
+   "fad": 197231,
+   "sector": 48356,
+   "file_size": 31064126,
+   "extent_sectors": 15169,
+   "extent_bytes": 31066112
+  },
+  {
+   "name": "ENDING_A",
+   "fad": 212400,
+   "sector": 63525,
+   "file_size": 16207174,
+   "extent_sectors": 7914,
+   "extent_bytes": 16207872
+  },
+  {
+   "name": "ENDING_B",
+   "fad": 220314,
+   "sector": 71439,
+   "file_size": 15036716,
+   "extent_sectors": 7343,
+   "extent_bytes": 15038464
+  },
+  {
+   "name": "ENDING_C",
+   "fad": 227657,
+   "sector": 78782,
+   "file_size": 16996850,
+   "extent_sectors": 8300,
+   "extent_bytes": 16998400
+  },
+  {
+   "name": "ENDING_D",
+   "fad": 235957,
+   "sector": 87082,
+   "file_size": 17564458,
+   "extent_sectors": 8577,
+   "extent_bytes": 17565696
+  },
+  {
+   "name": "ENDING_E",
+   "fad": 244534,
+   "sector": 95659,
+   "file_size": 18371794,
+   "extent_sectors": 8971,
+   "extent_bytes": 18372608
+  },
+  {
+   "name": "ENDING_F",
+   "fad": 253505,
+   "sector": 104630,
+   "file_size": 16654794,
+   "extent_sectors": 8283,
+   "extent_bytes": 16963584
+  }
+ ],
+ "fad_note": "FAD = Track-2 file sector + 149100 - 225 (Track 2 INDEX 01 at file offset 00:03:00 = 225 sectors; first file OPDEMO at FAD 149100). Track 1 file holds 148,725 sectors = FAD 150..148874. Every clip occupies exactly its sector extent (zero slack beyond <2 KB sector padding), so a replacement must not exceed file_size.",
+ "text_clips": {
+  "chapter_cards": {
+   "clips": "CHAP02..CHAP10, 288x192, 158 frames @15fps (10.53 s), PCM u8 22050 stereo",
+   "cards": [
+    {
+     "time_s": "0.6-4.2",
+     "content": "\"BLACK/MATRIX\" (Latin, already English; CHAP07 draws it as \"BLACK / MATRIX\") above 第N章 (CHAP10: 最終章). Zoom-blur fly-in 0.6-2.4 s, hold 2.4-3.8 s (frames 36-57), fade-out to 4.2 s. Only the line-2 glyphs need replacing."
+    },
+    {
+     "time_s": "5.8-9.8",
+     "content": "chapter title (single line; CHAP06 two lines). Fade-in 5.8-6.2 s, hold 6.2-8.6 s, horizontal blur-out 8.6-10.0 s. Background glow/arches fade out under the title 7.0-8.2 s."
+    }
+   ],
+   "chapters": [
+    {
+     "clip": "CHAP02",
+     "line2_ja": "第2章",
+     "title_ja": "ゴルゴダの牢獄",
+     "line2_en": "Chapter 2",
+     "title_en_proposed": "Prison of Golgotha"
+    },
+    {
+     "clip": "CHAP03",
+     "line2_ja": "第3章",
+     "title_ja": "太陽の神殿",
+     "line2_en": "Chapter 3",
+     "title_en_proposed": "Temple of the Sun"
+    },
+    {
+     "clip": "CHAP04",
+     "line2_ja": "第4章",
+     "title_ja": "強欲の街",
+     "line2_en": "Chapter 4",
+     "title_en_proposed": "City of Greed"
+    },
+    {
+     "clip": "CHAP05",
+     "line2_ja": "第5章",
+     "title_ja": "暴食の街カナン",
+     "line2_en": "Chapter 5",
+     "title_en_proposed": "Canaan, City of Gluttony"
+    },
+    {
+     "clip": "CHAP06",
+     "line2_ja": "第6章",
+     "title_ja": "ナルシス・テーゼッタの / 丘を越えて…",
+     "line2_en": "Chapter 6",
+     "title_en_proposed": "Beyond the Hill of Narcis Tezetta... (two-line card; proper name unverified)"
+    },
+    {
+     "clip": "CHAP07",
+     "line2_ja": "第7章",
+     "title_ja": "二つの平等の街",
+     "line2_en": "Chapter 7",
+     "title_en_proposed": "The City of Two Equalities (tentative; first card reads \"BLACK / MATRIX\" with spaces)"
+    },
+    {
+     "clip": "CHAP08",
+     "line2_ja": "第8章",
+     "title_ja": "奴隷の地・ノア",
+     "line2_en": "Chapter 8",
+     "title_en_proposed": "Noah, Land of Slaves"
+    },
+    {
+     "clip": "CHAP09",
+     "line2_ja": "第9章",
+     "title_ja": "復活の魂",
+     "line2_en": "Chapter 9",
+     "title_en_proposed": "Soul of Resurrection"
+    },
+    {
+     "clip": "CHAP10",
+     "line2_ja": "最終章",
+     "title_ja": "終末への導き…",
+     "line2_en": "Final Chapter",
+     "title_en_proposed": "Guided to the End..."
+    }
+   ]
+  },
+  "EPILOGUE": {
+   "clip": "EPILOGUE",
+   "format": "288x160, 321 frames @15fps (21.4 s), video only (no audio chunks), white text on black, 5 cross-faded cards",
+   "cards": [
+    {
+     "time_s": "0.0-3.8",
+     "ja": "",
+     "en_proposed": "The Seven Virtues, the law of this world,"
+    },
+    {
+     "time_s": "4.0-7.5",
+     "ja": "",
+     "en_proposed": "vanished along with the High Priest's soul,"
+    },
+    {
+     "time_s": "7.5-10.5",
+     "ja": "",
+     "en_proposed": "and, just as Pope Japheth had said,"
+    },
+    {
+     "time_s": "10.5-15.0",
+     "ja": "",
+     "en_proposed": "after the girl put on the last armor,"
+    },
+    {
+     "time_s": "15.5-20.5",
+     "ja": "",
+     "en_proposed": "the world collapsed."
+    }
+   ]
+  },
+  "ENDING_A-F": {
+   "format": "288x160, 94-108 s, PCM audio; image stills with fades; every card is vertical (tategaki) white text on black",
+   "cards_common": [
+    {
+     "ja": "epilogue",
+     "note": "Latin script graphic, already English (cursive \"epilogue\" ~0.5-4.5 s in every ending)"
+    },
+    {
+     "ja": "！！ (two stacked exclamation marks)",
+     "note": "no translation needed",
+     "times_s": {
+      "A": "15-16.5 and 22-22.5",
+      "B": "9.5-10.5",
+      "C": "not detected",
+      "D": "10.5-11.5",
+      "E": "18-20.5",
+      "F": "14-15"
+     }
+    },
+    {
+     "ja": "",
+     "en_proposed": "Ac... / Actually...",
+     "times_s": {
+      "A": "27-28",
+      "B": "15-16.5",
+      "C": "16-18",
+      "D": "not present",
+      "E": "25.5-28",
+      "F": "20.5-24.5"
+     }
+    },
+    {
+     "ja": "",
+     "note": "no translation needed (A 31-32, D 18.5-21.5)"
+    },
+    {
+     "ja": "",
+     "en_proposed": "The Garden of Eden",
+     "times_s": {
+      "A": "47-49.5",
+      "B": "29-30.5"
+     }
+    },
+    {
+     "ja": "",
+     "en_proposed": "This... / Garden of Eden",
+     "times_s": {
+      "C": "43.5-51",
+      "D": "40.5-43.5",
+      "E": "44-47.5 (エデンの園 only)"
+     }
+    },
+    {
+     "ja": "",
+     "en_proposed": "But...",
+     "times_s": {
+      "A": "69-70",
+      "D": "62-63.5",
+      "E": "66-68",
+      "F": "65.5-69.5"
+     }
+    },
+    {
+     "ja": "",
+     "en_proposed": "But...",
+     "times_s": {
+      "B": "52-55"
+     }
+    },
+    {
+     "ja": "",
+     "en_proposed": "Apart from us... / everyone / is gone.",
+     "times_s": {
+      "A": "70.5-72.5",
+      "B": "56.5-60",
+      "C": "71.5-80.5",
+      "D": "64.5-71",
+      "E": "68.5-71.5",
+      "F": "70-76.5"
+     }
+    }
+   ],
+   "caveat": "Cards were found with a pixel detector on black frames (dark>97%, >=12 bright px) at 0.5 s and inspected as 3x crops; C/D/E/F were also spot-checked on contact sheets (D_00, F_01). Text over non-black backgrounds was only checked by eye on the A and B sheets and D_00/F_01; no text over artwork was seen. Text is only 5-9 px wide per glyph, so some brackets of dots/!! may be mis-counted."
+  },
+  "PROLOGUE": "no Japanese text found: 192x160, 165 s of 3D walk-through (candle, book, corridors, boss close-up, sword); all 331 half-second frames viewed on contact sheets",
+  "OPENING_OPDEMO_STAFF": "already English per graphic-text-inventory.json (not re-checked)"
+ },
+ "encoder": {
+  "verdict": "No usable open-source/Duck TrueMotion 1 encoder found locally (ffmpeg has decoder only; no pip/brew package; Duck tools are Windows-only, not available). A custom encoder was written (C source embedded in fmv_tools.py, driven from Python) and works.",
+  "evidence": [
+   "Every frame of every Black/Matrix clip is a keyframe: compression 8 (RGB16H, 2x2 block, rgb555), deltaset 0 (ydt1/cdt1), vectable 1 (pc_tbl2), header_type 2, flags 16; 14-byte header (24 on frame 0) with the checksum field = frame number, which is copied verbatim.",
+   "The Python decoder written from libavcodec/truemotion1.c matches ffmpeg bit-exactly; the encoder reconstruction matches ffmpeg decode bit-exactly (0 mismatching pixels).",
+   "Lossless self-test on CHAP02 (all 158 original decoded frames re-encoded): encoder reproduces every frame exactly and the total index-stream size is 2,411,644 vs 2,412,632 original bytes (<= original; individual frames 1-3 bytes over because of 4 pad bytes).",
+   "Bitrate ceiling is hard: stock frames are 10.4-18.3 KB (average 15.3 KB, minimum 10,386 = all-zero deltas) and an off-lattice (edited) frame costs far more than an original one."
+  ],
+  "format_notes": "Each pixel pair applies [C,]Y deltas to two independent horizontal DPCM chains added to the pixel above; chroma deltas exist only on rows 0 and 2 of every 4, so rows 1,3 inherit chroma. Index bytes pick one of 255 vectors of 1-4 delta-pair entries from pc_tbl2; a 0 byte after a vector adds an extra 5x entry (escape).",
+  "prototype": {
+   "changed_frames": 126,
+   "first": 15,
+   "last": 156,
+   "over_cap": [],
+   "avi_bytes": 2890588,
+   "orig_bytes": 2890588,
+   "encoder_psnr_vs_composite": [
+    54.2,
+    48.5,
+    47.3,
+    42.7,
+    39.4,
+    38.1,
+    39.7,
+    35.5,
+    32.2,
+    31.7,
+    32.4,
+    34.0,
+    31.8,
+    35.6,
+    34.8,
+    33.4,
+    31.4,
+    31.2,
+    34.4,
+    31.0,
+    28.8,
+    27.1,
+    28.1,
+    28.1,
+    25.5,
+    27.1,
+    26.8,
+    26.4,
+    28.8,
+    28.1,
+    24.1,
+    23.4,
+    25.4,
+    26.3,
+    24.9,
+    27.6,
+    25.7,
+    25.7,
+    24.8,
+    28.1,
+    26.1,
+    32.9,
+    28.6,
+    33.5,
+    32.3,
+    33.8,
+    38.3,
+    37.7,
+    38.6,
+    42.1,
+    45.3,
+    46.0,
+    44.9,
+    44.5,
+    42.0,
+    40.6,
+    38.7,
+    39.8,
+    38.0,
+    38.0,
+    32.1,
+    34.5,
+    31.8,
+    35.2,
+    33.8,
+    33.6,
+    34.1,
+    32.8,
+    34.0,
+    35.3,
+    33.6,
+    31.8,
+    31.5,
+    29.9,
+    32.6,
+    31.3,
+    34.5,
+    31.9,
+    33.4,
+    31.5,
+    31.9,
+    33.7,
+    34.3,
+    34.8,
+    32.8,
+    33.3,
+    36.5,
+    35.5,
+    34.3,
+    34.8,
+    35.7,
+    35.3,
+    35.1,
+    36.5,
+    34.9,
+    41.3,
+    48.5,
+    48.5,
+    40.5,
+    40.5,
+    38.6,
+    39.4,
+    41.5,
+    39.5,
+    38.0,
+    38.5,
+    38.4,
+    48.2,
+    48.4,
+    48.1,
+    48.3,
+    44.4,
+    46.4,
+    45.7,
+    46.3,
+    48.2,
+    48.6,
+    49.6,
+    50.3,
+    50.1,
+    50.7,
+    51.7,
+    52.6,
+    53.8,
+    57.9,
+    99.0
+   ]
+  },
+  "prototype_notes": [
+   "Composite: background = gain*clean frame 75 + black level, glyph layer = frame minus that background; the glyph layer is fitted per frame as zoom/blur/translate/alpha of the Japanese hold-frame glyphs and the same transform is applied to an English sprite (Georgia Bold; \"Chapter 2\", \"Prison of Golgotha\"); only glyph pixels are changed, everything else stays bit-exact.",
+   "Unchanged frames keep their original bytes (video chunks byte-identical: 32 of 158). Changed frames: 126. Audio chunks, RIFF layout and file size are byte-identical to the original (2,890,588 bytes; sector extent 2,891,776).",
+   "Fit: every changed frame is <= its original frame size (no overflow). Extra English-glyph cost is ~1.5-2 KB per frame in the lossless case (JP text only cost 0.25-0.9 KB), so frames that cannot fit losslessly fall back to a coarse lambda rung; encoder PSNR vs composite ranges about 24-54 dB, mostly 30-40, with visible vertical streak artifacts in the background. The rate control is a lambda ladder (rate is not monotone in lambda); a trellis/RDO stage 1 would be the real fix.",
+   "Not yet checked: playback on hardware/Saturn player, transition fidelity of the zoom-blur frames, text legibility with a better font."
+  ],
+  "files": {
+   "avi": "build/black-matrix/graphics/fmv/CHAP02_EN_proto.AVI",
+   "decoded_sheet": "build/black-matrix/graphics/fmv/CHAP02_EN_proto_sheet.png",
+   "work": "build/black-matrix/graphics/fmv/work/ (encoder source/binary, orig.raw, proto-chap02.json)"
+  }
+ },
+ "pack_track2_support": {
+  "status": "Implemented in tools (multi-track Disc, FMAP bounds/old-CRC checks, Form 1 check); synthetic tests in tests/test_multitrack_disc.py. SAROO/hardware serving of Track 2 FMAP sectors is still untested.",
+  "details": [
+   "tools/saturn_disc.Disc parses every TRACK: Disc.tracks (fad_start/sectors/file/mode), track_for(fad), contains(fad), is_form1(fad); sector_count stays the first track only (legacy).",
+   "tools/eng_fmap uses disc.contains() and rejects Form 2 sectors; old-CRC checks read real Track 2 sectors.",
+   "tools/saturn_disc.mode2_form1_sector rebuilds EDC/ECC (verified byte-exact against real Track 2 sectors).",
+   "materialize_stock_test.py copies Track 2 and patches replaced sectors in place (EDC/ECC rebuilt); Track 1 is only cooked when it has replacements."
+  ]
+ },
+ "encoder_rdo": {
+  "summary": "Stage 1 is now a per-row Viterbi (trellis) over each delta chain (cumulative y per lane, cumulative R/B chroma) with lambda*rate, coordinate-descent for the pair-zero/escape rate coupling, and per-frame lambda bisection under the original frame byte cap; stage 2 (exact vector packing) unchanged.",
+  "fixes": [
+   "packed 32-bit pair arithmetic for the reconstruction (lane under/overflow borrows), so encoder reconstruction == ffmpeg decode",
+   "channels leaving 0..31 are forbidden (CLAMPSAFE=1): wrapped values decode differently in the stock emulator (red/blue streaks) although ffmpeg agreed"
+  ],
+  "results": {
+   "CHAP02": {
+    "size": 2890588,
+    "orig_size": 2890588,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 50.36,
+    "psnr_min": 44.29,
+    "psnr_pooled": 48.52,
+    "psnr_mean_8bit_equiv": 68.66,
+    "over_cap": 0
+   },
+   "CHAP03": {
+    "size": 2866152,
+    "orig_size": 2866152,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 50.43,
+    "psnr_min": 44.29,
+    "psnr_pooled": 48.59,
+    "psnr_mean_8bit_equiv": 68.73,
+    "over_cap": 0
+   },
+   "CHAP04": {
+    "size": 2853580,
+    "orig_size": 2853580,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 49.55,
+    "psnr_min": 44.1,
+    "psnr_pooled": 47.93,
+    "psnr_mean_8bit_equiv": 67.85,
+    "over_cap": 0
+   },
+   "CHAP05": {
+    "size": 2904296,
+    "orig_size": 2904296,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 50.76,
+    "psnr_min": 44.22,
+    "psnr_pooled": 48.9,
+    "psnr_mean_8bit_equiv": 69.06,
+    "over_cap": 0
+   },
+   "CHAP06": {
+    "size": 3033544,
+    "orig_size": 3033544,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 47.7,
+    "psnr_min": 41.69,
+    "psnr_pooled": 45.9,
+    "psnr_mean_8bit_equiv": 66.0,
+    "over_cap": 0
+   },
+   "CHAP07": {
+    "size": 2896290,
+    "orig_size": 2896290,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 51.25,
+    "psnr_min": 44.87,
+    "psnr_pooled": 49.27,
+    "psnr_mean_8bit_equiv": 69.55,
+    "over_cap": 0
+   },
+   "CHAP08": {
+    "size": 2883284,
+    "orig_size": 2883284,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 50.57,
+    "psnr_min": 44.35,
+    "psnr_pooled": 48.93,
+    "psnr_mean_8bit_equiv": 68.87,
+    "over_cap": 0
+   },
+   "CHAP09": {
+    "size": 2850740,
+    "orig_size": 2850740,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 48.96,
+    "psnr_min": 41.7,
+    "psnr_pooled": 46.66,
+    "psnr_mean_8bit_equiv": 67.26,
+    "over_cap": 0
+   },
+   "CHAP10": {
+    "size": 2914116,
+    "orig_size": 2914116,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 127,
+    "psnr_mean": 50.47,
+    "psnr_min": 44.22,
+    "psnr_pooled": 48.71,
+    "psnr_mean_8bit_equiv": 68.77,
+    "over_cap": 0
+   },
+   "ENDING_A": {
+    "size": 16207174,
+    "orig_size": 16207174,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 35,
+    "psnr_mean": 55.61,
+    "psnr_min": 34.94,
+    "psnr_pooled": 45.75,
+    "psnr_mean_8bit_equiv": 73.91,
+    "over_cap": 0
+   },
+   "ENDING_B": {
+    "size": 15036716,
+    "orig_size": 15036716,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 101,
+    "psnr_mean": 59.47,
+    "psnr_min": 34.72,
+    "psnr_pooled": 46.5,
+    "psnr_mean_8bit_equiv": 77.77,
+    "over_cap": 0
+   },
+   "ENDING_C": {
+    "size": 16996850,
+    "orig_size": 16996850,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 126,
+    "psnr_mean": 55.61,
+    "psnr_min": 36.85,
+    "psnr_pooled": 46.04,
+    "psnr_mean_8bit_equiv": 73.91,
+    "over_cap": 0
+   },
+   "ENDING_D": {
+    "size": 17564458,
+    "orig_size": 17564458,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 102,
+    "psnr_mean": 48.6,
+    "psnr_min": 37.02,
+    "psnr_pooled": 41.07,
+    "psnr_mean_8bit_equiv": 66.9,
+    "over_cap": 0
+   },
+   "ENDING_E": {
+    "size": 18371794,
+    "orig_size": 18371794,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 36,
+    "psnr_mean": 52.63,
+    "psnr_min": 33.7,
+    "psnr_pooled": 41.92,
+    "psnr_mean_8bit_equiv": 70.93,
+    "over_cap": 0
+   },
+   "ENDING_F": {
+    "size": 16654794,
+    "orig_size": 16654794,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 114,
+    "psnr_mean": 59.38,
+    "psnr_min": 42.75,
+    "psnr_pooled": 53.69,
+    "psnr_mean_8bit_equiv": 77.68,
+    "over_cap": 0
+   },
+   "EPILOGUE": {
+    "size": 1946242,
+    "orig_size": 1946242,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 163,
+    "psnr_mean": 50.76,
+    "psnr_min": 30.31,
+    "psnr_pooled": 42.39,
+    "psnr_mean_8bit_equiv": 69.06,
+    "over_cap": 0
+   },
+   "OPENING": {
+    "size": 7689750,
+    "orig_size": 7689750,
+    "size_ok": true,
+    "audio_chunks_identical": true,
+    "unchanged_exact": true,
+    "changed": 349,
+    "psnr_mean": 43.3,
+    "psnr_min": 33.15,
+    "psnr_pooled": 39.42,
+    "psnr_mean_8bit_equiv": 61.6,
+    "over_cap": 0
+   }
+  }
+ },
+ "final_titles": {
+  "source": "games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) + glossary.json",
+  "CHAP02": "Golgotha Prison",
+  "CHAP03": "Temple of the Sun",
+  "CHAP04": "City of Greed",
+  "CHAP05": "Canaan, City of Gluttony",
+  "CHAP06": "Beyond the Hills of / Narcis Tezzeta... (tentative romanisation, as map card)",
+  "CHAP07": "City of Two Equals",
+  "CHAP08": "Noah, Land of Slaves",
+  "CHAP09": "Soul of Revival",
+  "CHAP10": "Final Chapter / Road to the End..."
+ },
+ "card_specs": "games/black-matrix/translation/fmv/*.json (text/font/position/timing only); renders: build/black-matrix/graphics/fmv/en/*.AVI",
+ "opening_credits": "OPENING.AVI has four Japanese credit cards (read from frames): シナリオ原作/ネコプロダクション, 監修/B/M doubt (Latin kept), 制作/NECインターチャネル, 開発/フライト・プラン -> Original Scenario/Neko Production, Supervised by, Produced by/NEC Interchannel, Developed by/Flight-Plan. Cards sit in the frame corners; the earlier 'already English' note applied only to OPDEMO/STAFF.",
+ "frame_format_notes": "ENDING clips mix 288x160 keyframes (cards) with 192x160 video frames and ~30% zero-size repeat chunks; only 288-wide card frames are edited. Decode with -fps_mode passthrough (decoded frame k = k-th non-empty chunk).",
+ "emulator": {
+  "locate": "CHAP02 plays at ~1385.5-1397 s of the stock replay restored from story-after-arrest/next.mcs (presses from chapter-advance); the A presses do not skip it.",
+  "english_check": "Stock backend, Japanese Track 1 + patched Track 2 (CHAP02 only): screenshots 1387-1396 s show BLACK/MATRIX, 'Chapter 2', 'Golgotha Prison' without artifacts. First run with unconstrained encoder showed streak artifacts (fixed by CLAMPSAFE). Runs used: 3 of 6. SAROO/hardware not tested."
+ }
+}

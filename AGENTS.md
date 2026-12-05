@@ -4,7 +4,7 @@ These defaults apply unless the user gives different instructions.
 
 ## Start a translation session
 
-Read [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game README, and `git status` before editing. [docs/BUILDING_PACKS.md](docs/BUILDING_PACKS.md) covers building, checking, naming and installing a pack. Inspect the latest live/saved editor project and preserve unrelated user changes. Check that cached media, local models, and generated artifacts still exist; old `/tmp` scripts and localhost URLs are not durable.
+Read [docs/GAME_TRANSLATION_PLAYBOOK.md](docs/GAME_TRANSLATION_PLAYBOOK.md) for the cross-game method and status board, then [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game README, and `git status` before editing. [docs/BUILDING_PACKS.md](docs/BUILDING_PACKS.md) covers building, checking, naming and installing a pack. Inspect the latest live/saved editor project and preserve unrelated user changes. Check that cached media, local models, and generated artifacts still exist; old `/tmp` scripts and localhost URLs are not durable.
 
 ## Use lower-cost models
 
@@ -25,7 +25,7 @@ Read [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game READ
 ## Runtime and completion
 
 - Visible media or an editor cue ID does not create movie hooks. Verify the exact game revision, movie, runtime, and profile. Single-movie test packs are not cumulative support.
-- Packs are named `.lang` for every language. Packs built before 2026-11-30 are named `.eng`: same format, and current Kangaroo loads both. Leave existing `.eng` artifacts and the records that name them as they are; do not assume a card or a console's firmware has been updated. See [FORMAT.md](docs/FORMAT.md#file-name-and-location).
+- Packs are named `.lang` for every language. Packs built before 2026-11-30 are named `.eng`: same format, but current Kangaroo finds only `.lang`, so rename a `.eng` to `.lang` before it goes on a card. `ssrun --pack` takes a pack file of any name. Leave existing `.eng` artifacts and the records that name them as they are; do not assume a card or a console's firmware has been updated. See [FORMAT.md](docs/FORMAT.md#file-name-and-location).
 - Preserve unknown pack sections, code, fonts, and identity checks. Never guess offsets from another build. Follow the documented renderer limits and validate against the matching disc.
 - Use relevant checks; add tests when behavior changes warrant them. Caption edits need format/timing validation rather than unrelated test suites.
 - When editor updates are requested, merge without losing other clips and verify timeline/table times and the preview. Numeric input values alone do not prove a change committed; a pack download alone is not editor completion.

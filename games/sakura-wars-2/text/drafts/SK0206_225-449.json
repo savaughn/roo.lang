@@ -1,0 +1,1355 @@
+{
+ "file": "SAKURA1/SK0206.BIN",
+ "rows": [
+  {
+   "id": "SK0206.BIN:225",
+   "text": "...She's not here. Not on the terrace either, it seems.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:226",
+   "text": "Hmm... where else would Iris go...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:227",
+   "text": "Iris! Iris, are you there?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:228",
+   "text": "No answer. I've checked the seats too... She's not here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:229",
+   "text": "She's not here. Not between the seats either.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:230",
+   "text": "On the first-floor seating area... she's not there either, it seems.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:231",
+   "text": "I'll clear away the vases and chairs.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:232",
+   "text": "Ogami-san, please go look for Iris.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:233",
+   "text": "...Understood. I'll leave things here to you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:234",
+   "text": "The vases and chairs are all back in order. Sakura must have done it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:235",
+   "text": "There's no sign Iris came back here either. Should I try the other rooms?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:236",
+   "text": "I thought she might have come back here, but I was wrong, it seems.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:237",
+   "text": "Iris... where could she have gone?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:238",
+   "text": "She ran out of the salon, so there's no way she's in this room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:239",
+   "text": "I wish I knew at least which floor she's on, the first or the second...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:240",
+   "text": "She's not here either... Let me check the other rooms.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:241",
+   "text": "Phew... Coming back to my own room, I feel a little relieved.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:242",
+   "text": "Now then... what should I do next?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:243",
+   "text": "Make a call.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:244",
+   "text": "Go look for Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:245",
+   "text": "I'll make a call to clear my head, I think.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:246",
+   "text": "Right, I'll turn on the Kinematron... Who should I call?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:247",
+   "text": "Now... who should I try calling?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:248",
+   "text": "Hmm... I see.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: inferred speaker (Ogami or Kohran); portrait code unreliable"
+  },
+  {
+   "id": "SK0206.BIN:249",
+   "text": "In other words, I...",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:250",
+   "text": "But, well, I'm...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:251",
+   "text": "Oh? It's Sumire.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:252",
+   "text": "Ah, Ogami-san? I was just talking with Sumire.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:253",
+   "text": "Perfect timing. Let's talk, the three of us.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:254",
+   "text": "Kohran isn't answering... I wonder if she's not at the Kinematron.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:255",
+   "text": "In other words, I...",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:256",
+   "text": "But, well, I'm...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:257",
+   "text": "Huh? Isn't that Kohran?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:258",
+   "text": "Why, isn't that the Ensign?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:259",
+   "text": "Perfect timing. Let's have a talk, the three of us.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:260",
+   "text": "Hello?",
+   "speaker": "Sumire",
+   "note": "UNCERTAIN: inferred speaker"
+  },
+  {
+   "id": "SK0206.BIN:261",
+   "text": "Hey, Sumire. It's Ogami...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:262",
+   "text": "Oh, Ensign? I'll switch the screen. Please wait a moment.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:263",
+   "text": "So, Ensign. Do you have anything else to say?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:264",
+   "text": "Hello?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:265",
+   "text": "Oh! Sumire! So this number was yours?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:266",
+   "text": "Oh, Ensign? How clever of you to figure that out.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:267",
+   "text": "Would you wait a moment? I'll switch the screen.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:268",
+   "text": "So, Ensign. Do you have anything else to say?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:269",
+   "text": "Ah, I wanted to talk a bit more...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:270",
+   "text": "I just wanted to say good night.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:271",
+   "text": "It was just a prank call.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:272",
+   "text": "Ah, if possible, I'd like to talk a bit more...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:273",
+   "text": "...Ensign, I'm sorry, but I was just about to change and turn in.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:274",
+   "text": "It's already so late... If it's all right, could we talk about this tomorrow?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:275",
+   "text": "Y-yes... sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:276",
+   "text": "Then, Ensign. Good night.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:277",
+   "text": "...Indeed, calling this late at night isn't a good idea.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:278",
+   "text": "No... I just wanted to say good night to Sumire.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:279",
+   "text": "Oh, Ensign... did you really call just for that?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:280",
+   "text": "But I'm very glad for your consideration. Thank you.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:281",
+   "text": "Then, Ensign... good night.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:282",
+   "text": "Ah, good night.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:283",
+   "text": "Sumire...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:284",
+   "text": "Well... it was just a prank call.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:285",
+   "text": "Ohoho... With the Kinematron, you can see the other person's face...",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:286",
+   "text": "Prank calls get found out, you know.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:287",
+   "text": "Ah, I see... Yes, that's right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:288",
+   "text": "...Well, I'm going to change and turn in now...",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:289",
+   "text": "Good night, Ensign.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:290",
+   "text": "...Hmm. A prank call would be hard with the Kinematron.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:291",
+   "text": "...Ensign. Please say something.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:292",
+   "text": "You called me and then just stayed silent? That's rude, isn't it?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:293",
+   "text": "Ah... s-sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:294",
+   "text": "If you have no business, I'll be turning in now, so farewell.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:295",
+   "text": "Ah... that didn't go well.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:296",
+   "text": "...Sumire isn't answering. Did she already go to sleep?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:297",
+   "text": "I was just talking with Kohran about the Flower Division.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:298",
+   "text": "Today you fought the Kokki-kai at Uguisudani, didn't you?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:299",
+   "text": "How did it go for you, Ogami-san, fighting them?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:300",
+   "text": "It was easier than expected.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:301",
+   "text": "We had a tough fight.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:302",
+   "text": "Our Captain's been in poor condition...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:303",
+   "text": "It was a surprisingly easy win. The new recruit Reni also did her best.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:304",
+   "text": "Good to hear. I was a little worried, but that's a relief.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:305",
+   "text": "...But it's not much fun to hear it was an easy win without us, is it?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:306",
+   "text": "Now, now, Sumire. We won in the end, didn't we?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:307",
+   "text": "Actually, we had a hard fight. It would have helped to have you two there.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:308",
+   "text": "Of course. Without me, the Flower Division can't show its true power.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:309",
+   "text": "Haaah... Sumire, you're as confident as ever...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:310",
+   "text": "But... if Ogami says that much, it means...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:311",
+   "text": "Looks like they're an opponent we can't let our guard down against.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:312",
+   "text": "We had a bit of trouble, with our Captain in poor condition.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:313",
+   "text": "Ahaha! Ogami-san, that's funny!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:314",
+   "text": "Combining 'Captain' with 'condition'... clever of you.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:315",
+   "text": "Did you like it? Thanks, Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:316",
+   "text": "Hmm. Puns are far too low-level as humor.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:317",
+   "text": "I'd like to see a more refined sense of humor.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:318",
+   "text": "Ah... I see.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:319",
+   "text": "We've only fought them once, so I can't really say.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:320",
+   "text": "I see... yeah, you're right.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:321",
+   "text": "Anyway, Sumire and I will be a while getting back to the theater...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:322",
+   "text": "Until then, Ogami-san, I'm counting on you.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:323",
+   "text": "Ensign, you can look forward to my return.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:324",
+   "text": "Yeah, I will.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:325",
+   "text": "Then... Ensign, Kohran. I'm going to excuse myself now.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:326",
+   "text": "Oh, is that right? Then, see you.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:327",
+   "text": "I still have some work left, so I'll be excusing myself now.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:328",
+   "text": "Okay. Good luck, Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:329",
+   "text": "Thanks. Well, good night.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:330",
+   "text": "Kokki-kai, huh... They're certainly a foe to keep an eye on.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:331",
+   "text": "Now... should I make another call?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:332",
+   "text": "No answer... Kanna, aren't you there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:333",
+   "text": "Hmm... hello...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:334",
+   "text": "Ah, Kanna!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:335",
+   "text": "Huh, it's just you, Captain...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:336",
+   "text": "Hmm... hello...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:337",
+   "text": "Kanna? So this number is yours, Kanna?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:338",
+   "text": "Huh, it's just you, Captain...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:339",
+   "text": "Haaaah...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:340",
+   "text": "Ah, sorry... Kanna, were you asleep?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:341",
+   "text": "Ahh... yeah, I turned in early today.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:342",
+   "text": "Hang up.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:343",
+   "text": "Apologize, then hang up.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:344",
+   "text": "It's late, so... I'll hang up now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:345",
+   "text": "Hey, come on... what did you call about, anyway?",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: inferred speaker (Kanna); portrait code unreliable"
+  },
+  {
+   "id": "SK0206.BIN:346",
+   "text": "...Well, whatever, I'm sleepy too. So, good night.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:347",
+   "text": "Sorry... I called because I wanted to talk to Kanna...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:348",
+   "text": "It was a bad time, I guess. I'll hang up now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:349",
+   "text": "Yeah, well... thanks for going out of your way to call.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:350",
+   "text": "But I'm sleepy today too, so let's talk tomorrow, Captain.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:351",
+   "text": "Yeah, that's right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:352",
+   "text": "Haaah... well, Captain. Good night...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:353",
+   "text": "So, Captain... what did you call about?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:354",
+   "text": "No, well... I just wanted to talk to Kanna. I had no real business...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:355",
+   "text": "Come on, Captain... at this hour? Give me a break.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:356",
+   "text": "Let's talk about it tomorrow. I'm... sleepy.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:357",
+   "text": "Y-yeah. It's late, so I'll do that.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:358",
+   "text": "Haaah... well, Captain. Good night...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:359",
+   "text": "...Sorry for waking you up.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:360",
+   "text": "...Already this late. What should I do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:361",
+   "text": "No answer... Kanna must have fallen asleep.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:362",
+   "text": "Ah, Captain. Good morning.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:363",
+   "text": "Hey, Maria.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:364",
+   "text": "Thank you for calling all the way to New York.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:365",
+   "text": "Then, shall we talk for a bit?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:366",
+   "text": "Ah, Captain. Good morning.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:367",
+   "text": "Oh! Maria? So this number is Maria's?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:368",
+   "text": "Yes, that's right. Did you go to the trouble of looking up my number?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:369",
+   "text": "Then, shall we talk for a bit?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:370",
+   "text": "But... isn't 'good morning' strange at this hour?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:371",
+   "text": "Fufu... There's a ten-hour time difference between the capital and New York.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:372",
+   "text": "It's night in the capital now, but it's morning in New York.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:373",
+   "text": "I-I see...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:374",
+   "text": "...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:375",
+   "text": "Captain. Has something happened?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:376",
+   "text": "Somehow... your expression seems a bit clouded, I think.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:377",
+   "text": "Talk about Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:378",
+   "text": "Talk about Orihime.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0206.BIN:379",
+   "text": "Actually... Iris got excited and wrecked the salon...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: OCR 蛮 likely 奮 (excited); translated as excited"
+  },
+  {
+   "id": "SK0206.BIN:380",
+   "text": "And then she hid somewhere... I'm looking for her now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:381",
+   "text": "...What did you say?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:382",
+   "text": "When I talked to her at noon, Iris was so cheerful. Why would...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:383",
+   "text": "That... I don't really know either.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:384",
+   "text": "Then you shouldn't be leisurely chatting with me like this!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:385",
+   "text": "W-well... I was going to ask Maria for advice...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:386",
+   "text": "Captain, pull yourself together. Iris is waiting for your help.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:387",
+   "text": "Think about why Iris was always so attached to you.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:388",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:389",
+   "text": "Captain, please go to Iris. Hurry!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:390",
+   "text": "A-all right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:391",
+   "text": "Hmm... I got scolded, didn't I.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:392",
+   "text": "There's a new member who joined the Flower Division, named Orihime...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:393",
+   "text": "She won't listen to me, though, and I'm having a hard time with her.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:394",
+   "text": "I haven't met this new recruit, Orihime, so I can't really say...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:395",
+   "text": "If the Captain's feelings reach the Flower Division, she'll open up.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:396",
+   "text": "Captain, have confidence. You can do it, I'm sure.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:397",
+   "text": "...All right. I'll try patiently.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:398",
+   "text": "Then I'll excuse myself now.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:399",
+   "text": "It's morning on my end... good night, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:400",
+   "text": "I said that, but... it'll probably be hard.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:401",
+   "text": "No... it's nothing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:402",
+   "text": "...Are you really? You aren't trying to spare me worry, are you?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:403",
+   "text": "No, I'm fine. Don't worry about me, Maria. Do your best over in America.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:404",
+   "text": "...I see. Understood.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:405",
+   "text": "Then I'll excuse myself now.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:406",
+   "text": "It's morning on my end... good night, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:407",
+   "text": "I don't want to worry Maria...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:408",
+   "text": "I'll solve the Iris problem myself.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:409",
+   "text": "...Hello.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:410",
+   "text": "Maria? It's Ogami.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:411",
+   "text": "Captain! You haven't gone looking for Iris yet?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:412",
+   "text": "Don't worry about me, hurry and go to her!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:413",
+   "text": "A-all right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:414",
+   "text": "Looks like I'd better go look for her right away...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:415",
+   "text": "Maria won't answer, huh.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:416",
+   "text": "Well, it can't be helped. I'll give up.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:417",
+   "text": "Maria's not answering.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:418",
+   "text": "She said it's morning over there, so maybe she went out for breakfast.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:419",
+   "text": "Good evening. It's time for Capital News.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:420",
+   "text": "Around noon today, a Mashou Kihei appeared at crowded Uguisudani...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred; unknown term 魔操機兵 transliterated"
+  },
+  {
+   "id": "SK0206.BIN:421",
+   "text": "The dispatched Imperial Assault Force ended up in combat with them.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:422",
+   "text": "Sightseers who came to see the wisteria were there at the time.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:423",
+   "text": "Now, please listen to comments from witnesses to the Mashou Kihei.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:424",
+   "text": "I was enjoying flowers and sake when those guys popped up.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed witness in broadcast, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:425",
+   "text": "Totally sobered me right up! What're you gonna do about it?!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed witness in broadcast, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:426",
+   "text": "...That was the voice of the citizens' anger.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:427",
+   "text": "The Imperial Assault Force, sent out on the Shougeimaru, put it down...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred; unknown term 翔鯨丸 transliterated"
+  },
+  {
+   "id": "SK0206.BIN:428",
+   "text": "It was settled without a single casualty.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:429",
+   "text": "In last month's battle in Ginza, one special spirit armor was seen, but...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:430",
+   "text": "Another spirit armor like this one was reported at Uguisudani.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:431",
+   "text": "The Ministry of Communications began airmail to Osaka and Fukuoka.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:432",
+   "text": "Airmail promises faster letters from afar, raising hopes, but...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:433",
+   "text": "Fares are very high, so mostly ministries and zaibatsu use it.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:434",
+   "text": "Air travel, the transport of the next era, will take time before it is in common use.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:435",
+   "text": "Finally, here is this week's weather forecast.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:436",
+   "text": "High pressure over the Sea of Japan will bring clear early-summer skies.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:437",
+   "text": "However, due to the impact of today's Mashou Kihei attack...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred; OCR 裝 likely 襲 (attack); unknown term 魔操機兵 transliterated"
+  },
+  {
+   "id": "SK0206.BIN:438",
+   "text": "Tourist traffic to sightseeing spots may slow down somewhat.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:439",
+   "text": "That was Capital News, presented by Capital Daily.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:440",
+   "text": "Today's broadcast has now ended. Please look forward to tomorrow's broadcast.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed broadcast announcer, speaker inferred"
+  },
+  {
+   "id": "SK0206.BIN:441",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:442",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:443",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:444",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:445",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:446",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:447",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:448",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0206.BIN:449",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  }
+ ]
+}

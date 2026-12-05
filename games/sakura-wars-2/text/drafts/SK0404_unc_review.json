@@ -1,0 +1,19 @@
+{
+ "file": "SAKURA1/SK0404.BIN",
+ "rows": [
+  {
+   "id": "SK0404.BIN:4",
+   "text": "Indeed. That old geezer is me, Navy Minister Yamaguchi Kazutoyo.",
+   "speaker": "Yamaguchi",
+   "note": "UNCERTAIN: the reading of 山口和豊 (Kazutoyo) is taken from the kanji; one other bank has 'Toyokazu'; furigana or audio would settle it",
+   "reason": "unresolvable: name reading needs audio or a furigana source"
+  },
+  {
+   "id": "SK0404.BIN:17",
+   "text": "Th-that means... could it be...?",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: code 7 = Orihime; the reactions 17-20 go Orihime, Kanna, Sumire, Iris in portrait-code order"
+  }
+ ]
+}

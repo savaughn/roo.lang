@@ -1,0 +1,3190 @@
+{
+ "format": "roo-translation-batch",
+ "version": 1,
+ "sourceId": "59b7fdb48784a510c5227dd1f3f3ef8c1172c7b00e692ade0d7ffb7ae44e0e29",
+ "file": "SAKURA1/SKCM04.BIN",
+ "rows": [
+  {
+   "id": "SKCM04.BIN:0",
+   "original": "",
+   "text": "Well... who should I contact?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 0,
+   "glyphs": "000b 000c 000d 000d/000e 000f 0010 0011 0012 0013 0014 0015 0016 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:1",
+   "original": "",
+   "text": "...Oh, no! It's already past four!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 1,
+   "glyphs": "000d 000d 0019 001a 001b/001c 0016 001d 001e 001c 001f 0020 0021 0010 0016/0004 0022 0023 0024 0025 000c 0026 001b",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     4
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:2",
+   "original": "",
+   "text": "Kohran's waiting in her room! I have to hurry!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 2,
+   "glyphs": "0027 0028 0029 001e 002a 002b 002c/002d 001a 000c 0026 001d 002e 001a 002f 001b/0030 001c 002c 0031 0016 0017 001c 0032 0033",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     4
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:3",
+   "original": "",
+   "text": "Kohran just got back to the theater, didn't she...?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 3,
+   "glyphs": "0027 0028 0034 001e 000b 001a 0035/0036 0037 0010 0038 001a 000c 0035 002f 001d 002e 001a 0039 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:4",
+   "original": "",
+   "text": "Now I can talk to Kohran face to face, too.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 4,
+   "glyphs": "000f 003a 0016 003b 0034 001e 0027 0028 0032 003c/003d 0016 0010 003e 003f 0026 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:5",
+   "original": "",
+   "text": "Kanna returned to the theater last month, so I don't need to radio her.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 5,
+   "glyphs": "0040 0041 0042 0034 001e 0043 0044/0036 0037 0010 0038 001a 000c 0035 002f 0016 003b/003c 0015 0011 0012 0024 0026 0045 0046 0034 0017 001c 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:6",
+   "original": "",
+   "text": "Sumire has already returned to the theater, too.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 6,
+   "glyphs": "0024 0047 003a 0048 001d 0034 001e 003c 0015/0036 0037 0010 0049 001a 000c 0035 000c 001c 0026 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:7",
+   "original": "",
+   "text": "Still... Sumire's radio call last month really surprised me.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 7,
+   "glyphs": "004a 003a 0010 0013 000c 003c 000d 000d/0043 0044 0020 0024 0047 003a 0048 001d 0020 0011 0012 0010 0034/004b 0016 000b 003a 002f 0017 0019 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:8",
+   "original": "",
+   "text": "Yes, this is Maria Tachibana.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 8,
+   "glyphs": "0034 001c 001e/004c 004d 004e 004f 0050 0051 0052 0042 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     3,
+     0,
+     0
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:9",
+   "original": "",
+   "text": "Hey, Maria.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 9,
+   "glyphs": "0053 0019 001e 004c 004d 004e 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:10",
+   "original": "",
+   "text": "Captain... It's been a long time.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 10,
+   "glyphs": "0054 0055 000d 000d/0056 0057 000b 0013 0058 0059 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     3,
+     0,
+     2
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:11",
+   "original": "",
+   "text": "Captain. I'm on a ship heading to Japan right now.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 11,
+   "glyphs": "0054 0055 0018 005a 0034 005b 001e/005c 005d 0010 005e 0016 0015 005f 0020 0060 0010 001c 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     3,
+     0,
+     2
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:12",
+   "original": "",
+   "text": "If all goes well, I should reach the capital tomorrow.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 12,
+   "glyphs": "000f 0020 0061 0061 002c 0031 0039 0062 001e/0063 005c 0010 0034 001e 0036 0064 0010/0065 0048 0032 0066 001c 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     3,
+     0,
+     2
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:13",
+   "original": "",
+   "text": "I see... Maria, you're finally coming home.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 13,
+   "glyphs": "004a 0015 0016 000d 000d/004c 004d 004e 001e 001f 001c 0010/0038 001a 000c 0035 002f 001d 002e 0067 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     2
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:14",
+   "original": "",
+   "text": "Yes. I'm already looking forward to seeing everyone.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 14,
+   "glyphs": "0068 0068 0018/0047 001d 0017 0010 0069 0068 0026 0020 0029/005b 0016 003b 006a 0013 0047 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     3,
+     0,
+     2
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:15",
+   "original": "",
+   "text": "Well, I'm still on the ship, so I'll say goodbye for now.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 15,
+   "glyphs": "004a 003a 002c 0034 001e 0061 002e/005f 0020 0060 002c 0024 0016 003b 000d 000d/000f 003a 002c 001e 006b 006c 0013 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     3,
+     0,
+     2
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:16",
+   "original": "",
+   "text": "So Maria's coming back...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 16,
+   "glyphs": "004c 004d 004e 0029 001e/0038 001a 000c 0048 0026 0020 0016 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:17",
+   "original": "",
+   "text": "Now the Flower Division will finally be all together.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 17,
+   "glyphs": "000f 003a 002c 001e 001f 001c 0010/006d 006e 003c 006f 0070 0071 001c 002e 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:18",
+   "original": "",
+   "text": "...No response.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 18,
+   "glyphs": "000d 000d 0072 0073 0029 0017 001c 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     40,
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:19",
+   "original": "",
+   "text": "Well, I'll be able to talk to Maria directly soon. I'll be patient.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 19,
+   "glyphs": "0061 0019 001e 003c 0015 0074 0013 0013 002f 003b/004c 004d 004e 0032 0075 0076 001e 003e 003f 0026 001d 002e 0018/0077 004c 0041 0024 0026 0016 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     40,
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:20",
+   "original": "",
+   "text": "Good day. It's time for the Capital News.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 20,
+   "glyphs": "000f 001d 0010 0078 0034 0018/0036 0064 0079 007a 007b 007c 0020 0022 0021 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:21",
+   "original": "",
+   "text": "A month has passed since the Kokki-kai attacked the Kanzaki chairman's estate.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 21,
+   "glyphs": "007d 007e 007f 0080 0069 0055 0081 0010/0082 0083 0069 0029 0084 0085 0013 002f 0086 0087 0016 003b/0088 0089 0044 0029 002f 0078 0061 0013 002f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:22",
+   "original": "",
+   "text": "Why did the Kokki-kai appear at the Kanzaki estate...?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 22,
+   "glyphs": "0017 008a 001e 0082 0083 0069 0029 007d 007e 0081 0010/0085 008b 003a 002f 0020 0016 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:23",
+   "original": "",
+   "text": "Also, how the Imperial Assault Force deployed so fast... A mysterious case.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 23,
+   "glyphs": "0061 002f 001e 0036 008c 008d 008e 008f 0029/0017 008a 0090 0091 0010 0084 0092 002c 0035 002f 0020 0016 000d 000d/0093 0029 0094 001c 0086 0087 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:24",
+   "original": "",
+   "text": "The Capital Daily will keep following this case and report the details.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 24,
+   "glyphs": "0036 0064 005c 0095 002c 0034 001e 005b 0096 003c/000f 0020 0086 0087 0020 0097 0098 0023 0099 009a 0013 000c/0056 009b 0068 0024 0026 009c 009d 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:25",
+   "original": "",
+   "text": "Next, news related to the Kanzaki zaibatsu.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 25,
+   "glyphs": "0057 0035 001f 009e 0035 001e/007d 007e 009f 00a0 00a1 00a2 0020 0079 007a 007b 007c 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:26",
+   "original": "",
+   "text": "On the day of the Kokki-kai's attack, Miss Sumire, the Kanzaki daughter, and...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 26,
+   "glyphs": "0043 0020 0082 0083 0069 0010 0014 0026/007d 007e 0081 00a3 008e 0020 00a4 005c 001e 007d 007e 00a5 0020/00a6 00a7 00a8 001e 0024 0047 003a 00a9 0032 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:27",
+   "original": "",
+   "text": "...the son of Viscount Makihishi were found to be in marriage talks.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 27,
+   "glyphs": "00aa 00ab 00ac 00ad 0020 00a6 00ac 00a7 001e 0056 00ae 00af 0020/00b0 00b1 0029 00b2 0031 0060 002e 001a 002f 000f 0032 0029/00b3 0063 001c 002f 0013 0061 0013 002f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:28",
+   "original": "",
+   "text": "Miss Sumire later returned to the Imperial Opera Troupe for the summer show...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 28,
+   "glyphs": "0017 0056 001e 0024 0047 003a 00a9 0034/004a 0020 0096 001e 0036 008c 00b4 0037 008f 0010 00b5 0038 0013/00b6 00b7 00b8 0010 00b9 00ba 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:29",
+   "original": "",
+   "text": "...alongside star Miss Kirishima Kanna, she gave a wonderful performance.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 29,
+   "glyphs": "00bb 00b8 0020 00bc 00bd 0040 0041 0042 00a9 0032 0032 003c 0010/0024 0062 003b 0013 001c 00b8 00be 0023 00bf 00c0 0010/00c1 00c2 0013 000c 0048 003a 0061 0013 002f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:30",
+   "original": "",
+   "text": "This summer show also featured newcomer Miss Soletta Orihime...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 30,
+   "glyphs": "0017 0056 001e 000f 0020 00b6 00b7 00b8 0034/006d 006e 0020 00c3 00af 001e/00c4 00c5 00c6 0050 004f 00c7 00c8 00a9 0020 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:31",
+   "original": "",
+   "text": "It was her debut stage in Japan.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 31,
+   "glyphs": "005c 005d 0010 0056 0039 0026/00c9 00ca 007a 007b 0020 00cb 00cc 0010 0017 0059 0061 0013 002f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:32",
+   "original": "",
+   "text": "Her dazzling, authentic European staging has won many fans.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 32,
+   "glyphs": "005d 00ba 004f 00cd 007b 00ce 00c6 00cf 003d 000f 0047 0020/008d 00d0 0017 00cb 00cc 0034/0094 0048 0020 00bf 00c0 0023 00d1 00d2 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:33",
+   "original": "",
+   "text": "Already, calls are growing for the stage she will star in.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 33,
+   "glyphs": "0034 0053 0048 003c 00d3 00a8 0029 00bb 00b8 0024 0026 00cb 00cc 0023/002d 0078 00d4 00d5 00d6 0029/00d7 0061 001a 000c 001c 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:34",
+   "original": "",
+   "text": "Finally, here is this week's weather forecast.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 34,
+   "glyphs": "00d8 0096 0010 001e 005b 00d9 0020/00da 00db 009c 0095 0023 0056 00dc 0059 0013 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:35",
+   "original": "",
+   "text": "July has begun, and summer uniforms will soon be switched across the country.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 35,
+   "glyphs": "00dd 0034 0007 0044 0010 00de 0059/004a 0071 004a 0071 00df 008c 00e0 0010/00e1 00e2 0020 00e3 0029 0068 0020 00e4 00e5 002c 0024 0067 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:36",
+   "original": "",
+   "text": "Real summer is finally about to arrive in the capital.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 36,
+   "glyphs": "0036 0064 0010 003c 001c 0014 001c 0014/005d 00e6 00e0 0017 00b6 0029/00e7 003a 0014 0015 0032 0013 000c 001c 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:37",
+   "original": "",
+   "text": "Most of the Kanto region will be under high pressure, with some summer days.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 37,
+   "glyphs": "00a1 00e8 00df 00e9 0034 00ea 00eb 0013 002f 00d7 00db 00ec 0010/0056 0056 008b 003a 001e 0088 002a 002c 0034 00b6 005c 0023/00ed 00ee 0024 0026 003c 0020 0032 0066 008b 003a 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:38",
+   "original": "",
+   "text": "That was Capital News, presented by Capital Daily.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 38,
+   "glyphs": "00ef 00f0 001e 0036 0064 005c 0095 0020 00f1 00f2 0010 0014 0026/0036 0064 0079 007a 007b 007c 0023/0056 00dc 0059 001c 002f 0013 0061 0013 002f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:39",
+   "original": "",
+   "text": "Today's broadcast has now ended. Please look forward to tomorrow's broadcast.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 39,
+   "glyphs": "005d 005c 0020 00f3 00dc 0034 00f4 00d2 00f5 0013 0061 0013 002f 0018/0061 002f 001e 0063 005c 0020 00f3 00dc 0023/0056 006a 0013 0047 0048 002e 000b 001c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     42,
+     5,
+     48,
+     51,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:40",
+   "original": "",
+   "text": "A red shadow defies the capital's villains. His name: Shonen Red!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 40,
+   "glyphs": "fffc 0005 0036 0064 0010 00f6 00f7 0024 0026 00f8 00f9 002f 0078 0010 001e/00fa 00fb 0032 00fc 0078 005e 0016 0015 00fd 001c 00fe 0018/004a 0020 00ff 0034 0074 0100 00c5 00c6 0101 001b fffa 0076",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:41",
+   "original": "",
+   "text": "Shonen Red, a dashing hero of justice, fights on today for the capital's peace!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 41,
+   "glyphs": "fffc 0005 0074 0100 00c5 00c6 0101 0034 001e 0102 0103 0020/0104 0105 0106 002c 0019 0026 0018 005b 005c 003c 0036 0064 0020/0107 0108 0020 0109 0010 010a 001c 010b 0039 0026 0020 002e 001b fffa 0076",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:42",
+   "original": "",
+   "text": "Serial Radio Drama\nShonen Red\nThe Terror of the Mummy Man, Part Three",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 42,
+   "glyphs": "fffc 0005 00a2 010b 010c 010d 010e 0101 010c 004c/0074 0100 00c5 00c6 0101/010f 0110 0020 0111 0112 010c 0105 0113 004f 0114 0115 0116 fffa 0076",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:43",
+   "original": "",
+   "text": "Pursuing the mysterious Mummy Man, Shonen Red sneaks into the old mansion.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 43,
+   "glyphs": "fffc 0003 0093 0020 0111 0112 010c 0105 0023 0099 001a 000c 001e/0117 0118 002f 0119 011a 0020 0060 011b 0032 011c 00de 0024 0026/0074 0100 00c5 00c6 0101 002c 0024 0018 fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed-unchanged",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:44",
+   "original": "",
+   "text": "The inside of the building is a ruin, as if it hasn't been used for years.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 44,
+   "glyphs": "fffc 0003 011d 011e 0020 0060 0034 001e 0055 0100 011f 008b 003a 000c/001c 0017 001c 0016 0020 0014 0015 0010 001e/0120 003a 0121 000c 000c 001c 0061 0024 0018 fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:45",
+   "original": "",
+   "text": "The Mummy Man's footprints, coming and going, are plain on the dusty floor.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 45,
+   "glyphs": "fffc 0003 0122 000f 0059 0020 0123 003c 001a 002f 0124 0020 00f0 0010/0111 0112 010c 0105 0020 0084 00de 0059 0013 002f 0125 009a 0029/0034 001a 0035 0059 0032 0126 001a 000c 001c 0061 0024 0018 fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:46",
+   "original": "",
+   "text": "Following the footprints, Shonen Red goes down into the basement.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 46,
+   "glyphs": "fffc 0003 0125 009a 0023 0099 009a 0013 000c 001e/0127 0128 0129 011b 0032 012a 0059 000c 001c 0048/0074 0100 00c5 00c6 0101 0018 fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed-unchanged",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:47",
+   "original": "",
+   "text": "At the back of the basement was a large door with light leaking through it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 47,
+   "glyphs": "fffc 0003 0127 0128 0129 0020 012b 0010 001e/0063 0016 0059 0029 012c 003a 000c 001c 0026/012d 0035 0017 012e 0029 0019 0059 0061 0013 002f 0018 fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed-unchanged",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:48",
+   "original": "",
+   "text": "Inside stood the Mummy Man from before, and before him, an old man in a white coat.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 48,
+   "glyphs": "fffc 0003 002a 002b 0020 0060 0010 0034 001e 0043 0122 000e 0020/0111 0112 010c 0105 0032 001e 004a 0020 012f 0010/00fc 001a 000c 001c 0026 0130 00e3 0020 0131 00af 0018 fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed-unchanged",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:49",
+   "original": "",
+   "text": "\"Y-you are the genius scientist, Dr. Kurogane! Are you the culprit?\"",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 49,
+   "glyphs": "fffc 0003 0132 0019 001e 0019 0017 002f 0034 001e/0000 00da 0133 0134 0135 0136 001e 0082 0137 0138 0139 001b/0000 0019 0017 002f 0029 013a 00af 002c 0024 0016 013b 013c fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:50",
+   "original": "",
+   "text": "\"Fufufu... As expected of you, Shonen Red. But it ends here.\"",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 50,
+   "glyphs": "fffc 0003 0132 013d 013d 013d 013d 013d 000d 000d/0000 000b 0024 0029 0034 0074 0100 00c5 00c6 0101 013e 0018/0000 002e 0029 001e 000f 000f 0061 002c 002e 0014 013c fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:51",
+   "original": "",
+   "text": "Dr. Kurogane presses a button, and the floor under Shonen Red vanishes!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 51,
+   "glyphs": "fffc 0003 0082 0137 0138 0139 0029 013f 0050 0041 0023 0140 0024 0032 001e/0074 0100 00c5 00c6 0101 0020 0125 0141 0020 0124 0029 001e/000f 001f 008a 001d 0032 0142 0068 000c 0013 0061 001c 0061 0024 001b fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed-unchanged",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:52",
+   "original": "",
+   "text": "\"Oh no!\" Shonen Red plunges into the yawning darkness below.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 52,
+   "glyphs": "fffc 0003 0132 0013 001e 0013 0061 001a 002f 001b 013c/0143 001a 0016 0059 0032 0144 001c 002f 00f6 0145 0020 0060 011b/0146 0078 000c 001c 0048 0074 0100 00c5 00c6 0101 0018 fffa 005c",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:53",
+   "original": "",
+   "text": "What a turn of events! What becomes of Shonen Red, trapped by Dr. Kurogane?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 53,
+   "glyphs": "fffc 0003 0017 001d 0032 001c 0015 000f 0032 002c 0013 0147 0015 001b/0082 0137 0138 0139 0020 0148 0042 0010 0034 0061 001a 002f/0074 0100 00c5 00c6 0101 0020 0149 014a 0034 001c 0016 0010 014b fffa 0060",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed-unchanged",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:54",
+   "original": "",
+   "text": "Fight on, Shonen Red!\nGo, our Shonen Red! {FFFB:15}To be continued",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 54,
+   "glyphs": "fffc 0003 010a 0068 0074 0100 00c5 00c6 0101 0018/0029 001d 0062 003a 014c 003b 0020 0074 0100 00c5 00c6 0101 001b/0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 fffb 000f 001f 009e 0048 fffa 00b4",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "translationStatus": "agent-reviewed",
+   "speaker": "Radio"
+  },
+  {
+   "id": "SKCM04.BIN:55",
+   "original": "",
+   "text": "Go, our Shonen Red! Fight on, our Shonen Red! Look forward to next time!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 55,
+   "glyphs": "0031 0039 001e 013f 014d 003b 0020 0074 0100 00c5 00c6 0101 0033/010a 0068 001e 013f 014d 003b 0020 0074 0100 00c5 00c6 0101 0033/014e 0116 0020 014f 00f7 0023 0056 006a 0013 0047 0010 0033",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     51,
+     2,
+     54,
+     60,
+     4,
+     0
+    ]
+   },
+   "speaker": "Radio",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:56",
+   "original": "",
+   "text": "I'll be meeting Kohran soon, so I'd better wrap up here.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 56,
+   "glyphs": "0027 0028 0032 0020/002d 0078 0150 008b 003f 0020 0022 0021 003c 0019 0026 0013 000d 000d/000f 003a 0048 003b 001c 0010 0013 000c 0056 0048 0016 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:57",
+   "original": "",
+   "text": "...Oh, no! It's already past four!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 57,
+   "glyphs": "000d 000d 0019 001a 001b/001c 0016 001d 001e 001c 001f 0020 0021 0010 0016/0004 0022 0023 0024 0025 000c 0026 001b",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     960,
+     56,
+     57,
+     0,
+     4,
+     4
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:58",
+   "original": "",
+   "text": "Kohran's waiting in her room! I have to hurry!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 58,
+   "glyphs": "0027 0028 0029 001e 002a 002b 002c/002d 001a 000c 0026 001d 002e 001a 002f 001b/0030 001c 002c 0031 0016 0017 001c 0032 0033",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     960,
+     56,
+     57,
+     0,
+     4,
+     4
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:59",
+   "original": "",
+   "text": "Now... where should I go?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 59,
+   "glyphs": "000b 000c 000d 000d/000e 000f 0010 0031 000f 0015 0016 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     2,
+     0,
+     4,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:60",
+   "original": "",
+   "text": "Ah... Kohran's going to be angry with me, I bet.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 60,
+   "glyphs": "0019 0019 000d 000d/0027 0028 001e 0151 001a 000c 0026 002e 0071 0015 0017 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     6,
+     0,
+     4,
+     6
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:61",
+   "original": "",
+   "text": "Welcome to Pompadour Chikamatsu's fortunes... This is your fate.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 61,
+   "glyphs": "0152 0041 00cf 0101 0153 007b 0154 004f 0155 0156 0020/0149 006f 0157 0158 011b 0014 0015 000f 004a 000d 000d/000f 003a 0029 0019 0017 002f 0020 0149 014a 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "Chikamatsu",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:62",
+   "original": "",
+   "text": "Lucky color is pink. A fated encounter may bring good luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 62,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 015a 015b 0018/0149 014a 00e0 0017 0084 0069 001c 0029/015c 0149 0023 003c 002f 003b 0013 004a 0015 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     62,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:63",
+   "original": "",
+   "text": "Lucky color is purple. Luck is turning toward you, the savvy shopper.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 63,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 00cf 007b 015d 0154 0018/015e 001c 011e 00f0 015f 0017 0019 0017 002f 0010/0149 00db 0029 005e 001c 000c 0035 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     2,
+     63,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:64",
+   "original": "",
+   "text": "Lucky color is red. Only forward now. Take that first step boldly.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 64,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 00c5 00c6 0101 0018/005b 0034 012f 00b2 0019 0026 0020 0047 001e/0066 001c 0160 001a 000c 0114 0088 0161 0023 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     4,
+     64,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:65",
+   "original": "",
+   "text": "Lucky color is black. Choose a chic outfit for a different mood.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 65,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 0162 010c 00c6 014d 0018/0163 00c6 014d 0017 00e2 0164 0023 0165 001d 002c 001e/001c 001f 003c 0032 0166 001a 002f 0167 0168 00db 002c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     3,
+     65,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:66",
+   "original": "",
+   "text": "Lucky color is yellow. Don't overthink; trust your instincts today.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 66,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 0112 0169 00ce 007b 0018/016a 0068 016b 00d5 0014 0059 003c/005b 005c 0034 0075 016c 0023 012d 0160 0010 0013 000c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     5,
+     66,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:67",
+   "original": "",
+   "text": "Lucky color is green. Routine won't do; challenge yourself with ideas.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 67,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 016d 004d 007b 0041 0018/001c 001f 003c 0011 0059 002c 0034 016e 016f 001e/004e 0112 00c9 004e 0170 0171 002c 0051 0172 00c5 0041 010d 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     6,
+     67,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:68",
+   "original": "",
+   "text": "Lucky color is pink. Relax and take a nap to lift your luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 68,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 0173 0041 014d 0018/0019 0061 0059 0174 0023 0034 003b 0175 0010 001e/0056 0176 0177 0023 0024 0026 0032 0149 00db 005e 00f0 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     7,
+     68,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:69",
+   "original": "",
+   "text": "Lucky color is blue. Chatter may cost you luck. Be quiet now and then.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 69,
+   "glyphs": "010c 00c6 0159 0040 010c 007b 0034 0162 0154 007b 0018/0056 0013 0178 0179 0059 0034 0149 0023 017a 0024 0016 003c 001e/002f 0061 0010 0034 017b 0016 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     8,
+     69,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:70",
+   "original": "",
+   "text": "Lucky color is white. The people around you will surely lend a hand.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 70,
+   "glyphs": "010c 00c6 0159 007b 0040 010c 007b 0034 017c 0148 0112 017d 0018/0019 0017 002f 0020 017e 0059 0020 00af 002f 0078 0029/0035 001a 0032 015f 017f 0039 0013 000c 0048 003a 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     60,
+     0,
+     70,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:71",
+   "original": "",
+   "text": "Treasure new encounters, but don't neglect the friends you already have.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 71,
+   "glyphs": "00c3 0013 001c 0084 0069 001c 0023 012d 0160 0010 0018/002c 003c 001e 001c 0061 0061 002c 0020 001f 0035 0019 001c 0023/0056 0071 004a 0016 0010 0013 000c 0034 016e 016f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     73,
+     0,
+     74,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:72",
+   "original": "",
+   "text": "A great wall will appear before you. But a path will always open.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 72,
+   "glyphs": "0019 0017 002f 0020 012f 0010 012d 0035 0017 0180 0029/0019 003b 008b 003a 0061 0024 0018/002c 003c 001e 0045 0175 0181 0034 0144 0039 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     75,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:73",
+   "original": "",
+   "text": "The place closest to heaven is your lucky spot today. What you seek may turn up.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 73,
+   "glyphs": "00da 0010 0088 0182 0155 001c 00ba 0183 0029/005b 005c 0020 0019 0017 002f 0020 015c 0149 0020 0127 002c 0024 0018/0184 0013 003c 0020 003c 0047 001f 0016 0026 0034 0175 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     71,
+     1,
+     76,
+     0,
+     77,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:74",
+   "original": "",
+   "text": "Those closest to you may understand each other least. Time may resolve it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 74,
+   "glyphs": "003c 001a 0032 003c 0185 0155 0017 00af 0186 0139 0029/003c 001a 0032 003c 008b 0016 0059 0019 0068 0017 001c 0018/0022 0021 0029 0187 0188 0013 000c 0048 003a 0026 0016 003c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     78,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:75",
+   "original": "",
+   "text": "A bold move will bring luck. Act from the heart, not the head.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 75,
+   "glyphs": "0066 001c 0160 001a 002f 0031 0092 0029 0149 0023/0149 001d 002c 0035 0061 0024 0018/0189 002c 0034 0017 0048 018a 002c 0031 0092 0023 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     71,
+     2,
+     79,
+     0,
+     80,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:76",
+   "original": "",
+   "text": "A strong partner will appear to help you. Leaning on them is good luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 76,
+   "glyphs": "0019 0017 002f 0023 017f 0039 0026 018b 018c 001c/00cf 007b 017d 0042 007b 0029 0019 003b 008b 003a 0061 0024 0018/018d 001a 000c 0047 0026 0020 003c 018e 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     81,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:77",
+   "original": "",
+   "text": "Today you may meet someone who will shape your life. Be careful.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 77,
+   "glyphs": "005b 005c 0034 001e 0019 0017 002f 0020 0088 018f 0023/0190 0191 0024 0026 00af 0032 0020 0084 0069 001c 0029/0019 0059 0061 0024 0018 00db 0023 001f 0039 000c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     71,
+     3,
+     82,
+     0,
+     83,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:78",
+   "original": "",
+   "text": "Someone is looking to you for help. Treasure your kindness.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 78,
+   "glyphs": "0019 0017 002f 0010 0192 001c 0020 015f 0023/0193 0194 000c 001c 0026 00af 0029 001c 0061 0024 0018/0053 000b 0013 000b 0023 012d 0160 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     84,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:79",
+   "original": "",
+   "text": "A sign of water danger shows, but a bold act will draw in your luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 79,
+   "glyphs": "0195 0196 0020 0197 0029 0084 000c 001c 0061 0024 0029/0066 001c 0160 001a 002f 0031 0092 0029/0019 0017 002f 0020 0149 0023 0198 0035 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     88,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:80",
+   "original": "",
+   "text": "You never stop worrying. Why not clear your head among greenery?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 80,
+   "glyphs": "001c 0071 001c 0071 0032 00db 0199 019a 0020/019b 0068 0017 001c 0019 0017 002f 0018/019c 0020 0060 002c 00db 019d 019e 019f 0023 0013 000c 0034 013b",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     86,
+     1,
+     89,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:81",
+   "original": "",
+   "text": "Rest your body. Taking time to relax now and then matters too.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 81,
+   "glyphs": "01a0 0023 01a1 0194 0026 000f 0032 0023 012d 0160 0010 0018/0022 0010 0034 01a2 001a 0048 0059 0032 01a1 01a3 0023/0032 0026 0020 003c 012d 0160 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     86,
+     2,
+     90,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:82",
+   "original": "",
+   "text": "The quiet ones think things through deeply. Lend them a hand.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 82,
+   "glyphs": "01a4 01a5 0017 00af 0122 000e 001e 011e 0086 0023/01a6 0048 016a 0068 000c 001c 0026 003c 0020 002c 0024 0018/018b 0010 0017 001a 000c 0019 01a7 000c 0067 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     86,
+     71,
+     5,
+     91,
+     0,
+     92,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:83",
+   "original": "",
+   "text": "A big turning point for you. You may be betrayed by someone you trusted.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 83,
+   "glyphs": "0019 0017 002f 0010 012d 0035 0017 019e 01a8 0029 0018/0012 018d 0013 000c 001c 002f 00af 0010/01a9 0160 003b 003a 0026 0016 003c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     93,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:84",
+   "original": "",
+   "text": "People can always understand one another. Never give up.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 84,
+   "glyphs": "00af 0032 00af 0034 0045 0175 001e/008b 0016 0059 0019 0068 0026 003c 0020 002c 0024 0018/0188 0013 000c 0019 0035 003b 0194 0017 001c 002c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     71,
+     6,
+     94,
+     0,
+     95,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:85",
+   "original": "",
+   "text": "A sign of fire danger shows. Take care to avoid burns and the like.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 85,
+   "glyphs": "0019 0017 002f 0010 0034 01aa 0196 0020 0197 0029/002c 000c 001c 0061 0024 0018 0053 0039 000e 0017 000e 0010 0034/01ab 019d 0010 00db 0023 001f 0039 000c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     96,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:86",
+   "original": "",
+   "text": "Be honest about your feelings. They're sure to understand you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 86,
+   "glyphs": "01ac 0075 0010 00db 01ad 0078 0023 009b 0068 0061 0013 0147 0015 0018/0035 001a 0032 001e 0019 0017 002f 0020 000f 0032 0023/008b 0016 001a 000c 0048 003a 0026 0034 0175 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     71,
+     7,
+     97,
+     0,
+     98,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:87",
+   "original": "",
+   "text": "White snow will bring you and your lover closer. Go out on a snowy night.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 87,
+   "glyphs": "0130 001c 01ae 0029 0019 0017 002f 0032 01af 00af 0020/01b0 0023 01b1 01b2 0010 0024 0026 002c 0013 0147 0015 0018/01ae 0020 01b3 0010 0034 0056 002c 0016 0039 0023 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     99,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:88",
+   "original": "",
+   "text": "Keyword: \"wave.\" Go to the seaside today. A fated encounter may await.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 88,
+   "glyphs": "0159 007b 0148 007b 0101 0034 0132 01b4 013c/005b 005c 0034 01b5 01b6 0010 0056 002c 0016 0039 0023/0149 014a 00e0 0017 0084 0069 001c 0029 0019 0026 0016 003c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     104,
+     0,
+     107,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:89",
+   "original": "",
+   "text": "Independence and ambition are rising. Be passionate in love to win.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 89,
+   "glyphs": "01b7 00fc 018a 0053 01b8 018a 0029 018c 0061 0026 0149 00db 0018/01af 01b9 002c 0034 01ba 01bb 00e0 0010 0017 003a 0062/0170 01bc 0023 001f 0016 0194 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     105,
+     1,
+     108,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:90",
+   "original": "",
+   "text": "Study and work go smoothly. Holding ambitions actively raises your luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 90,
+   "glyphs": "01bd 018c 0053 01be 0086 003c 01bf 01c0 0010 00b2 0047 0061 0024 0018/01b8 018a 0023 0123 01c1 00e0 0010 01ad 001f 000f 0032 0029 001e/0149 00db 0020 00f0 01c2 0010 001f 0017 0029 0059 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     105,
+     2,
+     109,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:91",
+   "original": "",
+   "text": "This week your money luck runs toward overspending. When in doubt, don't buy.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 91,
+   "glyphs": "005b 00d9 0020 0137 0149 0034 01c3 01c4 00db 01c5 0018/01c6 001a 002f 003b 015e 008b 0017 001c 000f 0032 0023/018a 0029 0039 0061 0013 0147 0015 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     105,
+     3,
+     110,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:92",
+   "original": "",
+   "text": "Watch what you eat. Avoid cold foods as much as you can.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 92,
+   "glyphs": "01c7 0179 011e 0010 00db 0023 001f 0039 000c 0018/01a0 0023 01c8 0053 0024 003c 0020 0034/0017 0026 0179 0048 000b 0039 0026 0014 0015 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     105,
+     4,
+     111,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:93",
+   "original": "",
+   "text": "Luck peaks this month, and love luck is strong this week. Act boldly!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 93,
+   "glyphs": "005b 0044 0034 001e 0149 00db 0034 00d8 00d7 01c9 0018/01ca 0010 005b 00d9 0034 01af 01b9 0149 0029 019b 01cb 01c0 0018/0123 01c1 00e0 0017 0031 0092 0023 001b",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     105,
+     102,
+     1,
+     112,
+     0,
+     115,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:94",
+   "original": "",
+   "text": "Luck and success will come. Starting something new this week will bring luck too.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 94,
+   "glyphs": "015c 0149 0053 01cc 01cd 0029 0056 0032 0175 003a 0061 0024 0018/005b 00d9 0016 003b 00c3 0013 001c 000f 0032 0023/01ce 0194 0026 0020 003c 015c 0149 0023 01cf 0118 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     113,
+     1,
+     116,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:95",
+   "original": "",
+   "text": "Success and completion, the best fortune. Others will approve of you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 95,
+   "glyphs": "01cc 01cd 001e 01d0 01cc 0017 000e 00d8 00d7 0020 0149 006f 0018/017e 0168 0020 01d1 01cc 003c 01d2 003b 003a 001e/0066 001c 0011 0059 0020 01d3 0121 0010 0017 0059 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     113,
+     2,
+     117,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:96",
+   "original": "",
+   "text": "Now is the time to take on what you've hesitated over. Things will go your way.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 96,
+   "glyphs": "002f 0194 003b 001a 000c 001c 002f 000f 0032 0010/01d4 010a 0024 0026 0017 003b 005b 0018/0066 001c 000e 0056 0059 0010 0024 0024 0047 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     113,
+     3,
+     118,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:97",
+   "original": "",
+   "text": "Watch what you eat. Avoid cold foods as much as you can.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 97,
+   "glyphs": "01c7 0179 011e 0010 00db 0023 001f 0039 000c 0018/01a0 0023 01c8 0053 0024 003c 0020 0034/0017 0026 0179 0048 000b 0039 0026 0014 0015 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     113,
+     4,
+     119,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:98",
+   "original": "",
+   "text": "Love luck soars this month. Venus is at a good angle; someone wonderful is close.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 98,
+   "glyphs": "005b 0044 0034 01af 01b9 0149 0029 0030 00f0 01c2 0018/01b9 0020 01d5 004f 0137 01d5 0029 001c 001c 01d6 01d7 001e/01ac 01d8 0017 00af 0034 0019 0017 002f 0020 0185 0155 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     113,
+     102,
+     2,
+     120,
+     0,
+     123,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:99",
+   "original": "",
+   "text": "A chance will come again. Signs of rekindling with a former lover or friend.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 99,
+   "glyphs": "01d9 0118 0051 0172 0041 007c 0029 0056 0032 0175 003a 0061 0024 0018/01da 003a 002f 01af 00af 0053 01db 00eb 0032 00b5 00b0 0020/00f6 01dc 0029 002c 000c 001c 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     121,
+     1,
+     124,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:100",
+   "original": "",
+   "text": "If you act boldly this week, others will take notice. A new development may come.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 100,
+   "glyphs": "005b 00d9 001e 0123 01c1 00e0 0010 0031 0092 0024 0026 0032/017e 0168 0010 0088 01dd 01de 0016 003a 0061 0024 0018/00c3 0013 001c 01df 0144 0029 0047 003b 003a 004a 0015 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     121,
+     2,
+     125,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:101",
+   "original": "",
+   "text": "A sign of unexpected income. Your interests widen, so watch your spending too.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 101,
+   "glyphs": "01e0 0022 01e1 00de 0020 009c 016c 0029 0018/01e2 01c5 0020 01e3 0029 01e4 0029 0026 0022 01e5 001e/0084 01c4 0010 003c 00db 0023 001f 0039 000c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     121,
+     3,
+     126,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:102",
+   "original": "",
+   "text": "A sign that you'll bump your little toe on a chest. Be careful.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 102,
+   "glyphs": "0125 0020 01e6 0157 0023 0050 0041 007c 0010/0058 001f 0039 0026 0197 0029 002c 000c 001c 0061 0024 0018/00db 0023 001f 0039 000c 0048 002e 000b 001c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     121,
+     4,
+     127,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:103",
+   "original": "",
+   "text": "If you have a crush, go for it! The trick: after pushing, pull back a little.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 103,
+   "glyphs": "01e7 0066 001c 0060 0017 003b 004e 0050 00c6 014d 0023 001b/0140 0013 002f 0096 001e 0078 0147 001a 0032 002e 0039/01e8 001c 000c 0047 0026 0020 0029 01e9 01ea 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     121,
+     102,
+     3,
+     128,
+     0,
+     131,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:104",
+   "original": "",
+   "text": "Choose carefully. Giving in to a dangerous temptation on the spot may bring regret.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 104,
+   "glyphs": "0165 01eb 0034 001e 01ec 007f 0010 0018/004a 0020 00ba 002c 01ed 01ee 0017 01ef 01f0 0010 01f1 0026 0032/0096 01f2 0023 0024 0026 000f 0032 003c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     129,
+     1,
+     132,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:105",
+   "original": "",
+   "text": "Circumstances change easily now. Hold back on rash moves and respond with caution.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 105,
+   "glyphs": "01f3 01f4 0029 01f5 01f6 0013 0053 0024 001c 0022 01e5 0018/01f7 0034 0175 0047 0017 0031 0092 0034 01f8 0068 000c/01ec 007f 0010 01f9 0072 0013 0061 0013 0147 0015 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     129,
+     2,
+     133,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:106",
+   "original": "",
+   "text": "Being too eager may come to nothing. Reviewing yourself once is also good luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 106,
+   "glyphs": "0019 0061 0059 0123 01c1 00e0 0010 0024 0026 0032 001e/01fa 0061 008b 0059 0010 00f4 008b 0026 0016 003c 0018/0088 01d7 001e 01fb 019d 0023 01fc 0075 0024 0020 003c 018e 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     129,
+     3,
+     134,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:107",
+   "original": "",
+   "text": "Toward the weekend your health gradually improves. But don't stay up late.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 107,
+   "glyphs": "00d9 01fd 0010 0016 0039 000c 001e 01a0 01c0 0034/01fe 01ff 0010 01cb 01c0 0010 0017 0059 0061 0024 0018/002c 003c 001e 01b3 0200 0016 0013 0034 016e 016f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     129,
+     4,
+     135,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:108",
+   "original": "",
+   "text": "Your \"sincerity\" shines now. Value caution and love will head in a good direction.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 108,
+   "glyphs": "0019 0017 002f 0020 0132 0201 0202 000b 013c 0029 0203 0026 0022 0018/01ec 007f 000b 0023 012d 0160 0010 0024 003a 0062 001e/0035 001a 0032 01af 01b9 0034 001c 001c 0204 005e 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     129,
+     102,
+     4,
+     136,
+     0,
+     139,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:109",
+   "original": "",
+   "text": "By serving others and giving advice, you'll become someone people rely on.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 109,
+   "glyphs": "00af 0020 002f 0194 0010 0205 0048 0013 002f 0059 001e/004e 0101 0052 0112 007c 0023 0024 0026 000f 0032 002c 001e/018d 0059 0010 000b 003a 0026 0206 0207 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     137,
+     1,
+     140,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:110",
+   "original": "",
+   "text": "Doubts and misunderstandings clear; luck slowly turns. Stay careful for now.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 110,
+   "glyphs": "01c6 001c 0029 0142 0068 001e 0208 0187 0029 0187 0039 001e/01fe 01ff 0010 0149 006f 0029 01cb 019e 0013 0061 0024 0018/001c 0061 0034 0061 002e 01ec 007f 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     137,
+     2,
+     141,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:111",
+   "original": "",
+   "text": "Hold your ground rather than push forward. Carelessness and conceit lead to failure.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 111,
+   "glyphs": "012f 00b2 0014 0059 003c 001e 0085 01f3 0209 01ad 0023 0018/01f7 020a 000b 0053 0015 020b 020c 003a 0034/006b 020d 0020 003c 0032 0010 0017 0059 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     137,
+     3,
+     142,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:112",
+   "original": "",
+   "text": "Saving is wise. By month's end you'll surely find what you want.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 112,
+   "glyphs": "020e 0137 0029 020f 014a 0018/005b 0044 01fd 0010 0034 0210 0013 001c 003c 0020 0029/0035 001a 0032 0047 001f 0016 0059 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     137,
+     4,
+     143,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:113",
+   "original": "",
+   "text": "You'll meet many people, but romance may not develop. Don't rush this week.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 113,
+   "glyphs": "0084 0069 001c 0034 0094 0048 0019 0059 0061 0024 0029 001e/01af 01b9 0061 002c 0034 00ea 01df 0013 0017 001c 0016 003c 0018/005b 00d9 0034 0019 003f 003b 0175 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     137,
+     102,
+     5,
+     144,
+     0,
+     147,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:114",
+   "original": "",
+   "text": "Signs of losing confidence... Not moving on your own keeps your luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 114,
+   "glyphs": "01fb 0012 0211 006b 0020 00f6 01dc 0029 000d 000d/01fb 019d 0016 003b 0034 0092 0016 0017 001c 0020 003c/0149 00db 0023 017a 000b 0017 001c 015f 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     145,
+     1,
+     148,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:115",
+   "original": "",
+   "text": "Don't rush. Take a settled, unbothered attitude and ride the flow of time.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 115,
+   "glyphs": "000f 0020 0022 01e5 0034 0212 003b 0175 001e/0213 0075 0026 0214 003b 001c 0020 00db 01ad 0078 002c/0022 0020 0215 003a 0010 01f1 0059 0061 0013 0147 0015 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     145,
+     2,
+     149,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:116",
+   "original": "",
+   "text": "Spend freely this week and it may come back doubled. Watch your spending.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 116,
+   "glyphs": "005b 00d9 001e 00db 012f 0014 0048 0056 0137 0023 011f 0015 0032/0216 0010 0017 001a 000c 0217 001a 000c 0048 0026 0016 003c 0018/002c 003c 001e 011f 001c 0181 0010 0034 0218 0219 0023 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     145,
+     3,
+     150,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:117",
+   "original": "",
+   "text": "Toward the weekend your health gradually improves. But don't stay up late.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 117,
+   "glyphs": "00d9 01fd 0010 0016 0039 000c 001e 01a0 01c0 0034/01fe 01ff 0010 01cb 01c0 0010 0017 0059 0061 0024 0018/002c 003c 001e 01b3 0200 0016 0013 0034 016e 016f 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     145,
+     4,
+     151,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:118",
+   "original": "",
+   "text": "Light talk draws popularity. Love luck rises, but keep to one person.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 118,
+   "glyphs": "0016 0071 0053 0016 0017 003e 0010 00af 00db 0034 021a 0060 0018/01af 01b9 0149 003c 00f0 01c2 0060 002c 0024 0029 001e/01cb 0035 0017 00af 0034 0088 00af 002e 0039 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     145,
+     102,
+     6,
+     152,
+     0,
+     155,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:119",
+   "original": "",
+   "text": "Stars draw you to changes of heart and mystery. Watch for love triangles.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 119,
+   "glyphs": "018a 01f5 008b 0059 0053 007d 021b 00e0 0017 003c 0020 0010/01e8 0016 003a 0026 01d5 0020 021c 0059 002c 0024 0018/0115 01d6 00a1 021d 0010 0218 0219 0013 000c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     153,
+     1,
+     156,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:120",
+   "original": "",
+   "text": "A secret may come out, you may lose trust, an unexpected pitfall...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 120,
+   "glyphs": "021b 01b2 0029 0062 003a 000c 0013 0061 001a 002f 0059 001e/0012 021e 0023 0017 0048 0013 002f 0059 001e/0219 021f 0017 0146 0032 0013 0220 0029 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     153,
+     2,
+     157,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:121",
+   "original": "",
+   "text": "Social expenses may pile up. Don't be stingy here; think of it as an investment.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 121,
+   "glyphs": "0221 0222 01c4 0029 0016 000b 0047 004a 0015 0018/000f 000f 0034 0223 0051 003b 0175 0010/0224 0225 0032 0066 001a 000c 0056 0035 0061 0013 0147 0015 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     153,
+     3,
+     158,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:122",
+   "original": "",
+   "text": "Watch for injuries and illness from carelessness. Small things can add up.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 122,
+   "glyphs": "0226 0218 0219 0016 003b 0048 0026 0223 0077 0053 0227 00db 0010/00db 0023 001f 0039 000c 0018 01e6 000b 0017 0123 0047 007f 0067 0029/012d 01f5 0017 000f 0032 0010 0017 0059 004a 0015 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     153,
+     4,
+     159,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:123",
+   "original": "",
+   "text": "You devote yourself to others. Your feelings reach them; just await a reply.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 123,
+   "glyphs": "0197 015f 0010 0205 0048 0013 000c 0013 0061 0015 0019 0017 002f 0018/0228 001c 0034 0011 003d 000c 001c 0061 0024 0016 003b 001e/0019 0032 0034 0217 0086 0023 002d 001f 002e 0039 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     153,
+     102,
+     7,
+     160,
+     0,
+     163,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:124",
+   "original": "",
+   "text": "Lack of experience may trip you up. Advice from an older person may open your luck.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 124,
+   "glyphs": "0229 022a 0226 0125 0016 003b 001f 0061 0175 0048 000f 0032 003c 0018/0100 00f0 0020 0057 0032 0016 003b 0020 004e 0101 0052 0112 007c 0029/0149 0023 0144 0048 0035 001a 0016 0039 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     161,
+     1,
+     164,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:125",
+   "original": "",
+   "text": "Luck is trending down... Humility and calm judgment will carry you through.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 125,
+   "glyphs": "0149 00db 0034 0128 012a 00db 01c5 0010 000d 000d/022b 022c 0017 022d 01d7 0032 01c8 017b 0017 00b3 022e 0029/01f1 0059 0160 0026 0152 0112 0041 017d 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     161,
+     2,
+     165,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:126",
+   "original": "",
+   "text": "Widen your range and you'll have more good company. Treasure small encounters.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 126,
+   "glyphs": "0031 0092 022f 0168 0023 01e4 01a7 000c 001e/0230 001c 00af 0032 0020 0231 0035 0150 001c 0029 0094 001c 0018/01e6 000b 0017 0084 0069 001c 0023 012d 0160 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     161,
+     3,
+     166,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:127",
+   "original": "",
+   "text": "Riding a bike along the riverbank may lead you into an interesting incident.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 127,
+   "glyphs": "01fb 019e 0232 0010 01f1 001a 000c 001e 0233 01b6 0023/0234 0026 0032 0056 003c 0013 0071 001c 0086 0087 0010/0084 0048 008b 0024 0016 003c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     161,
+     4,
+     167,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:128",
+   "original": "",
+   "text": "This week, you may meet your ideal person. Your favorite shop may be where you meet.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 128,
+   "glyphs": "005b 00d9 001e 0235 0228 0020 00af 0032 0020 0084 0069 001c 0029 0018/0019 0017 002f 0020 0031 0035 001f 0039 0020 0056 0236 0029/0084 0069 001c 0020 00ba 0183 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     161,
+     102,
+     8,
+     168,
+     0,
+     171,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:129",
+   "original": "",
+   "text": "Expect opposition. Don't be too stubborn; listen to others' opinions.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 129,
+   "glyphs": "017e 0168 0016 003b 0020 0237 01f9 0029 0094 001c 0016 003c 0018/0019 0061 0059 0077 0041 01e9 0010 0017 003b 0175 001e/0219 01fc 0010 0034 0238 0023 0239 0039 000c 0047 000c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     169,
+     1,
+     172,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:130",
+   "original": "",
+   "text": "Balanced relationships and sincere companionship will help you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 130,
+   "glyphs": "0052 010c 0041 007c 0020 0032 003a 002f 00a1 021d 0053/0061 003d 0194 0017 0231 0035 0150 001c 0016 002f 0029/0019 0017 002f 0020 015f 017f 0039 0010 0017 0059 0061 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     169,
+     2,
+     173,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:131",
+   "original": "",
+   "text": "If you act openly, outside interference may come in and it may end in nothing...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 131,
+   "glyphs": "011e 0086 0023 023a 00fc 001a 000c 0024 0026 0032 001e/017e 0168 0020 023b 0053 0059 0029 0034 001c 001a 000c/01fa 023c 0059 002c 00f4 008b 0026 0016 003c 000d 000d",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     169,
+     3,
+     174,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:132",
+   "original": "",
+   "text": "This week your money luck is trending down. When in doubt, don't buy.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 132,
+   "glyphs": "005b 00d9 0020 0137 0149 0034 0128 012a 00db 01c5 0018/01c6 001a 002f 003b 015e 008b 0017 001c 000f 0032 0023/000f 000f 0071 0029 0039 0061 0013 0147 0015 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     169,
+     4,
+     175,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:133",
+   "original": "",
+   "text": "A chance to bring you two closer. A museum or art gallery date is recommended.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 133,
+   "glyphs": "00ae 00af 0020 01b0 0023 00b2 01df 000b 003f 0026 01a8 0069 0029 0018/0138 011e 011a 0053 023d 023e 011a 0017 000e 001e 023f 00e0 0017/00ba 0183 002c 0020 00c9 007b 017d 003c 0056 0024 0024 0194 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     169,
+     102,
+     9,
+     176,
+     0,
+     179,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:134",
+   "original": "",
+   "text": "Energy overflows and you shine in any situation. In love, feelings are mutual.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 134,
+   "glyphs": "0169 0240 0154 0241 007b 0029 00df 0185 0016 003b 0019 0242 003a 001e/000e 001d 0017 00ba 0243 002c 003c 014f 00f7 002c 0035 0061 0024 0018/01af 01b9 0243 002c 0034 0197 0066 0197 01b9 0010 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     177,
+     1,
+     180,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:135",
+   "original": "",
+   "text": "Past efforts bear fruit. Work and relationships go smoothly.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 135,
+   "glyphs": "005b 0061 002c 0020 0244 018b 0029 0202 0059 001e/01be 0086 003c 00af 0021 00a1 021d 003c 01bf 01c0 0018/018a 0185 0032 003c 0010 0104 01c0 002c 0024 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     177,
+     2,
+     181,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:136",
+   "original": "",
+   "text": "Your luck peaks. You may go too far, so consideration for others also matters.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 136,
+   "glyphs": "0149 00db 0034 00d8 00d7 01c9 0018/0031 0035 0245 0025 0026 000f 0032 0029 0019 0026 0016 003c 0018/017e 0168 011b 0020 0066 001c 0053 0059 003c 012d 0160 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     177,
+     3,
+     182,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:137",
+   "original": "",
+   "text": "Watch your fingertips. A small injury may turn into something serious.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 137,
+   "glyphs": "0157 0043 0010 0218 0219 0013 000c 0018/0078 0147 001a 0032 0013 002f 0223 0077 0029/012d 01f5 0017 000f 0032 0010 0017 0026 0016 003c 0018",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     177,
+     4,
+     183,
+     53,
+     4,
+     0
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SKCM04.BIN:138",
+   "original": "",
+   "text": "...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SKCM04.BIN",
+   "record": 138,
+   "glyphs": "000d 0132 013c 0246 0247 0248 0249 004f 0018 001e 001b 013b 014b 0033 0000",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed"
+  }
+ ]
+}

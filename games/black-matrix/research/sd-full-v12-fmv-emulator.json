@@ -1,0 +1,236 @@
+{
+ "task": "sd-full-v12 FMV playback in the stock emulator (game decoder) and SAROO black-screen baseline",
+ "scope": "Emulator only. No hardware testing.",
+ "method": {
+  "swap": "v12-stock cooked image (materialize_stock_test.py with v12 pack); copy-on-write clone per clip with the OPENING.AVI ISO9660 directory record (extent LBA and size, both byte orders) repointed to the other clip. Scripts: build/black-matrix/fmv-emu/mkswap.py, runclip.sh, sheet.py, ctrl.py, run-saroo.sh. Stock backend, cart extram4, presses 18.7:start 33.7:start 46.7:a 61.7:a 85.7:start 105.7:start; clip plays at ~64-86 s.",
+  "size_note": "Directory size set to the real clip size; the game played ENDING clips (larger than OPENING) without error.",
+  "run_count": "about 20 ssrun runs (16 clip swaps + 1 CHAP03 probe, 1 JA ENDING_B control, 2 SAROO)"
+ },
+ "clips": {
+  "CHAP02": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Golgotha Prison"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP02",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP02/sheet.png"
+  },
+  "CHAP03": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Temple of the Sun"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP03",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP03/clip.png"
+  },
+  "CHAP04": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "City of Greed"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP04",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP04/clip.png"
+  },
+  "CHAP05": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Canaan, City of Gluttony"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP05",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP05/clip.png"
+  },
+  "CHAP06": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Beyond the Hills of Narcissus Tazetta..."
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP06",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP06/clip.png"
+  },
+  "CHAP07": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Cities of Two Equalities"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP07",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP07/clip.png"
+  },
+  "CHAP08": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Noah, Land of Slaves"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP08",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP08/clip.png"
+  },
+  "CHAP09": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Soul of Revival"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP09",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP09/clip.png"
+  },
+  "CHAP10": {
+   "plays": true,
+   "english_cards": [
+    "BLACK/MATRIX + Chapter N (English)",
+    "Road to the End... (Final Chapter)"
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "title fade-in frames (~5.2-5.6 s into clip) show the ORIGINAL JAPANESE title before English appears; present in the English AVI itself (ffmpeg decode of all 9 CHAP AVIs); seen on screen for CHAP05-10 at the 72 s sample, missed by the 1 s sampling for CHAP02-04",
+   "streaks_blocks_colour": "none",
+   "run_dir": "build/black-matrix/fmv-emu/run-CHAP10",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-CHAP10/clip.png"
+  },
+  "EPILOGUE": {
+   "plays": true,
+   "english_cards": [
+    "The Seven Virtues, the law of this world,",
+    "vanished along with the High Priest's soul,",
+    "and, just as Pope Japheth had said,",
+    "after the girl put on the last armor,",
+    "the world collapsed."
+   ],
+   "game_continues": "yes: book scene then Choose your master",
+   "defect": "vertical dark streaks under the card 'vanished along with the High Priest's soul,' (~72-73 s samples). Present in ffmpeg decode of the English AVI, absent in the original Japanese AVI, so an encode defect, not an emulator artefact. Mid-fade overlays of two cards are normal crossfades.",
+   "run_dir": "build/black-matrix/fmv-emu/run-EPILOGUE",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-EPILOGUE/clip.png"
+  },
+  "ENDING_A": {
+   "plays": "yes, but only ~18-20 s (about 68-86 s run time) of the 88-108 s clip, then the game cuts to the book scene / Choose your master",
+   "english_cards": [
+    "epilogue (title)",
+    "A-actually... (card ~82 s, replaces Japanese vertical text)"
+   ],
+   "game_continues": "yes",
+   "streaks_blocks_colour": "none seen at 2 s sampling; small \"! !\" glyphs ~76-80 s also appear in the Japanese control",
+   "truncation_control": "see ENDING_B control",
+   "run_dir": "build/black-matrix/fmv-emu/run-ENDING_A",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-ENDING_A/clip.png"
+  },
+  "ENDING_B": {
+   "plays": "yes, but only ~18-20 s (about 68-86 s run time) of the 88-108 s clip, then the game cuts to the book scene / Choose your master",
+   "english_cards": [
+    "epilogue (title)",
+    "A-actually... (card ~82 s, replaces Japanese vertical text)"
+   ],
+   "game_continues": "yes",
+   "streaks_blocks_colour": "none seen at 2 s sampling; small \"! !\" glyphs ~76-80 s also appear in the Japanese control",
+   "truncation_control": "Japanese original ENDING_B swapped into the same OPENING slot has the identical ~20 s timeline (run-ENDING_B-JA), so the cut comes from the OPENING-slot playback, not the English clips",
+   "run_dir": "build/black-matrix/fmv-emu/run-ENDING_B",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-ENDING_B/clip.png"
+  },
+  "ENDING_C": {
+   "plays": "yes, but only ~18-20 s (about 68-86 s run time) of the 88-108 s clip, then the game cuts to the book scene / Choose your master",
+   "english_cards": [
+    "epilogue (title)",
+    "A-actually... (card ~82 s, replaces Japanese vertical text)"
+   ],
+   "game_continues": "yes",
+   "streaks_blocks_colour": "none seen at 2 s sampling; small \"! !\" glyphs ~76-80 s also appear in the Japanese control",
+   "truncation_control": "see ENDING_B control",
+   "run_dir": "build/black-matrix/fmv-emu/run-ENDING_C",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-ENDING_C/clip.png"
+  },
+  "ENDING_D": {
+   "plays": "yes, but only ~18-20 s (about 68-86 s run time) of the 88-108 s clip, then the game cuts to the book scene / Choose your master",
+   "english_cards": [
+    "epilogue (title)",
+    "A-actually... (card ~82 s, replaces Japanese vertical text)"
+   ],
+   "game_continues": "yes",
+   "streaks_blocks_colour": "none seen at 2 s sampling; small \"! !\" glyphs ~76-80 s also appear in the Japanese control",
+   "truncation_control": "see ENDING_B control",
+   "run_dir": "build/black-matrix/fmv-emu/run-ENDING_D",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-ENDING_D/clip.png"
+  },
+  "ENDING_E": {
+   "plays": "yes, but only ~18-20 s (about 68-86 s run time) of the 88-108 s clip, then the game cuts to the book scene / Choose your master",
+   "english_cards": [
+    "epilogue (title)",
+    "A-actually... (card ~82 s, replaces Japanese vertical text)"
+   ],
+   "game_continues": "yes",
+   "streaks_blocks_colour": "none seen at 2 s sampling; small \"! !\" glyphs ~76-80 s also appear in the Japanese control",
+   "truncation_control": "see ENDING_B control",
+   "run_dir": "build/black-matrix/fmv-emu/run-ENDING_E",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-ENDING_E/clip.png"
+  },
+  "ENDING_F": {
+   "plays": "yes, but only ~18-20 s (about 68-86 s run time) of the 88-108 s clip, then the game cuts to the book scene / Choose your master",
+   "english_cards": [
+    "epilogue (title)",
+    "A-actually... (card ~82 s, replaces Japanese vertical text)"
+   ],
+   "game_continues": "yes",
+   "streaks_blocks_colour": "none seen at 2 s sampling; small \"! !\" glyphs ~76-80 s also appear in the Japanese control",
+   "truncation_control": "see ENDING_B control",
+   "run_dir": "build/black-matrix/fmv-emu/run-ENDING_F",
+   "contact_sheet": "build/black-matrix/fmv-emu/run-ENDING_F/clip.png"
+  }
+ },
+ "saroo_baseline": {
+  "japanese_original_no_eng": {
+   "dir": "build/black-matrix/fmv-emu/saroo-ja",
+   "black_from_s": 395,
+   "last_cd_command_s": 380.4
+  },
+  "v12_english_pack": {
+   "dir": "build/black-matrix/fmv-emu/saroo-en12",
+   "black_from_s": 395,
+   "last_cd_command_s": 380.4
+  },
+  "result": "Japanese original (no --eng) goes black at the same point as the v12 pack: frame hash changes at 394 s, all-black from 395 s to 520 s, same last CD event (380.4 s), same frame-hash timeline. Not caused by the English pack. The same presses on the stock backend continue (v12 cold stock run proceeds to 1766 s), so the stall is SAROO-backend specific. Root cause inside SAROO emulation (no CD activity after 380 s) was not diagnosed.",
+  "first_divergence_ja_vs_en": "none in black onset; screen contents differ only by language before then"
+ },
+ "defects_found": [
+  "Japanese title text remains in the fade-in frames of CHAP02-CHAP10 English AVIs (~5.2-5.6 s)",
+  "EPILOGUE English AVI has vertical streaks beneath the 'vanished along with the High Priest's soul,' card"
+ ],
+ "proves": [
+  "All 16 English clips (CHAP02-10, EPILOGUE, ENDING_A-F) are decoded and played by the game's own decoder from the v12 Track 2 extents in the stock emulator, with English cards, no block/colour corruption, and the game continuing afterwards",
+  "The two defects above are in the clip files (ffmpeg decode agrees)",
+  "SAROO black screen at ~394 s is identical with the original Japanese disc"
+ ],
+ "does_not_prove": [
+  "Playback at each clip's natural scenario trigger (played via an OPENING directory-record swap)",
+  "Full-length ending playback: only ~20 s of each ending played, and the Japanese control behaves the same",
+  "SAROO serving Track 2 FMAP sectors for other clips",
+  "Audio correctness (not listened to)",
+  "Hardware behaviour; no hardware was tested",
+  "Why SAROO emulation stalls"
+ ]
+}

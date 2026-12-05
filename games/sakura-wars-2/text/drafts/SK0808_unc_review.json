@@ -1,0 +1,19 @@
+{
+ "file": "SAKURA1/SK0808.BIN",
+ "rows": [
+  {
+   "id": "SK0808.BIN:60",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: original record is empty (no glyphs); \"...\" is a placeholder. Whether the game shows a beat here or the row should stay blank needs the running game, or the merge may leave text empty.",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK0808.BIN:118",
+   "text": "...",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: Japanese is a punctuation-only glyph-sample row, nothing to translate (recommend leaving untranslated at merge)"
+  }
+ ]
+}

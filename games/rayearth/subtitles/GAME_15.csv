@@ -1,2 +1,2 @@
 id,japanese,english,note,cue,start,end
-game15_001,ごめんね、ジムにお助けられなくて,I'm sorry I couldn't help.,"Tentative: both Japanese ASR passes returned the raw phrase shown, and independent English also heard “Jim.” The addressee/object is unresolved, so this draft omits an object. Compare with the matching US-game script; no human listening.",1,380,610
+game15_001,,I'm sorry I couldn't help.,"Tentative: both Japanese ASR passes returned the raw phrase shown, and independent English also heard “Jim.” The addressee/object is unresolved, so this draft omits an object. Compare with the matching US-game script; no human listening.",1,380,610

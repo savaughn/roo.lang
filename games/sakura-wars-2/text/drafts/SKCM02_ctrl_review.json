@@ -1,0 +1,40 @@
+{
+ "file": "SAKURA1/SKCM02.BIN",
+ "rows": [
+  {
+   "id": "SKCM02.BIN:261",
+   "text": "A red shadow defies the capital's lurking villains: Shonen Red!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: identical Japanese, identical English in all Shonen Red banks"
+  },
+  {
+   "id": "SKCM02.BIN:262",
+   "text": "Shonen Red, a gallant hero of justice, fights on today for the capital's peace!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: identical Japanese, identical English in all Shonen Red banks"
+  },
+  {
+   "id": "SKCM02.BIN:263",
+   "text": "Radio serial. Shonen Red: The Terror of the Mummy Man, Part One.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: title format matches SKCM05 (no line breaks)"
+  },
+  {
+   "id": "SKCM02.BIN:271",
+   "text": "\"Stop right there!\" With that cry, a bright red steam bike appeared.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: awkward sentence"
+  },
+  {
+   "id": "SKCM02.BIN:275",
+   "text": "Fight on, Shonen Red! Do your best, our Shonen Red!{FFFB:10} To be continued",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: identical sign-off wording in all mummy-man episodes"
+  }
+ ]
+}

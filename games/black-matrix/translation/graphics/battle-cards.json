@@ -1,0 +1,1228 @@
+{
+ "notes": "GRAPHIC.DAT SCR 175-224 battle intro cards. Text hides in palette groups 192-207 (chapter line+rule), 208-223 (title), 224-239 (condition, 利/条), 240-255 (勝/件, red); the game reveals them by rewriting colour RAM (stock emulator cp3660, CRAM bank 1). Japanese read by eye from the decoded cards rendered with the revealed palette. 208 and 217-224 are byte-identical placeholder cards (第8章 戦闘其の2). 207 keeps its English title BLACK MATRIX. Specs only; pixels rendered at build time by battle_cards.py.",
+ "style": {
+  "rule_rows": [
+   64
+  ],
+  "rule_min": 120,
+  "rule_from": 60,
+  "chapter": {
+   "region": [
+    16,
+    18,
+    245,
+    62
+   ],
+   "baseline": 55,
+   "gap": 8,
+   "big": {
+    "font": "Times New Roman Bold.ttf",
+    "sizes": [
+     34,
+     32,
+     30,
+     28,
+     26,
+     24
+    ]
+   },
+   "small": {
+    "font": "Times New Roman Bold.ttf",
+    "sizes": [
+     20,
+     19,
+     18,
+     17,
+     16,
+     15,
+     14
+    ],
+    "squeeze": [
+     1.0,
+     0.9,
+     0.8
+    ]
+   }
+  },
+  "title": {
+   "region": [
+    14,
+    72,
+    247,
+    134
+   ],
+   "font": "Times New Roman Bold.ttf",
+   "line_gap": 2,
+   "bracket_gap": 6,
+   "sizes": [
+    38,
+    36,
+    34,
+    32,
+    30,
+    28,
+    26,
+    24,
+    23,
+    22,
+    21,
+    20,
+    19,
+    18,
+    17,
+    16
+   ],
+   "squeeze": [
+    1.0,
+    0.9,
+    0.8
+   ]
+  },
+  "label": {
+   "region": [
+    24,
+    158,
+    100,
+    218
+   ],
+   "font": "Times New Roman Bold.ttf",
+   "text": [
+    "VICTORY",
+    "CONDITION"
+   ],
+   "groups": [
+    "label",
+    "text"
+   ],
+   "line_gap": 4,
+   "sizes": [
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10
+   ],
+   "squeeze": [
+    1.0,
+    0.9,
+    0.8,
+    0.7
+   ]
+  },
+  "condition": {
+   "region": [
+    104,
+    156,
+    226,
+    220
+   ],
+   "font": "Times New Roman Bold.ttf",
+   "line_gap": 2,
+   "sizes": [
+    30,
+    28,
+    26,
+    24,
+    22,
+    21,
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14
+   ],
+   "squeeze": [
+    1.0,
+    0.9,
+    0.8
+   ]
+  }
+ },
+ "members": [
+  {
+   "member": 175,
+   "source_sha256": "49b552cbbcdf552ebc4db55d2915fe2fa7ddd775676b63436290e81bd8d17c6f",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 2",
+    "battle": "Battle 2",
+    "title": [
+     "Escape"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 176,
+   "source_sha256": "c8dae1230d7b03c1acf1b348603b7c203c8cc031c5cdb906f3a287534b08e258",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 2",
+    "battle": "Battle 3",
+    "title": [
+     "Purgatory upon",
+     "Purgatory"
+    ],
+    "condition": [
+     "Defeat Charon",
+     "and all guards"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 177,
+   "source_sha256": "5d85b9fd89d002c9e55e9a611f54eca5d622373fb4bc9989af537bd988854581",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 3",
+    "battle": "Battle 1",
+    "title": [
+     "Infiltration"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 178,
+   "source_sha256": "6e26bd28943c420b4d7e7a8dde8efdee0e370372d21f8ee8703c4c221e642a14",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 3",
+    "battle": "Battle 2",
+    "title": [
+     "Who Is This",
+     "Fight For?"
+    ],
+    "condition": [
+     "Drive off the",
+     "Rogue Knight"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 179,
+   "source_sha256": "cd73713a7845425b66b42ec5a0e3ff3ba85a885081b3e2b0e6e01cd0eec3ead2",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 3",
+    "battle": "Battle 3",
+    "title": [
+     "The Angelus Order"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 180,
+   "source_sha256": "f5efa3a1d9205d50dffe6b5b7202015873887d299a6f5548c465135f6ba467bb",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 3",
+    "battle": "Battle 4",
+    "title": [
+     "Lovers' Rondo"
+    ],
+    "condition": [
+     "Drive off",
+     "Judas"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 181,
+   "source_sha256": "bbbc7e6318013d9ec4db8cf3b7c50fffcdb36d4a38f2be761c886e7b25cefefa",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 3",
+    "battle": "Battle 5",
+    "title": [
+     "Armor of the",
+     "Great Evil God"
+    ],
+    "condition": [
+     "Drive off",
+     "Judas"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 182,
+   "source_sha256": "75fe59508fea496697273de938eb06cf1ca439b2d98ebbdf58e56de73dd0a701",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 4",
+    "battle": "Battle 1",
+    "title": [
+     "Nostalgia Strikes"
+    ],
+    "condition": [
+     "Defeat all",
+     "the bandits"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 183,
+   "source_sha256": "99b23c6e59e2f5962720663ba7217ceb7bd0e428ad8da3571452c213d468d867",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 4",
+    "battle": "Battle 2",
+    "title": [
+     "Pandemonium",
+     "Delusion"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 184,
+   "source_sha256": "850d2a281a2766cec3884bc3d74274a438c2627be311cd02e7a993ff2da36f6a",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 4",
+    "battle": "Battle 3",
+    "title": [
+     "A Life Sold,",
+     "a Power Bought"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 185,
+   "source_sha256": "1afe757ce8b8d0d00a01f6a71ae46746a6801f7d5026c785e8545bcfe295fc5c",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 4",
+    "battle": "Battle 4",
+    "title": [
+     "Reunion"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 186,
+   "source_sha256": "c941f30a76b682f5445ea070f7ccab499f23a4c965be22a27c736189ab99cf63",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 4",
+    "battle": "Battle 5",
+    "title": [
+     "Power"
+    ],
+    "condition": [
+     "Drive off",
+     "Mammon"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 187,
+   "source_sha256": "e6083d4909c9f5ff69e649651af20099cdc8611033d9463e0d07d44cb111ea15",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 4",
+    "battle": "Battle 6",
+    "title": [
+     "Assault!!",
+     "The Inquisition"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 188,
+   "source_sha256": "e821a09ebc9e29bbff35ed84b0e56864c5bc9211dae5fff19c06060b0448d155",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 5",
+    "battle": "Battle 1",
+    "title": [
+     "Material"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 189,
+   "source_sha256": "ff333b4a9ff3770e56d975ec734847594d03160fdb63c554cf66de3e57104462",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 5",
+    "battle": "Battle 2",
+    "title": [
+     "A Table",
+     "Ringed with Lies"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 190,
+   "source_sha256": "6ef2f25f7f5738680565f3f4eb601741ab049755c717fef24dfce07c3a381738",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 5",
+    "battle": "Battle 3",
+    "title": [
+     "That Which Lurks"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 191,
+   "source_sha256": "c7e18b5109d070c5b38fb378494222acf764c8e702418f840c8404a6f715d1da",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 5",
+    "battle": "Battle 4",
+    "title": [
+     "Justice, Hypocrisy and",
+     "the Great Evil God's Armor"
+    ],
+    "condition": [
+     "Drive off",
+     "Baal"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 192,
+   "source_sha256": "24124bb8f2390acbe910fbd4a68a16feb9652832224644be0cf0b582719df50d",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 6",
+    "battle": "Battle 1",
+    "title": [
+     "The Re-Kill Squad"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 193,
+   "source_sha256": "688cb17b73864296b94fbd4165c9fbb8c6eb3bb8dfb06ab9ca76ee20e1e5e2fb",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 6",
+    "battle": "Battle 2",
+    "title": [
+     "Marco the Miracle",
+     "Boy Joins In"
+    ],
+    "condition": [
+     "Defeat all",
+     "Inquisitors"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 194,
+   "source_sha256": "2112cab9969e210d3c231547425fbfe415226a6c2255834c540b60226c019e12",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 6",
+    "battle": "Battle 3",
+    "title": [
+     "The Shape of a Thing",
+     "Called Friendship"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 195,
+   "source_sha256": "1900cbdc5b182956c6df4a2e39b09309aa75a0fa5687e531590a429423ee3dba",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 7",
+    "battle": "Battle 1",
+    "title": [
+     "A Fight for",
+     "Whose Sake?"
+    ],
+    "condition": [
+     "Drive off",
+     "Stan"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 196,
+   "source_sha256": "3e356ceab1cb2a7dd847002187f1ff12837481056e174c0c0c752be641ec79a2",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 7",
+    "battle": "Battle 2",
+    "title": [
+     "A Fight for",
+     "Whose Sake?"
+    ],
+    "condition": [
+     "Drive off",
+     "Belphe"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 197,
+   "source_sha256": "dcfc79ffd6871ecc1724fc07bb3cb61b9194cd7827950c3a60ece0a01a91b011",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 1",
+    "title": [
+     "One's Own",
+     "Enemy Is..."
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 198,
+   "source_sha256": "c1856f13a2577d7de9c3cbd39bcbc6ce8ded48259f29f5da7890ac0a1e8c3d79",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "White Wings"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 199,
+   "source_sha256": "aa184a087ce6c7158da9d71ac94bd433cb066bb42d10332fdb91efced2281393",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 3",
+    "title": [
+     "A Cheap Image"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 200,
+   "source_sha256": "09a9d2ffbae3f62e3381fb874dc7c4640519e028e471a082ffad7e659c7a379b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 4",
+    "title": [
+     "Souls with",
+     "Nowhere to Go"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 201,
+   "source_sha256": "62cf5b4f843b65b43b6961c49862c5a1ec1a59a347d4cd116e2296d89359e7ac",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 5",
+    "title": [
+     "Heaven, Hell"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 202,
+   "source_sha256": "da1191f547bf8e24684d559aa24d4f5dfbcdd602293f18dca2dc4aeb8ad07e4b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 9",
+    "battle": "Battle 1",
+    "title": [
+     "Rift"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 203,
+   "source_sha256": "05e419a82f2d2b61063f41b89162b9e59cdf1c3d53afcb2627848838f2e3a31d",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 9",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high (ノゾミ read as hope; tentative)"
+  },
+  {
+   "member": 204,
+   "source_sha256": "13e451bf4dc311cf8920e3db681a9ad0b6dad171dbcfde287dc68210299dbc3b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 9",
+    "battle": "Battle 3",
+    "title": [
+     "Unseen Light"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 205,
+   "source_sha256": "d2bf6eadfcbfdea67f6ddd0622d6a252309c97a68ed517e167a3004ac12fe87d",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 9",
+    "battle": "Battle 4",
+    "title": [
+     "Fierce Battle",
+     "at Diabolos"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 206,
+   "source_sha256": "b5b2ff073e566f83f41ae73c35fcc672c3020c441e4898c75bd656e9333627b6",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 10",
+    "battle": "Battle 1",
+    "title": [
+     "Genesis War"
+    ],
+    "condition": [
+     "Defeat all",
+     "enemies"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 207,
+   "source_sha256": "ae3d7f4ed7c421c08eba8e3bff2e90267e367b9d768884cd1df2fc0cc42210c4",
+   "japanese": {
+    "chapter": "",
+    "title": "BLACK MATRIX",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 10",
+    "battle": "Final Battle",
+    "title": null,
+    "condition": [
+     "Destroy all",
+     "the seals"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 208,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 209,
+   "source_sha256": "729aec79b4471e41f176b40cbfdb7ffbff7d17c7a16b17c50088d53b57842ce1",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 3",
+    "battle": "Free Battle",
+    "title": [
+     "In the Town",
+     "of Ribeira"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy leader"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 210,
+   "source_sha256": "bd36e928ac6c9bbd6f4b7384b2d14a78c305c395be43dc1f61bff15f92ca354c",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 4",
+    "battle": "Free Battle",
+    "title": [
+     "In the Town",
+     "of Pandemonium"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy leader"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 211,
+   "source_sha256": "a8316a39c9780e00f52c7f36a79fe50940193bb384b1719008b42a9bf2246cb4",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 5",
+    "battle": "Free Battle",
+    "title": [
+     "In the Town",
+     "of Canaan"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy leader"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 212,
+   "source_sha256": "efbcf93a605520289ec0f1780d023175552a0cb39af545e35eb06d4c1e0ef00f",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 6",
+    "battle": "Free Battle",
+    "title": [
+     "In the Town",
+     "of Begild"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy leader"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 213,
+   "source_sha256": "68752bf4b2064321b45b5959f97bcc0bd127de8a885a7a8df7b3b9eac1839601",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 7",
+    "battle": "Free Battle",
+    "title": [
+     "In the Town",
+     "of Sodom"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy leader"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 214,
+   "source_sha256": "234c677d425289e3e3db00c471e4e04cec3c66132dbd65e3a64f0d0e7dff0676",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 7",
+    "battle": "Free Battle",
+    "title": [
+     "In the Town",
+     "of Gomorrah"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy leader"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 215,
+   "source_sha256": "5786bc181c5cbcf06a6346f1bfef08261fa95d6d36727d749c3335cb325b5e06",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Free Battle",
+    "title": [
+     "Aboard Noah's Ark"
+    ],
+    "condition": [
+     "Defeat the boss",
+     "(demon)"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 216,
+   "source_sha256": "23d1cb6376e5f94804c5dcdd1136eafc997335c591934847064a58fd3f047cfd",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 9",
+    "battle": "Free Battle",
+    "title": [
+     "At Diabolos"
+    ],
+    "condition": [
+     "Defeat the boss",
+     "(demon)"
+    ]
+   },
+   "reading_confidence": "high"
+  },
+  {
+   "member": 217,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 218,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 219,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 220,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 221,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 222,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 223,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  },
+  {
+   "member": 224,
+   "source_sha256": "a9ce0f7f69cf2a2af64189fbb20767281b0f8601076b791ddc1b31f044dec74b",
+   "japanese": {
+    "chapter": "",
+    "title": "",
+    "condition": ""
+   },
+   "english": {
+    "chapter": "Chapter 8",
+    "battle": "Battle 2",
+    "title": [
+     "A World Where",
+     "Hope Never Fades"
+    ],
+    "condition": [
+     "Defeat the",
+     "enemy boss"
+    ]
+   },
+   "reading_confidence": "high (identical placeholder cards)"
+  }
+ ]
+}

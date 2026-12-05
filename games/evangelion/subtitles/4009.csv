@@ -1,0 +1,13 @@
+id,japanese,english,note,cue,start,end
+4009_01,,We waited so long for|the school festival!,"ASR-assisted Japanese; clear one-pass phrase. English draft, not audio-reviewed.",4009,552,1560
+4009_02,,The Earth Defense Band's|debut!,ASR-assisted Japanese; 「殺走」 is likely misrecognized promo wording and the descriptor is unresolved. Translation-mode pass only confirms a band debut.,4009,1728,3108
+4009_03,,What? Ikari lost his|memory?,"ASR renders the spoken name as 「怒り」; independent translation-mode pass says Ikari. Likely the name 碇, but kanji not verified.",4009,3132,4056
+4009_04,,Who cares? It doesn't|matter!,One-pass ASR misses the beginning of this Kansai-style reply; translation-mode pass suggests 「そんなもん、関係あらへん」. English is provisional.,4009,4236,5340
+4009_05,,We have to unleash our|passion right here!,Uncertain Kansai phrase at the end: ASR gives 「ぶつけんでドライすんねん」; probable rhetorical 「ぶつけんでどうすんねん」. Translation-mode output disagrees. Provisional English.,4009,5496,7452
+4009_06,,Let's brighten Ikari's|dark personality for once!,"ASR gives 「怒り」; likely the spoken name Ikari, but kanji is unverified. English draft.",4009,7548,9648
+4009_07,,We need someone who|gets the jokes!,ASR-assisted Japanese; English draft. Translation-mode pass differs slightly but supports the gist.,4009,9852,10932
+4009_08,,"Hey, hey, I'm not|in the band!",Uncertain: Japanese ASR hears 「オーライバンド」 while translation-mode pass suggests 「俺、バンドとちゃう」 (“I’m not in the band”). Keep as provisional pending audio review.,4009,11028,11868
+4009_09,,"Toji's the vocalist,|isn't he?","Uncertain proper name: ASR writes 「当時」, which may be Toji; translation-mode output also points to a vocalist but is not reliable for the name. Draft only.",4009,12012,12924
+4009_10,,Then who's gonna sing?!,ASR-assisted Kansai-style Japanese; English draft.,4009,12924,13872
+4009_11,,Next time: the Earth|Defense Band forms!,"ASR-assisted promo narration; English draft. Translation-mode pass was less specific, but the Japanese pass contains 「結成」.",4009,13920,15600
+4009_12,,I'll study hard!,ASR-assisted Japanese; translation-mode pass agrees on 「study」. Context may imply practice; English remains a draft.,4009,15732,16272

@@ -1,0 +1,99 @@
+[
+  {
+    "member": 6,
+    "offset": 1328,
+    "japanese": "",
+    "english_lines": [
+      "I thought you'd",
+      "never wake up!"
+    ],
+    "notes": "Raster reading is clear. Compact wording preserves the fear that you might not wake; the subject's thought is implicit in the scene. Fits native spans of 16 and 6 cells.",
+    "source_sha256": "d16a062339406fb49eccb8955efe027f906434a66d29cd41695c433127ac01f1",
+    "also_members": [],
+    "evidence": "Native glyph review and exact archived record. The stock run matched member 6 in RAM and reached the end of record 0x7c4."
+  },
+  {
+    "member": 6,
+    "offset": 1390,
+    "japanese": "",
+    "english_lines": [
+      "But... but...\n",
+      "you've been in bed with a high",
+      "fever for over ten months!?"
+    ],
+    "notes": "Raster reading is clear, including 十ヶ月以上 (over ten months). The source controls divide this into three spans; the compact abbreviation preserves the unusual duration and fever. Fits 11, 15, and 11 cells.",
+    "source_sha256": "8d07f710b44f56702a8d48092f128b0da47be70fc91e161be796c1739b66ac0b",
+    "also_members": [],
+    "evidence": "Native glyph review and exact archived record. The stock run matched member 6 in RAM and reached the end of record 0x7c4."
+  },
+  {
+    "member": 6,
+    "offset": 1514,
+    "japanese": "",
+    "english_lines": [
+      "Black-wing girl",
+      "Huh...?",
+      "What's wrong?!",
+      "Does it still hurt?!"
+    ],
+    "notes": "The Japanese glyphs are clear. Darkwing is a provisional speaker label for 黒い羽の少女; role as a speaker header is not independently confirmed. 'There' compactly renders どこか (somewhere) to fit the four native spans (8, 7, 7, 11 cells).",
+    "source_sha256": "57b8a3aafa838d31fee58bd31eac63000d8ebaa704cdff161a22940658a6199d",
+    "also_members": [],
+    "evidence": "Native glyph review and exact archived record. The stock run matched member 6 in RAM and reached the end of record 0x7c4."
+  },
+  {
+    "member": 6,
+    "offset": 1632,
+    "japanese": "",
+    "english_lines": [
+      "Black-wing girl",
+      "Don't tell me...",
+      "you've forgotten me?"
+    ],
+    "notes": "The Japanese glyphs are clear. Darkwing is a provisional speaker label for 黒い羽の少女; role as a speaker header is not independently confirmed. Fits native spans of 8, 5, and 13 cells.",
+    "source_sha256": "81b1c50522f6e67cc3d75e0c7fdc6c599e2e5580161acf3222f8485e8e2617ec",
+    "also_members": [],
+    "evidence": "Native glyph review and exact archived record. The stock run matched member 6 in RAM and reached the end of record 0x7c4."
+  },
+  {
+    "member": 6,
+    "offset": 1704,
+    "japanese": "",
+    "english_lines": [
+      "What?!",
+      "Even yourself?"
+    ],
+    "notes": "Compact question referring back to the previous line about forgetting someone.",
+    "source_sha256": "f83303d023eb84071232c879d87e7bb2be4fa8630a07ad2e1482c46746e09d63",
+    "also_members": [],
+    "evidence": "Native glyph review and exact archived record. The stock run matched member 6 in RAM and reached the end of record 0x7c4."
+  },
+  {
+    "member": 6,
+    "offset": 1756,
+    "japanese": "",
+    "english_lines": [
+      "Hey,",
+      "what's your name...?"
+    ],
+    "notes": "Raster reading is clear. The trailing Japanese ellipsis is shortened to a direct question to fit the native spans of 4 and 11 cells.",
+    "source_sha256": "343c9b813dbac1c1fc76af4ec7ba38356bb91ea05e26cf206e9810ef520cd876",
+    "also_members": [],
+    "evidence": "Native glyph review and exact archived record. The stock run matched member 6 in RAM and reached the end of record 0x7c4."
+  },
+  {
+    "offset": 1988,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "That's right!!",
+      "Oh, I'm so glad...\n",
+      "so glad..."
+    ],
+    "notes": "Dynamic F101 name line retained byte for byte. The remaining three lines use compact English.",
+    "member": 6,
+    "evidence": "Native glyph review and exact archived record. The stock run matched member 6 in RAM and reached the end of record 0x7c4.",
+    "source_sha256": "473ea25f3dba4317f005665d20e89a5fd7d00825df62ee8e5015d36a207ae6aa",
+    "also_members": []
+  }
+]

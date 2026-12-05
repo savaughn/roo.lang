@@ -1,0 +1,180 @@
+{
+ "file": "SAKURA1/SK0401.BIN",
+ "rows": [
+  {
+   "id": "SK0401.BIN:28",
+   "text": "Dive out and save it!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option).",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:31",
+   "text": "W-what do we do, Sakura!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred (Ogami panics before the dive; Sakura tells him to calm down in the next row); portrait code 60 unreliable",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0401.BIN:33",
+   "text": "Oh no, the car's almost on it! Eek!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0401.BIN:58",
+   "text": "I won't give my name to the likes of you!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option).",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:61",
+   "text": "So you're the captain of that rotten all-girl Imperial Assault Force?",
+   "speaker": "Army Officer",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0401.BIN:63",
+   "text": "I won't give my name to the likes of you!",
+   "speaker": "Ogami",
+   "note": "spoken version of choice 58",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:66",
+   "text": "Captain of that rotten all-girl Imperial Assault Force... Ogami Ichiro?",
+   "speaker": "Army Officer",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0401.BIN:71",
+   "text": "Captain of that rotten all-girl Imperial Assault Force... Ogami Ichiro?",
+   "speaker": "Army Officer",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0401.BIN:120",
+   "text": "I'm sorry, Director. It's all because we fell short...",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama inferred; same speaker as rows 125-126, who is Kayama in row 127-128",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0401.BIN:125",
+   "text": "Understood. I'll return to my duties. Excuse me.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama inferred; same speaker as rows 120 and 126",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0401.BIN:126",
+   "text": "Damn it... and I was right there...",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama inferred from the next rows (Ogami: 'Kayama?', 'Whoa, Ogami?!'); code 60 unreliable",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0401.BIN:148",
+   "text": "Haha, you hopeless guy! You're shaming the name of a naval ensign, Ogami!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: OCR - 元 (former) looks wrong since Ogami is still a Navy ensign; likely 現 or noise, translated without 'former'",
+   "reason": "OCR/meaning"
+  },
+  {
+   "id": "SK0401.BIN:165",
+   "text": "Hmm... sounds mighty fishy to me. Somebody catch you cheating, Ogami-san?",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0401.BIN:211",
+   "text": "Hm... I'm counting on you, Ogami.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:223",
+   "text": "Just a whim. It's safer with you than lying around here.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:237",
+   "text": "You've been waiting here all this time to see Ogami-san, haven't you?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: Sakura inferred (she addresses the dog gently; Ogami would not say 'Ogami-san'); portrait code 0",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0401.BIN:244",
+   "text": "Sounds good! You'd be lonely on your own, huh? Come to the theater with us?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:261",
+   "text": "Sakura and I will both look after him properly. So come on, can't we keep him?",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:277",
+   "text": "Oh, it's fine! So the dog's name is",
+   "speaker": "Yuri",
+   "note": "dog name inserted at runtime between this row and its neighbour; speaker Yuri because Ogami thanks Yuri in row 279",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0401.BIN:278",
+   "text": ", right?",
+   "speaker": "Yuri",
+   "note": "dog name inserted at runtime between this row and its neighbour; speaker Yuri because Ogami thanks Yuri in row 279",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0401.BIN:279",
+   "text": "Nice, Yuri. You're quick with the news.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:281",
+   "text": "Good to hear. You two should keep",
+   "speaker": "Ogami",
+   "note": "prefix before the dog name; the original continues after the name with a particle (no)",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:282",
+   "text": "company sometimes, too.",
+   "speaker": "Ogami",
+   "note": "suffix after the dog name; stray の in the Japanese is the particle after the name, not an OCR error",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:290",
+   "text": "What if someone we don't know has been living in this theater...?",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0401.BIN:300",
+   "text": "Oh, and you're a man working among women too, aren't you, Ogami-san?",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "meaning"
+  }
+ ]
+}

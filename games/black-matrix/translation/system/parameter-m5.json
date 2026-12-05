@@ -1,0 +1,1132 @@
+[
+ {
+  "member": 5,
+  "slot": 0,
+  "offset": 0,
+  "source_sha256": "25f30986e3e2187580df762f935f7cb9ce59973029801485fe992f9037e35cdb",
+  "native_line_cells": [
+   5,
+   5,
+   5
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "ALERT!",
+   "ALERT!",
+   "ALERT!"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Repeated warning kept on all three source lines (matches parameter-battle-first-draft.json). Rows with no note are straight translations. Skipped slots (no rows): digit placeholders 17 (' 17') and 66-95 ('66'..'95', 2 cells each), reserved name-entry stubs 58-63 ('名前入力関連 予約N'); grid slots 48-54 see slot 55 note (48 has an optional row); control-token slots 6, 8, 27 (『item』に/を... single-sentence splices, needs control-token splicing) are not translated. FIT (13 px cells): '!!WARNING!' -> 'ALERT!'."
+ },
+ {
+  "member": 5,
+  "slot": 1,
+  "offset": 128,
+  "source_sha256": "3e86449310e911c2eb2727c885c98a846a7b8c67ac132e6126a304533bb18620",
+  "native_line_cells": [
+   12
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Quit? Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "UNCERTAIN: context of the quit prompt (終了) not traced; 'Quit?' is generic."
+ },
+ {
+  "member": 5,
+  "slot": 2,
+  "offset": 256,
+  "source_sha256": "eaeab121cb090a278867a3361e644a3992de8554dcc81e0d38f97a4d1e20c7a1",
+  "native_line_cells": [
+   11
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Is this OK?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 3,
+  "offset": 384,
+  "source_sha256": "e8d4fdad221d077e4c8a0ee5b77946f896756d3518967fb429e4b6861a894ca5",
+  "native_line_cells": [
+   10,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "{f103}",
+   "Use this item?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Control-token slot (F103 item reference) not in the 86-row dump. Line 1 retained (null), same as parameter-battle-first-draft.json. | 2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax).",
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  }
+ },
+ {
+  "member": 5,
+  "slot": 4,
+  "offset": 512,
+  "source_sha256": "65eb1c9b548fae8f6d5e1ce61ddec571b936a8f7e2d1dc25a5a81f3a5d82353c",
+  "native_line_cells": [
+   15,
+   15,
+   15
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Select BLOOD.",
+   "Up:+1 Left:+10 C:OK",
+   "Down:-1 Right:-10 B:Back"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Controller hint lines translated here (the older draft kept them byte for byte). 上/下/左/右 = Up/Down/Left/Right, C:決定 = confirm, B:やめ = cancel/stop. Latin glyphs C/B kept as button letters."
+ },
+ {
+  "member": 5,
+  "slot": 5,
+  "offset": 640,
+  "source_sha256": "b1e6372b8630557bec0da07fadeffa32884455f8232fcead9d082ea8e14acd20",
+  "native_line_cells": [
+   10,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "{f103}",
+   "has awoken."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Control-token slot (F103). Line 1 retained; English line reads 'has awakened.' after the item name. FIT (13 px cells): 'has awakened.' -> 'has awoken.'. | 2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax).",
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  }
+ },
+ {
+  "member": 5,
+  "slot": 6,
+  "offset": 768,
+  "source_sha256": "6fc8320b627f6770e053022168ab32c959c61576d759f165edcc55328f5a1ba9",
+  "native_line_cells": [
+   5,
+   7
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "It became {f103}",
+   ""
+  ],
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  },
+  "notes": "2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax)."
+ },
+ {
+  "member": 5,
+  "slot": 7,
+  "offset": 896,
+  "source_sha256": "cab663b27a27e7902bf926541d9f79db19b6c89bd039d05cf8d6e27411223d6c",
+  "native_line_cells": [
+   5
+  ],
+  "japanese": [
+   " ...."
+  ],
+  "english_lines": [
+   null
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Language-neutral ' ....' (leading blank + dots); tokens kept."
+ },
+ {
+  "member": 5,
+  "slot": 8,
+  "offset": 1024,
+  "source_sha256": "f5ac13b48c92274581299ab49ba6eb85e0bf142634feb834ede845cdeb66f207",
+  "native_line_cells": [
+   8
+  ],
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Obtained {f103}"
+  ],
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  },
+  "notes": "2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax)."
+ },
+ {
+  "member": 5,
+  "slot": 9,
+  "offset": 1152,
+  "source_sha256": "facd3f838a3d4d9c4ab39f72f462ef3de167f62e09f25e9483f19b022f3ff79f",
+  "native_line_cells": [
+   15,
+   9
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Drop {f103}",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Control-token slot (F103). Line 1 (item name + を捨てます) retained = Japanese remains; needs control-token splicing in the builder to translate fully. | 2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax).",
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  }
+ },
+ {
+  "member": 5,
+  "slot": 10,
+  "offset": 1280,
+  "source_sha256": "b3ec02ee51ab5aed7685ccb0c8b6b5a9f821eb886e4754bda6721c7164e9b992",
+  "native_line_cells": [
+   6
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heh heh..."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Shopkeeper-style chuckle. Tone guess."
+ },
+ {
+  "member": 5,
+  "slot": 11,
+  "offset": 1408,
+  "source_sha256": "3096cab90f097db15a22324b6766ec82541a02f0279389928b6e1c829d68a17b",
+  "native_line_cells": [
+   10,
+   14,
+   9
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "{f103}",
+   "Sells for {f105}.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Control-token slots (F103, F105). Lines 1-2 retained; needs splicing to translate fully. | 2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax).",
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  }
+ },
+ {
+  "member": 5,
+  "slot": 12,
+  "offset": 1536,
+  "source_sha256": "0a447bef7c1628b531f6ed469a94af605fe83c70e51368ee7645e6102c4d5835",
+  "native_line_cells": [
+   10
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Short on money!!"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "FIT (13 px cells): 'Not enough money!!' -> 'Short on money!!'."
+ },
+ {
+  "member": 5,
+  "slot": 13,
+  "offset": 1664,
+  "source_sha256": "23c32d174bd93cd944ca0a7435ce6a16e18ab9fae5d348fca474cf966ff2e7d7",
+  "native_line_cells": [
+   12
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Inventory is full!"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 14,
+  "offset": 1792,
+  "source_sha256": "aa31e0ab7db367fe34fd41cdcb2ad739b6fd4463ece206ee50a5c01c00074a9f",
+  "native_line_cells": [
+   14,
+   17,
+   14
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Press A to change mode,",
+   "and C to distribute bonus.",
+   "Press START to finish."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Mode-switch help for the bonus-point screen. A/C are button letters (same as native Latin tokens)."
+ },
+ {
+  "member": 5,
+  "slot": 15,
+  "offset": 1920,
+  "source_sha256": "053d22c397c88029d874128c144d0b3b84f0fdf51f6379ff9d6bf4d90e761e3f",
+  "native_line_cells": [
+   14,
+   12,
+   10
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "A Button: Bonus Points",
+   "C Button: Level Up",
+   "START: Finish"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "UNCERTAIN: 'Bonus Points' and 'Level Up' are the two screen modes toggled with A/C (reading of slot 14/15 together)."
+ },
+ {
+  "member": 5,
+  "slot": 16,
+  "offset": 2048,
+  "source_sha256": "db524e7d72bd7a47ee1079ef09d7eaed0da0e4a694c32b276b1daca6c9a7ce18",
+  "native_line_cells": [
+   15,
+   14,
+   16
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Distribute bonus points.",
+   "Up/Down: Select stat",
+   "Left/Right: Distribute"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "パラメータ rendered 'stat'; keep consistent with HP/BP/STR/INT/DEX/VIT status labels."
+ },
+ {
+  "member": 5,
+  "slot": 18,
+  "offset": 2304,
+  "source_sha256": "19271275c59234597218963a911ec367fa29f3f3fabede09b0d3688a5d2a38fd",
+  "native_line_cells": [
+   11
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "No items held."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 19,
+  "offset": 2432,
+  "source_sha256": "fed9bda1769609e4e0bfa16a702953206df427d80105e06672b627f3811d2c5c",
+  "native_line_cells": [
+   14
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Can't change equipment!"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Draft said 'Cannot equip!'; the source says the unit is not in a state where equipment can be changed."
+ },
+ {
+  "member": 5,
+  "slot": 20,
+  "offset": 2560,
+  "source_sha256": "569b614fd37206e46d0c39fed87c928c2cc0d659f703250ef07c35a3b143898a",
+  "native_line_cells": [
+   16,
+   11
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Choose units to deploy.",
+   "START: Finish"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 21,
+  "offset": 2688,
+  "source_sha256": "eaaf1dd2427ae532bcdc76d058c3ffd42f6229011bba7e5be42ae311dd3d6de4",
+  "native_line_cells": [
+   13
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Press START to finish."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 22,
+  "offset": 2816,
+  "source_sha256": "ebff6c7c295a719419edb853dfa8ca02c7d85441a594101a7214c99279362c74",
+  "native_line_cells": [
+   16
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Distribute BLOOD."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 23,
+  "offset": 2944,
+  "source_sha256": "d388c4a4c11ac1ae3c15ae938b84eb9d8948c83049638f1d71499094c54e94aa",
+  "native_line_cells": [
+   16,
+   16,
+   10
+  ],
+  "japanese": [
+   "X:MIN Y:-10 Z:10",
+   "A:MAX B:- 1 C: 1",
+   ""
+  ],
+  "english_lines": [
+   null,
+   null,
+   "START: Finish"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Lines 1-2 are already pure ASCII (X:MIN Y:-10 Z:10 / A:MAX B:- 1 C: 1) and stay untouched; only the START line is translated."
+ },
+ {
+  "member": 5,
+  "slot": 24,
+  "offset": 3072,
+  "source_sha256": "48c4bc6dfae1218b38f1be4d6e3a3cfb5d75bbb1e67f298e88a0baea597da835",
+  "native_line_cells": [
+   13,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "BLOOD distributed to",
+   "the squad."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "FIT (13 px cells): 'deployed units.' -> 'the squad.'."
+ },
+ {
+  "member": 5,
+  "slot": 25,
+  "offset": 3200,
+  "source_sha256": "807d4eaa39f3d7a496f47b07748dbd107aa6554c0f3b46db76fdc78d1c3d2936",
+  "native_line_cells": [
+   15,
+   13,
+   14
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Distribute EXP to level",
+   "up. Select the unit",
+   "you want to level up."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Source wraps one sentence over three lines; English re-wrapped by meaning, each line within its native cell budget."
+ },
+ {
+  "member": 5,
+  "slot": 26,
+  "offset": 3328,
+  "source_sha256": "174986f714499fcd21e5f65157e7d59a49596f031f91b4378876040ca81ee798",
+  "native_line_cells": [
+   14,
+   18,
+   11
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "This unit needs",
+   "{f106} EXP to level.",
+   "Level up now?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Control-token slot (F106 value). Middle line retained (Japanese). UNCERTAIN: lines 1+3 give the question only; needs splicing. | 2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax).",
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  }
+ },
+ {
+  "member": 5,
+  "slot": 27,
+  "offset": 3456,
+  "source_sha256": "25f81d1f585452c13c6c7ca8da5190d0f3a8c70ac140de5698a9f9c6af0e6541",
+  "native_line_cells": [
+   5,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Back to {f103}",
+   ""
+  ],
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  },
+  "notes": "2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax)."
+ },
+ {
+  "member": 5,
+  "slot": 28,
+  "offset": 3584,
+  "source_sha256": "275bf4d2a4a8df62c2ffd88a5c7b8be9ae0b6789373454fd2382ca840c1e1c9b",
+  "native_line_cells": [
+   16,
+   13,
+   17
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Bonus points remain!",
+   "Press A to change mode,",
+   "and C to distribute them."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 29,
+  "offset": 3712,
+  "source_sha256": "c15df0fc4410a32cd7c4994d498efc4c229afa7c34d3a76485ad403dbae8247c",
+  "native_line_cells": [
+   11,
+   15,
+   9
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Awaken weapons.",
+   "Use BLOOD on the weapon",
+   "to awaken."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "覚醒 = awaken (consistent with slot 5 'has awakened'). FIT (13 px cells): 'Weapons can awaken.' -> 'Awaken weapons.'."
+ },
+ {
+  "member": 5,
+  "slot": 30,
+  "offset": 3840,
+  "source_sha256": "9109e12ceb83f3205596bca4afa2e0680e286c92e40f51129dc51c51e120d791",
+  "native_line_cells": [
+   10,
+   20,
+   8
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "{f103}",
+   "Use BLOOD {f106} on it.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Control-token slot (F103, F106); lines 1-2 retained, needs splicing. | 2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax).",
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  }
+ },
+ {
+  "member": 5,
+  "slot": 31,
+  "offset": 3968,
+  "source_sha256": "cee596b60c21a00c154b4c255b76000fd44128a4699c9839de717ea611194d07",
+  "native_line_cells": [
+   20,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Purify with BLOOD {f106}.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Control-token slot (F106); line 1 retained, needs splicing. | 2026-11-09: item/number placeholders spliced inline (SAROO report: 『Potion』を入手 untranslated). F103 = item name slot (icon + name, up to 9 cells). Money icon 00ce dropped from slot 11 (no placeholder syntax).",
+  "dynamic_columns": {
+   "default": 8,
+   "f103": 9
+  }
+ },
+ {
+  "member": 5,
+  "slot": 32,
+  "offset": 4096,
+  "source_sha256": "4d7843491324bca705213714c24c65e6db75c001bfde042f495157f704393bb9",
+  "native_line_cells": [
+   15,
+   6
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Backup RAM has too little",
+   "space."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Save medium is Backup RAM (draft kept). FIT (13 px cells): 'free space.' -> 'space.'."
+ },
+ {
+  "member": 5,
+  "slot": 33,
+  "offset": 4224,
+  "source_sha256": "26ecfa002e34ffe4c6f7fced3e18c0cd3200123f4c2ec03d1fededfc7ac5dea0",
+  "native_line_cells": [
+   12
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Save to which RAM?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 34,
+  "offset": 4352,
+  "source_sha256": "0269737e3d14c1bc19b3dc5cc37a8f70aeef212f793e592d0f9a8ed78d3133fc",
+  "native_line_cells": [
+   18
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Internal RAM      Cartridge RAM"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Single native line with two options. Left option at cells 0-4 (本体RAM), right option starts at cell 9 (カートリッジRAM, ends cell 17). English left text 'Internal RAM' spans cells 0-5, right text begins at char 18 = cell 9. UNCERTAIN: cursor x positions / option hit boxes were not traced; verify before packing."
+ },
+ {
+  "member": 5,
+  "slot": 35,
+  "offset": 4480,
+  "source_sha256": "d3c20fb19a067f0c5ce63a8c1010cd5080494a5bfc645da9d5e0bda6014c90e6",
+  "native_line_cells": [
+   6,
+   15,
+   8
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Main RAM",
+   "Overwrite suspend data.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "戦闘中断データ = battle-suspend (mid-battle save) data. UNCERTAIN: game-side term; 'suspend data' chosen to stay short. FIT (13 px cells): 'Internal RAM' -> 'Main RAM'."
+ },
+ {
+  "member": 5,
+  "slot": 36,
+  "offset": 4608,
+  "source_sha256": "56590f0ebab5ffae3815b1a6cf023f44527d2ad16cf656f635bd0edad743785b",
+  "native_line_cells": [
+   10,
+   15,
+   8
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Cartridge RAM",
+   "Overwrite suspend data.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "See slot 35."
+ },
+ {
+  "member": 5,
+  "slot": 37,
+  "offset": 4736,
+  "source_sha256": "da2dddc214f78489152532b135059665f685e083e79a6ea8c6bcd8b4d53ec1f2",
+  "native_line_cells": [
+   11,
+   14
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Save failed.",
+   "Please try again."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 38,
+  "offset": 4864,
+  "source_sha256": "9adad3ba57b16a32214dd8544d5ff1a3b32a8b0a70a4fca63ffcdd6569918295",
+  "native_line_cells": [
+   11,
+   15
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Load failed.",
+   "Please try again."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 39,
+  "offset": 4992,
+  "source_sha256": "a888eaeb4a38b2ef3022129509ab77a806d87309b18bb5fa83e65ba4efaf5788",
+  "native_line_cells": [
+   12
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Can't use this data."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "FIT (13 px cells): 'This data can't be used.' -> 'Can't use this data.'."
+ },
+ {
+  "member": 5,
+  "slot": 40,
+  "offset": 5120,
+  "source_sha256": "d1f89c22d0269d2893bd112dd1467fce59d68bf313630639c0c478ac5db46e60",
+  "native_line_cells": [
+   12,
+   12,
+   16
+  ],
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Up/Down: Select data",
+   " Left: Internal RAM",
+   " Right: Cartridge RAM"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Leading blank on lines 2-3 preserved from source."
+ },
+ {
+  "member": 5,
+  "slot": 41,
+  "offset": 5248,
+  "source_sha256": "b34ab06a59baf2e53135ef55ec223e67abb1772228bab92018b75b620ad60b30",
+  "native_line_cells": [
+   13,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Create save data.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Same wording as parameter-save-confirm.json (slot 41)."
+ },
+ {
+  "member": 5,
+  "slot": 42,
+  "offset": 5376,
+  "source_sha256": "a0c47531a405d42832b33cd2bc665c6915980df16943118a6fe70edda6dc9772",
+  "native_line_cells": [
+   13,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Update save data.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 43,
+  "offset": 5504,
+  "source_sha256": "6b434f24ba55829f45dab94a8627a492d9cf758e77bc19882f0f19986883a7dd",
+  "native_line_cells": [
+   18
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Do not power off while saving."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "'Do not turn off power while saving.' (35 chars) fails the 17-column window rule; 30-char wording used."
+ },
+ {
+  "member": 5,
+  "slot": 44,
+  "offset": 5632,
+  "source_sha256": "fc8ad923147ec8d7ea0863b1c605b8aaf5013e83b8796b26cb30f365bb5e7ce9",
+  "native_line_cells": [
+   14
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Saved successfully."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "28 chars = exactly the 14-cell paired capacity. FIT (13 px cells): 'Save completed successfully.' -> 'Saved successfully.'."
+ },
+ {
+  "member": 5,
+  "slot": 45,
+  "offset": 5760,
+  "source_sha256": "650a15ebff8f1c5b9bff1434bb68cc71ae018dad58542a5dd479df6ec39a8840",
+  "native_line_cells": [
+   13,
+   8
+  ],
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_lines": [
+   "Load this data.",
+   "Are you sure?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 46,
+  "offset": 5888,
+  "source_sha256": "4da475544be24ed0c8fa946fff0569537b16469d7a8c7bdb70cd399bf4c93d06",
+  "native_line_cells": [
+   10
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Loading data..."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 47,
+  "offset": 6016,
+  "source_sha256": "9ec6654718d4d4c310c10db0bec1608ddbbf43334b289662200cf2b1dd6ad4d6",
+  "native_line_cells": [
+   14
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Loaded successfully."
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "FIT (13 px cells): 'Load completed successfully.' -> 'Loaded successfully.'."
+ },
+ {
+  "member": 5,
+  "slot": 48,
+  "offset": 6144,
+  "source_sha256": "be7975ef619e573294be1047492f57caf158955c6752a3bf193fa578d6111771",
+  "native_line_cells": [
+   10
+  ],
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Name-entry mode buttons: five 2-cell buttons stacked vertically (かな/カナ/英数/削除/終了), each drawn from its own 2 cells, so each label gets its own 26 px span (english_columns, item_cells 2). 'Kata' is 31 px, hence 'Kat.'. The v11 strip 'Kana Del End' was sliced across the buttons (seen garbled in sd-full-v11-emulator.json).",
+  "english_columns": [
+   [
+    "Hira",
+    "Kat.",
+    "Abc",
+    "Del",
+    "End"
+   ]
+  ],
+  "item_cells": 2
+ },
+ {
+  "member": 5,
+  "slot": 55,
+  "offset": 7040,
+  "source_sha256": "fb546e86e99108bb7e9bba10c472f81bf946b831f50535b70f1ea35edf946bc0",
+  "native_line_cells": [
+   15
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Your name? (up to 8)"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "NAME-ENTRY GRID (slots 48-54): grid slots are NOT translated and have no rows here. Slots 49-52 are kana grids (hiragana, small/voiced hiragana, katakana, small/voiced katakana). Slot 53 ('0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ    abcdefghij') and slot 54 ('klmnopqrstuvwxyz') are ALREADY native Latin tokens: the Latin page is slots 53+54 (digits, A-Z, a-z) and works as-is with the Latin glyph table, so an English name can be entered unchanged. Prompt here: 8-character limit kept."
+ },
+ {
+  "member": 5,
+  "slot": 56,
+  "offset": 7168,
+  "source_sha256": "40bb6afcc4cbf9bf2e6de0d0cbba5d1321b3f5ea42883e275ad1d4914b33d024",
+  "native_line_cells": [
+   16
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Master's name? (up to 8)"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "UNCERTAIN: variant of slot 55 that asks for the master's name (ご主人様 -> master, glossary 主). Which route uses which prompt was not traced."
+ },
+ {
+  "member": 5,
+  "slot": 57,
+  "offset": 7296,
+  "source_sha256": "eaeab121cb090a278867a3361e644a3992de8554dcc81e0d38f97a4d1e20c7a1",
+  "native_line_cells": [
+   11
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Is this OK?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": ""
+ },
+ {
+  "member": 5,
+  "slot": 64,
+  "offset": 8192,
+  "source_sha256": "c86e9a6db7f5fa314816590514ed02ab47d895e71549ce6fb5ffb17af17113a9",
+  "native_line_cells": [
+   7
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Leave town?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "Same as parameter-town-exit.json (offset 8192)."
+ },
+ {
+  "member": 5,
+  "slot": 65,
+  "offset": 8320,
+  "source_sha256": "409e076d005b9032ae96954186a0a761f770f282202bdba899b21d55f208397b",
+  "native_line_cells": [
+   7
+  ],
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Deploy now?"
+  ],
+  "pair_glyphs": true,
+  "fit_check": "build_sd.replace_messages record_stride=128, paired: ok",
+  "notes": "出撃 = DEPLOY (matches town/battle menu label). Skipped slots (no rows): digit placeholders 17 (' 17') and 66-95 ('66'..'95', 2 cells each), reserved name-entry stubs 58-63 ('名前入力関連 予約N'); grid slots 48-54 see slot 55 note (48 has an optional row); control-token slots 6, 8, 27 (『item』に/を... single-sentence splices, needs control-token splicing) are not translated."
+ }
+]

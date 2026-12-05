@@ -1,0 +1,220 @@
+{
+ "MEM": {
+  "orig_len": 11713,
+  "new_len": 11713,
+  "encode": {
+   "stream_len": 10446,
+   "slot": 11021,
+   "padding": 575,
+   "block": 6400,
+   "threshold": 2
+  },
+  "labels": {
+   "14": {
+    "jp": "",
+    "en": "Move",
+    "size": 12,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "15": {
+    "jp": "",
+    "en": "Attack",
+    "size": 9,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "16": {
+    "jp": "",
+    "en": "Action",
+    "size": 12,
+    "w": 40,
+    "h": 16,
+    "status": "ok"
+   },
+   "17": {
+    "jp": "",
+    "en": "Wait",
+    "size": 14,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "18": {
+    "jp": "",
+    "en": "Normal",
+    "size": 14,
+    "w": 64,
+    "h": 16,
+    "status": "ok"
+   },
+   "19": {
+    "jp": "",
+    "en": "Tech",
+    "size": 14,
+    "w": 48,
+    "h": 16,
+    "status": "ok"
+   },
+   "20": {
+    "jp": "",
+    "en": "SuperTech",
+    "size": 12,
+    "w": 64,
+    "h": 16,
+    "status": "ok"
+   },
+   "21": {
+    "jp": "",
+    "en": "Switch",
+    "size": 11,
+    "w": 40,
+    "h": 16,
+    "status": "ok"
+   },
+   "22": {
+    "jp": "",
+    "en": "Item",
+    "size": 14,
+    "w": 40,
+    "h": 16,
+    "status": "ok"
+   },
+   "23": {
+    "jp": "",
+    "en": "Heal",
+    "size": 14,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "24": {
+    "jp": "",
+    "en": "Yes",
+    "size": 12,
+    "w": 24,
+    "h": 16,
+    "status": "ok"
+   },
+   "25": {
+    "jp": "",
+    "en": "No",
+    "size": 14,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   }
+  }
+ },
+ "MM": {
+  "orig_len": 12407,
+  "new_len": 12407,
+  "encode": {
+   "stream_len": 11146,
+   "slot": 11624,
+   "padding": 478,
+   "block": 6400,
+   "threshold": 2
+  },
+  "labels": {
+   "14": {
+    "jp": "",
+    "en": "Move",
+    "size": 12,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "15": {
+    "jp": "",
+    "en": "Attack",
+    "size": 9,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "16": {
+    "jp": "",
+    "en": "Action",
+    "size": 12,
+    "w": 40,
+    "h": 16,
+    "status": "ok"
+   },
+   "17": {
+    "jp": "",
+    "en": "Wait",
+    "size": 14,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "18": {
+    "jp": "",
+    "en": "Normal",
+    "size": 14,
+    "w": 64,
+    "h": 16,
+    "status": "ok"
+   },
+   "19": {
+    "jp": "",
+    "en": "Tech",
+    "size": 14,
+    "w": 48,
+    "h": 16,
+    "status": "ok"
+   },
+   "20": {
+    "jp": "",
+    "en": "SuperTech",
+    "size": 12,
+    "w": 64,
+    "h": 16,
+    "status": "ok"
+   },
+   "21": {
+    "jp": "",
+    "en": "Switch",
+    "size": 11,
+    "w": 40,
+    "h": 16,
+    "status": "ok"
+   },
+   "22": {
+    "jp": "",
+    "en": "Item",
+    "size": 14,
+    "w": 40,
+    "h": 16,
+    "status": "ok"
+   },
+   "23": {
+    "jp": "",
+    "en": "Heal",
+    "size": 14,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   },
+   "24": {
+    "jp": "",
+    "en": "Yes",
+    "size": 12,
+    "w": 24,
+    "h": 16,
+    "status": "ok"
+   },
+   "25": {
+    "jp": "",
+    "en": "No",
+    "size": 14,
+    "w": 32,
+    "h": 16,
+    "status": "ok"
+   }
+  }
+ }
+}

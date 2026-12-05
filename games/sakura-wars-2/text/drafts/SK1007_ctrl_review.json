@@ -1,0 +1,33 @@
+{
+ "file": "SAKURA1/SK1007.BIN",
+ "rows": [
+  {
+   "id": "SK1007.BIN:40",
+   "text": "Musashi... Return the cursed capital to its true form, O great vessel!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: OCR 大いなる菌 (great fungus) makes no sense; read as 大いなる器 (great vessel). Other candidates: 鍵 key, 鬼 demon.",
+   "reason": "OCR: 菌 probably 器"
+  },
+  {
+   "id": "SK1007.BIN:42",
+   "text": "And, for this Kyogoku, deep in its womb the great will sleeps -- awaken it!",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "consistency: same English as row 45"
+  },
+  {
+   "id": "SK1007.BIN:43",
+   "text": "Musashi... {FFFB:30}Return the cursed capital to its true form, {FFFB:24}O great vessel!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: OCR 大いなる菌 (great fungus) makes no sense; read as 大いなる器 (great vessel). Other candidates: 鍵 key, 鬼 demon.",
+   "reason": "OCR: 菌 probably 器"
+  },
+  {
+   "id": "SK1007.BIN:45",
+   "text": "And, {FFFB:20}for this Kyogoku, {FFFB:24}deep in its womb {FFFB:20}the great will sleeps{FFFB:24} -- awaken it!",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "wording: tokens followed the original order poorly"
+  }
+ ]
+}

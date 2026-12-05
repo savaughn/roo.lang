@@ -1,0 +1,17 @@
+id,japanese,english,note,cue,start,end
+5428_01,,Wait a moment.,"ASR-assisted Japanese; English draft, not audio-reviewed.",5428,612,1404
+5428_02,,"Let me go, Ikari!","ASR-assisted Japanese; English draft, not audio-reviewed. ASR 「話していかりくん」 ambiguous (話して / Ikari-kun). English revised in lead review from the ASR text and scene context (2026-11-09); not audio-reviewed.",5428,1404,2400
+5428_03,,Because like this...,"ASR-assisted Japanese; English draft, not audio-reviewed.",5428,2400,3252
+5428_04,,"You went as far as kissing|Asuka,","ASR-assisted Japanese; English draft, not audio-reviewed. 「A」 refers to the first step of romance (kiss); English provisional. English revised in lead review from the ASR text and scene context (2026-11-09); not audio-reviewed.",5428,3252,4356
+5428_05,,"and now, at the last|minute, you play dumb?","ASR-assisted Japanese; English draft, not audio-reviewed. ASR 「シュランプレ」 garbled; likely シラを切る (feign ignorance); provisional. English revised in lead review from the ASR text and scene context (2026-11-09); not audio-reviewed.",5428,4356,5592
+5428_06,,I never thought Ikari was|such a cruel person.,"ASR-assisted Japanese; English draft, not audio-reviewed.",5428,5592,7380
+5428_07,,You really remember|nothing?,"ASR-assisted Japanese; English draft, not audio-reviewed.",5428,8760,10332
+5428_08,,"It's a long story,","ASR-assisted Japanese; English draft, not audio-reviewed.",5428,10332,11892
+5428_09,,but I swear to heaven I|remember nothing.,"ASR-assisted Japanese; English draft, not audio-reviewed.",5428,11892,13992
+5428_10,,I see.,"ASR-assisted Japanese; English draft, not audio-reviewed.",5428,13992,14940
+5428_11,,Why chase me and|not Asuka?,"ASR-assisted Japanese; English draft, not audio-reviewed. avg_logprob -0.69 (weak ASR); content fits; kept.",5428,17712,20028
+5428_12,,"Hard to explain, but I could|not leave you alone.","ASR-assisted Japanese; English draft, not audio-reviewed. avg_logprob -0.69; kept.",5428,20028,22908
+5428_13,,You changed a little.,"ASR-assisted Japanese; English draft, not audio-reviewed. avg_logprob -0.69; kept.",5428,24336,25440
+5428_14,,Maybe. But I don't know|how I have changed.,"ASR-assisted Japanese; English draft, not audio-reviewed. avg_logprob -0.69; kept.",5428,25440,28524
+5428_15,,But you have. And you're|cooler than before.,"ASR-assisted Japanese; English draft, not audio-reviewed. avg_logprob -0.69; kept. English revised in lead review from the ASR text and scene context (2026-11-09); not audio-reviewed.",5428,28524,31428
+5428_16,,Never mind. See you|tomorrow.,"ASR-assisted Japanese; English draft, not audio-reviewed. avg_logprob -0.67, no_speech 0.31; kept.",5428,32964,34620

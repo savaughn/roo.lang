@@ -1,0 +1,109 @@
+[
+  {
+    "member": 7,
+    "offset": 242,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "You're awake, but",
+      "you shouldn't move yet."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets. Dynamic name line retained exactly.",
+    "source_sha256": "1341260c67d75cf3a9fdd4ffbd25cd066cb50a896efe858668aabcf32528fbf9",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 7,
+    "offset": 312,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "You've been asleep so long,",
+      "it would be a shock to your body."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets.",
+    "source_sha256": "4cc0aad6ffde6e80921719d46ab2e5824d04f12fd7e91bd9f4e040131ac9f52c",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 7,
+    "offset": 392,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "So you won't get bored,",
+      "I'll tell you a story."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets.",
+    "source_sha256": "b8c0fe5408b6a689a7504831efe01ada85bf503a520aba2d418403e386a345d4",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 7,
+    "offset": 456,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "That day the big lightning struck...",
+      "oh, but you don't remember."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets.",
+    "source_sha256": "4f50faf781144c06a701a9b1980344b01aba108a74bb0743cddee5fd9ab498b5",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 7,
+    "offset": 540,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "You went up the mountain",
+      "to gather herbs for me."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets. Some wording is compressed for width.",
+    "source_sha256": "af56a8b5248f7f408e09d773a85ef616c64ffeeba40c283dc3f1094c40307bf7",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 7,
+    "offset": 620,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Why didn't I go to a doctor?",
+      "Well..."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets.",
+    "source_sha256": "f0e0bd6b8dace3b2fc342a01fe5da33c3b8e688af267e30938405a89a2680830",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 7,
+    "offset": 688,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Let's just say...",
+      "I had my reasons."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets.",
+    "source_sha256": "9c6bfde8dd2a975f5a67f5fe8e4b9e187f1ceb5bc885897921bb8951da455d5d",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  }
+]

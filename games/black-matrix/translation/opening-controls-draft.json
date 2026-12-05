@@ -1,0 +1,129 @@
+[
+  {
+    "offset": 1988,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "Right!!",
+      "Glad!",
+      "So glad."
+    ],
+    "notes": "Japanese wording is from the candidate glyph raster; English is a compact draft. Preserve the F101 dynamic-name line unchanged; its runtime value and branch linkage are unresolved.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2056,
+    "japanese": "",
+    "english_lines": [
+      null,
+      null
+    ],
+    "notes": "The F100 line and punctuation-only reaction are preserved exactly; its runtime value is unresolved.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2096,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "Our home.",
+      "Just us."
+    ],
+    "notes": "Japanese wording is from the candidate glyph raster; English is a compact draft. Preserve the F101 dynamic-name line unchanged; its runtime value and branch linkage are unresolved.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2174,
+    "japanese": "",
+    "english_lines": [
+      "You were hurt!",
+      "Lightning hit"
+    ],
+    "notes": "Compact two-span rendering. Each line fits its original glyph-token span; ellipsis is omitted to fit.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2258,
+    "japanese": "",
+    "english_lines": [
+      "I treated you",
+      "You slept on...",
+      "Worried!"
+    ],
+    "notes": "Three lines retain the native F000 divisions and fit their respective token spans. The last line is a compressed rendering of the worry clause.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2346,
+    "japanese": "",
+    "english_lines": [
+      null,
+      null
+    ],
+    "notes": "The F100 line and punctuation-only reaction are preserved exactly; its runtime value is unresolved.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2386,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "Your wings?"
+    ],
+    "notes": "Japanese wording is from the candidate glyph raster; English is a compact draft. Preserve the F101 dynamic-name line unchanged; its runtime value and branch linkage are unresolved.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2432,
+    "japanese": "",
+    "english_lines": [
+      "...",
+      "Forgot all."
+    ],
+    "notes": "Keeps the native pause and conclusion spans; each line fits its original token span.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2488,
+    "japanese": "",
+    "english_lines": [
+      "All grow wings",
+      "You and I too"
+    ],
+    "notes": "Compact rendering of the contextual wings reference. Each line fits its original token span.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2560,
+    "japanese": "",
+    "english_lines": [
+      null,
+      null
+    ],
+    "notes": "The F100 line and punctuation-only reaction are preserved exactly; its runtime value is unresolved.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  },
+  {
+    "offset": 2598,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "Lets recall",
+      "The world",
+      "and... us."
+    ],
+    "notes": "Japanese wording is from the candidate glyph raster; English is a compact draft. Preserve the F101 dynamic-name line unchanged; its runtime value and branch linkage are unresolved.",
+    "member": 6,
+    "evidence": "Draft from the native glyph raster. Runtime reachability is pending."
+  }
+]

@@ -1,0 +1,404 @@
+{
+ "file": "SAKURA1/SK0602.BIN",
+ "rows": [
+  {
+   "id": "SK0602.BIN:12",
+   "text": "The place nearest heaven is your lucky spot today. You'll find what you seek.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:16",
+   "text": "Today you will meet someone who will sway your whole life. Be careful.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:34",
+   "text": "Success and completion, the best fortune. Others agree; all goes as you wish.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:51",
+   "text": "Saving is wise. By month's end you'll surely find what you want.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: OCR: 懸命 likely 賢明 (wise).",
+   "reason": "OCR"
+  },
+  {
+   "id": "SK0602.BIN:82",
+   "text": "Are you... Ogami Ichiro-san? I knew it! The real thing!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:105",
+   "text": "A-anyway, nice to work with you. As fellow Theater members, let's do our best.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:110",
+   "text": "Even so, I was recommended by Otome Academy!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0602.BIN:111",
+   "text": "Otome Academy?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0602.BIN:112",
+   "text": "Yes. Um... Manager Yoneda founded it to train the Assault Force.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0602.BIN:113",
+   "text": "I see... Manager Yoneda's been up to a lot we don't know about...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:121",
+   "text": "Yes. We're the Burai-gumi, a secret unit of love and beauty. I'm Kotone, captain.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:141",
+   "text": "You're overthinking, Sakura~. An actress can worry over her acting, too.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0602.BIN:174",
+   "text": "Iris, cheer up. If you look glum, Reni will only worry about you.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:193",
+   "text": "Ha ha... looks like the usual Iris is back.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:199",
+   "text": "Ha ha,",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:200",
+   "text": "is here too, huh?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:222",
+   "text": "!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:234",
+   "text": ". Been well?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:235",
+   "text": "A typhoon's supposed to hit tonight, so make sure you get inside when it's dark.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:247",
+   "text": "Be careful out there. The typhoon's getting closer bit by bit, too.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:250",
+   "text": "Well, she's Maria. I'm sure she'll be fine.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:263",
+   "text": "You're right. And it looks like it'll be a pretty hard rain.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:393",
+   "text": "Kanna's not here... I wonder if there's no eating contest today?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:406",
+   "text": "Ah, Ogami-san! Welcome!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:407",
+   "text": "Hey, Tsubomi. Did you make it to the office all right?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:408",
+   "text": "Yes, thanks to you, I managed to get there!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:409",
+   "text": "Ogami-san, since you're here, please buy a photo!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:411",
+   "text": "Talk to Tsubomi.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:413",
+   "text": "Then I'll take a photo, please.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0602.BIN:414",
+   "text": "Um, Ogami-san... We can only sell the photos one at a time.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:415",
+   "text": "There are other customers' copies too, so please be patient.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:416",
+   "text": "A photo, then? Thanks, come again!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:417",
+   "text": "That's Sakura's photo.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:418",
+   "text": "Sakura as Cordelia in the summer show's \"King Lear\"... She was beautiful...",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:419",
+   "text": "Sakura's photo, 50 sen. Thanks, come again!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:420",
+   "text": "That's Sumire's photo.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:421",
+   "text": "Sumire and Kanna's banter in \"King Lear\" was the best, wasn't it!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:422",
+   "text": "I was in the audience, holding my sides laughing!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:423",
+   "text": "Sumire's photo, 50 sen. Thanks, come again!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:424",
+   "text": "That's Maria's photo.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:425",
+   "text": "Maria's in this month's show, right? Oh, I can't wait!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:426",
+   "text": "Maria's photo, 50 sen. Thanks, come again!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:427",
+   "text": "That's Kanna's photo.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:428",
+   "text": "Kanna as Lear was so cool, wasn't she!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:429",
+   "text": "Kanna has lots of female fans, you know.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:430",
+   "text": "Kanna's photo, 50 sen. Thanks, come again!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:431",
+   "text": "That's Iris's photo.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:432",
+   "text": "In this month's autumn show, Iris finally appears as Michiru!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:433",
+   "text": "She must be so cute! Ooh, I can't wait!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0602.BIN:437",
+   "text": "Back when they staged \"Dinosaur Island,\" I came to see it five times!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:440",
+   "text": "Orihime's Regan in \"King Lear,\" her Imperial stage debut, was wonderful!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:444",
+   "text": "Now Reni takes the lead in this month's \"The Blue Bird,\" at last!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:448",
+   "text": "How's it going, Tsubomi? How's the kiosk work?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0602.BIN:454",
+   "text": "Maria just went toward the entrance.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0602.BIN:458",
+   "text": "Ogami-san, please do your best taking tickets in the autumn show, too!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0602.BIN:462",
+   "text": "Oh, it's Kohran. It's rare to see you in the music room.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0602.BIN:475",
+   "text": "It's 'cause there's stuff you don't know that you can imagine and get excited!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  }
+ ]
+}

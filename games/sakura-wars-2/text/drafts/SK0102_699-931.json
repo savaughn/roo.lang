@@ -1,0 +1,1403 @@
+{
+ "file": "SAKURA1/SK0102.BIN",
+ "rows": [
+  {
+   "id": "SK0102.BIN:699",
+   "text": "Right, shirt on. Tie's done too.\nNext is...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:700",
+   "text": "Open the door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:701",
+   "text": "Put on the pants.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:702",
+   "text": "Sorry to keep you waiting! I'm done changing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:703",
+   "text": "My lower half feels so drafty...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:704",
+   "text": "...No good! I just realized I haven't put my pants on yet!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:705",
+   "text": "If anyone saw me like this, it would be a disaster. I have to hurry!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:706",
+   "text": "My lower half feels so drafty...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:707",
+   "text": "Ah! Looking closer, I still haven't put my pants on!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:708",
+   "text": "If anyone saw me like this, it would be a disaster. I have to hurry!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:709",
+   "text": "...Right. Perfect. I'm done changing!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:710",
+   "text": "Open the door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:711",
+   "text": "Brush my hair.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:712",
+   "text": "Open the door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:713",
+   "text": "Sorry to keep you waiting! I'm done changing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:714",
+   "text": "Oh, right... I just changed, so I'd better brush my hair.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:715",
+   "text": "...There, that should do. Sorry to keep you waiting! I'm done changing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:716",
+   "text": "...Well, this'll have to do. Sorry to keep you waiting! I'm done!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:717",
+   "text": "Big brother, are you done changing yet?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:718",
+   "text": "Wow... Big brother, you look so cool!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Iris from content"
+  },
+  {
+   "id": "SK0102.BIN:719",
+   "text": "Ogami-san... that looks really good on you.",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Sakura from content"
+  },
+  {
+   "id": "SK0102.BIN:720",
+   "text": "Oh, you really did finish changing!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:721",
+   "text": "That outfit really suits you, Ogami-san, as I thought.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:722",
+   "text": "Ah... Big brother, you're still in your underwear...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:723",
+   "text": "Ah! Oh no!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:724",
+   "text": "Oh! I'm so sorry!",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:725",
+   "text": "Iris! L-let's step outside!",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:726",
+   "text": "Oh, Big brother! Hurry up, please!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:727",
+   "text": "Ahh... I've shown you a pitiful sight.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:728",
+   "text": "Whoa! Hold on, wait a second!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:729",
+   "text": "Eek! O-Ogami-san, you're stark naked!",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Sakura from content"
+  },
+  {
+   "id": "SK0102.BIN:730",
+   "text": "I'm still in the middle of getting dressed!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:731",
+   "text": "Geez! Big brother, you're slower than me at getting dressed!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Iris from content"
+  },
+  {
+   "id": "SK0102.BIN:732",
+   "text": "Hurry up or we'll leave you behind!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:733",
+   "text": "Well... this is a problem.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:734",
+   "text": "Of all days, to be seen so embarrassing on the very first day.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:735",
+   "text": "Huh? Big brother, why aren't you dressed yet?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:736",
+   "text": "Well, that's... I was lost in thought.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:737",
+   "text": "Geez! I told you to hurry and get dressed!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:738",
+   "text": "You're so mean, Big brother! Hurry up or we'll really go without you!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:739",
+   "text": "Hmm... I guess I took my time a bit too long...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:740",
+   "text": "Ah! Your clothes are folded properly! Big brother, you're so good!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Iris from content"
+  },
+  {
+   "id": "SK0102.BIN:741",
+   "text": "As expected of you, Ogami-san. I'm impressed too.",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Sakura from content"
+  },
+  {
+   "id": "SK0102.BIN:742",
+   "text": "Thanks. Well, shall we head out?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:743",
+   "text": "Aww, your clothes aren't folded! No, Big brother, you have to fold them.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:744",
+   "text": "Oh, Iris. You're being unusually well-behaved today.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:745",
+   "text": "S-sorry. I'll be careful from now on.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:746",
+   "text": "...But your clothes are still scattered all over, Big brother.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Iris from content"
+  },
+  {
+   "id": "SK0102.BIN:747",
+   "text": "Yes, indeed... Ogami-san, you should fold your clothes properly.",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: code 34 unidentified; speaker inferred as Sakura from content"
+  },
+  {
+   "id": "SK0102.BIN:748",
+   "text": "S-sorry. I was in a hurry, so... I'll be careful from now on.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:749",
+   "text": "Sorry to keep you waiting. I'm changed and ready to go anytime.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:750",
+   "text": "Yay, let's go, let's go! The place is the dressing room. Hurry, hurry!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:751",
+   "text": "Hehe... Iris is so excited.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:752",
+   "text": "Hey, Iris. Don't pull on my hand so hard.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:753",
+   "text": "Come on, hurry! It's your welcome party, you know!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:754",
+   "text": "Big brother, this way! Come inside!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:755",
+   "text": "Ta-da! And now, presenting Big brother's entrance!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:756",
+   "text": "Wow... this is amazing! The dressing room is decorated beautifully.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:757",
+   "text": "Big brother, this way! Here, this is your seat.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:758",
+   "text": "Well then... to celebrate Ogami Ichiro joining the Flower Division...",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:759",
+   "text": "Cheers!",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:760",
+   "text": "Yay! From now on, we'll be together forever, Big brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:761",
+   "text": "Ogami.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: code 11 unidentified; toast line, speaker unknown"
+  },
+  {
+   "id": "SK0102.BIN:762",
+   "text": "To the Grand Imperial Theater...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: code 12 unidentified; toast fragment, speaker unknown"
+  },
+  {
+   "id": "SK0102.BIN:763",
+   "text": "Welcome back!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: code 13 unidentified; speaker unknown"
+  },
+  {
+   "id": "SK0102.BIN:764",
+   "text": "Ogami-san, I look forward to working with you from now on.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:765",
+   "text": "Thank you, everyone. As comrades in the Assault Force, let's do our best.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:766",
+   "text": "Enough with the stiff greetings. Here, have a drink.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:767",
+   "text": "From tomorrow you'll get loads of odd jobs, you hear?",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:768",
+   "text": "Tonight we party, we party hard! Wahahaha!",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:769",
+   "text": "...Oops, I almost forgot something important.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:770",
+   "text": "Before I get drunk, I'd better tell everyone.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:771",
+   "text": "What is it, Manager Yoneda?",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:772",
+   "text": "Besides Ogami, we've got another new member joining today.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:773",
+   "text": "Eh? Really?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:774",
+   "text": "A girl from Italy, seventeen years old. Be nice to her, all of you.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:775",
+   "text": "Really? So the Flower Division's getting a new comrade!",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:776",
+   "text": "Ogami-san, I wonder what kind of person she'll be.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:777",
+   "text": "Maybe she's an eccentric type...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:778",
+   "text": "We should be kind to her.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:779",
+   "text": "I hope she's a cute girl...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:780",
+   "text": "Well... she's in the Flower Division, so she's probably an eccentric type?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: script hint code 1 (Sakura) conflicts with content; line reads as Ogami's, and 781 answers it"
+  },
+  {
+   "id": "SK0102.BIN:781",
+   "text": "Ogami-san. Does that mean we're eccentric too?",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Sakura from content"
+  },
+  {
+   "id": "SK0102.BIN:782",
+   "text": "Iris isn't a weird person!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Iris from content"
+  },
+  {
+   "id": "SK0102.BIN:783",
+   "text": "Eh? N-no, that's not what I meant...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:784",
+   "text": "She just came to Japan, so she'll have much to learn. Be kind to her.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: code 487 unidentified; content suggests Sakura or Sumire"
+  },
+  {
+   "id": "SK0102.BIN:785",
+   "text": "Yes. When I first came from Sendai, I was anxious too...",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Sakura from content"
+  },
+  {
+   "id": "SK0102.BIN:786",
+   "text": "In the Flower Division, teamwork matters most. I hope we get along.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:787",
+   "text": "A seventeen-year-old girl... I hope she's a cute one.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Ogami (variant of menu row 779)"
+  },
+  {
+   "id": "SK0102.BIN:788",
+   "text": "...Ogami-san. What do you mean by that?",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Sakura from content"
+  },
+  {
+   "id": "SK0102.BIN:789",
+   "text": "Ah, well... as your captain, I...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:790",
+   "text": "Ugh, I don't care anymore!",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:791",
+   "text": "(Ah... I may have been a little too carefree.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:792",
+   "text": "...I wonder what kind of person she'll be. I can't imagine.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: code 487 unidentified; speaker unknown"
+  },
+  {
+   "id": "SK0102.BIN:793",
+   "text": "Yes. I hope we get along well...",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:794",
+   "text": "Well then, everyone. Let me introduce the new member.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:795",
+   "text": "The Flower Division's new member is Soletta Orihime.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:796",
+   "text": "Ciao! I'm Soletta Orihime. Nice to meet you, everyone.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:797",
+   "text": "Please call me Orihime.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:798",
+   "text": "The Soletta family is a prestigious house in Italy, called the Red Nobility.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:799",
+   "text": "Yes~.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:800",
+   "text": "Wow... you're really something.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:801",
+   "text": "These three are Kasumi, Yuri and Tsubaki. They run the theater's office.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:802",
+   "text": "And here are Sakura and Iris, members of the Flower Division.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:803",
+   "text": "I'm Shinguji Sakura. Nice to meet you.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:804",
+   "text": "Hi~, I'm Iris! This is Jean-Paul, the bear. Please be friends with us!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:805",
+   "text": "Everyone, nice to meet you~.",
+   "speaker": "Soletta Orihime",
+   "note": "UNCERTAIN: code 1509 with Orihime-style voice; speaker inferred as Orihime"
+  },
+  {
+   "id": "SK0102.BIN:806",
+   "text": "And this is Ogami Ichiro. Captain of the Flower Division.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:807",
+   "text": "Greet her in a formal way.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:808",
+   "text": "Greet her in a casual way.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:809",
+   "text": "Pleased to meet you. Ensign Ogami Ichiro of the Imperial Navy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:810",
+   "text": "I'm captain of the Flower Division. Nice to meet you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:811",
+   "text": "......",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:812",
+   "text": "...? Orihime?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:813",
+   "text": "Captain. I'll be honest, I don't like Japanese men.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:814",
+   "text": "Japanese men are weak, spineless and sneaky.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:815",
+   "text": "Captain or whatever you are, don't get in my way, okay?",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:816",
+   "text": "O-Orihime...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:817",
+   "text": "Ciao! Orihime, I'm Ensign Ogami Ichiro of the Imperial Navy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:818",
+   "text": "I was assigned to the Imperial Assault Force today too. Let's work together.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 493 unidentified; content and voice-less tone suggest Ogami"
+  },
+  {
+   "id": "SK0102.BIN:819",
+   "text": "......",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:820",
+   "text": "...Well, shall we shake hands for now?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:821",
+   "text": "Or would you rather I kiss your hand, as they taught at the academy...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:822",
+   "text": "Ensign. I think Japanese men are lower than cockroaches.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:823",
+   "text": "So let me say one thing first. Idiot!",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:824",
+   "text": "O-Orihime...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:825",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 493 unidentified; silent line, speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0102.BIN:826",
+   "text": "Sulking like that. If you've got something to say, go ahead and say it.",
+   "speaker": "Soletta Orihime",
+   "note": "UNCERTAIN: no script hint; speaker inferred as Orihime from content"
+  },
+  {
+   "id": "SK0102.BIN:827",
+   "text": "Just as I thought. Japanese men are rude, flippant, and the absolute worst.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:828",
+   "text": "Now, now, enough with the greetings. Sit down, both of you.",
+   "speaker": "Yoneda Ikki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:829",
+   "text": "What's this~? The floor is made of grass?",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:830",
+   "text": "Hehe, Orihime-san. You were born in Italy, so you don't know.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:831",
+   "text": "This is called tatami. It's part of Japanese culture.",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:832",
+   "text": "...So Japanese people live on grass? How strange.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:833",
+   "text": "The theater is shabby, and everything here is just... terrible.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:834",
+   "text": "Ahh... I miss the elegant, refined theaters of Rome.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:835",
+   "text": "Oh... Orihime, did you perform in Rome?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:836",
+   "text": "Yes. Not just Rome, but the most famous theaters all over Europe...",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:837",
+   "text": "I always packed them to the rafters.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:838",
+   "text": "Wow, that's amazing...",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:839",
+   "text": "It's your first day in Japan, so there's a lot you don't understand yet...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:840",
+   "text": "I'll sincerely help you with anything. Ask me whatever you need.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:841",
+   "text": "...Hmm. Sincerely, is it?",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:842",
+   "text": "...I'm going back to my room now!",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:843",
+   "text": "I can't keep putting up with this.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:844",
+   "text": "O-Orihime-san...! What's wrong?",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:845",
+   "text": "Hmph, nothing~. I'm bored here, so I'm leaving.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:846",
+   "text": "...Orihime! Wait, hold on.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:847",
+   "text": "If I said something wrong, I'm sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:848",
+   "text": "Hmph. Talking any longer with a Japanese man is a waste of time.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:849",
+   "text": "Excuse me, I'm leaving.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:850",
+   "text": "(...Orihime!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:851",
+   "text": "Stop her.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:852",
+   "text": "Chase after her.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:853",
+   "text": "Stop her.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option label)"
+  },
+  {
+   "id": "SK0102.BIN:854",
+   "text": "Orihime!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: script hint code 1 conflicts with content; speaker Ogami"
+  },
+  {
+   "id": "SK0102.BIN:855",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: script hint code 1 conflicts with content; speaker Ogami"
+  },
+  {
+   "id": "SK0102.BIN:856",
+   "text": "...Ah, it's no use. She's already gone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:857",
+   "text": "Ogami-san, I wonder what's wrong with Orihime-san?",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:858",
+   "text": "Hmm...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:859",
+   "text": "(Just back at the Imperial Theater, and already so many troubles...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:860",
+   "text": "...Sorry, everyone. I'm going after Orihime.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:861",
+   "text": "Don't worry about us. Go after Orihime-san now...!",
+   "speaker": "Shinguji Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:862",
+   "text": "...Thanks. Well, I'll go then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:863",
+   "text": "Orihime! Hold on a second!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:864",
+   "text": "Oh, Captain? You came chasing after me?",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:865",
+   "text": "Of course. Starting today, you're a member of the Flower Division too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:866",
+   "text": "I don't know why you're upset...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:867",
+   "text": "If you suddenly get angry and disappear, everyone will worry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:868",
+   "text": "...Captain. Please don't misunderstand.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:869",
+   "text": "I have no intention of becoming a member of the Flower Division!",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:870",
+   "text": "Eh?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:871",
+   "text": "On the contrary, you lot aren't even good enough to be my foil!",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:872",
+   "text": "...What did you say?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:873",
+   "text": "And Captain, men like you, Japanese men...",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:874",
+   "text": "If you keep hanging around me, I'll get goosebumps.",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:875",
+   "text": "You're like the Japanese rainy season. Don't follow me!",
+   "speaker": "Soletta Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:876",
+   "text": "Ah... Orihime!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:877",
+   "text": "(Just back at the theater, and already so many troubles...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:878",
+   "text": "Ogami-san, did you not go after Orihime-san?",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: no script hint; speaker unknown, probably Sakura or Iris"
+  },
+  {
+   "id": "SK0102.BIN:879",
+   "text": "Yeah... I'm too late now, even if I chase after her.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:880",
+   "text": "But even so...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:881",
+   "text": "Ogami-san. I wonder what's wrong with Orihime-san.",
+   "speaker": "Shinguji Sakura",
+   "note": "UNCERTAIN: script hint code 1 (Sakura); no speaker name in text"
+  },
+  {
+   "id": "SK0102.BIN:882",
+   "text": "Hmm...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:883",
+   "text": "(Just back at the theater, and already so many troubles...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:884",
+   "text": "Sorry, Ogami-san. Each person's photo can only be sold one to a customer.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: shop clerk, speaker unidentified"
+  },
+  {
+   "id": "SK0102.BIN:885",
+   "text": "...I see. That's too bad.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:886",
+   "text": "Sorry~, Ogami-san. Each person's photo can only be sold one to a customer~.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: shop clerk variant of 884, speaker unidentified"
+  },
+  {
+   "id": "SK0102.BIN:887",
+   "text": "Oh, right. That's too bad.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:888",
+   "text": "Magic Divine Treasure: the Jewel. Entrusted to me by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item text; Burai-gumi is a romanized guess for 無頼組"
+  },
+  {
+   "id": "SK0102.BIN:889",
+   "text": "Spirit sword Arataka. A secret sword passed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item text; Arataka is a romanized guess for 荒鷹"
+  },
+  {
+   "id": "SK0102.BIN:890",
+   "text": "Divine sword Hakuucho. A secret blade of the Fujieda family, from Kaede.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item text; Hakuucho is a romanized guess for 白羽鳥"
+  },
+  {
+   "id": "SK0102.BIN:891",
+   "text": "Light blade Mukei. Original owner Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item text; Mukei and Kazuma are romanized guesses"
+  },
+  {
+   "id": "SK0102.BIN:892",
+   "text": "Divine blade Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item text; Mekkyaku is a romanized guess for 滅却"
+  },
+  {
+   "id": "SK0102.BIN:893",
+   "text": "Ogami's Imperial Theater uniform. Good for summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:894",
+   "text": "Lighter entrusted to me by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:895",
+   "text": "Flower garland Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:896",
+   "text": "Plates for the welcome party. Sakura asked me to bring them.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:897",
+   "text": "Sakura's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:898",
+   "text": "Sakura's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:899",
+   "text": "Sumire's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:900",
+   "text": "Sumire's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:901",
+   "text": "Maria's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:902",
+   "text": "Maria's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:903",
+   "text": "Kanna's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:904",
+   "text": "Kanna's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:905",
+   "text": "Iris's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:906",
+   "text": "Iris's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:907",
+   "text": "Kohran's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:908",
+   "text": "Kohran's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:909",
+   "text": "Orihime's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:910",
+   "text": "Orihime's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:911",
+   "text": "Reni's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:912",
+   "text": "Reni's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:913",
+   "text": "Streamer ball used at the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:914",
+   "text": "Flower vase used at the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:915",
+   "text": "Banner used at the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:916",
+   "text": "Kinematron. Kohran's invention, a videophone to see each other's faces.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:917",
+   "text": "Magic Divine Treasure: the sword. Taken back from the Oni King.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:918",
+   "text": "Magic Divine Treasure: the mirror. Taken back from the Oni King.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:919",
+   "text": "Kinematron fragment. An inn child apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:920",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:921",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:922",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:923",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:924",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:925",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:926",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:927",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:928",
+   "text": "Scarf from Sakura, knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:929",
+   "text": "Scarf from Sakura, knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:930",
+   "text": "Scarf from Sakura, knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:931",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: not dialogue; row is a punctuation/glyph sample, placeholder text"
+  }
+ ]
+}

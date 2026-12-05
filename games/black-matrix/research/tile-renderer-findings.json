@@ -1,0 +1,75 @@
+{
+  "summary": "Garble root cause: the native message sprite builder places each glyph token as a 16x12 VDP1 sprite at a 13 px column stride, so 16 px tiles overlap by 3 px. Paired (8 px letters) and 16 px-sliced proportional tiles both collide at the seams. Tile hook, glyph cache and token assignment are correct.",
+  "problem1_garble": {
+    "record": "member 113 offset 784, tokens 0x945 0x90e 0x864 0x826 0x946 0x853 0x821 0x0020 = pairs Li tt le ' d' id ' y' ou + blank",
+    "hypotheses": {
+      "a_texture_cache_key": "refuted: VDP1 texture slots 0..6 at 0x25c0a000+96*k (SRCA 0x1400+0xc*k) equal bm_paired_tiles[token-0x800] byte for byte (garble-a/vdp1.bin, run with --vdp1-dump 524288 --vdp1-base 0x05c00000)",
+      "b_bulk_builder_dedup": "refuted: seven distinct tokens, seven distinct textures, all correct",
+      "c_pair_index_bug": "refuted: tile index = token-0x800 decodes to the intended pairs (checked bitmaps of 325,270,100,38,326,83,33 in build/black-matrix/sd-opening-v16/paired-font.c)",
+      "d_harness_artifact": "refuted: identical in fix-v16-before and fix-v16-after, and explained exactly by geometry below"
+    },
+    "root_cause": {
+      "geometry": "0x0604ef5a builds the sprite command: x = word[0x0608c068+2*handle] * 13 (muls.w r3=13 at 0x0604ef8a), y = (word[0x0608c074+2*handle]-1)*12 (add/shll/shll2 = *12 at 0x0604ef94..9c). So 13 is the COLUMN STRIDE and 12 is the ROW PITCH. Command is passed to 0x0605a9c2.",
+      "vdp1_commands": "VDP1 command table dump: 8 consecutive commands CMDPMOD 0x0488, CMDCOLR 0x1000, CMDSRCA 0x1400 + 0xc*k, CMDSIZE 0x020c (16 x 12 texels), XA 0x4b,0x58,0x65,0x72,... (stride 0x0d = 13), YA 0xad",
+      "consequence": "every glyph sprite is 16 px wide but advances 13 px: columns 13..15 of tile n are drawn under columns 0..2 of tile n+1 (transparent code 0 does not erase). Native Japanese glyphs only use about 12 px so they never collide.",
+      "paired_effect": "paired tiles carry letter A at x 0..6 and letter B at x 8..14, so letters land at 0,8,13,21,26,... (uneven 8/5 spacing) and B's ink at cols 13..14 hits the next tile's A. Here the stem of the 'd' in ' d' (tile 3, x 39+14 = 53) coincides exactly with the 'i' of 'id' (tile 4, x 52+1 = 53), so the i is swallowed: 'Little did you' renders 'Little d d you' with a gap. A scratch composite of the table tiles at stride 13 reproduces the screenshot pixel pattern; at stride 16 it reads correctly.",
+      "proportional_effect": "build_sd/paired_tiles slice proportional lines every 16 px; at stride 13 each tile's first 3 columns overlay the previous tile's last 3 and 3 px of text are lost per seam (prop-16 mosaics: 'you vere ledto', 'krow this', glued words)"
+    },
+    "files_unchanged_needed": "translation/sd_paired_entry.c needs no change: the hook output is correct per token and cannot see neighbours; the stride is native code shared with Japanese text."
+  },
+  "problem2_proportional": {
+    "column_stride_px": 13,
+    "row_pitch_px": 12,
+    "sprite_texture_px": "16 x 12",
+    "usable_px_per_tile": 13,
+    "line_capacity_px": "16 ordinary columns x 13 = 208 px (column 17 only takes punctuation 0x10..0x1f, see build_sd WINDOW_COLUMNS)",
+    "required_builder_change": [
+      "research/paired_tiles.py: ProportionalFont.tiles()/slice_tiles(): cut the rendered line every 13 px (TILE_ADVANCE = 13) and paste each slice at tile column 0 of a 16x12 tile, leaving columns 13..15 blank; render() width = cells*13.",
+      "translation/build_sd.py: replace the literal 16 by TILE_ADVANCE (13) in encode_proportional (needed > width*16), encode_content (needed > cells*16 and used = ceil(needed/16)) and capacity_measure (width*16); update the --layout help text ('sliced into 13 px advances').",
+      "Do not use text_layout paired (8 px grid) for new rows; if kept it needs 6.5 px letter spacing, i.e. it is superseded by proportional."
+    ],
+    "validation": {
+      "method": "scratch builder wrapper that applies exactly the change above at run time (scratchpad/build_scratch.py; no repo file changed), pack built from the v16 row list with --layout proportional --wrap --reflow-lines, stock-probe via prepare_stock_trace.py --paired-font, harness --font-probe loading that renderer+tile table over the checkpoint",
+      "stride16_current_builder": "build/black-matrix/record-harness/prop-16/ (56 records, all end cursors ok, text visibly broken)",
+      "stride13_patched": "build/black-matrix/record-harness/prop-13/ (v16 56 records: 56/56 ok, 11 rows reverted to Japanese because their English does not fit 13 px cell budgets; continuous letters across seams, no overlap, no gaps, no garble in the sheets viewed 1 and 6)",
+      "stride13_full_rows_sample": "build/black-matrix/record-harness/prop-full13/ (30 records from the assembled full rows incl. the 12 longest: 30/30 ok, sheets 1-2 viewed clean; style assumed 1, state not route-valid for these)",
+      "not_viewed": "mosaic sheets 2-5 and 7 of prop-13 and sheet 3 of prop-full13 were not inspected individually"
+    },
+    "budget": {
+      "v16_rows_stride13": {
+        "tiles": 1481,
+        "tile_bytes": 142176,
+        "blob": 142720
+      },
+      "all_full_rows_stride13": {
+        "unique_tiles": 5865,
+        "tile_bytes": 563040,
+        "blob": 563584,
+        "rows_packed": 2004,
+        "rows_dropped_for_width": 3561,
+        "note": "3561 of 5565 scenario rows do not fit the 13 px cell capacity and were skipped by the scratch run (their records stay Japanese)"
+      },
+      "all_full_rows_stride16_current_builder": {
+        "unique_tiles": 17994,
+        "tile_bytes": 1727424,
+        "blob": 1727968,
+        "rows_dropped": 4
+      },
+      "limits": "token space 0x0800..0xefff = 59392 tiles; 8 MiB BLOB; harness window for --font-probe is 0x02700000..0x027c0000 = 8192 tiles",
+      "caveat": "the 13 px figure comes from the 16 px assumption baked into the translations: the assembled full rows were written against 16 px/cell and 3561 of them (64%) need shortening or another wrap at 13 px. Dropped rows list: scratchpad/full13.dropped.json (first 160 chars of each error), e.g. 'needs 199 px but 14 native cells hold 182 px'. Estimated tiles for a fully fitting set: about 3.2 tiles/row x 5565 rows = ~18k tiles (1.7 MB), inside both limits."
+    },
+    "safe": "Yes for tile budget and rendering once the builder slices at 13 px; no for the current builder (16 px slices) and no for paired rows."
+  },
+  "harness_changes": [
+    "record_harness.py: --vdp1-base (start of the --vdp1-dump window, default 0x05c0a000) and --font-probe DIR (load DIR/paired.bin at 0x02700000 and DIR/font-literal.bin at 0x0604f4bc at restore time, for packs whose tile table differs from the v16 one in the checkpoint)"
+  ],
+  "not_verified": "real v16 cold-replay frames were not inspected (hash-only); hardware not tested; garble reproduced only in the stock-emulator harness, but the sprite geometry is native code identical for the real run.",
+  "outputs": {
+    "garble": "build/black-matrix/record-harness/garble-a/",
+    "proportional": [
+      "build/black-matrix/record-harness/prop-16/",
+      "build/black-matrix/record-harness/prop-13/",
+      "build/black-matrix/record-harness/prop-full13/"
+    ]
+  }
+}

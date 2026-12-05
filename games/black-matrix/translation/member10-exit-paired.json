@@ -1,0 +1,106 @@
+[
+  {
+    "member": 10,
+    "also_members": [
+      27,
+      44,
+      61,
+      78,
+      95
+    ],
+    "offset": 192,
+    "source_sha256": "026ed042ef26808fb5a68a3b2ba659d72036b8b9af836e3bf1d4bd4e8b9ed2c4",
+    "english_lines": [
+      "Chief Inquisitor",
+      "Well, well! The slave in question",
+      "has returned!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Exact traced record and matching route copies. Original dynamic name line stays byte for byte. Wording may need further scene review.",
+    "japanese": [
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "member": 10,
+    "also_members": [
+      44
+    ],
+    "offset": 730,
+    "source_sha256": "9474130a80af717ad529f093a70418055b988ad3b6bf3779d42ab5279f9021e6",
+    "notes": "Exact traced record and matching route copies. Original dynamic name line stays byte for byte. Wording may need further scene review. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "japanese": [
+      "【F101 dynamic name】",
+      "",
+      ""
+    ],
+    "text_layout": "proportional",
+    "speaker": "{f101}",
+    "english": "H-his hand... Let him go!!"
+  },
+  {
+    "member": 10,
+    "also_members": [
+      44,
+      78
+    ],
+    "offset": 794,
+    "source_sha256": "a350b69bd66753c219fd8afa86a2080f5f9ea077818c70c0f3fb0a3bd7504418",
+    "english_lines": [
+      "Chief Inquisitor",
+      "Your wings are black like ours,",
+      "so we would rather not",
+      "be rough with you,",
+      "young lady!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Exact traced record and matching route copies. Original dynamic name line stays byte for byte. Wording may need further scene review.",
+    "japanese": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "member": 10,
+    "also_members": [
+      44,
+      78
+    ],
+    "offset": 918,
+    "source_sha256": "1c472a1258f2040c17003951d57523c952f17049e36683e3340794bbf97faf1c",
+    "notes": "Exact traced record and matching route copies. Original dynamic name line stays byte for byte. Wording may need further scene review. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "text_layout": "proportional",
+    "english": "But if you insist on refusing to treat him as a slave"
+  },
+  {
+    "member": 10,
+    "also_members": [
+      44,
+      78
+    ],
+    "offset": 1120,
+    "source_sha256": "8bd10d5e1d35c34f6b90d16e2b73c2a2b166384eff0a060d7131faaae0b212e6",
+    "english_lines": [
+      "and keep him without a collar,",
+      "roaming free,",
+      "then..."
+    ],
+    "pair_glyphs": true,
+    "notes": "Exact traced record and matching route copies. Original dynamic name line stays byte for byte. Wording may need further scene review.",
+    "japanese": [
+      "",
+      "",
+      ""
+    ]
+  }
+]

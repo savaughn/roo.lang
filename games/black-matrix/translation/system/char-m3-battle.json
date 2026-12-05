@@ -1,0 +1,339 @@
+[
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 16,
+  "source_sha256": "24ce8c18c4cb3721d097611da29c24b509da6f889d5295bf3892f9a90680a9b8",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_rows": [
+   "Character placement",
+   "can be changed. Pick a",
+   "unit, then a new spot."
+  ],
+  "text_layout": "proportional",
+  "fit": {
+   "row_px": [
+    134,
+    150,
+    135
+   ],
+   "max_px": 256,
+   "fits": true
+  },
+  "rows_note": "Records have no 0xf000 separators: the engine wraps every 16 tokens, so each english_rows entry must be rendered as its own 16-cell row (null = blank row, kept as 16 blank cells).",
+  "notes": "UNCERTAIN: 『キャラクタ配置変更』 = Character Placement Change (mode name); renders as 'placement' here. Matches the placement-mode help text of the inventory."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 114,
+  "source_sha256": "b686b137e2566a3ca3f4db8a411b6fc16dd25dea76f9fb3ac5c4615d840723ea",
+  "tokens": 32,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   ""
+  ],
+  "english_rows": [
+   "Press START to end",
+   "placement change."
+  ],
+  "text_layout": "proportional",
+  "fit": {
+   "row_px": [
+    132,
+    120
+   ],
+   "max_px": 256,
+   "fits": true
+  },
+  "rows_note": "Records have no 0xf000 separators: the engine wraps every 16 tokens, so each english_rows entry must be rendered as its own 16-cell row (null = blank row, kept as 16 blank cells).",
+  "notes": "Two 16-cell rows."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 212,
+  "source_sha256": "c7fc65452332a51a387edc503749252e3a234543fcc8d7706771be11d174ed81",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_rows": [
+   "End placement changes.",
+   [
+    {
+     "text": "Are you sure?",
+     "cells": 11
+    },
+    {
+     "text": "A/C: End",
+     "cells": 5
+    }
+   ],
+   [
+    {
+     "text": "",
+     "cells": 8
+    },
+    {
+     "text": "B: Cancel",
+     "cells": 8
+    }
+   ]
+  ],
+  "text_layout": "proportional",
+  "fit": {
+   "row_px": [
+    154,
+    224,
+    184
+   ],
+   "max_px": 256,
+   "fits": true
+  },
+  "rows_note": "Records have no 0xf000 separators: the engine wraps every 16 tokens, so each english_rows entry must be rendered as its own 16-cell row (null = blank row, kept as 16 blank cells).",
+  "notes": "Confirm shown at the end of 初期位置変更モード (seen in the Japanese checkpoint chapter-advance-5 at 1708 s as a dialogue-style window). Segment-wise rows keep the Japanese button columns: 'A/C: End' starts at cell 11 (<= 65 px in 5 cells), 'B: Cancel' at cell 8. UNCERTAIN: 終了:AC = End on button A or C (the Japanese window itself shows 'AC'); cursor hit positions untraced."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 408,
+  "source_sha256": "bbb98f4ca86d6a2ac55dafe950ebe911766c9efa3a7399ad874a43e57839b402",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_rows": [
+   "No more Items can be",
+   "used this turn.",
+   "                 (Max 4 units per turn)"
+  ],
+  "text_layout": "proportional",
+  "fit": {
+   "row_px": [
+    141,
+    90,
+    219
+   ],
+   "max_px": 256,
+   "fits": true
+  },
+  "rows_note": "Records have no 0xf000 separators: the engine wraps every 16 tokens, so each english_rows entry must be rendered as its own 16-cell row (null = blank row, kept as 16 blank cells).",
+  "notes": "道具 = Items. Row 3 keeps the source's 5 leading blank cells (80 px). FIT (13 px cells): '(Max 4 units per turn)' -> 'fewer leading/inner spaces to fit 208 px'."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 604,
+  "source_sha256": "03a05090967ba7c94794c4ad7fdf9ecbe76d11c71b6c04492503066bbf1a3234",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   "                "
+  ],
+  "english_rows": [
+   "No 'Spirit' presence",
+   "is sensed on the current",
+   "battle map."
+  ],
+  "text_layout": "proportional",
+  "fit": {
+   "row_px": [
+    124,
+    157,
+    70
+   ],
+   "max_px": 256,
+   "fits": true
+  },
+  "rows_note": "Records have no 0xf000 separators: the engine wraps every 16 tokens, so each english_rows entry must be rendered as its own 16-cell row (null = blank row, kept as 16 blank cells).",
+  "notes": "精霊 = Spirit (UNCERTAIN: could be Elemental). Source row 3 is blank; the English sentence flows into it (wrap is by 16-token rows)."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 702,
+  "source_sha256": "0cc96aa8b0fae97c1354eb3a4ca6b22d965b89150412c4292bd9b816932b052c",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   "                "
+  ],
+  "english_rows": [
+   "This character's",
+   "placement cannot be",
+   "changed."
+  ],
+  "text_layout": "proportional",
+  "fit": {
+   "row_px": [
+    104,
+    133,
+    58
+   ],
+   "max_px": 256,
+   "fits": true
+  },
+  "rows_note": "Records have no 0xf000 separators: the engine wraps every 16 tokens, so each english_rows entry must be rendered as its own 16-cell row (null = blank row, kept as 16 blank cells).",
+  "notes": "Third source row is blank."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 800,
+  "source_sha256": "4156c33c51899661e1a2ff9f3d464f9a8e086f9f8d1895cf8f351be549b9263a",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   "。               "
+  ],
+  "english_rows": [
+   "The character on this",
+   "square cannot be moved.",
+   ""
+  ],
+  "text_layout": "proportional",
+  "fit": {
+   "row_px": [
+    137,
+    162,
+    0
+   ],
+   "max_px": 256,
+   "fits": true
+  },
+  "rows_note": "Records have no 0xf000 separators: the engine wraps every 16 tokens, so each english_rows entry must be rendered as its own 16-cell row (null = blank row, kept as 16 blank cells).",
+  "notes": "マス = square (map tile). Source rows are cut mid-sentence (wrap by 16 tokens); the stray 。 on row 3 is replaced by a blank row."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 310,
+  "source_sha256": "5be256e081bad876822bc63186507604262096c4f6119336aa0787fae35976df",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_rows": [
+   "[Summon Conditions]",
+   [
+    {
+     "text": "Need BP:",
+     "cells": 6
+    },
+    {
+     "keep": "0000/0000"
+    },
+    {
+     "text": "",
+     "cells": 1
+    }
+   ],
+   [
+    {
+     "text": "Total AP:",
+     "cells": 8
+    },
+    {
+     "keep": "00/00"
+    },
+    {
+     "text": "",
+     "cells": 3
+    }
+   ]
+  ],
+  "status": "segment_rendered",
+  "notes": "Segment-wise rows: the label segment is rendered proportionally into the cells before the digit placeholder, {keep} holds the original digit/slash tokens at their exact native cells (0000/0000 at cells 6-14, 00/00 at cells 8-12) so the game's run-time number writes land where they did. 'Need BP:' <= 78 px (6 cells), 'Total AP:' <= 104 px (8 cells). UNCERTAIN: 総行動力 = total action points (same stat as the 'Total AP' wording elsewhere); runtime digit writes untested on screen.",
+  "text_layout": "proportional"
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 506,
+  "source_sha256": "30e32087545b41a33b1e5a384c1787a094e394d15c09fdd305e7ee7285cc3e2a",
+  "tokens": 48,
+  "row_cells": 16,
+  "japanese": [
+   "",
+   "",
+   ""
+  ],
+  "english_rows": [
+   "Can't use [Latent Power].",
+   [
+    {
+     "text": "",
+     "cells": 4
+    },
+    {
+     "text": "Need BP:",
+     "cells": 5
+    },
+    {
+     "keep": "000"
+    },
+    {
+     "text": "",
+     "cells": 4
+    }
+   ],
+   [
+    {
+     "text": "",
+     "cells": 4
+    },
+    {
+     "text": "Held BP:",
+     "cells": 5
+    },
+    {
+     "keep": "000"
+    },
+    {
+     "text": "",
+     "cells": 4
+    }
+   ]
+  ],
+  "status": "segment_rendered",
+  "notes": "Segment-wise rows: labels start at cell 4 as in the Japanese, {keep} holds the three digit tokens at cells 9-11. 'Need BP:' / 'Held BP:' <= 65 px (5 cells). 必要BP = BP required, 所持BP = BP held. Runtime digit writes untested on screen.",
+  "text_layout": "proportional"
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 180,
+  "status": "unresolved_framing",
+  "notes": "32 bytes = 16 blank tokens between the second and third counted records (looks like padding; a count word of 0x0020 would claim 32 tokens, so it is not a counted record)."
+ },
+ {
+  "file": "CHAR.DAT",
+  "member": 3,
+  "offset": 898,
+  "status": "unresolved_framing",
+  "notes": "Text ends at 0x382; the rest of the 2048-byte member is image/palette words (0x8000/0x8842 pattern), not text."
+ }
+]

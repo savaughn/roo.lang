@@ -1,0 +1,264 @@
+{
+ "file": "SAKURA1/SK0303.BIN",
+ "rows": [
+  {
+   "id": "SK0303.BIN:3",
+   "text": "It seems the business world has cut off all aid to the Assault Force at once.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:28",
+   "text": "...Ensign? Some captain you are, with no plan at all~?",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0303.BIN:35",
+   "text": "But Ogami-san... there's just one problem...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0303.BIN:36",
+   "text": "...A problem?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0303.BIN:53",
+   "text": "Manager Yoneda is at the army hospital... on strict bed rest...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:66",
+   "text": "Nice to meet ya!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0303.BIN:88",
+   "text": "...W-well, anyway, whether Reni is a boy or a girl, nothing changes, right?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker; portrait code 35 unidentified. Ogami's phrasing (ma, maa / dane) fits better than polite Sakura, but not certain.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0303.BIN:94",
+   "text": "King Lear sure meets a miserable fate, the poor old geezer...",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0303.BIN:101",
+   "text": "...I think it's fine.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0303.BIN:103",
+   "text": "Oh, come on, it's fine. The Manager always used to say so, didn't he?",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:104",
+   "text": "'Don't be so uptight,' he'd say. Let's hit him with our wish head-on!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:121",
+   "text": "Sure, if you want me.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice shared with row 123.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:122",
+   "text": "Have mercy!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice shared with row 124.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:123",
+   "text": "Sure, if you want me.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice shared with row 121.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:124",
+   "text": "Have mercy!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice shared with row 122.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:128",
+   "text": "You'll be fine, Captain. You're match enough for me.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:129",
+   "text": "P-please, spare me! Against Kanna's karate... I value my life too!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:133",
+   "text": "I'll attack three spots, 'high,' 'middle' and 'low,' so...",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:134",
+   "text": "If it's 'high,' guard the 'head'; if it's 'middle,' the 'body'...",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:135",
+   "text": "If it's 'low,' guard the 'legs.' Easy, right?",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:147",
+   "text": "What's wrong, Captain? 'High' means 'head'! Get it together!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:150",
+   "text": "Captain! Zone out and you'll keep getting hit!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:158",
+   "text": "What's wrong, what's wrong! You're shaming the Navy Ensign's name!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0303.BIN:164",
+   "text": "'Middle' means guard the 'body'! Forgot already?",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:167",
+   "text": "Captain! Zone out and you'll keep getting hit!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:170",
+   "text": "'High' means crouch, 'low' means jump. Got it? Be quick!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:177",
+   "text": "(High... crouch and dodge!)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:178",
+   "text": "Yes! I dodged the high thrust!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:183",
+   "text": "(High attack, so... guard the head!)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0303.BIN:194",
+   "text": "Guard the legs.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line).",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:196",
+   "text": "Guard the legs.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line).",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:203",
+   "text": "(It's a low attack... guard the legs!)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:234",
+   "text": "...Impressive, Captain. A fine counter.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0303.BIN:287",
+   "text": "Heh, you're shaming the Navy Ensign's name! Train your body a bit more!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0303.BIN:289",
+   "text": "About the sparring... You're pretty strong, Captain. I'm impressed.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: unvoiced branch line; speaker inferred from content.",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0303.BIN:303",
+   "text": "It's you, Sumire.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line).",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0303.BIN:304",
+   "text": "It's the Assault Force.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line).",
+   "reason": "choice"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "file": "SAKURA1/SK0701.BIN",
+ "rows": [
+  {
+   "id": "SK0701.BIN:1",
+   "text": "Soon, that lord will make his move in person.",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: speaker inferred (code 17 leader)",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0701.BIN:7",
+   "text": "Disregarding the plan is stupid. Rushing to your death is folly.",
+   "speaker": "Elder",
+   "note": "UNCERTAIN: speaker inferred (old-man voice, not named in these rows)",
+   "reason": "meaning (馬鹿 vs 愚か distinction)"
+  },
+  {
+   "id": "SK0701.BIN:15",
+   "text": "Heh... Very well. I'll burn the capital and the Assault Force to ash with my flames.",
+   "speaker": "Kasha",
+   "note": "",
+   "reason": "meaning (dropped 私の炎で)"
+  },
+  {
+   "id": "SK0701.BIN:17",
+   "text": "Don't play around too much.",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: speaker inferred (code 17 leader)",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0701.BIN:24",
+   "text": "Honestly, all you ever think about is food... How vulgar of you.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0701.BIN:26",
+   "text": "Looks like the kamishibai's here too, so I'm gonna enjoy it to the fullest!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning/voice"
+  },
+  {
+   "id": "SK0701.BIN:27",
+   "text": "Honestly... You're all so full of energy.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker from portrait code 7 (Orihime); line is plain, no Orihime verbal tics",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:42",
+   "text": "Same here. I got to see all kinds of stalls, and it was fun.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0701.BIN:58",
+   "text": "A bright, lively, righteous heart: Shonen Red is the true image of a boy.",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:59",
+   "text": "Overcoming any hardship or danger, Shonen Red rides out again today.",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:60",
+   "text": "The genius scientist Dr. Yukawa has invented a new weapon, the Gamma Bomb.",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:61",
+   "text": "The sinister Dokuro X, after the plans, sends his trump card, Iron Robot Sigma!",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "meaning (dropped 怪紳士, 鉄人ロボ) / speaker"
+  },
+  {
+   "id": "SK0701.BIN:62",
+   "text": "Hahaha! Dr. Yukawa, your daughter is now in the care of Dokuro X!",
+   "speaker": "Dokuro X",
+   "note": "",
+   "reason": "meaning (name consistency, 預かった)"
+  },
+  {
+   "id": "SK0701.BIN:64",
+   "text": "Oh, Masae! Someone, anyone, for pity's sake, save my daughter!",
+   "speaker": "Yukawa",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0701.BIN:65",
+   "text": "Just then...",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:66",
+   "text": "Bang! Vroom vroom!",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:67",
+   "text": "Astride his all-purpose Red Scooter, the dashing hero of justice appears...",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "term/speaker"
+  },
+  {
+   "id": "SK0701.BIN:68",
+   "text": "Enter the one you all know, Shonen Red!",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "wording/speaker"
+  },
+  {
+   "id": "SK0701.BIN:74",
+   "text": "It's no wonder they're stunned.",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "tense/speaker"
+  },
+  {
+   "id": "SK0701.BIN:75",
+   "text": "Carrying Dokuro X and Masae, Sigma blasted fire and soared into the night sky!",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:76",
+   "text": "Lit by the searchlights, its silver body grows smaller and smaller.",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:80",
+   "text": "And so Shonen Red began his pursuit of Sigma.",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:81",
+   "text": "What will become of the kidnapped girl Masae?",
+   "speaker": "Storyteller",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:84",
+   "text": "Ensign. You're as idle as ever, just spacing out.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning (dropped あいかわらず)"
+  },
+  {
+   "id": "SK0701.BIN:89",
+   "text": "Well, I've got nothing to do anyway, so I'll specially allow you to tag along.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning (wrong subject: ヒマ is Orihime's)"
+  },
+  {
+   "id": "SK0701.BIN:90",
+   "text": "Come on, if you dawdle, I'll leave you behind.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0701.BIN:100",
+   "text": "Welcome, sir. If you like, I can draw your portrait.",
+   "speaker": "Painter",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0701.BIN:102",
+   "text": "Looks can fool you. I studied art in Italy. A humble painter.",
+   "speaker": "Painter",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0701.BIN:104",
+   "text": "...! Y-you... no, it can't be...",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "speaker (Orihime says あなたは; Ogami quotes it at row 109; Painter answers at 105)"
+  },
+  {
+   "id": "SK0701.BIN:117",
+   "text": "Sorry, Ogami-san. I can only sell one\nphoto of each person.",
+   "speaker": "Vendor",
+   "note": "UNCERTAIN: seller of photos, not the portrait painter; role label",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:119",
+   "text": "I'm sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Vendor",
+   "note": "UNCERTAIN: seller of photos, not the portrait painter; role label",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0701.BIN:124",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "term (一馬 = Kazuma, per instructions)"
+  },
+  {
+   "id": "SK0701.BIN:163",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "consistency with rows 161-162"
+  }
+ ]
+}

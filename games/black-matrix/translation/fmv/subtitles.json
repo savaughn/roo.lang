@@ -1,0 +1,1226 @@
+{
+ "evidence": "Japanese is ASR-assisted (faster-whisper medium, build/black-matrix/asr/run_asr.py: pass 1 no VAD, pass 2 vad_filter, plus isolated re-ASR of doubtful windows) and corrected from context and the in-game scenario text (member 144 myth narration; glossary.json). Nobody has listened to the audio for this review. confidence: high = both passes agree and context is clear; medium = ASR corrected from context or only one pass heard it; low = a word is uncertain (see note). start/end are subtitle display times: speech start - 0.1 s, speech end + 0.4 s, gaps under 0.8 s bridged; speech holds the ASR/VAD speech span.",
+ "no_speech": {
+  "OPDEMO": "music only: Silero VAD finds no speech; ASR output (\"2\", \"me\") is hallucination over music",
+  "STAFF": "music only: VAD finds no speech; ASR output (\"-\", \"me\") is hallucination",
+  "CHAP02-CHAP10": "title cards: VAD flags only 0.0-0.6 s (an opening sound effect, all clips alike); ASR output is hallucination (e.g. ご視聴ありがとうございます, 【効果音】)",
+  "EPILOGUE": "no audio stream"
+ },
+ "style": {},
+ "subtitles": {
+  "OPENING": [
+   {
+    "start": 1.6,
+    "end": 7.6,
+    "speech": [
+     1.7,
+     7.6
+    ],
+    "ja": "",
+    "en": "A world where what we would call evil is called good,",
+    "confidence": "high"
+   },
+   {
+    "start": 7.6,
+    "end": 11.3,
+    "speech": [
+     7.7,
+     10.9
+    ],
+    "ja": "",
+    "en": "where good and evil are reversed.",
+    "confidence": "high"
+   },
+   {
+    "start": 12.3,
+    "end": 17.8,
+    "speech": [
+     12.4,
+     16.8
+    ],
+    "ja": "",
+    "en": "In this world, people are born\nwith either black bat wings",
+    "confidence": "high"
+   },
+   {
+    "start": 17.8,
+    "end": 21.2,
+    "speech": [
+     17.9,
+     20.6
+    ],
+    "ja": "",
+    "en": "or white bird wings.",
+    "confidence": "high",
+    "note": "ASR pass 1 腸類 -> 鳥類 (pass 2 agrees)",
+    "pos": "top",
+    "pos_note": "the Supervised by card fades in from about 18 s"
+   },
+   {
+    "start": 21.2,
+    "end": 25.5,
+    "speech": [
+     21.3,
+     25.1
+    ],
+    "ja": "",
+    "en": "Only these two kinds of people exist.",
+    "confidence": "high",
+    "pos": "top",
+    "pos_note": "credit card \"Supervised by / B/M doubt\" at the bottom about 18-25 s"
+   },
+   {
+    "start": 26.5,
+    "end": 30.8,
+    "speech": [
+     26.6,
+     30.9
+    ],
+    "ja": "",
+    "en": "The former, called the noble black-winged,",
+    "confidence": "medium",
+    "note": "ASR 好奇/高貴 -> 高貴; pass 2 善者 vs pass 1 前者: 前者 fits (the former)"
+   },
+   {
+    "start": 30.8,
+    "end": 34.9,
+    "speech": [
+     30.9,
+     34.0
+    ],
+    "ja": "",
+    "en": "formed a powerful ruling class",
+    "confidence": "high",
+    "note": "ASR pass 2 支配回帰 -> 支配階級"
+   },
+   {
+    "start": 34.9,
+    "end": 41.1,
+    "speech": [
+     35.0,
+     40.7
+    ],
+    "ja": "",
+    "en": "and kept the lowly white-winged as their slaves.",
+    "confidence": "medium",
+    "note": "ASR 下船 -> 下賤; 使役 (pass 2 仕駅)"
+   },
+   {
+    "start": 42.4,
+    "end": 45.6,
+    "speech": [
+     42.5,
+     45.2
+    ],
+    "ja": "",
+    "en": "To explain this state of affairs,",
+    "confidence": "high",
+    "pos": "top",
+    "pos_note": "the Developed by card fades in from about 42 s"
+   },
+   {
+    "start": 45.6,
+    "end": 51.2,
+    "speech": [
+     45.7,
+     50.8
+    ],
+    "ja": "",
+    "en": "their black-winged priests told the following tale.",
+    "confidence": "medium",
+    "note": "pass 1 親父, pass 2 神父: 神父 (priests) chosen; the PROLOGUE is a sermon",
+    "pos": "top",
+    "pos_note": "credit card \"Developed by / Flight-Plan\" bottom-right about 42-49 s"
+   }
+  ],
+  "PROLOGUE": [
+   {
+    "start": 2.0,
+    "end": 6.7,
+    "speech": [
+     2.1,
+     5.6
+    ],
+    "ja": "",
+    "en": "Long ago, in the age of myth,",
+    "confidence": "high",
+    "note": "matches in-game lore (member 144: 遥かな『神話の時代』)"
+   },
+   {
+    "start": 6.7,
+    "end": 12.5,
+    "speech": [
+     6.8,
+     12.4
+    ],
+    "ja": "",
+    "en": "the world was ruled by a hypocrite who believed in a sham called love:",
+    "confidence": "high"
+   },
+   {
+    "start": 12.5,
+    "end": 18.1,
+    "speech": [
+     12.6,
+     17.7
+    ],
+    "ja": "",
+    "en": "the Great Evil God, God.",
+    "confidence": "medium",
+    "note": "ASR 大悪心 -> 大悪神 (in-game 『大悪神・ゴッド』, English row \"Great Evil God, God\")"
+   },
+   {
+    "start": 19.4,
+    "end": 21.4,
+    "speech": [
+     19.5,
+     21.0
+    ],
+    "ja": "",
+    "en": "But one day,",
+    "confidence": "high"
+   },
+   {
+    "start": 22.4,
+    "end": 29.9,
+    "speech": [
+     22.5,
+     28.9
+    ],
+    "ja": "",
+    "en": "the world's savior, the great archangel Lord Mephisto,",
+    "confidence": "high"
+   },
+   {
+    "start": 29.9,
+    "end": 33.7,
+    "speech": [
+     30.0,
+     33.0
+    ],
+    "ja": "",
+    "en": "rose against the Great Evil God's minions,",
+    "confidence": "medium",
+    "note": "ASR 大悪心 -> 大悪神; であり/である"
+   },
+   {
+    "start": 33.7,
+    "end": 39.5,
+    "speech": [
+     33.8,
+     39.0
+    ],
+    "ja": "",
+    "en": "the white-winged evil gods,",
+    "confidence": "high",
+    "note": "反旗をひるがえし folded into \"rose against\""
+   },
+   {
+    "start": 39.5,
+    "end": 44.8,
+    "speech": [
+     39.6,
+     44.6
+    ],
+    "ja": "",
+    "en": "and under the banner of Lord Satan, our Father God,",
+    "confidence": "medium",
+    "note": "ASR 大臣 / 七なる -> 父なる大神 (in-game 父なる大神『サタン』様の旗の元)"
+   },
+   {
+    "start": 44.8,
+    "end": 51.0,
+    "speech": [
+     44.9,
+     50.6
+    ],
+    "ja": "",
+    "en": "began a holy war for our sake.",
+    "confidence": "high"
+   },
+   {
+    "start": 51.9,
+    "end": 53.2,
+    "speech": [
+     52.0,
+     52.8
+    ],
+    "ja": "",
+    "en": "No...",
+    "confidence": "medium",
+    "note": "girl's voice, quiet; VAD missed it, isolated re-ASR agrees (違う)"
+   },
+   {
+    "start": 54.1,
+    "end": 61.6,
+    "speech": [
+     54.2,
+     61.6
+    ],
+    "ja": "",
+    "en": "The war that split Heaven in two raged for 666 days,",
+    "confidence": "high",
+    "note": "in-game: 666-day war"
+   },
+   {
+    "start": 61.6,
+    "end": 68.4,
+    "speech": [
+     61.7,
+     67.6
+    ],
+    "ja": "",
+    "en": "until at last Lord Mephisto and his host",
+    "confidence": "high"
+   },
+   {
+    "start": 68.4,
+    "end": 76.7,
+    "speech": [
+     68.5,
+     76.3
+    ],
+    "ja": "",
+    "en": "sealed the foolish evil gods in a hell deep beneath this magic city, Linia,",
+    "confidence": "high",
+    "note": "faster-whisper large-v3 (int8, beam 5 and 1, three windows) on 2026-11-10: リニア heard identically in both lines (p=0.91-1.0). Not written anywhere in the game text, so 'Linia' is a chosen romanization of the confirmed reading Rinia."
+   },
+   {
+    "start": 77.8,
+    "end": 85.2,
+    "speech": [
+     77.9,
+     84.8
+    ],
+    "ja": "",
+    "en": "and freed us from all the hypocrisy in the world.",
+    "confidence": "high"
+   },
+   {
+    "start": 86.6,
+    "end": 89.2,
+    "speech": [
+     86.7,
+     88.6
+    ],
+    "ja": "",
+    "en": "Something's not right.",
+    "confidence": "medium",
+    "note": "girl's voice; VAD missed it, isolated re-ASR なんか、ヘイヨ"
+   },
+   {
+    "start": 89.2,
+    "end": 93.1,
+    "speech": [
+     89.3,
+     92.2
+    ],
+    "ja": "",
+    "en": "In other words, Lord Mephisto is",
+    "confidence": "high"
+   },
+   {
+    "start": 93.1,
+    "end": 100.9,
+    "speech": [
+     93.2,
+     100.5
+    ],
+    "ja": "",
+    "en": "this world's true archangel, all-knowing and all-powerful.",
+    "confidence": "medium",
+    "note": "ASR 万王/魔王ことなき -> 紛う(まごう)ことなき (unmistakable), inferred"
+   },
+   {
+    "start": 102.3,
+    "end": 109.0,
+    "speech": [
+     102.4,
+     108.0
+    ],
+    "ja": "",
+    "en": "And all of us noble black-winged people",
+    "confidence": "medium",
+    "note": "ASR 好奇 -> 高貴"
+   },
+   {
+    "start": 109.0,
+    "end": 115.3,
+    "speech": [
+     109.1,
+     114.9
+    ],
+    "ja": "",
+    "en": "are direct descendants\nof our savior, Lord Mephisto Pheles.",
+    "confidence": "medium",
+    "note": "ASR 直径 -> 直系, 旧世襲 -> 救世主, メフィストフェデス -> メフィストフェレス (in-game \"Mephisto Pheles\")"
+   },
+   {
+    "start": 118.0,
+    "end": 121.7,
+    "speech": [
+     118.1,
+     121.0
+    ],
+    "ja": "",
+    "en": "The color of these wings",
+    "confidence": "high"
+   },
+   {
+    "start": 121.7,
+    "end": 126.9,
+    "speech": [
+     121.8,
+     126.5
+    ],
+    "ja": "",
+    "en": "is the surest proof we descend from the chosen strong.",
+    "confidence": "medium",
+    "note": "faster-whisper large-v3 (int8, beam 5 and 1, three windows) on 2026-11-10: 選ばれた強者の子孫 in every window; 者 p=0.99, 強 p=0.29-0.43. The reading kyōsha is consistent across all models (medium: 凶者/狂者). 強者 is the only homophone that fits 'descendants of the chosen'. Kanji inferred from context; not human-listened."
+   },
+   {
+    "start": 129.0,
+    "end": 131.1,
+    "speech": [
+     129.1,
+     130.4
+    ],
+    "ja": "",
+    "en": "Definitely...",
+    "confidence": "low",
+    "note": "girl's voice, quiet; VAD missed it, isolated re-ASR agrees (絶対); exact wording uncertain"
+   },
+   {
+    "start": 131.1,
+    "end": 135.4,
+    "speech": [
+     131.2,
+     134.6
+    ],
+    "ja": "",
+    "en": "And all who bear lowly white wings",
+    "confidence": "medium",
+    "note": "ASR 下船 -> 下賤"
+   },
+   {
+    "start": 135.4,
+    "end": 140.0,
+    "speech": [
+     135.5,
+     139.0
+    ],
+    "ja": "",
+    "en": "are descendants of the foolish evil gods.",
+    "confidence": "high"
+   },
+   {
+    "start": 140.0,
+    "end": 147.0,
+    "speech": [
+     140.1,
+     146.6
+    ],
+    "ja": "",
+    "en": "That is why, for us to live in this city of Linia",
+    "confidence": "high",
+    "note": "faster-whisper large-v3 (int8, beam 5 and 1, three windows) on 2026-11-10: リニア heard identically in both lines (p=0.91-1.0). Not written anywhere in the game text, so 'Linia' is a chosen romanization of the confirmed reading Rinia."
+   },
+   {
+    "start": 147.8,
+    "end": 151.4,
+    "speech": [
+     147.9,
+     151.0
+    ],
+    "ja": "",
+    "en": "and keep these evil gods sealed away,",
+    "confidence": "high"
+   },
+   {
+    "start": 152.5,
+    "end": 159.8,
+    "speech": [
+     152.6,
+     158.7
+    ],
+    "ja": "",
+    "en": "we need white-winged sacrifices!",
+    "confidence": "high"
+   },
+   {
+    "start": 159.8,
+    "end": 163.2,
+    "speech": [
+     159.9,
+     162.8
+    ],
+    "ja": "",
+    "en": "Something's definitely not right!",
+    "confidence": "medium",
+    "note": "girl's voice; VAD missed it, isolated re-ASR agrees"
+   }
+  ],
+  "ENDING_A": [
+   {
+    "start": 20.9,
+    "end": 23.0,
+    "speech": [
+     21.0,
+     22.4
+    ],
+    "ja": "",
+    "en": "Thank goodness...",
+    "confidence": "medium",
+    "note": "isolated re-ASR よかった"
+   },
+   {
+    "start": 23.0,
+    "end": 26.7,
+    "speech": [
+     23.1,
+     26.3
+    ],
+    "ja": "",
+    "en": "I thought you'd never wake up.",
+    "confidence": "high"
+   },
+   {
+    "start": 33.3,
+    "end": 37.0,
+    "speech": [
+     33.4,
+     36.6
+    ],
+    "ja": "",
+    "en": "It's all right. I heard everything.",
+    "confidence": "medium",
+    "note": "pass 1 いいの, pass 2 昨日 (misheard)"
+   },
+   {
+    "start": 38.2,
+    "end": 40.9,
+    "speech": [
+     38.3,
+     40.5
+    ],
+    "ja": "",
+    "en": "Everything is gone, isn't it?",
+    "confidence": "high"
+   },
+   {
+    "start": 42.1,
+    "end": 45.7,
+    "speech": [
+     42.2,
+     45.3
+    ],
+    "ja": "",
+    "en": "And all that's left is this...",
+    "confidence": "high",
+    "note": "the \"The Garden of Eden\" card follows at 47 s"
+   },
+   {
+    "start": 49.9,
+    "end": 56.0,
+    "speech": [
+     50.0,
+     55.6
+    ],
+    "ja": "",
+    "en": "Long ago, I heard something from Mother.",
+    "confidence": "high"
+   },
+   {
+    "start": 58.2,
+    "end": 62.6,
+    "speech": [
+     58.3,
+     62.2
+    ],
+    "ja": "",
+    "en": "Satan, who they say will lead the world to ruin...",
+    "confidence": "high"
+   },
+   {
+    "start": 64.4,
+    "end": 68.8,
+    "speech": [
+     64.5,
+     68.4
+    ],
+    "ja": "",
+    "en": "...means 'the one most loved by God.'",
+    "confidence": "high"
+   },
+   {
+    "start": 75.3,
+    "end": 84.0,
+    "speech": [
+     75.4,
+     83.6
+    ],
+    "ja": "",
+    "en": "Hey... we'll have to make lots of babies, won't we?",
+    "confidence": "high"
+   }
+  ],
+  "ENDING_B": [
+   {
+    "start": 4.9,
+    "end": 9.3,
+    "speech": [
+     5.0,
+     8.9
+    ],
+    "ja": "",
+    "en": "Big brother... Big brother...",
+    "confidence": "high"
+   },
+   {
+    "start": 11.5,
+    "end": 15.0,
+    "speech": [
+     11.6,
+     14.6
+    ],
+    "ja": "",
+    "en": "At last... At last I get to see you again.",
+    "confidence": "medium",
+    "note": "VAD missed it; isolated re-ASR agrees"
+   },
+   {
+    "start": 17.3,
+    "end": 22.0,
+    "speech": [
+     17.4,
+     21.3
+    ],
+    "ja": "",
+    "en": "It's okay, big brother. I heard everything.",
+    "confidence": "medium",
+    "note": "isolated re-ASR agrees"
+   },
+   {
+    "start": 22.0,
+    "end": 25.8,
+    "speech": [
+     22.1,
+     24.8
+    ],
+    "ja": "",
+    "en": "Everything's gone, isn't it?",
+    "confidence": "high"
+   },
+   {
+    "start": 25.8,
+    "end": 29.8,
+    "speech": [
+     25.9,
+     29.4
+    ],
+    "ja": "",
+    "en": "The only thing left is this...",
+    "confidence": "high",
+    "note": "pass 1 repeats この (hallucinated); card follows at 29 s"
+   },
+   {
+    "start": 31.8,
+    "end": 35.8,
+    "speech": [
+     31.9,
+     35.4
+    ],
+    "ja": "",
+    "en": "Big brother, you know...",
+    "confidence": "high"
+   },
+   {
+    "start": 37.0,
+    "end": 42.8,
+    "speech": [
+     37.1,
+     41.6
+    ],
+    "ja": "",
+    "en": "When I was little, I heard something from Mother.",
+    "confidence": "high"
+   },
+   {
+    "start": 42.8,
+    "end": 47.4,
+    "speech": [
+     42.9,
+     46.9
+    ],
+    "ja": "",
+    "en": "Satan, who they say will lead the world to ruin...",
+    "confidence": "medium",
+    "note": "ASR 坂/柵 -> サタン"
+   },
+   {
+    "start": 47.4,
+    "end": 51.9,
+    "speech": [
+     47.5,
+     51.5
+    ],
+    "ja": "",
+    "en": "...means 'the one most loved by God.'",
+    "confidence": "high"
+   },
+   {
+    "start": 67.8,
+    "end": 69.4,
+    "speech": [
+     67.9,
+     69.0
+    ],
+    "ja": "",
+    "en": "Big brother...",
+    "confidence": "high"
+   },
+   {
+    "start": 70.8,
+    "end": 77.9,
+    "speech": [
+     70.9,
+     77.5
+    ],
+    "ja": "",
+    "en": "You and I will have to make lots of babies.",
+    "confidence": "medium",
+    "note": "pass 2 ガチャン -> 赤ちゃん"
+   }
+  ],
+  "ENDING_C": [
+   {
+    "start": 14.1,
+    "end": 18.3,
+    "speech": [
+     14.2,
+     17.9
+    ],
+    "ja": "",
+    "en": "I thought you'd never wake up.",
+    "confidence": "medium",
+    "note": "pass 1 一生 at the start (likely もう); VAD speech starts at 14.2 s"
+   },
+   {
+    "start": 21.7,
+    "end": 25.6,
+    "speech": [
+     21.8,
+     25.3
+    ],
+    "ja": "",
+    "en": "I wasn't conscious, but...",
+    "confidence": "high"
+   },
+   {
+    "start": 25.6,
+    "end": 28.7,
+    "speech": [
+     25.7,
+     28.3
+    ],
+    "ja": "",
+    "en": "I heard everything.",
+    "confidence": "high"
+   },
+   {
+    "start": 33.2,
+    "end": 37.7,
+    "speech": [
+     33.3,
+     37.3
+    ],
+    "ja": "",
+    "en": "Everything's gone, isn't it?",
+    "confidence": "high",
+    "note": "ASR 亡くなっちゃった -> 無くなっちゃった"
+   },
+   {
+    "start": 39.6,
+    "end": 43.4,
+    "speech": [
+     39.7,
+     43.0
+    ],
+    "ja": "",
+    "en": "And what's left is...",
+    "confidence": "high",
+    "note": "card \"This... Garden of Eden\" follows"
+   },
+   {
+    "start": 53.9,
+    "end": 59.8,
+    "speech": [
+     54.0,
+     59.3
+    ],
+    "ja": "",
+    "en": "Long ago, my mother told me something.",
+    "confidence": "high"
+   },
+   {
+    "start": 59.8,
+    "end": 65.3,
+    "speech": [
+     59.9,
+     64.7
+    ],
+    "ja": "",
+    "en": "Satan, who they say will lead the world to ruin...",
+    "confidence": "high"
+   },
+   {
+    "start": 65.3,
+    "end": 70.1,
+    "speech": [
+     65.4,
+     69.7
+    ],
+    "ja": "",
+    "en": "...means 'the one most loved by God.'",
+    "confidence": "high",
+    "note": "pass 1 72.1 s duplicate of this sentence is a hallucination (0.6 s, no VAD speech)"
+   },
+   {
+    "start": 88.1,
+    "end": 95.6,
+    "speech": [
+     88.2,
+     95.2
+    ],
+    "ja": "",
+    "en": "If we work together, I feel like we'll manage, even so.",
+    "confidence": "high"
+   },
+   {
+    "start": 97.7,
+    "end": 106.3,
+    "speech": [
+     97.8,
+     105.9
+    ],
+    "ja": "",
+    "en": "For that, we'll have to make lots of babies.",
+    "confidence": "medium",
+    "note": "pass 2 stops at それには、僕たちが…; pass 1 wording kept"
+   }
+  ],
+  "ENDING_D": [
+   {
+    "start": 24.9,
+    "end": 27.9,
+    "speech": [
+     25.0,
+     27.8
+    ],
+    "ja": "",
+    "en": "I wasn't conscious, but...",
+    "confidence": "high",
+    "note": "pass 2 知識は分かった (misheard)"
+   },
+   {
+    "start": 27.9,
+    "end": 31.5,
+    "speech": [
+     28.0,
+     31.1
+    ],
+    "ja": "",
+    "en": "I think I heard everything.",
+    "confidence": "high"
+   },
+   {
+    "start": 32.7,
+    "end": 37.5,
+    "speech": [
+     32.8,
+     36.9
+    ],
+    "ja": "",
+    "en": "Everything in this world is gone, isn't it?",
+    "confidence": "high"
+   },
+   {
+    "start": 37.5,
+    "end": 41.3,
+    "speech": [
+     37.6,
+     40.9
+    ],
+    "ja": "",
+    "en": "And what's left is...",
+    "confidence": "high",
+    "note": "card \"This... Garden of Eden\" follows"
+   },
+   {
+    "start": 44.0,
+    "end": 49.7,
+    "speech": [
+     44.1,
+     49.3
+    ],
+    "ja": "",
+    "en": "Long ago, my mother told me something.",
+    "confidence": "high"
+   },
+   {
+    "start": 50.5,
+    "end": 55.7,
+    "speech": [
+     50.6,
+     55.7
+    ],
+    "ja": "",
+    "en": "Satan, who they say will lead the world to ruin...",
+    "confidence": "high"
+   },
+   {
+    "start": 55.7,
+    "end": 61.4,
+    "speech": [
+     55.8,
+     61.0
+    ],
+    "ja": "",
+    "en": "...means 'the one most loved by God.'",
+    "confidence": "high"
+   },
+   {
+    "start": 68.2,
+    "end": 72.9,
+    "speech": [
+     68.3,
+     72.9
+    ],
+    "ja": "",
+    "en": "I don't really mind, though.",
+    "confidence": "high"
+   },
+   {
+    "start": 72.9,
+    "end": 79.0,
+    "speech": [
+     73.0,
+     78.6
+    ],
+    "ja": "",
+    "en": "Besides, I feel like the two of us can manage anyway.",
+    "confidence": "high"
+   },
+   {
+    "start": 80.9,
+    "end": 85.9,
+    "speech": [
+     81.0,
+     85.7
+    ],
+    "ja": "",
+    "en": "Yay! This is a world where only you and I live!",
+    "confidence": "medium",
+    "note": "イエーイ only in pass 1"
+   },
+   {
+    "start": 85.9,
+    "end": 91.4,
+    "speech": [
+     86.0,
+     91.3
+    ],
+    "ja": "",
+    "en": "A paradise on earth with nobody else around! Right?",
+    "confidence": "high"
+   },
+   {
+    "start": 91.4,
+    "end": 98.0,
+    "speech": [
+     91.5,
+     97.6
+    ],
+    "ja": "",
+    "en": "So we'll have to make lots and lots of babies.",
+    "confidence": "medium",
+    "note": "pass 2 おばちゃん -> 赤ちゃん"
+   }
+  ],
+  "ENDING_E": [
+   {
+    "start": 10.7,
+    "end": 12.2,
+    "speech": [
+     10.8,
+     11.8
+    ],
+    "ja": "",
+    "en": "Oh...",
+    "confidence": "medium",
+    "note": "pass 2 and isolated re-ASR; pass 1 2日目 is a hallucination"
+   },
+   {
+    "start": 13.7,
+    "end": 16.0,
+    "speech": [
+     13.8,
+     15.6
+    ],
+    "ja": "",
+    "en": "Thank goodness!",
+    "confidence": "medium"
+   },
+   {
+    "start": 28.8,
+    "end": 34.5,
+    "speech": [
+     28.9,
+     34.1
+    ],
+    "ja": "",
+    "en": "It's all right. I heard everything.",
+    "confidence": "high"
+   },
+   {
+    "start": 36.3,
+    "end": 39.1,
+    "speech": [
+     36.4,
+     38.3
+    ],
+    "ja": "",
+    "en": "More importantly, look at that.",
+    "confidence": "high"
+   },
+   {
+    "start": 39.1,
+    "end": 43.9,
+    "speech": [
+     39.2,
+     43.5
+    ],
+    "ja": "",
+    "en": "That's what sank in the Great Flood...",
+    "confidence": "medium",
+    "note": "the \"The Garden of Eden\" card follows at 44 s; 大洪水 = Great Flood (in-game term)"
+   },
+   {
+    "start": 51.2,
+    "end": 53.2,
+    "speech": [
+     51.3,
+     52.8
+    ],
+    "ja": "",
+    "en": "I remember now.",
+    "confidence": "high"
+   },
+   {
+    "start": 53.2,
+    "end": 57.8,
+    "speech": [
+     53.3,
+     57.0
+    ],
+    "ja": "",
+    "en": "Long ago, Mother told me",
+    "confidence": "high"
+   },
+   {
+    "start": 57.8,
+    "end": 64.2,
+    "speech": [
+     57.9,
+     63.8
+    ],
+    "ja": "",
+    "en": "the name Satan means 'the one most loved by God.'",
+    "confidence": "high",
+    "note": "pass 1 サタンというのは, pass 2 サタンという名は"
+   },
+   {
+    "start": 72.8,
+    "end": 78.5,
+    "speech": [
+     72.9,
+     78.1
+    ],
+    "ja": "",
+    "en": "It's all right. Maybe that's fine the way it is.",
+    "confidence": "high"
+   },
+   {
+    "start": 81.1,
+    "end": 87.1,
+    "speech": [
+     81.2,
+     86.0
+    ],
+    "ja": "",
+    "en": "Well, time is one thing we've got plenty of.",
+    "confidence": "high"
+   },
+   {
+    "start": 87.1,
+    "end": 91.5,
+    "speech": [
+     87.2,
+     91.1
+    ],
+    "ja": "",
+    "en": "Let's take our time and think about what's next.",
+    "confidence": "high"
+   },
+   {
+    "start": 94.1,
+    "end": 98.8,
+    "speech": [
+     94.2,
+     98.4
+    ],
+    "ja": "",
+    "en": "We'll have to have lots of children.",
+    "confidence": "high"
+   },
+   {
+    "start": 98.9,
+    "end": 100.27,
+    "speech": [
+     100.9,
+     106.7
+    ],
+    "ja": "",
+    "en": "And I won't let you take it easy, you know.",
+    "confidence": "medium",
+    "note": "pass 2 学校させる -> 楽をさせる (context). The clip's video ends at 100.27 s on a white frame held at the minimum stream size, which cannot carry text, while this line is spoken 100.9-106.7 s. Shown early (98.9-100.27 s, on the last picture frames) so it appears at all; it leaves the screen before it is spoken."
+   }
+  ],
+  "ENDING_F": [
+   {
+    "start": 15.0,
+    "end": 17.4,
+    "speech": [
+     15.1,
+     16.9
+    ],
+    "ja": "",
+    "en": "Thank goodness...",
+    "confidence": "high"
+   },
+   {
+    "start": 17.4,
+    "end": 20.9,
+    "speech": [
+     17.5,
+     20.5
+    ],
+    "ja": "",
+    "en": "I thought you'd never wake up.",
+    "confidence": "high"
+   },
+   {
+    "start": 25.5,
+    "end": 28.0,
+    "speech": [
+     25.6,
+     27.6
+    ],
+    "ja": "",
+    "en": "I know.",
+    "confidence": "medium"
+   },
+   {
+    "start": 28.0,
+    "end": 33.6,
+    "speech": [
+     28.1,
+     33.2
+    ],
+    "ja": "",
+    "en": "I wasn't fully conscious, but I heard everything you said.",
+    "confidence": "high"
+   },
+   {
+    "start": 34.6,
+    "end": 39.4,
+    "speech": [
+     34.7,
+     39.0
+    ],
+    "ja": "",
+    "en": "We've lost everything, haven't we?",
+    "confidence": "high",
+    "note": "pass 1 んだが, pass 2 んだな"
+   },
+   {
+    "start": 41.7,
+    "end": 47.3,
+    "speech": [
+     41.8,
+     46.9
+    ],
+    "ja": "",
+    "en": "And the only thing left to us\nin return is this Garden of Eden...",
+    "confidence": "medium",
+    "note": "ASR エデンのその -> エデンの園; 残ったの(が)"
+   },
+   {
+    "start": 52.1,
+    "end": 57.3,
+    "speech": [
+     52.2,
+     56.1
+    ],
+    "ja": "",
+    "en": "Long ago, my mother told me something.",
+    "confidence": "high"
+   },
+   {
+    "start": 57.3,
+    "end": 61.1,
+    "speech": [
+     57.4,
+     60.9
+    ],
+    "ja": "",
+    "en": "Satan, who they say will lead the world to ruin...",
+    "confidence": "high"
+   },
+   {
+    "start": 61.1,
+    "end": 65.1,
+    "speech": [
+     61.2,
+     64.7
+    ],
+    "ja": "",
+    "en": "...means 'the one most loved by God.'",
+    "confidence": "high"
+   },
+   {
+    "start": 80.8,
+    "end": 86.4,
+    "speech": [
+     80.9,
+     86.0
+    ],
+    "ja": "",
+    "en": "But don't you feel the two of us\ncould handle even that?",
+    "confidence": "high",
+    "note": "pass 1 私たちは, pass 2 俺たちなら (fits speaker)"
+   },
+   {
+    "start": 93.6,
+    "end": 98.4,
+    "speech": [
+     93.7,
+     98.0
+    ],
+    "ja": "",
+    "en": "Besides, living with just the two of us isn't so bad.",
+    "confidence": "high"
+   }
+  ]
+ }
+}

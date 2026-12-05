@@ -1,0 +1,265 @@
+[
+  {
+    "member": 13,
+    "offset": 176,
+    "trace_call": 85,
+    "style": 1,
+    "source_sha256": "9f1c5f14ed7c98edca513a411b4d8dcfcfbef0747ab7e685299508a051deaeda",
+    "japanese": [
+      "【F101 dynamic speaker/name】",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "You look well lately,",
+      "and you eat so well!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "最近は顔色もいいし means the person's complexion or appearance has looked good lately; 'Looking well lately' compresses that. 食欲もばっちり is rendered as eating well; wording may need scene-context review.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 242,
+    "trace_call": 86,
+    "style": 1,
+    "source_sha256": "e91e250cd68a3296726eee8df746ef2ba860582e2befb96aea6e493e49a9ca23",
+    "japanese": [
+      ""
+    ],
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "元気になった is recovery or feeling well; wording is straightforward but scene nuance remains unverified.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: reworded from \"You've gotten your energy back!\" to fit proportional layout.",
+    "text_layout": "proportional",
+    "english": "You've got your energy back!"
+  },
+  {
+    "member": 13,
+    "offset": 290,
+    "trace_call": 87,
+    "style": 1,
+    "source_sha256": "b0dbeaf7b4466cf4017fe130b7b1d2015a7c540c7565e19c8752fd8b7bb8d738",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "I had a feeling you'd bring it",
+      "up someday. I really did,",
+      "but..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "The repeated そう and trailing ellipsis convey a hesitant, self-correcting thought; preserved as 'yes, ...but I did think so.' Exact conversational force uncertain.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 380,
+    "trace_call": 88,
+    "style": 1,
+    "source_sha256": "de7133b1bc492859b71f6ed296ae31fac535ef13e093e6f934fbdbe344e4f037",
+    "japanese": [
+      "",
+      ""
+    ],
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "やっぱり is rendered 'I knew it'; it may instead mean 'as I thought.' Replay context pending.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "text_layout": "proportional",
+    "english": "I knew it... You want out?"
+  },
+  {
+    "member": 13,
+    "offset": 492,
+    "trace_call": 89,
+    "style": 1,
+    "source_sha256": "fe8b14d82895e105d41f532d4ec8633b1c71ae04b361b87489d41a64b64dcceb",
+    "japanese": [
+      "【F101 dynamic speaker/name】",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "You're right.",
+      "It would help you get",
+      "your memory back sooner..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "The source says this helps you regain your memory quickly. Line compression uses 'remember again'; review for nuance.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 582,
+    "trace_call": 90,
+    "style": 1,
+    "source_sha256": "6b130e2a3c3ec15c319b64b79d32bf6d870637387be97c1500751c7468333685",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "And besides..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "No unresolved glyphs in this line set; wording remains provisional pending scene replay.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 614,
+    "trace_call": 91,
+    "style": 1,
+    "source_sha256": "5e5352f21efc6bf4490e904d2b37b2b7b419be9275fc37f59696315ca3b57d79",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "You're not my bird in a cage,\n",
+      "after all."
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "かごの鳥 literally 'bird in a cage'; speaker says you are not her caged bird. Exact possessive emotional nuance is uncertain.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 678,
+    "trace_call": 92,
+    "style": 1,
+    "source_sha256": "e28b78d5687bf43f7a358542058366d4dc323b009c75f27828a99660a05eb46c",
+    "japanese": [
+      "【F100 dynamic speaker/name】",
+      ""
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "No unresolved glyphs in this line set; wording remains provisional pending scene replay.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 718,
+    "trace_call": 93,
+    "style": 1,
+    "source_sha256": "d0b6375cb79a6db6f182a5ea0d78fd2ea0fab840d6112c55f1cd6a5ee1f6fb77",
+    "japanese": [
+      "【F101 dynamic speaker/name】",
+      "",
+      "",
+      ""
+    ],
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "No unresolved glyphs in this line set; wording remains provisional pending scene replay.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "text_layout": "proportional",
+    "speaker": "{f101}",
+    "english": "But... when you go out remember just one thing."
+  },
+  {
+    "member": 13,
+    "offset": 798,
+    "trace_call": 94,
+    "style": 1,
+    "source_sha256": "2f9240e19ff977d86574c5070ac0bb0fbf3fd1ab8d9ddf6aadbc97ceeaa5ca35",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "There are all kinds of people",
+      "in town, but the black-winged",
+      "ones are often violent..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "乱暴な人が多い means there are many rough or violent people among black-winged people; 'can be quite violent' is compressed and less literal. Replay/context pending.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 902,
+    "trace_call": 95,
+    "style": 1,
+    "source_sha256": "7e088b29f4ec6c8a850c97e8e205a29b82910967c27fc992f304d7bd0005d898",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Please, be very careful..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "No unresolved glyphs in this line set; wording remains provisional pending scene replay.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 944,
+    "trace_call": 96,
+    "style": 1,
+    "source_sha256": "e28b78d5687bf43f7a358542058366d4dc323b009c75f27828a99660a05eb46c",
+    "japanese": [
+      "【F100 dynamic speaker/name】",
+      ""
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "No unresolved glyphs in this line set; wording remains provisional pending scene replay.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  },
+  {
+    "member": 13,
+    "offset": 984,
+    "trace_call": 97,
+    "style": 1,
+    "source_sha256": "06360d04f318fe7c4a2bf4b95389900cfca88b473b4532eaa80ef7a6deeb1c40",
+    "japanese": [
+      "【F101 dynamic speaker/name】",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "And this necklace...",
+      "think of it as a charm,",
+      "and always keep it on!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact traced member 13 call, native font sheet review, and local scenario-kanji-hints.json. No audio or emulator screenshots used.",
+    "uncertainty": "お守り may be 'charm,' 'amulet,' or 'talisman'; 'charm' selected provisionally. Replay/context pending.",
+    "notes": "Stock replay verified exact encoded payload and continuation. Paired glyphs retain native counts and null lines."
+  }
+]

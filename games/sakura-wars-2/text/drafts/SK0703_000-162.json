@@ -1,0 +1,983 @@
+{
+ "file": "SAKURA1/SK0703.BIN",
+ "rows": [
+  {
+   "id": "SK0703.BIN:0",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:1",
+   "text": "(...Huh? Isn't that the portrait painter from before?)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:2",
+   "text": "(Could Tsubomi have been talking about that man?)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:3",
+   "text": "Whew...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:4",
+   "text": "Um... excuse me for a moment.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:5",
+   "text": "...Huh? Ah... you're... the one from earlier...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:6",
+   "text": "I'm Ogami Ichiro. I work at this theater.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:7",
+   "text": "I'm sorry for the commotion earlier.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:8",
+   "text": "...No, it's fine. No customers came, so I was just killing time.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:9",
+   "text": "Excuse me, but may I ask your name?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:10",
+   "text": "Ah, I'm Ogata. Just a humble, wandering painter.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:11",
+   "text": "Ogata-san... I take it you have some business at this theater?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:12",
+   "text": "Could it be... that it has something to do with Orihime?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:13",
+   "text": "...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:14",
+   "text": "Ah... I'm sorry. I seem to have asked something I shouldn't have.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:15",
+   "text": "...No, it's fine.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:16",
+   "text": "...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:17",
+   "text": "Ogami-san, was it? Are you and Orihime...?",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:18",
+   "text": "Yes. We work together at this theater.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:19",
+   "text": "I see... perhaps I should tell you...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:20",
+   "text": "The truth is, Orihime... that girl...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:21",
+   "text": "is my daughter...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:22",
+   "text": "What? W-what did you say?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:23",
+   "text": "Well, Ogata-san. Please, have a seat.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:24",
+   "text": "But...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:25",
+   "text": "I know it's presumptuous of me, but would you tell me about Orihime?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:26",
+   "text": "As fellow members of this theater, I want to help Orihime too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:27",
+   "text": "I want the lively Orihime we know to come back.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:28",
+   "text": "Ogami-san...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:29",
+   "text": "Nobody's here...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:30",
+   "text": "The man by the theater... I thought it might be him, but...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami; the -desu-kedo wording is unusual for him, so the speaker may be someone else."
+  },
+  {
+   "id": "SK0703.BIN:31",
+   "text": "Can't be helped... let's go back to our room.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker and addressee inferred from content; \"our room\" may mean the theater staff room."
+  },
+  {
+   "id": "SK0703.BIN:32",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (portrait code 39 is not in the known set)."
+  },
+  {
+   "id": "SK0703.BIN:33",
+   "text": "Very well. If it's all right with you, I'll tell you.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:34",
+   "text": "...? Ah, that voice... could it be...?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:35",
+   "text": "I'm only a humble portrait painter now, but once I aspired to be a painter.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:36",
+   "text": "I went to Italy and lived a wandering life, painting as I went.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:37",
+   "text": "Then one day... I met a certain woman.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:38",
+   "text": "Her name was Carino Soletta... Orihime's mother.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:39",
+   "text": "So that was it...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:40",
+   "text": "Ask about Carino.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:41",
+   "text": "Ask about Orihime.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:42",
+   "text": "Would you tell me about Carino?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:43",
+   "text": "Carino was... as bright and cheerful as the Mediterranean sun...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:44",
+   "text": "And... she was a beautiful woman...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:45",
+   "text": "Before we knew it, we had fallen in love... and then Orihime was born.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:46",
+   "text": "I went to her family's home to ask permission to marry Carino.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:47",
+   "text": "But... Carino's family was one of Italy's great houses...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:48",
+   "text": "The Soletta family, known as the \"Red Nobles.\"",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:49",
+   "text": "They would never accept a humble painter like me and Carino together.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:50",
+   "text": "But by then, Orihime had already been born between us.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:51",
+   "text": "The Soletta family separated Carino and me, and forbade me from seeing my daughter.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:52",
+   "text": "For Carino and Orihime's happiness, I had no choice but to step aside...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:53",
+   "text": "My dream of becoming a painter was shattered... so I came back to Japan.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:54",
+   "text": "Ogata-san...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:55",
+   "text": "Would you tell me about Orihime?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:56",
+   "text": "Six months ago, I picked up an Imperial Theater flyer... I was truly shocked.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:57",
+   "text": "Because my daughter's name was printed on it.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:58",
+   "text": "That my daughter was in Japan... and so close by...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:59",
+   "text": "I wanted to come see her many times. But... I couldn't.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:60",
+   "text": "I left them for over ten years. I'm not fit to be her father.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:61",
+   "text": "Ogata-san...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:62",
+   "text": "I had no idea Orihime had such a past...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:63",
+   "text": "So that was the reason Orihime hated Japanese men so much...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:64",
+   "text": "...But Ogami-san, please believe this much.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:65",
+   "text": "Even if I could never see her... I have always prayed for Orihime's happiness.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:66",
+   "text": "It's a lie!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:67",
+   "text": "...W-what is this voice?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:68",
+   "text": "Everything you're saying is nonsense! You're a big liar!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:69",
+   "text": "O-Orihime!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:70",
+   "text": "Do you think I don't know?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:71",
+   "text": "You... you're the lowest kind of man, who abandoned Mama and me!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:72",
+   "text": "Get out! Get out of my sight, and never show your face again!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:73",
+   "text": "Orihime!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:74",
+   "text": "I... I will never forgive that man...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:75",
+   "text": "Orihime...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:76",
+   "text": "...It can't be helped. It's true that I left Carino's side...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:77",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:78",
+   "text": "It's true, I have no right to call myself that child's father.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:79",
+   "text": "Even if I'm willing... I doubt she would ever forgive me.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:80",
+   "text": "Ogata-san...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:81",
+   "text": "I'm terribly sorry for the trouble I've caused. Well then, I'll be going...",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:82",
+   "text": "Ogami-san... please look after Orihime for me.",
+   "speaker": "Ogata",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:83",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:84",
+   "text": "Sorry, Ogami-san. I can only sell one of each person's photo.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred as a photo-stall clerk from content; name not given."
+  },
+  {
+   "id": "SK0703.BIN:85",
+   "text": "...I see. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:86",
+   "text": "What a pity, Ogami-san. I can only sell one of each person's photo.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred as a photo-stall clerk from content; name not given."
+  },
+  {
+   "id": "SK0703.BIN:87",
+   "text": "Ah, that's right. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:88",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:89",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:90",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:91",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:92",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:93",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:94",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:95",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:96",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:97",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:98",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:99",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:100",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:101",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:102",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0703.BIN:103",
+   "text": "Shiro",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:104",
+   "text": "Hanamaru",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:105",
+   "text": "Dai",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:106",
+   "text": "Torte",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:107",
+   "text": "Ron",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:108",
+   "text": "Altair",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:109",
+   "text": "Hund",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:110",
+   "text": "Sakura",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:111",
+   "text": "Sumire",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:112",
+   "text": "Maria",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:113",
+   "text": "Kanna",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:114",
+   "text": "Iris",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:115",
+   "text": "Kohran",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:116",
+   "text": "Orihime",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:117",
+   "text": "Reni",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:118",
+   "text": "One of the Majinki, the jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:119",
+   "text": "Spirit sword Arataka. A secret blade handed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:120",
+   "text": "Divine sword Shirahatori. Fujieda family secret blade, given by Kaede.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:121",
+   "text": "Koutou Mukei, once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: romanized 一馬 as Kazuma and 山崎真之介 as Yamazaki Shinnosuke; neither is in the terms list."
+  },
+  {
+   "id": "SK0703.BIN:122",
+   "text": "Shintou Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:123",
+   "text": "Ogami's Imperial Theater uniform. Usable for both summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:124",
+   "text": "Lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:125",
+   "text": "Flower wreath Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:126",
+   "text": "Plate for the welcome party. Asked to bring it to Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:127",
+   "text": "Photo of Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:128",
+   "text": "Photo of Sakura. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:129",
+   "text": "Photo of Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:130",
+   "text": "Photo of Sumire. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:131",
+   "text": "Photo of Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:132",
+   "text": "Photo of Maria. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:133",
+   "text": "Photo of Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:134",
+   "text": "Photo of Kanna. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:135",
+   "text": "Photo of Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:136",
+   "text": "Photo of Iris. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:137",
+   "text": "Photo of Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:138",
+   "text": "Photo of Kohran. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:139",
+   "text": "Photo of Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:140",
+   "text": "Photo of Orihime. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:141",
+   "text": "Photo of Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:142",
+   "text": "Photo of Reni. Special New Year's limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:143",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:144",
+   "text": "Flower vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:145",
+   "text": "Hanging banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:146",
+   "text": "Kinematron. Kohran's invention. A phone that shows the caller's face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:147",
+   "text": "One of the Majinki, the sword. Retrieved from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:148",
+   "text": "One of the Majinki, the mirror. Retrieved from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:149",
+   "text": "Kinematron fragment. A child at the inn apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:150",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:151",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:152",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:153",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:154",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:155",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:156",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:157",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:158",
+   "text": "Scarf from Sakura. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:159",
+   "text": "Scarf from Sakura. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:160",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0703.BIN:161",
+   "text": "...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation-only glyph string, probably a font test row, not dialogue."
+  },
+  {
+   "id": "SK0703.BIN:162",
+   "text": "Whoaaa?!",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

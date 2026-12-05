@@ -1,0 +1,1301 @@
+{
+ "file": "SAKURA1/SK0602.BIN",
+ "rows": [
+  {
+   "id": "SK0602.BIN:216",
+   "text": "Iris, I give up. Tell me what you were doing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:217",
+   "text": "",
+   "speaker": "Iris",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0602.BIN:218",
+   "text": "Huh?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:219",
+   "text": "Woof~.",
+   "speaker": "Dog",
+   "note": "UNCERTAIN: code 5 (Iris) on a bark line; speaker inferred as the dog"
+  },
+  {
+   "id": "SK0602.BIN:220",
+   "text": "Bye, Big Brother. Iris still has more to do.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:221",
+   "text": "Come on,",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:222",
+   "text": "Hup!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: one-character fragment; reads as an exclamation"
+  },
+  {
+   "id": "SK0602.BIN:223",
+   "text": "Woof!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:224",
+   "text": "Hey, Iris!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:225",
+   "text": "Sigh... At this rate, she won't tell me no matter how much I ask.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:226",
+   "text": "Guess I'll go. I'm worried about Reni too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:227",
+   "text": "Iris... she's still at it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:228",
+   "text": "Hey, Iris! The wind's picking up, so be careful!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:229",
+   "text": "Okay!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:230",
+   "text": "Sigh... She's so absorbed. What's she doing?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:231",
+   "text": "...Well, I should head somewhere else too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:232",
+   "text": "Woof woof!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:233",
+   "text": "Oh, ",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:234",
+   "text": ". Were you doing well?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:235",
+   "text": "They say a typhoon hits tonight, so when night falls, get inside.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:236",
+   "text": "Woof!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:237",
+   "text": "Good answer. See you, ",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:238",
+   "text": ".",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:239",
+   "text": "Woof woof!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:240",
+   "text": "Oh, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:241",
+   "text": "I heard from Kaede. You're going out shopping?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:242",
+   "text": "Yes. I'm about to buy emergency supplies to get ready for the typhoon.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:243",
+   "text": "Maria... are you going out somewhere?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: sp 471 unidentified; speaker inferred as Ogami from turn order"
+  },
+  {
+   "id": "SK0602.BIN:244",
+   "text": "Yes. To get ready for the typhoon, I'm going to buy candles and things nearby.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:245",
+   "text": "Shall I come along?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:246",
+   "text": "Be careful on your way.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred; the line repeats the opening of 247"
+  },
+  {
+   "id": "SK0602.BIN:247",
+   "text": "Be careful on your way. The typhoon's getting closer, you know.",
+   "speaker": "Sumire",
+   "note": "UNCERTAIN: code 2 (Sumire), but the plain speech does not match Sumire's usual voice; speaker unconfirmed"
+  },
+  {
+   "id": "SK0602.BIN:248",
+   "text": "Thank you. The shop is right around the corner, so there's no need to worry.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:249",
+   "text": "Then I'll be going.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:250",
+   "text": "Well, it's Maria, so I doubt she'll need to worry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:251",
+   "text": "Maria's already gone... I guess I should head to another room too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:252",
+   "text": "I don't have much time, so I'll be going now. Excuse me.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: sp 472 unidentified; formal tone suggests Maria"
+  },
+  {
+   "id": "SK0602.BIN:253",
+   "text": "Ah... Maria! ...She's already gone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:254",
+   "text": "...I should at least have said \"Take care\" to her.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:255",
+   "text": "...No use regretting it now. Guess I'll head to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:256",
+   "text": "If you like, shall I come along?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:257",
+   "text": "Really? It's only a shopping trip.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:258",
+   "text": "Before the typhoon hits, a stroll around the capital isn't so bad, is it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:259",
+   "text": "Fufu... yes. Then shall we go?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:260",
+   "text": "Matches, candles... We've bought everything we needed.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:261",
+   "text": "Yes. Now, let's head back to the Imperial Theater...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:262",
+   "text": "...It seems it's started to rain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:263",
+   "text": "It has! And it looks like it's going to be quite a heavy rain.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:264",
+   "text": "For now, let's take cover under the eaves over there.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:265",
+   "text": "...Ugh. The wind's pretty strong, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:266",
+   "text": "I didn't bring an umbrella, either... What should I do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:267",
+   "text": "But we can't stay here forever like this...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:268",
+   "text": "Captain, let's head back to the Imperial Theater, even if we have to push a little.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:269",
+   "text": "B-but... In this rain and wind?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:270",
+   "text": "I have an umbrella. Just the one, though...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:271",
+   "text": "...True. There's no point in being stuck here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:272",
+   "text": "A shared umbrella, but in this rough weather... Let's do our best, Maria.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:273",
+   "text": "Y-yes!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:274",
+   "text": "Achoo! Phew, we finally made it to the Imperial Theater.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:275",
+   "text": "Maria... are you all right?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:276",
+   "text": "Yes, thanks to you, Captain, I hardly got wet.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:277",
+   "text": "But you got quite soaked protecting me, Captain...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:278",
+   "text": "Haha... It's nothing. Don't worry about it, Maria.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:279",
+   "text": "Captain... thank you very much.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:280",
+   "text": "Haha... A lady can't be left out in the rain, after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:281",
+   "text": "Captain...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:282",
+   "text": "Yes, I got a little wet, but this much is fine.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:283",
+   "text": "The matches and candles didn't get wet, either.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: 283 says they stayed dry and 286 says half were ruined; both kept as written"
+  },
+  {
+   "id": "SK0602.BIN:284",
+   "text": "I see... Pushing through was worth it, then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:285",
+   "text": "...We got quite soaked, didn't we.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:286",
+   "text": "About half the matches and candles were ruined, too.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: contradicts 283 in the Japanese; kept as written"
+  },
+  {
+   "id": "SK0602.BIN:287",
+   "text": "...Sorry, Maria. I really tried my best, but the wind was too strong...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:288",
+   "text": "No, it's all right. Captain, please don't fret over it so.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:289",
+   "text": "I know very well that you did your best to keep me from getting wet.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:290",
+   "text": "...Thank you, Maria. Hearing that helps a little.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:291",
+   "text": "Well then, Captain. Thank you for your hard work.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:292",
+   "text": "You worked hard too, Maria. Don't catch a cold.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:293",
+   "text": "Thank you. Well, I'll take my leave... Excuse me.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:294",
+   "text": "My clothes have mostly dried out... I guess I should get going too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:295",
+   "text": "Maria... I wonder if she's about to come back.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:296",
+   "text": "...Oh, Captain! I'm back.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:297",
+   "text": "Welcome back, Maria. How was it outside?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:298",
+   "text": "Yes, it suddenly started raining on the way...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:299",
+   "text": "I had an umbrella, but the wind was strong... I got a little wet.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:300",
+   "text": "I see... That must have been rough. Be careful not to catch a cold.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:301",
+   "text": "Thank you. Well, I'll take my leave... Excuse me.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:302",
+   "text": "Hmm... maybe I should have gone along with her after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:303",
+   "text": "Well, she made it back safely... so that's that, then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:304",
+   "text": "Maria doesn't seem to be back yet... I'll come back later.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:305",
+   "text": "The wind is slowly picking up.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:306",
+   "text": "The typhoon hits before midnight, right? I'd better be careful.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:307",
+   "text": "Yo, Captain!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:308",
+   "text": "Oh, Kanna.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:309",
+   "text": "I've been waiting, Captain. The eating contest... let's settle it already.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:310",
+   "text": "Of course, I accept. Today I'll beat Kanna!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:311",
+   "text": "Heh, that's the spirit! Alright, I'm getting fired up!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:312",
+   "text": "The rules are the usual. First to finish three servings wins.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:313",
+   "text": "The side dish is rafute, an Okinawan dish. It's like braised pork belly.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:314",
+   "text": "...Alright, the contest begins now. Here I come, Captain!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:315",
+   "text": "Alright... which should I eat first?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:316",
+   "text": "Rafute",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:317",
+   "text": "Rice",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:318",
+   "text": "Tea",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:319",
+   "text": "Rafute, huh... It does look like braised pork belly. ...Mm, it's good!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:320",
+   "text": "Heh, I simmered it for three days for today's contest.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:321",
+   "text": "Munch, munch... Alright, first one's down easily.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:322",
+   "text": "Munch, munch... Mm, the rice is good, too! I finished one bowl easily.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:323",
+   "text": "Gulp... gulp... Alright, now that I've caught my breath, on to the next!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:324",
+   "text": "Which should I eat... Hmm, this is a tough choice...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:325",
+   "text": "What's wrong, Captain? It's the final contest, and you're not fired up!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:326",
+   "text": "Alright, one serving's cleared. How about you, Kanna?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:327",
+   "text": "Heh, not yet!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:328",
+   "text": "Alright... here goes the second serving!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:329",
+   "text": "Rafute...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:330",
+   "text": "Rice...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:331",
+   "text": "Tea...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:332",
+   "text": "The second helping of rafute... This is about when it starts getting tough.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:333",
+   "text": "Mmph... munch... Alright, done!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:334",
+   "text": "The rice fills you up quite a bit, too...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:335",
+   "text": "...Alright, finished! That's my second bowl!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:336",
+   "text": "Gulp... gulp...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:337",
+   "text": "Alright, after some tea my stomach feels a bit better. I can still keep going!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:338",
+   "text": "Hmm... It's getting tougher and tougher...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:339",
+   "text": "What's wrong, Captain? Your chopsticks have stopped.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:340",
+   "text": "Somehow, two servings... I finished!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:341",
+   "text": "Not bad, Captain! It's getting interesting!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:342",
+   "text": "Now for the last of the three servings... Alright, here goes!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:343",
+   "text": "Ra... rafute!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:344",
+   "text": "Rice!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:345",
+   "text": "Tea!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:346",
+   "text": "I've come this far, so now it's all willpower!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:347",
+   "text": "Mmph...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:348",
+   "text": "Munch...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:349",
+   "text": "Chomp...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:350",
+   "text": "I did it! I've finally finished all the rafute!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:351",
+   "text": "Five more bites... Five more bites and I'll finish the rice...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:352",
+   "text": "Four... three...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:353",
+   "text": "Two... bites... one... bite...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:354",
+   "text": "...Yes! I finished all the rice!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:355",
+   "text": "Ugh... Come on, Ogami! This is the last one!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:356",
+   "text": "Gulp...... ...gulp...... ......gulp!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:357",
+   "text": "Pfah! I... I even drank up all the tea!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:358",
+   "text": "Just a little more... just a little more...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:359",
+   "text": "Come on, Ogami... It's only one more serving!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:360",
+   "text": "Yahoo! Three servings, thanks for the meal!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:361",
+   "text": "Eh? You're already finished?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:362",
+   "text": "Heh, this is the final contest, so I went all out.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:363",
+   "text": "...Thanks for the meal. Whew, even I'm stuffed.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:364",
+   "text": "Captain, you pushed me this far. That's really something.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:365",
+   "text": "After all, you kept at it for three months.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:366",
+   "text": "Were you off today? You weren't like your usual self, Captain.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:367",
+   "text": "What is it, Captain... You hardly ate anything! Are you even trying?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:368",
+   "text": "S-sorry...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:369",
+   "text": "But in the end, I still couldn't beat Kanna.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:370",
+   "text": "Heh, but you worked hard too, Captain, these three months.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:371",
+   "text": "Well, I'm off. See you, Captain!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:372",
+   "text": "...True, I managed to get this far. I'll give myself that.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:373",
+   "text": "...Well, I'd better get going. I'll walk around a bit more to aid digestion.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:374",
+   "text": "Yes! I've finished three servings! How about you, Kanna?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:375",
+   "text": "I just finished my three servings too!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:376",
+   "text": "Eh... th-then...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:377",
+   "text": "Hahaha! Looks like it's a draw.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred as Kanna from the tone"
+  },
+  {
+   "id": "SK0602.BIN:378",
+   "text": "I'm done for... I'm too full to move...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:379",
+   "text": "Me too... I never thought you'd go this far, Captain.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:380",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:381",
+   "text": "Captain...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:382",
+   "text": "Hm... What is it, Kanna?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:383",
+   "text": "Thanks... for keeping up with me all the way...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:384",
+   "text": "Actually... my birthday's coming up soon...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:385",
+   "text": "Before I get another year older, I've made a good memory.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:386",
+   "text": "Kanna...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:387",
+   "text": "...Well, Captain. I'm going to head out now.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:388",
+   "text": "...In the end, I couldn't win against Kanna.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:389",
+   "text": "But you came this far in three months, Captain. That's something.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:390",
+   "text": "...See you, Captain! Let's eat together again sometime!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:391",
+   "text": "Kanna...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:392",
+   "text": "Kanna's Okinawan cooking... I hope I can eat it again someday.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:393",
+   "text": "Kanna's not here... I wonder if there won't be an eating contest today?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:394",
+   "text": "I'll come back after a bit more time has passed.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:395",
+   "text": "Once the autumn performance season starts, this dining hall will be packed.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:396",
+   "text": "...There doesn't seem to be anyone here now, so I'll get going.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:397",
+   "text": "Oh, Ogami-san. What can I do for you this time?",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: gossip-shop girl; Kasumi assigned by inference (sp 11 unidentified), not confirmed"
+  },
+  {
+   "id": "SK0602.BIN:398",
+   "text": "You came to hear my gossip, didn't you? Right, Ogami-san?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: gossip-shop girl; Yuri assigned by inference (sp 12 unidentified), not confirmed"
+  },
+  {
+   "id": "SK0602.BIN:399",
+   "text": "Oh, Ogami-san. You came back again.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: gossip-shop girl; Kasumi assigned by inference (sp 11 unidentified), not confirmed"
+  },
+  {
+   "id": "SK0602.BIN:400",
+   "text": "I've run out of gossip, though. Sorry!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: gossip-shop girl; Yuri assigned by inference (sp 12 unidentified), not confirmed"
+  },
+  {
+   "id": "SK0602.BIN:401",
+   "text": "I see... What a shame.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:402",
+   "text": "I'll gather some interesting stories for next time, so look forward to it!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: gossip-shop girl; Yuri assigned by inference (sp 12 unidentified), not confirmed"
+  },
+  {
+   "id": "SK0602.BIN:403",
+   "text": "Hey, Yuri, Kasumi.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:404",
+   "text": "Oh, Ogami-san. Do you need something?",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: gossip-shop girl; Kasumi assigned by inference (sp 11 unidentified), not confirmed"
+  },
+  {
+   "id": "SK0602.BIN:405",
+   "text": "I've picked up lots of new gossip. Ask me anything!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: gossip-shop girl; Yuri assigned by inference (sp 12 unidentified), not confirmed"
+  },
+  {
+   "id": "SK0602.BIN:406",
+   "text": "Ah, Ogami-san! Welcome!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:407",
+   "text": "Hey, Tsubaki. Did you make it to the office all right?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:408",
+   "text": "Yes, thanks to you, I managed to get there!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:409",
+   "text": "Ogami-san, since you're here, please buy a bromide!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:410",
+   "text": "Buy a bromide.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:411",
+   "text": "Talk to Tsubaki.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:412",
+   "text": "Leave.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0602.BIN:413",
+   "text": "Then, I think I'll get a bromide?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:414",
+   "text": "Um, Ogami-san... We can only sell the bromides one at a time.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:415",
+   "text": "There are other customers' copies too, so please be patient.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:416",
+   "text": "A bromide, is it? Thanks for your business!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:417",
+   "text": "This one is Sakura's bromide.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 5; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:418",
+   "text": "Sakura as Cordelia in the summer show's \"King Lear\"... She was beautiful...",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 5; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:419",
+   "text": "Sakura's bromide, 50 sen. Thanks very much for your business!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:420",
+   "text": "This one is Sumire's bromide.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:421",
+   "text": "Sumire and Kanna's banter in \"King Lear\" was the best, wasn't it!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:422",
+   "text": "I was in the audience, holding my sides laughing!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:423",
+   "text": "Sumire's bromide, 50 sen. Thanks very much for your business!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:424",
+   "text": "This one is Maria's bromide.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:425",
+   "text": "Maria, you're in this month's show, right? Oh, I can't wait!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:426",
+   "text": "Maria's bromide, 50 sen. Thanks very much for your business!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:427",
+   "text": "This one is Kanna's bromide.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:428",
+   "text": "Kanna as Lear was so cool, wasn't she!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:429",
+   "text": "Kanna has lots of female fans, you know.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  },
+  {
+   "id": "SK0602.BIN:430",
+   "text": "Kanna's bromide, 50 sen. Thanks very much for your business!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0602.BIN:431",
+   "text": "This one is Iris's bromide.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: shop-seller line with code 40; speaker inferred as Tsubaki from the same shop"
+  }
+ ]
+}

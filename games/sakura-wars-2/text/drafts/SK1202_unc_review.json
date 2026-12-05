@@ -1,0 +1,40 @@
+{
+ "file": "SAKURA1/SK1202.BIN",
+ "rows": [
+  {
+   "id": "SK1202.BIN:9",
+   "text": "The mask... the mask!",
+   "speaker": "Kazuma",
+   "note": "",
+   "reason": "confirmed: 面 = mask (Kiou is \"the masked man\" elsewhere)"
+  },
+  {
+   "id": "SK1202.BIN:38",
+   "text": "Kyaaah!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura screams (Kazuma shields her in 43-44)"
+  },
+  {
+   "id": "SK1202.BIN:135",
+   "text": "Kyaa, we did it!",
+   "speaker": "Serihiko",
+   "note": "",
+   "reason": "speaker: portrait code 24 = Serihiko (Burai-gumi), not Kaede"
+  },
+  {
+   "id": "SK1202.BIN:136",
+   "text": "Don't celebrate yet. Musashi hasn't gone down.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone (Maria is code 3 in 92/118/119)"
+  },
+  {
+   "id": "SK1202.BIN:146",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: Japanese is a punctuation-only glyph-sample row, nothing to translate (recommend leaving untranslated at merge)"
+  }
+ ]
+}

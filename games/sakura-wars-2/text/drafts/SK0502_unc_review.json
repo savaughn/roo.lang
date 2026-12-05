@@ -1,0 +1,103 @@
+{
+ "file": "SAKURA1/SK0502.BIN",
+ "rows": [
+  {
+   "id": "SK0502.BIN:256",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami takes the hit"
+  },
+  {
+   "id": "SK0502.BIN:261",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami takes the hit"
+  },
+  {
+   "id": "SK0502.BIN:266",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami takes the hit"
+  },
+  {
+   "id": "SK0502.BIN:270",
+   "text": "Whoaaa!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "confirmed: Kanna is hit (272 she retaliates)"
+  },
+  {
+   "id": "SK0502.BIN:283",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami"
+  },
+  {
+   "id": "SK0502.BIN:288",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami"
+  },
+  {
+   "id": "SK0502.BIN:293",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami"
+  },
+  {
+   "id": "SK0502.BIN:309",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami"
+  },
+  {
+   "id": "SK0502.BIN:314",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami"
+  },
+  {
+   "id": "SK0502.BIN:315",
+   "text": "...",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "confirmed: Reni (Reni route, silent reaction; parallels 294)"
+  },
+  {
+   "id": "SK0502.BIN:319",
+   "text": "Gah...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami"
+  },
+  {
+   "id": "SK0502.BIN:424",
+   "text": "Everyone's agreed to go to the sea together tomorrow, but...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker (neighbour, not on list): code 3 on same speech as 425; scene codes (5 Iris, 4 Kanna, 2 Sumire, 6 Kohran) all hold, 428 Sakura names \"Maria-san\" as a third party"
+  },
+  {
+   "id": "SK0502.BIN:425",
+   "text": "Everyone wants different places today, so we're splitting into three groups.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker: code 3 = Maria, scene codes are reliable here; formal organiser voice, continues 424"
+  },
+  {
+   "id": "SK0502.BIN:517",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "placeholder punctuation row; text made identical to other banks"
+  }
+ ]
+}

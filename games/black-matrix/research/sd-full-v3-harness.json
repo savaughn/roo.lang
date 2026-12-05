@@ -1,0 +1,110 @@
+{
+  "task": "sd-full-v3 record harness spot check and town-menu stock run",
+  "status": {
+    "task_a_record_harness": "done: 56/56 and 60/60 end cursors match (stock emulator, record harness; no hardware)",
+    "task_b_town_menu_screenshot": "done: town command menu labels are overlapped/garbled on full-v3 (stock emulator)"
+  },
+  "inputs": {
+    "pack_dir": "build/black-matrix/sd-full-v3/",
+    "paired_font": "build/black-matrix/sd-full-v3/paired-font.c",
+    "tile_rows": 13111,
+    "bytes_per_tile": 96,
+    "tile_table_bytes": 1258656
+  },
+  "size_check": {
+    "probe_dir": "build/black-matrix/record-harness/full-v3-probe/",
+    "paired_bin_bytes": 1259200,
+    "paired_bin_hex": "0x1336c0",
+    "font_base": "0x02700000",
+    "harness_code_base_limit": "0x027c0000",
+    "window_bytes": 786432,
+    "overflow_bytes": 472768,
+    "renderer_end": "0x28336c0",
+    "trace_blob_base": "0x027e0000",
+    "prepare_stock_trace_error": "Paired renderer overlaps the stock trace allocation (renderer end is above BASE 0x027e0000)",
+    "resolution": "font base 0x02400000, renderer end 0x025336c0; probe dir build/black-matrix/sd-full-v3/stock-probe/ (probe.json). Default base still fails closed for this table."
+  },
+  "materialize": {
+    "stock_test_cue": "build/black-matrix/sd-full-v3/stock-test/stock-test.cue",
+    "result": "OK: T-20115G V1.001, entry 06008400, FAD 174+0, BLOB 1259200 bytes; 513 sectors materialized"
+  },
+  "task_a_passes": "56/56 and 60/60",
+  "task_a_mosaics": [
+    "build/black-matrix/record-harness/full-v3-v16/mosaic-en-1..7.png",
+    "build/black-matrix/record-harness/full-v3-walk/mosaic-en-1..7.png"
+  ],
+  "task_b_screenshots": [
+    "build/black-matrix/checkpoint-runner/full-v3-town-menu/mosaic.png",
+    "build/black-matrix/checkpoint-runner/full-v3-town-menu/menu-zoom-8x.png",
+    "build/black-matrix/checkpoint-runner/full-v3-town-menu/run/shot_*.png"
+  ],
+  "proves": "Tile table loads at 0x02400000; harness end cursors match Japanese record lengths for 116 full-v3 records; the stock town menu draws its labels with overlapping cells on full-v3.",
+  "does_not_prove": "Hardware or SAROO behaviour; route reachability; name-field contents; any records beyond the 116 sampled; the map/status exec menus.",
+  "next_step": "Add a 13 px-pitch menu cell layout to the builder for the town/battle menu rows; rerun full-v3-town-menu with the new pack (cold run needed: exec rows come from 1ST.BIN, guard.mcs carries the old table). Investigate punctuation spacing and Yes/No labels.",
+  "tooling": {
+    "prepare_stock_trace.py": "--font-base ADDR (default 0x02700000 unchanged); must lie in 0x02400000..0x02800000, aligned, fail-closed on extram4 overrun or overlap with the trace blob [0x027e0000,+64 KiB); writes probe.json (font_base, font_end, renderer_bytes)",
+    "record_harness.py": "--font-probe now reads probe.json (older probes without it default to 0x02700000); fail-closed if the renderer overlaps harness code/table 0x027c0000..0x027e0000 or leaves extram4; dumps the font region after the run and records header.font_region {unchanged_after_run, tail_zero} in results.json"
+  },
+  "region_check": {
+    "clean_before": "build/black-matrix/record-harness/full-v3-clean/: 0x02400000..0x02700000 of the harness-en1220 scene.mcs (state at ~1222 s) is all zero (3 MiB dump)",
+    "cold_run": "build/black-matrix/checkpoint-runner/full-v3-guard/: after a cold 1040 s run with the probe loaded at 45 s, the region equals paired.bin and the 64 bytes after it are zero (font-region.bin)",
+    "harness_runs": "both Task A runs report font_region unchanged_after_run=true, tail_zero=true",
+    "limits": "proves no writes into the region, not that the game never reads it"
+  },
+  "task_a": {
+    "records_v16": {
+      "dir": "build/black-matrix/record-harness/full-v3-v16/",
+      "passed": "56/56",
+      "end_delta_tokens_nonzero": 0,
+      "differs_from_japanese": 53,
+      "unchanged": [
+        "10:2100",
+        "10:2312",
+        "10:2620"
+      ]
+    },
+    "records_walk": {
+      "dir": "build/black-matrix/record-harness/full-v3-walk/",
+      "selection": "60 of 1950 opcode-20 operands, index i*1950//60, style 1, members 6..370 (list in scratchpad walk60.txt; see command.json)",
+      "passed": "60/60",
+      "end_delta_tokens_nonzero": 0,
+      "differs_from_japanese": 58,
+      "unchanged": [
+        "9:1778",
+        "23:2396"
+      ]
+    },
+    "baseline_for_comparison": "build/black-matrix/record-harness/full-v3-v16-baseline-v16pack/ (v16 SCENARIO + v16 tiles, 56/56)",
+    "mosaics_reviewed": "all 7 + 7 mosaics (screenshots are 330x240, half resolution)",
+    "findings": {
+      "garbled_text": "none; all Latin glyphs legible, proportional spacing good",
+      "overlaps": "none in dialogue text",
+      "overflow_past_box": "none; widest lines (188:1936, 62:708, 10:1804) end inside the box with margin",
+      "blank_line_gaps": "none seen; line pitch constant",
+      "leftover_japanese": "speaker-name field shows Japanese katakana (e.g. [\u30a2\u30d9\u30eb...]/\u30c9\u30df\u30ca...) in v16 10:730, 10:1272, 10:1520, 10:1910, 10:2100, 10:2312, 10:2620, 10:3080, 114:862 and walk 11:1792, 23:2396, 118:1292, 269:1886, 276:1406. These records start from a dynamic name that the harness takes from the saved checkpoint state, not from the pack, so this is probably a harness limit (the pack translates name fields in PARAMETA); needs a route replay to confirm.",
+      "punctuation_spacing": "cosmetic: sentence-final ! ? . render detached by about one cell from the preceding word and ellipses render as \".. .\" (third dot detached). Examples: 10:794 \"lady  .\", 10:1208 \"then  !\", 10:2176, 114:740, 114:862, 11:4084, 45:2764, 62:2764, 147:1300, 28:2184, 269:1886. Not seen in single clean words such as \"Let him go\". Cause not investigated (punctuation tile/pair encoding in the builder)."
+    },
+    "caveats": "Half-resolution screenshots; the record harness does not run the scenario VM or name substitution."
+  },
+  "task_b": {
+    "cold_run": "build/black-matrix/checkpoint-runner/full-v3-guard/ (command.json derived from v14, full-v3 stock-test.cue + probe at 0x02400000; guard.mcs at 1040.01 s, same frame count 62220 as v14)",
+    "menu_run": "build/black-matrix/checkpoint-runner/full-v3-town-menu/ (command.sh, run/shot_*.png every 1 s from 1044.5, mosaic.png, menu-zoom-8x.png, vdp1-1046.bin)",
+    "inputs": "v14 route: start 1042, down x6 at 1045..1055 (2 s apart), A at 1059",
+    "result": "labels are NOT legible: letters of adjacent paired tiles overlap (EXIT reads like \"EXI T\" with E/X/I merged, CONFIG like \"CONAIG\", INFUSE \"I NFUSE\" with U/S/E merged). EQUIP/SHOP/SAVE/LOAD are readable but crowded. The exit prompt window is fine (\"Leave town ?\"), but its Yes/No choice box still shows Japanese (\u306f\u3044 / \u3044\u3044\u3048).",
+    "measurement": "VDP1 command table of the open menu (vdp1-1046.bin, commands 95-116): 21 sprites, 16x12 px, 4bpp, 96 B each (source addresses 0x10360 + 0x60*n); X = 27, 40, 53 per label, i.e. the menu renderer advances 13 px per cell while each tile is 16 px wide (3 px overlap); rows 12 px apart (Y = 28, 40, ... 100). Dialogue uses a 16 px stride, so tiles packed for 16 px (paired 2x8 px letters or proportional strips) collide at 13 px.",
+    "layout_to_fix": "Label = 3 cells = 39 px visible. Build menu cells for a 13 px pitch: either proportional 13 px slices (each 16x12 tile carries columns 0..12 of the label strip, columns 13..15 blank; \"CONFIG\" ~31 px fits) or paired tiles with two letters of at most 6 px each (6+1 px pitch). Do this only for exec rows that use this renderer (town/battle menu); the map SAVE/LOAD and status-message exec rows must have their stride measured separately. Builder not changed.",
+    "v14_note": "v14 verified the menu by byte-matching the 2,016 texture bytes, not by legibility; the same paired encoding is probably equally overlapped there (not re-run)."
+  },
+  "emulator_runs": {
+    "count": 7,
+    "list": [
+      "clean-region check (short, scene.mcs)",
+      "v16 records",
+      "walk records",
+      "v16-pack baseline records",
+      "cold 1040 s guard checkpoint",
+      "town menu restore with shots",
+      "town menu VDP1 dump"
+    ]
+  }
+}

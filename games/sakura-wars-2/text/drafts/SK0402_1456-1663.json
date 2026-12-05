@@ -1,0 +1,1253 @@
+{
+ "file": "SAKURA1/SK0402.BIN",
+ "rows": [
+  {
+   "id": "SK0402.BIN:1456",
+   "text": "Slam it down with all my might.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0402.BIN:1457",
+   "text": "All out, right?... Okay!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1458",
+   "text": "...Huh? Wait, there is smoke...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1459",
+   "text": "Aww... Oops...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1460",
+   "text": "W-what... is this...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1461",
+   "text": "Huh? That's weird. Why'd it blow up before we smashed it?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1462",
+   "text": "Not enough bang, huh? Oh, I know. Let's double the gunpowder.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1463",
+   "text": "K-Kohran...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1464",
+   "text": "...I'll pass, Kohran. I've had a really bad feeling this whole time...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1465",
+   "text": "...Huh?! Smoke is coming out of the bomb!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1466",
+   "text": "Aww... It's no good for the experiment unless you smash it.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1467",
+   "text": "Heh-heh, it'd blow up even bigger if you'd smashed it, though.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1468",
+   "text": "K-Kohran...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1469",
+   "text": "Sorry about this, Ogami-san. Always having to put up with me...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1470",
+   "text": "...But you're about the only one who'd go along with this kind of thing.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1471",
+   "text": "Ah, so we're really back at the Imperial Theater... I finally feel it.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1472",
+   "text": "...Well, let's keep working together, Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1473",
+   "text": "Aww, same here! Next time I make something new, I'm counting on ya!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1474",
+   "text": "Huh?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1475",
+   "text": "Sigh... I guess I'll keep being used as a guinea pig...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1476",
+   "text": "Tell me some gossip.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0402.BIN:1477",
+   "text": "I'll come by again.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0402.BIN:1478",
+   "text": "Ogami-san... I hear you've decided to keep a dog in the courtyard...",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1479",
+   "text": "That's right. Sorry for deciding without asking you two first.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1480",
+   "text": "Oh, it's fine! So the dog's name is...",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri); name slot filled by game"
+  },
+  {
+   "id": "SK0402.BIN:1481",
+   "text": "...right?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1482",
+   "text": "As expected, Yuri. You really are quick with the news.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1483",
+   "text": "Hehe, Kohran came by just a while ago and told me. She was really happy.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1484",
+   "text": "Good to hear. You two should play with him sometimes, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1485",
+   "text": "Be his playmates, will you?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dog-name slot in 1484-1485"
+  },
+  {
+   "id": "SK0402.BIN:1486",
+   "text": "How's Manager Yoneda doing?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1487",
+   "text": "Yeah, I visited him just now. He was already as lively as ever.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1488",
+   "text": "He can't drink at the hospital, so it's a good time to rest up.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1489",
+   "text": "Oh, it's the Manager we're talking about. He might sneak sake at the hospital.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1490",
+   "text": "Kanna told me food keeps disappearing from the kitchen lately!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1491",
+   "text": "...Eh? C-could it be... a rat?",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1492",
+   "text": "Probably not. It looks like whole bags are going missing.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1493",
+   "text": "What if someone we don't know has been living in this theater...?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1494",
+   "text": "...Just kidding! Doesn't that give you a little thrill?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1495",
+   "text": "Hey, Ogami-san. Have you ever been to Cafe Paulista?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1496",
+   "text": "Eh, Cafe...? What was it? ...No, I've never been.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1497",
+   "text": "It is a great shop for coffee and doughnuts.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1498",
+   "text": "It's a lovely place, but all the customers are writers.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1499",
+   "text": "Whenever I go, they're talking about heavy topics... It's a bit tiring.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1500",
+   "text": "Oh, I heard there are women bus conductors now, too!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1501",
+   "text": "Women working among men are so cool, aren't they?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1502",
+   "text": "I kind of admire them, you know.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1503",
+   "text": "Oh, and that makes you a man working among women, doesn't it, Ogami-san?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1504",
+   "text": "Speaking of which, Maria's due back soon, isn't she?",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1505",
+   "text": "Oh, is she? It will be a real help when Maria gets back.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1506",
+   "text": "You look happy, Ogami-san. Did you feel lonely without Maria?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1507",
+   "text": "I-it's not like that. We've got new members in the Flower Division too...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1508",
+   "text": "I can't keep close watch on everyone all by myself, after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1509",
+   "text": "True. Holding everyone together alone must be tough, Ogami-san.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1510",
+   "text": "Oh, and lately I keep seeing a mysterious figure with a guitar in the theater.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1511",
+   "text": "Sometimes you can hear guitar music and singing voices too.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1512",
+   "text": "It doesn't seem to be anyone from the orchestra, though...",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1513",
+   "text": "Once I find out who it is, I'll tell you too, Ogami-san.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1514",
+   "text": "Oh, right... Thanks.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1515",
+   "text": "Speaking of which, summer break is next month, isn't it?",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1516",
+   "text": "I'm buying the latest swimsuit and heading to the beach! Kasumi, come too?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1517",
+   "text": "Eh? I'll pass... By the way, Ogami-san, what are your summer plans?",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1518",
+   "text": "Hmm... We don't get holidays in this job. Not sure there'll be a break.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1519",
+   "text": "Sorry, Ogami-san. I've run out of gossip for now.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1520",
+   "text": "I'll dig up something interesting for next time, so look forward to it!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1521",
+   "text": "Oh... Ogami-san, did you buy Maria's photo?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1522",
+   "text": "Maria's in America, you know. I just wanted at least her photo.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1523",
+   "text": "Well then, Ogami-san, should I give you Maria's comm number?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1524",
+   "text": "R-really?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1525",
+   "text": "I got it from Maria, just in case of an emergency contact.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1526",
+   "text": "If you call 13900, you can talk to Maria.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1527",
+   "text": "13900, got it. Thanks, Yuri!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1528",
+   "text": "Well, I'll come by again. Good luck with your work.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1529",
+   "text": "Yes. Thank you for your hard work, Ogami-san.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi)"
+  },
+  {
+   "id": "SK0402.BIN:1530",
+   "text": "If you hear any new gossip, tell me!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri)"
+  },
+  {
+   "id": "SK0402.BIN:1531",
+   "text": "Sorry, Ogami-san. I can only sell one of each person's photo.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred (clerk)"
+  },
+  {
+   "id": "SK0402.BIN:1532",
+   "text": "...I see. That's too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1533",
+   "text": "Aww, what a shame, Ogami-san. I can only sell one of each person's photo~",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred (clerk)"
+  },
+  {
+   "id": "SK0402.BIN:1534",
+   "text": "Oh, that's right. That's too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1535",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1536",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1537",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1538",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1539",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1540",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1541",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1542",
+   "text": "Shiro",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name)"
+  },
+  {
+   "id": "SK0402.BIN:1543",
+   "text": "Hanamaru",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name)"
+  },
+  {
+   "id": "SK0402.BIN:1544",
+   "text": "Dai",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name)"
+  },
+  {
+   "id": "SK0402.BIN:1545",
+   "text": "Torte",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name)"
+  },
+  {
+   "id": "SK0402.BIN:1546",
+   "text": "Ron",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name)"
+  },
+  {
+   "id": "SK0402.BIN:1547",
+   "text": "Altair",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name)"
+  },
+  {
+   "id": "SK0402.BIN:1548",
+   "text": "Hund",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name); Hund is German for dog"
+  },
+  {
+   "id": "SK0402.BIN:1549",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1550",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1551",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1552",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1553",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1554",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1555",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1556",
+   "text": "",
+   "speaker": "unknown",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0402.BIN:1557",
+   "text": "One of the Majinki: the Jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1558",
+   "text": "Spirit sword Arataka. A secret blade handed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1559",
+   "text": "Divine sword Shirahatori. A Fujieda family secret sword, entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1560",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1561",
+   "text": "Shintou Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1562",
+   "text": "Ogami's Imperial Theater uniform. Good for summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1563",
+   "text": "A lighter received from an inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1564",
+   "text": "A flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1565",
+   "text": "A dish for the welcome party. Sakura asked for it to be brought.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1566",
+   "text": "Sakura's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1567",
+   "text": "Sakura's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1568",
+   "text": "Sumire's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1569",
+   "text": "Sumire's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1570",
+   "text": "Maria's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1571",
+   "text": "Maria's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1572",
+   "text": "Kanna's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1573",
+   "text": "Kanna's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1574",
+   "text": "Iris's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1575",
+   "text": "Iris's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1576",
+   "text": "Kohran's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1577",
+   "text": "Kohran's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1578",
+   "text": "Orihime's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1579",
+   "text": "Orihime's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1580",
+   "text": "Reni's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1581",
+   "text": "Reni's photo. New Year-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1582",
+   "text": "A kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1583",
+   "text": "A vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1584",
+   "text": "A hanging banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1585",
+   "text": "Kinematron. Kohran's invention: a communicator showing the other's face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1586",
+   "text": "One of the Majinki: the Sword. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1587",
+   "text": "One of the Majinki: the Mirror. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1588",
+   "text": "Kinematron fragment. An inn child seems to have found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1589",
+   "text": "A letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1590",
+   "text": "A letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1591",
+   "text": "A letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1592",
+   "text": "A letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1593",
+   "text": "A letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1594",
+   "text": "A letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1595",
+   "text": "A letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1596",
+   "text": "A letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1597",
+   "text": "A scarf from Sakura, knitted in Ogami's favorite red.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1598",
+   "text": "A scarf from Sakura, knitted in Ogami's favorite blue.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1599",
+   "text": "A scarf from Sakura, knitted in Ogami's favorite yellow.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1600",
+   "text": "Even though we were sisters, we hardly ever lived together.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1601",
+   "text": "Eh...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1602",
+   "text": "...That's not so unusual. Not for families like ours, bound to the Fujieda name.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1603",
+   "text": "But I knew. Big Sister always sacrificed herself...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1604",
+   "text": "She carried every burden all by herself...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1605",
+   "text": "So when I got word that she had passed away, I thought...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1606",
+   "text": "I wanted to carry on Big Sister's will to protect the peace of the capital...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1607",
+   "text": "For my own sake, too.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1608",
+   "text": "...That's all I'll say for now.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1609",
+   "text": "Ogami, I came here of my own will, and I work here.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1610",
+   "text": "Wanting to protect the capital and cherish our guests' smiles...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1611",
+   "text": "That's the same feeling for both of us, isn't it?",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1612",
+   "text": "Yes, of course.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1613",
+   "text": "So let's do our best together.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1614",
+   "text": "For Big Sister... For everyone...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1615",
+   "text": "Yes!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1616",
+   "text": "...Today, I'll tell you about the Anti-Kouma Unit.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1617",
+   "text": "Do you know the Army's Anti-Kouma Unit, the Imperial Assault Force's predecessor?",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1618",
+   "text": "Yoneda Ikki, Shinguji Kazuma, Yamazaki Shinnosuke, and... Fujieda Ayame.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1619",
+   "text": "Just four people formed it, a special unit to defend the capital from demons...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1620",
+   "text": "Seven years ago... a single Kouma appeared in Nihonbashi.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1621",
+   "text": "Against one demon, the army and police were completely powerless...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1622",
+   "text": "But through the Anti-Kouma Unit's sacrifice, the Kouma was sealed away.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1623",
+   "text": "That incident made the government finally see the need to stop demons.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1624",
+   "text": "That is how the Imperial Assault Force we belong to today was born.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1625",
+   "text": "The Assault Force embodies the will of the Anti-Kouma Unit's four.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1626",
+   "text": "Of those members, only General Yoneda is left, though...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1627",
+   "text": "We must carry on the will of those four who fought to protect people from demons.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1628",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1629",
+   "text": "Now then, today I will tell you about when Big Sister Ayame traveled the world.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1630",
+   "text": "Ayame traveled all over the world to gather members for the Flower Division.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1631",
+   "text": "Girls with strong spirit power... she searched for recruits...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1632",
+   "text": "America, France, China... Letters from my sister came from everywhere.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1633",
+   "text": "Each time, I'll admit, I thought, 'How I envy her...'",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1634",
+   "text": "So that is how it was... Such things happened...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1635",
+   "text": "And so the people Ayame gathered became the Flower Division we have today.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1636",
+   "text": "...Ogami, lately I've been thinking this often.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1637",
+   "text": "That Ayame chose well, including you, for the Flower Division...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1638",
+   "text": "...Kaede.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1639",
+   "text": "For the Flower Division my sister left behind, I will keep doing my best too.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1640",
+   "text": "So even when things are hard, don't lose heart, Ogami.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1641",
+   "text": "...Yes! I'll do my best to live up to your expectations.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1642",
+   "text": "...Now then, today I'll tell you about Ayame and Major Yamazaki.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1643",
+   "text": "Ayame and Major Yamazaki were both in the Anti-Kouma Unit, the predecessor.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1644",
+   "text": "Major Yamazaki was a brilliant scientist who designed the spirit armor...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1645",
+   "text": "They say he had a stronger sense of justice than anyone.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1646",
+   "text": "Ayame and Major Yamazaki were in love, and everyone around them knew it.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1647",
+   "text": "But the Kouma War ten years ago completely tore the two of them apart...",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: \"だれど\" is likely OCR of \"だけど\" (but); read as \"But\""
+  },
+  {
+   "id": "SK0402.BIN:1648",
+   "text": "...What was the cause of it, exactly?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1649",
+   "text": "This is just our guess, though...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1650",
+   "text": "During the fight against the Kouma, Major Yamazaki became consumed by one idea.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1651",
+   "text": "What are demons...? Why do they exist...?",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1652",
+   "text": "And why is a demon so incredibly powerful?",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1653",
+   "text": "Manager Yoneda noticed the change in Yamazaki and warned him many times...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1654",
+   "text": "But no words could change Major Yamazaki's heart.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1655",
+   "text": "Not even Big Sister Ayame...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1656",
+   "text": "When the battle with the Kouma ended... Major Yamazaki had vanished.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1657",
+   "text": "In the recent battle, Major Yamazaki reappeared in the capital as Aoi Satan...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1658",
+   "text": "Justice through 'power'... rule through 'demons'...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1659",
+   "text": "Maybe that was the answer Major Yamazaki reached...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1660",
+   "text": "Half a year ago, Aoi Satan appeared before the Assault Force... No, Yamazaki...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1661",
+   "text": "I wonder what he wanted to tell us.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1662",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0402.BIN:1663",
+   "text": "... \"\" '' () . , ! ? ?!",
+   "speaker": "unknown",
+   "note": "punctuation sample; mapped to ASCII"
+  }
+ ]
+}

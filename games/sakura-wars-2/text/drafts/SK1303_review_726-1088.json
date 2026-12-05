@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK1303.BIN",
+ "rows": [
+  {
+   "id": "SK1303.BIN:739",
+   "text": "And then, the day of the arranged meeting...",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "speaker: Sumire's flashback narration, not third-person"
+  },
+  {
+   "id": "SK1303.BIN:751",
+   "text": "The face of Kanzaki Tadayoshi, backer of the Assault Force for years...",
+   "speaker": "Tadayoshi",
+   "note": "",
+   "reason": "meaning: dropped 'face' (顔)"
+  },
+  {
+   "id": "SK1303.BIN:752",
+   "text": "You don't mean to ruin it, do you?",
+   "speaker": "Tadayoshi",
+   "note": "",
+   "reason": "meaning: continues 'face' from previous row"
+  },
+  {
+   "id": "SK1303.BIN:775",
+   "text": "You said it yourself, Captain! However hard, we'd do it on our own!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning: tense/meaning of やって行こう"
+  },
+  {
+   "id": "SK1303.BIN:845",
+   "text": "Yeah... even in the Flower Division, there's acting only I can do.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording: stilted"
+  },
+  {
+   "id": "SK1303.BIN:849",
+   "text": "But whatever the role... if Kanna does her best, the results will follow.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: 何の役でも is 'whatever the role', not minor role"
+  },
+  {
+   "id": "SK1303.BIN:858",
+   "text": "Good morning, Ogami.",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "meaning: row merged in the next row's question"
+  },
+  {
+   "id": "SK1303.BIN:891",
+   "text": "Iris, Big Brother, Papa and Mama, all together... Such a lovely dream...",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "voice: Iris refers to herself as Iris, not 'me'"
+  },
+  {
+   "id": "SK1303.BIN:1077",
+   "text": "Reni, don't be fooled! You're a battle machine. Everyone else is an enemy!",
+   "speaker": "Enemy",
+   "note": "",
+   "reason": "wording: stilted; speaker is the unnamed enemy voice"
+  },
+  {
+   "id": "SK1303.BIN:1078",
+   "text": "No! Reni, people can be trusted!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: stilted"
+  }
+ ]
+}

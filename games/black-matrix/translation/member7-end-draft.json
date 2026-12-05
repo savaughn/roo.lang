@@ -1,0 +1,211 @@
+[
+  {
+    "member": 7,
+    "offset": 3956,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Me,",
+      "For you,",
+      "Anything."
+    ],
+    "notes": "Source read directly from sheet-1 raster. Compact English keeps the speaker's emphatic devotion.",
+    "evidence": "Native glyph sheet-1.png visually checked; pending member reachability trace.",
+    "source_sha256": "19ad9d91e87652080803cce70256b736bd49e610d8b8065e061a5c3330de5d53"
+  },
+  {
+    "member": 7,
+    "offset": 4024,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Though",
+      "it's a sin."
+    ],
+    "notes": "The raster confirms 例え (even if); wording is compressed for the narrow source spans.",
+    "evidence": "Native glyph sheet-1.png visually checked; pending member reachability trace.",
+    "source_sha256": "ce454f4158cbcd9e6c8433bb15a5d987f6afaddbaec68f14668517f6f89a74f3"
+  },
+  {
+    "member": 7,
+    "offset": 4264,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "You're okay?!",
+      "Only a week",
+      "and up?!"
+    ],
+    "notes": "F101/dynamic speaker line is preserved as null. Raster reads 大丈夫!? followed by surprise that the player is up after only a week; the original line breaks constrain the compressed English.",
+    "evidence": "Native glyph sheet-1.png visually checked, including the unresolved glyphs in review.json; pending member reachability trace.",
+    "source_sha256": "493dd478332cc5fc421b57b826a287d544ec8540ee8e390a599b4cbc7f3f353c"
+  },
+  {
+    "member": 7,
+    "offset": 4370,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Take it easy,",
+      "not well",
+      "it seems."
+    ],
+    "notes": "One previously unresolved glyph reads 調 in the raster: まだ本調子じゃないみたい ('you don't seem fully recovered'). English is shortened to fit.",
+    "evidence": "Native glyph sheet-1.png visually checked; pending member reachability trace.",
+    "source_sha256": "f89196ba2fb0165ee14eb7bee69f8d61dbf30b761f7f18016ef21e24e6b37f53"
+  },
+  {
+    "member": 7,
+    "offset": 4492,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "One thing",
+      "I must ask."
+    ],
+    "notes": "F101/dynamic speaker line is preserved as null. Raster resolves the quoted word as お願い (a request).",
+    "evidence": "Native glyph sheet-1.png visually checked; pending member reachability trace.",
+    "source_sha256": "437c3f064d8ee34a5d6819d5777a9ce52df034fe197fb5f861ac1c2600393c38"
+  },
+  {
+    "member": 7,
+    "offset": 4564,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "It's important",
+      "Remember!"
+    ],
+    "notes": "Raster resolves the quoted word as 重要. English is compacted to fit the source line spans.",
+    "evidence": "Native glyph sheet-1.png visually checked; pending member reachability trace.",
+    "source_sha256": "1abcfeac6cffcfcb30ad59ed5c5b6685c843d0d63796431190c137f5f7d2f404"
+  },
+  {
+    "member": 7,
+    "offset": 4632,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "You lost your",
+      "memories."
+    ],
+    "notes": "Clear source raster. 'In this world' is shortened to 'here' to fit the second line.",
+    "evidence": "Native glyph sheet-1.png visually checked; pending member reachability trace.",
+    "source_sha256": "619b124505f6d39255af0914f3cf218086a96e21948f2df8da97e9285cf872d3"
+  },
+  {
+    "member": 7,
+    "offset": 4706,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "This world's",
+      "still new?"
+    ],
+    "notes": "Raster resolves the quote as 常識 (common sense); the second line says the player has not gotten used to it.",
+    "evidence": "Native glyph sheet-2.png visually checked; pending member reachability trace.",
+    "source_sha256": "12789e88a92752b20642430ad33d8e0cd93d6d7472ac4569e8d7458de341ef00"
+  },
+  {
+    "member": 7,
+    "offset": 4772,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "I can feel safe",
+      "letting you go",
+      "someday."
+    ],
+    "notes": "Raster resolves the quoted words as 安心 and 家の外. The original sentence trails off; English keeps that pause.",
+    "evidence": "Native glyph sheet-2.png visually checked; pending member reachability trace.",
+    "source_sha256": "1f1793eb76ba02d27da3720c003f2f3214cb6f5b9dbb2de879b020009cca106d"
+  },
+  {
+    "member": 7,
+    "offset": 4874,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Don't go out",
+      "alone."
+    ],
+    "notes": "The first quoted phrase appears to read 家の柵の外 on sheet-2, but the 柵 glyph reading is uncertain (review.json leaves three glyph cells unresolved). Translation follows the visible raster's apparent 'outside the house' sense; verify the phrase against a source trace/audio before approval.",
+    "evidence": "Native glyph sheet-2.png visually checked; quoted compound remains tentative; pending member reachability trace.",
+    "source_sha256": "ba24fdd9b77b24595f4a762f9db5610efbf9f1264646f36685c05f41d85815cd"
+  },
+  {
+    "member": 7,
+    "offset": 4940,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "OK?",
+      "Don't go."
+    ],
+    "notes": "F101/dynamic speaker line is preserved as null. The two spoken lines are clear in the raster.",
+    "evidence": "Native glyph sheet-2.png visually checked; pending member reachability trace.",
+    "source_sha256": "5b9f3eb1d85ecc0ba5013ddf798d7b8f68da58e7b313bab25a4c0052bf4b5194"
+  },
+  {
+    "member": 7,
+    "offset": 4994,
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Our secret."
+    ],
+    "notes": "Punctuation-only source text otherwise unchanged; the quote reads 二人だけの約束 ('a promise just between us').",
+    "evidence": "Native glyph sheet-2.png visually checked; pending member reachability trace.",
+    "source_sha256": "e41339daa8d922e6fe6c10717ac7425ae2919e08b741f2ab22811cffb3d1f53c"
+  },
+  {
+    "member": 7,
+    "offset": 5036,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "For now",
+      "keep up",
+      "Do rehab!"
+    ],
+    "notes": "Clear raster reading. 'Rehab' is explicit in the quoted Japanese; English is compressed for native widths.",
+    "evidence": "Native glyph sheet-2.png visually checked; pending member reachability trace.",
+    "source_sha256": "ca5b7e8b78e34d6f974727e3dceae25f3c7d8bf12d2193a4a3f7bc243b7ffadb"
+  }
+]

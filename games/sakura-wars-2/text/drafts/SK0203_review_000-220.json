@@ -1,0 +1,194 @@
+{
+ "file": "SAKURA1/SK0203.BIN",
+ "rows": [
+  {
+   "id": "SK0203.BIN:0",
+   "text": "Ah, what a nice day. A real \"satsuki-bare,\" as they say.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: さつき晴れ = clear weather in the rainy season break; kept as romanized term with explanation in next rows",
+   "reason": "term"
+  },
+  {
+   "id": "SK0203.BIN:1",
+   "text": "Satsuki-bare? ...What does that mean?",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0203.BIN:3",
+   "text": "So a fine, clear day in a break in the rainy season is called \"satsuki-bare.\"",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0203.BIN:5",
+   "text": "Haha, I hope our new Flower Division member turns out to be like \"satsuki-bare.\"",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0203.BIN:14",
+   "text": "Okay, Big Brother! Iris is going ahead!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0203.BIN:21",
+   "text": "The name's Reni Milchstrasse. Ex-Star Division, like Orihime.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning: no pronoun in source, gender kept ambiguous"
+  },
+  {
+   "id": "SK0203.BIN:26",
+   "text": "Still, I was surprised the new recruit turned out to be a boy!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: 男の子 (boy) conflicts with the rest of the scene where Reni is a girl; possible OCR 男 for 女, translated as written",
+   "reason": "OCR"
+  },
+  {
+   "id": "SK0203.BIN:42",
+   "text": "...I will wait in my quarters until I receive orders.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "voice: Reni formal"
+  },
+  {
+   "id": "SK0203.BIN:43",
+   "text": "Also, you may just call me \"Reni.\"",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0203.BIN:50",
+   "text": "Iris, Reni only just got here, so Reni's probably just confused.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: no pronoun in source"
+  },
+  {
+   "id": "SK0203.BIN:58",
+   "text": "This is Fujii Kasumi and Sakakibara Yuri from the office.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency: full names given as in 54"
+  },
+  {
+   "id": "SK0203.BIN:59",
+   "text": "And this is Takamura Tsubaki, from the kiosk.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency: full names given as in 54"
+  },
+  {
+   "id": "SK0203.BIN:62",
+   "text": "Mihilstrasse.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: deliberate misspelling choice; rendering is approximate",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0203.BIN:63",
+   "text": "Milchstrazze.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: deliberate misspelling choice; rendering is approximate",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0203.BIN:64",
+   "text": "Milchstrasse.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0203.BIN:65",
+   "text": "Mihilstrasse. Everyone, please be good to Reni.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: deliberate misspelling; rendering approximate",
+   "reason": "meaning: no pronoun in source"
+  },
+  {
+   "id": "SK0203.BIN:66",
+   "text": "Milchstrazze. Everyone, please be good to Reni.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: deliberate misspelling; rendering approximate",
+   "reason": "meaning: no pronoun in source"
+  },
+  {
+   "id": "SK0203.BIN:72",
+   "text": "Milchstrasse. Everyone, please be good to Reni.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: no pronoun in source"
+  },
+  {
+   "id": "SK0203.BIN:81",
+   "text": "\"The Milk Road,\" meaning what Japan calls \"Amanogawa\" -- the Milky Way~!",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0203.BIN:83",
+   "text": "Well, it's a real tongue-twister, so just go with Reni, eh.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning: no pronoun in source"
+  },
+  {
+   "id": "SK0203.BIN:86",
+   "text": "She's a recommendation from the Army. ...Hey, come on in.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0203.BIN:87",
+   "text": "I've been assigned to the Grand Imperial Theater as of today. I'm Kageyama Saki.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "wording; note cleared (name read by task)"
+  },
+  {
+   "id": "SK0203.BIN:96",
+   "text": "(Good grief... Now I've gone and been totally misunderstood...)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0203.BIN:112",
+   "text": "This alarm turns us from the Imperial Opera Troupe into the Imperial Assault Force.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: Opera Troupe dropped"
+  },
+  {
+   "id": "SK0203.BIN:113",
+   "text": "So... how large is the enemy? Where did it appear? What is its armament?",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "voice: Reni formal"
+  },
+  {
+   "id": "SK0203.BIN:116",
+   "text": "Where is the Flower Division's assembly point? Where is my Eisenkleid?",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "voice, term; stale Eisenkreit note cleared"
+  },
+  {
+   "id": "SK0203.BIN:118",
+   "text": "That is all I need to know. I will go ahead.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "voice: Reni formal"
+  }
+ ]
+}

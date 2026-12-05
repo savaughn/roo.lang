@@ -1,0 +1,88 @@
+[
+  {
+    "member": 6,
+    "offset": 570,
+    "japanese": "",
+    "english": "Who are you?",
+    "source_sha256": "3536572cc39b2f2f079a4463255940d511c9d743fef8297e12a35d3336afb0b1",
+    "also_members": [
+      23,
+      40,
+      57,
+      74,
+      91
+    ],
+    "trace_note": "Observed at the native scenario message initializer."
+  },
+  {
+    "member": 6,
+    "offset": 804,
+    "japanese": "",
+    "english": "W-who\nis she?",
+    "source_sha256": "b07686a034ec37c8edd2efaded7b026f1591c8b9940a101dd1815e7e869ddf57",
+    "also_members": [
+      40,
+      57,
+      74
+    ],
+    "trace_note": "Observed at the native scenario message initializer."
+  },
+  {
+    "member": 6,
+    "offset": 838,
+    "japanese": "",
+    "english": "W-wait...\nStay calm. Calm",
+    "source_sha256": "ee36913c60e4c37ffd8b09395a5337fc76de6287aadebef524f2c0d2d9abbd69",
+    "also_members": [
+      40,
+      57,
+      74
+    ],
+    "trace_note": "Observed at the native scenario message initializer."
+  },
+  {
+    "member": 6,
+    "offset": 900,
+    "japanese": "",
+    "english": "Headache.\nAn injury?\nMemory loss?",
+    "source_sha256": "615b1ce464951ea513ff0ff244959dce3e81041b3767c34c8d6e432bc852e80c",
+    "also_members": [
+      40,
+      57,
+      74
+    ],
+    "trace_note": "Observed at the native scenario message initializer.",
+    "notes": "The line budget required compressing the question about temporary memory confusion after an injury."
+  },
+  {
+    "member": 6,
+    "offset": 1226,
+    "japanese": "",
+    "english": "Darkwing\n?!",
+    "source_sha256": "6dd541523f9eb0b4b6b09b3478d8042d476759b61115ad9b1a1b14eb1fe742bb",
+    "also_members": [
+      40
+    ],
+    "trace_note": "Observed at the native scenario message initializer.",
+    "notes": "Darkwing is a temporary short speaker label for the girl with black wings. The original label has eight cells."
+  },
+  {
+    "member": 6,
+    "offset": 1266,
+    "japanese": "",
+    "english": "Phew!",
+    "source_sha256": "3838ef2b63ab5ecf6f7a49ba36c27757678dcbd0371834a6cb632c8a6616c873",
+    "also_members": [],
+    "trace_note": "Observed at the native scenario message initializer."
+  },
+  {
+    "member": 6,
+    "offset": 1298,
+    "japanese": "",
+    "english": "Jeez...",
+    "source_sha256": "4b3c1983b6ad76fb99677735036801f4cf758c0b5d6ff7a8730d9459dab07b11",
+    "also_members": [],
+    "trace_note": "Observed at the native scenario message initializer.",
+    "notes": "The short interjection expresses relief mixed with exasperation."
+  }
+]

@@ -1,0 +1,194 @@
+{
+ "file": "SAKURA1/SK0101.BIN",
+ "rows": [
+  {
+   "id": "SK0101.BIN:119",
+   "text": "(Other greeting...?)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami thought answering Sumire's hint"
+  },
+  {
+   "id": "SK0101.BIN:128",
+   "text": "...Th-thank you.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami thanks Sumire after her compliment; code 2 is the camera/portrait carry-over"
+  },
+  {
+   "id": "SK0101.BIN:203",
+   "text": "Still, that's Maria for you. Quite the serious reunion, huh.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "confirmed: Yoneda teasing Maria; 108 is a pose cue"
+  },
+  {
+   "id": "SK0101.BIN:222",
+   "text": "That would be... Kanna.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami's name answer (menu pick)"
+  },
+  {
+   "id": "SK0101.BIN:283",
+   "text": "That would be... Iris.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami's name answer"
+  },
+  {
+   "id": "SK0101.BIN:361",
+   "text": "That would be... Kohran.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami's name answer"
+  },
+  {
+   "id": "SK0101.BIN:383",
+   "text": "And you look tougher than before yourself, Ogami-san.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "confirmed: Kansai adjective form たくましいなった (=たくましくなった), not an OCR error"
+  },
+  {
+   "id": "SK0101.BIN:398",
+   "text": "I see... That's too bad. Show me sometime, will you?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: \"again\" implied a past showing; reply to Kohran's missing welcome invention (rows 386-387)"
+  },
+  {
+   "id": "SK0101.BIN:423",
+   "text": "Yoneda, I'm going straight back to the Hanayashiki branch, so I'll leave here.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording: tightened; branch of 421-422"
+  },
+  {
+   "id": "SK0101.BIN:428",
+   "text": "In case you forgot the way to the Grand Imperial Theater, I called a guide.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording: \"called in\" restored; 配属先 (post) dropped for fit"
+  },
+  {
+   "id": "SK0101.BIN:456",
+   "text": "W-wait... um...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami flustered at Sakura's teasing (branch of choice)"
+  },
+  {
+   "id": "SK0101.BIN:471",
+   "text": "(The Grand Imperial Theater... and the Imperial Assault Force's Ginza HQ)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: Imperial Assault Force restored; Ogami narration"
+  },
+  {
+   "id": "SK0101.BIN:472",
+   "text": "(I... I'm finally... back at the Imperial Theater.)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami thought"
+  },
+  {
+   "id": "SK0101.BIN:476",
+   "text": "We're stage actresses of the Imperial Opera Troupe, but also...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: 舞台女優 (stage actresses) restored; Opera Troupe term; \"Just as the Manager said\" dropped for fit"
+  },
+  {
+   "id": "SK0101.BIN:491",
+   "text": "I... I can't hold back.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice branch"
+  },
+  {
+   "id": "SK0101.BIN:504",
+   "text": "Sorry... the words just wouldn't come to me...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice branch"
+  },
+  {
+   "id": "SK0101.BIN:530",
+   "text": "I'm the Flower Division captain. I can't favor any one member.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: 誰かを特別扱い (any one member) restored"
+  },
+  {
+   "id": "SK0101.BIN:535",
+   "text": "Well, it can't be helped. What the Manager said makes sense, I think...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice branch"
+  },
+  {
+   "id": "SK0101.BIN:538",
+   "text": "Honestly... I don't accept it either.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice branch"
+  },
+  {
+   "id": "SK0101.BIN:543",
+   "text": "The Manager thinks very highly of your abilities as Flower Division captain.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording: \"thinks highly\" restored (かって); Ensign dropped for fit"
+  },
+  {
+   "id": "SK0101.BIN:545",
+   "text": "...Sorry. To be honest, even I don't quite understand it yet.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami apologising, branch"
+  },
+  {
+   "id": "SK0101.BIN:546",
+   "text": "It was so sudden, I haven't sorted out my feelings yet...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami, branch"
+  },
+  {
+   "id": "SK0101.BIN:560",
+   "text": "That's the thing, I don't know. Even when I call home, they just say come back.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "meaning: 実家に連絡しても restored"
+  },
+  {
+   "id": "SK0101.BIN:594",
+   "text": "I finally came back, I finally saw you, Maria, and now we part again...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: wording acceptable; Ogami lament"
+  },
+  {
+   "id": "SK0101.BIN:607",
+   "text": "...The Imperial Railway train is here.\nWell then, I should be going.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "confirmed: 帝鉄 = Imperial Railway per brief term list"
+  },
+  {
+   "id": "SK0101.BIN:768",
+   "text": "Sorry, Ogami-san. I can only sell one\nphoto of each person.",
+   "speaker": "Clerk",
+   "note": "",
+   "reason": "confirmed: generic kiosk-clerk line shared across all banks (code 23 on the following variant); speaker unnamed -> Clerk"
+  },
+  {
+   "id": "SK0101.BIN:770",
+   "text": "What a shame, Ogami-san. I can only sell one\nphoto of each person, I'm sorry~.",
+   "speaker": "Clerk",
+   "note": "",
+   "reason": "confirmed: same kiosk line, cutesy variant for the clerk; Clerk"
+  }
+ ]
+}

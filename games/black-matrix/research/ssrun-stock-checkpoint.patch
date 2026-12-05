@@ -1,0 +1,74 @@
+--- a/ssrun.cpp
++++ b/ssrun.cpp
+@@ -160,6 +160,7 @@
+  std::string bios_jp = "/path/to/bios/sega_101.bin";
+  std::string bios_us = "/path/to/bios/mpr-17933.bin";
+  std::string cart_rom;	// ROM for --cart ar4mp, e.g. firmware/saturn/test/cdboot_test.bin
++ std::string checkpoint, restore;
+  std::string region;	// ss.region (jp, na, eu, kr, tw, as, br, la); empty: from the disc
+  double seconds = 30, shot_every = 0, shot_from = 0;
+  std::vector<double> shots;
+@@ -182,6 +183,8 @@
+   else if(a == "--eng") eng = next();
+   else if(a == "--out") out = next();
+   else if(a == "--backend") backend = next();
++  else if(a == "--checkpoint") checkpoint = next();
++  else if(a == "--restore") restore = next();
+   else if(a == "--seconds") seconds = atof(next().c_str());
+   else if(a == "--shot-from") shot_from = atof(next().c_str());
+   else if(a == "--shot")
+@@ -247,6 +250,11 @@
+  }
+  if(cue.empty() || out.empty() || (backend != "saroo" && backend != "stock"))
+   usage();
++ if((!checkpoint.empty() || !restore.empty()) && (backend != "stock" || !eng.empty()))
++ {
++  fprintf(stderr, "checkpoints require the stock backend\n");
++  return 1;
++ }
+  if(shot_every > 0)
+   for(double t = shot_from + shot_every; t <= seconds + 1e-9; t += shot_every)
+    shots.push_back(t);
+@@ -337,6 +345,27 @@
+  double next_hash = 0;
+  uint32 last_crc = 0;
+  int frame = 0;
++ if(!restore.empty())
++ {
++  FILE* meta = fopen((restore + ".clock").c_str(), "r");
++  long long saved_cycles = -1;
++  if(!meta || fscanf(meta, "%lld %d", &saved_cycles, &frame) != 2 ||
++     fclose(meta) != 0 || saved_cycles < 0 || frame < 0 ||
++     !MDFNI_LoadState(restore.c_str(), nullptr))
++  {
++   fprintf(stderr, "could not restore checkpoint %s\n", restore.c_str());
++   return 1;
++  }
++  cycles = saved_cycles;
++  const double start = (double)cycles / clock;
++  if(start >= seconds)
++  {
++   fprintf(stderr, "--seconds must be later than the checkpoint clock\n");
++   return 1;
++  }
++  while(next_hash < start)
++   next_hash += 1.0;
++ }
+ 
+  while((double)cycles / clock < seconds)
+  {
+@@ -418,6 +447,14 @@
+           GetRegister(GSREG_CYCB1, nullptr, 0));
+  }
+  fclose(frames);
++ if(!checkpoint.empty())
++ {
++  if(!MDFNI_SaveState(checkpoint.c_str(), nullptr, nullptr, nullptr, nullptr))
++   return 1;
++  FILE* meta = fopen((checkpoint + ".clock").c_str(), "w");
++  if(!meta || fprintf(meta, "%lld %d\n", (long long)cycles, frame) < 0 || fclose(meta) != 0)
++   return 1;
++ }
+  for(auto& d : dumps)
+  {
+   FILE* df = fopen(d.file.c_str(), "wb");

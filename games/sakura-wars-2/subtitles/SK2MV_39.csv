@@ -1,0 +1,5 @@
+id,japanese,english,note,cue,start,end
+mv39_01,,Emergency! Emergency!,ASR-draft; no human listening,40,0,94
+mv39_02,,"All staff, please evacuate|immediately.",ASR-draft; no human listening; UNCERTAIN: 従人 probably ASR for 従業員 (staff); not verified,40,110,207
+mv39_03,,"All units, fall back!",ASR-draft; no human listening; stronger-model text review; UNCERTAIN: ASR 片所 unclear (各所? 全員?); 撤退 = retreat,40,216,255
+mv39_04,,Victory!,ASR-draft; no human listening,40,617,647

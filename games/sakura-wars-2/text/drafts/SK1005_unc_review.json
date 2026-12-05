@@ -1,0 +1,47 @@
+{
+ "file": "SAKURA1/SK1005.BIN",
+ "rows": [
+  {
+   "id": "SK1005.BIN:66",
+   "text": "I haven't seen Count Hanakoji since going to America with him in spring.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "meaning: 同行 = accompanied the Count (Ogami's reply in row 67 is about Maria having gone to America); \"with you\" was wrong"
+  },
+  {
+   "id": "SK1005.BIN:315",
+   "text": "It's Sakura... I'm home.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: glyph codes 000f 0010 0011 are the same as the name さくら elsewhere, so it is not an OCR error: Sakura refers to herself by name; \"Mother\" was the drafter's guess"
+  },
+  {
+   "id": "SK1005.BIN:871",
+   "text": "A Kaaminakuu tomb. Shaped like open legs: you return the way you were born.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "confirmed: all glyphs identified (uncertainGlyphs 0); カーミナクー墓 (turtle-back tomb) romanised Kaaminakuu"
+  },
+  {
+   "id": "SK1005.BIN:881",
+   "text": "Kanna-san has always lent me her strength.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: -san kept here because Kanna's reply in row 882 jokes about it (examined as context)"
+  },
+  {
+   "id": "SK1005.BIN:882",
+   "text": "Ha ha... \"Kanna-san,\" huh? Aren't you polite, Captain? So formal.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning: the -san joke restored"
+  },
+  {
+   "id": "SK1005.BIN:1286",
+   "text": "Got it. I'll do that.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "confirmed: Reni replying to Ogami; plain-speech endings fit"
+  }
+ ]
+}

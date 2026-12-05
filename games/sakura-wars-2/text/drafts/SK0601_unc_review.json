@@ -1,0 +1,33 @@
+{
+ "file": "SAKURA1/SK0601.BIN",
+ "rows": [
+  {
+   "id": "SK0601.BIN:132",
+   "text": "Oh, right, that news on the radio yesterday was amazing.",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0601.BIN:152",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: Kazuma is a fixed term"
+  },
+  {
+   "id": "SK0601.BIN:217",
+   "text": "3. Light",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: debug-menu label; 光/Light identical in SK0603-0607 beside Blue Bird"
+  },
+  {
+   "id": "SK0601.BIN:219",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation glyph table, not dialogue"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "target": "T-20115G V1.001 (rerelease)",
+ "method": "runtime: Japanese stock checkpoint chapter-advance-2 restored to 1676 s (placement mode on screen), RAM and VDP1 VRAM dumped; localized v7 cold-run for the confirm window (see status below)",
+ "dump_dir": "build/black-matrix/checkpoint-runner/battle-text (lowram.bin 0x00200000+1MiB, highram.bin 0x06000000+1MiB, vdp1vram.bin 0x05c00000+512KiB, shot_1676.0.png)",
+ "placement_mode_label": {
+  "text": "初期位置変更モード",
+  "result": "PRE-RENDERED GRAPHIC, not a token string. No token run for it exists in RAM, and the モード tokens (0x00f4 0x0024 0x010e) occur only in unrelated help text; the glyph tiles in the battle glyph cache (VDP1 0x25c0a000..) do not contain it.",
+  "vdp1": "command at VDP1 VRAM 0xaa0 of the frame table: normal sprite, CMDPMOD 0x0888 (16-colour lookup), CMDCOLR 0x10c4, CMDSRCA texture 0x236c0 (VDP1 VRAM), CMDSIZE 0x0e10 = 112x16 px, XA,YA = (194,202), clip 250,210",
+  "source": "CHAR.DAT member 0 (file extents 0x1000..0x6000): 112x16 4bpp texture at CHAR.DAT file offset 0x3774 (member offset 0x2774, 896 bytes, 4bpp row-major, matches the VRAM copy byte for byte). Two same-size variants follow at 0x3af4 and 0x3e74 (the label's fade-in brightness steps: identical outline, different palette indices). Next unrelated texture at 0x41f4.",
+  "status": "located and recorded; NOT translated. The label is baked into the graphic. A replacement would be a hash-checked rewrite of the three 896-byte textures in CHAR.DAT member 0 (render 'Placement mode' at 112x16 with the same index ramp); no such builder path exists and none was added (task: stop at pre-rendered graphic).",
+  "screenshots": "build/black-matrix/checkpoint-runner/chapter-advance-4/shot_1680.0.png .. shot_1700.0.png show it, build/black-matrix/checkpoint-runner/battle-text/shot_1676.0.png"
+ },
+ "end_placement_confirm": {
+  "text": "キャラクタ配置変更を終了します。 よろしいですか? 終了:AC キャンセル:B",
+  "result": "TOKEN STRING, already addressed: CHAR.DAT member 3 offset 0xd4 (48 tokens, 3 rows of 16 cells), drawn in a dialogue-style window (seen at 1708 s in chapter-advance-5 after Start). The README open-work note that it was unlocated was stale; the row existed in translation/system/char-m3-battle.json but with padding-space hacks. v7 re-renders it with segment rows: 'End placement changes.' / 'Are you sure?' + 'A/C: End' at cell 11 / 'B: Cancel' at cell 8.",
+  "glyph_cache": "the same record's glyphs sit in the battle glyph cache at VDP1 0x25c0a000 (tile slot k at +0x60*k), alongside the other member 3 records (スタートボタンを押すと, キャラクタ配置変更が可能です, ...)",
+  "v7_on_screen": "Verified in the emulator (stock backend, cold run of build/black-matrix/sd-full-v7/stock-test, Japanese chapter-advance-2..5 presses, run.sh in build/black-matrix/checkpoint-runner/battle-text-v7): the window shows 'End placement changes.' / 'Are you sure?' with 'A/C: End' at the right / 'B: Cancel' below it, fully inside the window (shot_1708.0.png, shot_1716.0.png, shot_1720.0.png). Placement-mode label stays Japanese in the same run (shot_1644..1704). The timing of the Japanese presses held for the full pack."
+ },
+ "runs": "3 emulator runs: Japanese restore+dump (battle-text), v7 cold run to 1768 s (battle-text-v7)",
+ "not_verified_on_screen": [
+  "CHAR.DAT 0x136 summon-conditions and 0x1fa latent-power rows (no battle state reaching them was built; bytes checked: digit tokens identical to the Japanese at their cells)",
+  "spell-strip slots 0, 6, 13, 14, 26 (no spell menu reached; 'Magic' is greyed for the chapter-1 unit)"
+ ]
+}

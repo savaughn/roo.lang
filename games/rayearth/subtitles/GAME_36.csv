@@ -1,17 +1,17 @@
 id,japanese,english,note,cue,start,end
-game36_001,モコナ、危ないから,"Mokona, it's dangerous!",ASR-assisted Japanese phrase from the focused retry (7.22–8.54 s). The first pass omitted it; English pass supports the warning but starts earlier. Omitted/uncertain tail at 8.58–9.38 s (ASR: 逃げているんだ; English draft: “stay away from it”).,1,433,513
-game36_002,クレヴ、エメロード姫のマシンは強いわ!,"Clef, Princess Emeraude's|Rune God is strong!","ASR-assisted; Japanese and independent English pass align on Clef, Princess Emeraude, Mashin, and strength. Here マシン is rendered as “Rune God” contextually for the Rayearth entity; official terminology was not checked. Not audio-reviewed.",1,541,724
-game36_003,私たちの力ではとても!,Our power alone|isn't enough!,"ASR-assisted fragment. “Isn’t enough” completes the unfinished Japanese phrase from context; tentative wording, not audio-reviewed.",1,728,840
-game36_004,安ずるな!,Don't worry!,ASR-assisted; independent English pass gives “Don’t worry.”,1,848,914
-game36_005,今こそ見せるのだ!,Now show me!,ASR-assisted imperative; 今こそ見せるのだ means “Now show me!” in context. Not audio-reviewed.,1,972,1055
-game36_006,これまでの戦いで得た力を!,The power you've gained|through past battles!,ASR-assisted continuation of the command: これまでの戦いで得た力を is rendered “The power you've gained through past battles!” Not audio-reviewed.,1,1087,1229
-game36_007,意志の力を!,The power of will!,ASR-assisted; phrase and timing align across passes.,1,1256,1337
-game36_008,信じる心を!,The heart that believes!,ASR-assisted; concise rendering of the Japanese phrase.,1,1354,1438
-game36_009,そして祈るのだ!,And pray!,ASR-assisted; independent English pass agrees on the prayer reference.,1,1474,1562
-game36_010,何者にも負けぬ、自らの力を!,Your own unbeatable|power!,ASR-assisted; concise rendering of “your own power that no one can defeat.”,1,1576,1762
-game36_011,見せてみろ!,Show me!,ASR-assisted; direct imperative.,1,1772,1799
-game36_012,マジックナイトを守護し、戦う伝説の魔神,The legendary Rune God|who guards Magic Knights,ASR-assisted; sentence split at the Japanese pause. “Rune God” is contextual terminology for 魔神; official terminology/source not checked. Caption compressed to fit renderer limits.,1,1850,2048
-game36_013,その真の姿を!,Reveal your true form!,ASR-assisted continuation after a Japanese pause; imperative supplied by context. Not audio-reviewed.,1,2101,2249
-game36_014,何者にも負けない力を!,The power no one can defeat!,ASR-assisted; compact rendering of the Japanese phrase.,1,2266,2428
-game36_015,この世界を救う力を!,Power to save this world!,ASR-assisted; Japanese and English passes align.,1,2470,2643
-game36_016,エメロード姫の意志を守る力を!,The power to uphold|Princess Emeraude's will!,ASR-assisted; Japanese and English passes align. Caption split for renderer limits.,1,2671,2846
+game36_001,,"Mokona, it's dangerous!",ASR-assisted Japanese phrase from the focused retry (7.22–8.54 s). The first pass omitted it; English pass supports the warning but starts earlier. Omitted/uncertain tail at 8.58–9.38 s (ASR: 逃げているんだ; English draft: “stay away from it”).,1,433,513
+game36_002,,"Clef, Princess Emeraude's|Mashin is strong!","ASR-assisted; Japanese and independent English pass align on Clef, Princess Emeraude, Mashin, and strength. Here マシン is rendered as “Rune God” contextually for the Rayearth entity; official terminology was not checked. Not audio-reviewed.",1,541,724
+game36_003,,Our power alone|isn't enough!,"ASR-assisted fragment. “Isn’t enough” completes the unfinished Japanese phrase from context; tentative wording, not audio-reviewed.",1,728,840
+game36_004,,Don't worry!,ASR-assisted; independent English pass gives “Don’t worry.”,1,848,914
+game36_005,,Now show me!,ASR-assisted imperative; 今こそ見せるのだ means “Now show me!” in context. Not audio-reviewed.,1,972,1055
+game36_006,,The power you've gained|through past battles!,ASR-assisted continuation of the command: これまでの戦いで得た力を is rendered “The power you've gained through past battles!” Not audio-reviewed.,1,1087,1229
+game36_007,,The power of will!,ASR-assisted; phrase and timing align across passes.,1,1256,1337
+game36_008,,The heart that believes!,ASR-assisted; concise rendering of the Japanese phrase.,1,1354,1438
+game36_009,,And pray!,ASR-assisted; independent English pass agrees on the prayer reference.,1,1474,1562
+game36_010,,Your own unbeatable|power!,ASR-assisted; concise rendering of “your own power that no one can defeat.”,1,1576,1762
+game36_011,,Show me!,ASR-assisted; direct imperative.,1,1772,1799
+game36_012,,The legendary Mashin|who guards Magic Knights,ASR-assisted; sentence split at the Japanese pause. “Rune God” is contextual terminology for 魔神; official terminology/source not checked. Caption compressed to fit renderer limits.,1,1850,2048
+game36_013,,Reveal your true form!,ASR-assisted continuation after a Japanese pause; imperative supplied by context. Not audio-reviewed.,1,2101,2249
+game36_014,,The power no one can defeat!,ASR-assisted; compact rendering of the Japanese phrase.,1,2266,2428
+game36_015,,Power to save this world!,ASR-assisted; Japanese and English passes align.,1,2470,2643
+game36_016,,The power to uphold|Princess Emeraude's will!,ASR-assisted; Japanese and English passes align. Caption split for renderer limits.,1,2671,2846

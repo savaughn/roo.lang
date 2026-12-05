@@ -1,0 +1,33 @@
+{
+ "file": "SAKURA1/SK1304.BIN",
+ "rows": [
+  {
+   "id": "SK1304.BIN:9",
+   "text": "Ogami's uniform for the Imperial Theater.\nWorn in both summer and winter.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1304.BIN:81",
+   "text": "just came to mind...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: suffix after the runtime name slot (the old days or a girl's name); spacing at the join depends on the engine.",
+   "reason": "wording: leading ellipsis read oddly after the inserted name"
+  },
+  {
+   "id": "SK1304.BIN:110",
+   "text": "!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: suffix after the runtime name slot; Japanese is a の/夢を見るぞ ending, rendered as a bare exclamation.",
+   "reason": "wording: bare ellipsis dropped the resolve of 夢を見るぞ"
+  },
+  {
+   "id": "SK1304.BIN:123",
+   "text": "!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: suffix after the runtime name slot; Japanese is a の/夢を見るぞ ending, rendered as a bare exclamation.",
+   "reason": "wording: bare ellipsis dropped the resolve of 夢を見るぞ"
+  }
+ ]
+}

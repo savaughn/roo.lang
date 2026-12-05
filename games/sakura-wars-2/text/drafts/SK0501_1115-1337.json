@@ -1,0 +1,1343 @@
+{
+ "file": "SAKURA1/SK0501.BIN",
+ "rows": [
+  {
+   "id": "SK0501.BIN:1115",
+   "text": "I hope there's motion sickness medicine.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1116",
+   "text": "I hope there's wound medicine, right?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1117",
+   "text": "...Maybe a love potion?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1118",
+   "text": "For the trip to Atami, I hope there's motion sickness medicine.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1119",
+   "text": "Motion sickness medicine, got it.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1120",
+   "text": "Odd, Ogami-san. You always ride the Koubu, yet you need motion sickness medicine.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1121",
+   "text": "I might get hurt at sea, so wound medicine would be good to have.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1122",
+   "text": "Right. Then I'll take the whole first-aid kit.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1123",
+   "text": "Well... what I want is a love potion, I guess?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1124",
+   "text": "Eh? A l-love potion?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1125",
+   "text": "Ha ha, just kidding.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1126",
+   "text": "Oh, honestly... you gave me a fright.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1127",
+   "text": "...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1128",
+   "text": "But, Ogami-san, if you had that medicine, who would you use it on?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1129",
+   "text": "...Eh?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1130",
+   "text": "N-no! It's nothing!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1131",
+   "text": "Hmm... I don't really need any.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1132",
+   "text": "Really? Well, I'll take cold medicine, at least.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1133",
+   "text": "That's the medicine ready, then...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1134",
+   "text": "Well then, Ogami-san. I'll be going now.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1135",
+   "text": "Right. See you later.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1136",
+   "text": "...Well, I should get going too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1137",
+   "text": "It just smells of disinfectant. Doesn't seem like anyone's here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1138",
+   "text": "I'll try another room. Is everyone done packing for the trip?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1139",
+   "text": "Ah, Ogami-san! Good morning.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1140",
+   "text": "Good morning, Kohran. Working on the Koubu this early?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1141",
+   "text": "Ah, Ogami-san.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1142",
+   "text": "Hey, Kohran. Are you working on the Koubu?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1143",
+   "text": "Yeah. We'll be away from the Imperial Theater for a while on the trip, so...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1144",
+   "text": "I want the Koubu ready to deploy at any time before we head off.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1145",
+   "text": "Good luck with it.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1146",
+   "text": "Aren't you worrying too much?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1147",
+   "text": "That outfit looks cool.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1148",
+   "text": "Good luck, Kohran. You know the Koubu better than anyone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1149",
+   "text": "Thanks, Ogami-san. Hearing that makes me want to work even harder.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1150",
+   "text": "Don't worry about the Koubu. I'll keep it in perfect shape to go out at any time.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1151",
+   "text": "Kohran... aren't you worrying too much?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1152",
+   "text": "Why don't you take it easy, at least during summer break?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1153",
+   "text": "No, Ogami-san. Summer or winter break, battles don't care about holidays.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1154",
+   "text": "Besides, since we're resting, we have to take good care of these kids.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1155",
+   "text": "I-I see...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1156",
+   "text": "Kohran... that outfit looks cool.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1157",
+   "text": "W-what are you suddenly saying, Ogami-san? You surprised me.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1158",
+   "text": "Just a work uniform. Next to the Flower Division's fancy outfits... it's nothing.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1159",
+   "text": "That's why it suits you, Kohran. I like that outfit.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1160",
+   "text": "R-really? Ogami-san... thanks.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1161",
+   "text": "...Ogami-san, you have to say something, or I'll be embarrassed.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1162",
+   "text": "Ah... right. Sorry, I was spacing out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1163",
+   "text": "Ahaha... you really are a carefree one, Ogami-san.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1164",
+   "text": "...Ogami-san, do you know how the Koubu came to be?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1165",
+   "text": "How the Koubu came to be...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1166",
+   "text": "It goes back decades, to the American Civil War...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1167",
+   "text": "The Southern army used 'magic' in that war. The so-called curse-killing.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1168",
+   "text": "The Union couldn't stop the curse-killing. Soldiers and civilians fell one by one...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1169",
+   "text": "But then, on a battlefield no one should have survived, a survivor was found!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1170",
+   "text": "...It was a single baby, inside a steam tractor.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1171",
+   "text": "That steam tractor was made of cheap metal, iron mixed with lead.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1172",
+   "text": "That metal could block demonic power... it was Shirusu-su steel.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1173",
+   "text": "Shirusu-su steel...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1174",
+   "text": "The Koubu can fight demons only because it has Shirusu-su steel armor.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1175",
+   "text": "The Imperial Theater's basement is built with Shirusu-su steel too.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1176",
+   "text": "I see... so that's how it was.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1177",
+   "text": "Shirusu-su steel, so you 'sort of' knew it. Ahahaha!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: pun on Shirusu-su steel and \"sort of knew\" (usuusu shiru); English approximated"
+  },
+  {
+   "id": "SK0501.BIN:1178",
+   "text": "That's... funny!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1179",
+   "text": "What do you mean by that?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1180",
+   "text": "That's... funny!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1181",
+   "text": "R-really? It was a little forced, though.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1182",
+   "text": "But if it's not funny, you don't have to force a laugh. I don't like lies.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1183",
+   "text": "If it's not funny, just snap back at me. That's all.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1184",
+   "text": "No... it really was funny.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1185",
+   "text": "But I'll remember your tsukkomi, just in case.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1186",
+   "text": "What do you mean by that?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1187",
+   "text": "It was a pun on Shirusu-su steel... but it didn't get a laugh, huh?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1188",
+   "text": "Hmm...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1189",
+   "text": "If it's not funny, Ogami-san, snap back with \"What was that!\" right away.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1190",
+   "text": "Otherwise, I'd be lonely too, for telling a joke.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1191",
+   "text": "I see... I'll remember.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1192",
+   "text": "Well, next time I'll make you laugh for real. Not that you need to worry.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1193",
+   "text": "Oh, dear... didn't get a laugh, huh?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1194",
+   "text": "Ah... s-sorry. I was just a little stunned...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1195",
+   "text": "If it's not funny, you don't have to laugh. At least snap back at me.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1196",
+   "text": "Otherwise, I'd be lonely too, for telling a joke.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1197",
+   "text": "I see... I'll remember.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1198",
+   "text": "Well, before the trip, there's one more thing I need to do.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1199",
+   "text": "One more thing to do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1200",
+   "text": "Today I'm harvesting the tomatoes I've been growing in the courtyard garden.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1201",
+   "text": "I'm starting at nine-thirty, so come watch if you like. See you later!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1202",
+   "text": "Harvesting tomatoes... sounds fun.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1203",
+   "text": "If I have time, I'll drop by the courtyard.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1204",
+   "text": "Kohran's not here... she said she had something to do first.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1205",
+   "text": "No one's here, so... I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1206",
+   "text": "Looks like the only ones here are the Koubu and the Eisenkleid...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1207",
+   "text": "No help for it. I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1208",
+   "text": "...Huh? Someone's in the bath, it seems.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1209",
+   "text": "This is... Kohran's clothes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1210",
+   "text": "So that means... Kohran is in the bath right now...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1211",
+   "text": "My body went into the bathroom on its own...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1212",
+   "text": "Get out of here.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1213",
+   "text": "N-no good... my body went into the bath on its own...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1214",
+   "text": "(Kohran...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1215",
+   "text": "(She's not wearing her glasses, so maybe she hasn't noticed...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1216",
+   "text": "...!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred as Kohran from the next lines"
+  },
+  {
+   "id": "SK0501.BIN:1217",
+   "text": "Oh no! Damn it!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1218",
+   "text": "Stay calm and hold your ground.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1219",
+   "text": "Run away.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1220",
+   "text": "Stay calm and hold your ground.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1221",
+   "text": "Kohran isn't wearing her glasses, so she shouldn't notice...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1222",
+   "text": "O-Ogami-san?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1223",
+   "text": "Wh-what? She's wearing her glasses?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1224",
+   "text": "Ogami-san, get out! Go on, hurry!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1225",
+   "text": "S-sorry! I'll leave right away!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1226",
+   "text": "...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1227",
+   "text": "...Sorry, Kohran. I ended up coming in...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1228",
+   "text": "Unlike the shower, the bath is big, so I wear my glasses when I get in...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1229",
+   "text": "I'm really glad I had them on. I mean it.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1230",
+   "text": "I'm sorry... I'll reflect on it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1231",
+   "text": "Well, you apologized honestly, so I'll let it go this time.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1232",
+   "text": "But if it happens again, you'll pay for it.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1233",
+   "text": "Phew... I got out without being scolded too much.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1234",
+   "text": "Still, I didn't expect her to take a bath with her glasses on...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1235",
+   "text": "(I have to get away before she sees me!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1236",
+   "text": "Phew... looks like I got away without being noticed.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1237",
+   "text": "If I'd been a moment slower... that was close.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1238",
+   "text": "Ah... um, well...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1239",
+   "text": "O-Ogami-san?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1240",
+   "text": "Wh-what? She's wearing her glasses?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1241",
+   "text": "Ogami-san, get out! Go on, hurry!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1242",
+   "text": "S-sorry! I'll leave right away!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1243",
+   "text": "...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1244",
+   "text": "...Sorry, Kohran. I ended up coming in...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1245",
+   "text": "Unlike the shower, the bath is big, so I wear my glasses when I get in...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1246",
+   "text": "I'm really glad I had them on. I mean it.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1247",
+   "text": "I'm sorry... I'll reflect on it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1248",
+   "text": "Well, you apologized honestly, so I'll let it go this time.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1249",
+   "text": "But if it happens again, you'll pay for it.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1250",
+   "text": "Phew... I got out without being scolded too much.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1251",
+   "text": "Still, I didn't expect her to take a bath with her glasses on...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1252",
+   "text": "Kohran's probably washing off the sweat and grease from working on the Koubu...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1253",
+   "text": "I shouldn't get in her way. I'll head out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1254",
+   "text": "Good, she doesn't seem to have noticed me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1255",
+   "text": "Now's my chance. I'll go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1256",
+   "text": "Phew... all the grime from the maintenance work is gone. Feels so good...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1257",
+   "text": "Well... I guess it's about time to get out.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1258",
+   "text": "(Whoa! Kohran... she's wearing her glasses!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1259",
+   "text": "(I have to get away before she sees me!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1260",
+   "text": "Phew... looks like I got away without being noticed.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1261",
+   "text": "If I'd been a moment slower... that was close.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1262",
+   "text": "Ah, Ogami-san.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1263",
+   "text": "H-hey, Kohran. Um... were you in the bath?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1264",
+   "text": "Yeah. A bath after maintenance really feels good...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1265",
+   "text": "I changed clothes too. All clean, like a fresh start.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1266",
+   "text": "Well then, Ogami-san. I'm off to harvest the tomatoes. See you!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1267",
+   "text": "There's nothing like a long bath after a hard day's work.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1268",
+   "text": "...Well, I should stop daydreaming and go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1269",
+   "text": "Nobody seems to be in the bath now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1270",
+   "text": "Well, once we get to Atami, there are hot springs.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1271",
+   "text": "...The Captain, huh.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1272",
+   "text": "Reni? It's your free time. Why are you here?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1273",
+   "text": "I was looking up the geography of Atami for the trip.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1274",
+   "text": "We don't know when or where the enemy will show up.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1275",
+   "text": "As expected of Reni.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1276",
+   "text": "Admirable, but take a break when you can.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1277",
+   "text": "Aren't you worrying too much?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1278",
+   "text": "Even on a trip, you don't forget about battle... As expected of Reni.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1279",
+   "text": "Really? I think it's only natural, though.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1280",
+   "text": "Not forgetting about battle is admirable, but take a break, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1281",
+   "text": "It's summer break, after all. Rest is sometimes necessary, you know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1282",
+   "text": "...Yes. I know that.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1283",
+   "text": "Reni... aren't you worrying too much?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1284",
+   "text": "It's a trip, after all. Forget about battle for a while and rest up.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1285",
+   "text": "The enemy doesn't take summer vacations.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1286",
+   "text": "Uh...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1287",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1288",
+   "text": "The area around where we're staying is close to both the sea and the mountains.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1289",
+   "text": "It's not easy to attack, but we can't let our guard down.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1290",
+   "text": "Reni... you never change.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1291",
+   "text": "Still, even on summer break, it's important to stay alert.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1292",
+   "text": "I hope this room doesn't get used for anything over summer break...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1293",
+   "text": "Well, there's no use worrying too much. Let's enjoy the trip.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1294",
+   "text": "W-what's that sound?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1295",
+   "text": "...? It sounds like it's coming from behind this wall.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1296",
+   "text": "And it seems the sound stopped when I came in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1297",
+   "text": "Examine the wall.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1298",
+   "text": "Pretend to leave.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1299",
+   "text": "Leave.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0501.BIN:1300",
+   "text": "I'll check the wall, then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1301",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1302",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1303",
+   "text": "Hmm... nothing looks out of place.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1304",
+   "text": "(Okay... I'll pretend to leave.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1305",
+   "text": "Hmm, that's odd! I could've sworn I heard something. Must be my imagination!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1306",
+   "text": "No point staying here! Let's go to another room!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1307",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1308",
+   "text": "(Just as I thought...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1309",
+   "text": "Who's there!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1310",
+   "text": "Hmm... what on earth is this?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1311",
+   "text": "Hmm... maybe it's just construction...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1312",
+   "text": "It bugs me, but I don't have time to look into it. I'll head to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1313",
+   "text": "The sound's gone now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1314",
+   "text": "Hmm... was it my imagination?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1315",
+   "text": "Surely no one trains on the morning they leave for a trip.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1316",
+   "text": "...Well, no one's going to come here anyway. I'll go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1317",
+   "text": "It's midsummer, so I'll probably be swimming in this pool at some point.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1318",
+   "text": "On this trip I'll swim in the sea to my heart's content.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1319",
+   "text": "I came back, but... still no one here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1320",
+   "text": "Sea's right there, yet no one bothers with the pool...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1321",
+   "text": "It smells of soap. Kohran must have been in the bath just now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1322",
+   "text": "No use standing around here. Let's go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1323",
+   "text": "We can use the hot springs in Atami today, so no need for a bath.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1324",
+   "text": "Right, let's head to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1325",
+   "text": "The heat from the steam computer makes this room hotter than the others.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1326",
+   "text": "...I'm sweating. No need to stay in a place like this in summer.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1327",
+   "text": "...Oh! Before I knew it, it's past ten!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1328",
+   "text": "I have to hurry to the entrance, or I'll be left behind!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1329",
+   "text": "Sorry to keep you waiting.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1330",
+   "text": "No, right on time. Everyone should be here soon.",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 14 unidentified)"
+  },
+  {
+   "id": "SK0501.BIN:1331",
+   "text": "Oh, the Captain and Kaede! Sorry for the wait!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1332",
+   "text": "Whew, it's been chaotic... but I made it in time.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1333",
+   "text": "Kaede. Sakura and Orihime and the others have arrived, too...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1334",
+   "text": "That's everyone going on the trip now.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1335",
+   "text": "Thank you.",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 14 unidentified)"
+  },
+  {
+   "id": "SK0501.BIN:1336",
+   "text": "S-sorry... I'm a little late.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0501.BIN:1337",
+   "text": "Ogami, you can't be late, you know.",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 14 unidentified)"
+  }
+ ]
+}

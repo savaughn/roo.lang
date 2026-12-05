@@ -1,0 +1,124 @@
+{
+ "file": "SAKURA1/SK1303.BIN",
+ "rows": [
+  {
+   "id": "SK1303.BIN:47",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1303.BIN:70",
+   "text": "Miyata Kyosei (respect, blue)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: 宮田恭青 = Miyata Kyosei as in SK0304:137 and SK1005:471"
+  },
+  {
+   "id": "SK1303.BIN:71",
+   "text": "Miyata Kyosei (compulsion)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: same reading as the correct answer; gloss separates the decoy"
+  },
+  {
+   "id": "SK1303.BIN:72",
+   "text": "Miyata Kyosei (respect, life)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: same reading as the correct answer; gloss separates the decoy"
+  },
+  {
+   "id": "SK1303.BIN:78",
+   "text": "Yamaguchi Kazutoyo (harmony)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1303.BIN:80",
+   "text": "Yamaguchi Kazutoyo (number)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1303.BIN:90",
+   "text": "Because Grandfather Tadayoshi collapsed",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: 忠義 is Kanzaki Tadayoshi, Sumire's grandfather (SK0103:100)"
+  },
+  {
+   "id": "SK1303.BIN:99",
+   "text": "Taisho Quake Army",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: 維震 (glyph 0138, used once) is a distinct glyph from 維新's 新 (0137) so a decoy is intended, but the kanji reading is OCR only; glyph view of 0138 would settle it",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1303.BIN:100",
+   "text": "Taisho Restoration Army (big Tai)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1303.BIN:268",
+   "text": "Airisu Ruarisu Parurumira",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: matched to the same chant in row 570; word breaks are cosmetic"
+  },
+  {
+   "id": "SK1303.BIN:382",
+   "text": "Gogyou Soukoku: Setsuka Hamon Juuki",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: attack-name readings (雪花/石花 + 波紋十軌) are guesses and appear in no other bank; the in-game furigana/manual would settle them",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1303.BIN:383",
+   "text": "Gogyou Soukoku: Sekka Hamon Juuki",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: attack-name readings (雪花/石花 + 波紋十軌) are guesses and appear in no other bank; the in-game furigana/manual would settle them",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1303.BIN:437",
+   "text": "\"Washihai Godan!\" Whose special attack is this?",
+   "speaker": "Quiz Host",
+   "note": "UNCERTAIN: OCR flagged one glyph in 「鷲牌五段」 (glyphs 0285/0286/0287 not traced); a glyph view or the game's attack list would settle the name and answer",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1303.BIN:566",
+   "text": "Rouko Mekkyaku: Tenrou Tenka",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: readings of the 狼虎滅却 sub-names are guesses and appear in no other bank; furigana/manual would settle them",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1303.BIN:567",
+   "text": "Rouko Mekkyaku: Tenchi Isshi",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: readings of the 狼虎滅却 sub-names are guesses and appear in no other bank; furigana/manual would settle them",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1303.BIN:568",
+   "text": "Rouko Mekkyaku: Sanjin Seiko",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: readings of the 狼虎滅却 sub-names are guesses and appear in no other bank; furigana/manual would settle them",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1303.BIN:893",
+   "text": "We, too... thought...",
+   "speaker": "Marguerite",
+   "note": "UNCERTAIN: Marguerite's line ends '……思って……' with no object while Iris dozes; only the in-game dream scene (or audio) shows whether the fragment is intentional",
+   "reason": "unresolvable"
+  }
+ ]
+}

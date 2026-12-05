@@ -1,0 +1,3246 @@
+{
+ "evidence": "Static SH-2 handler analysis of T-20115G V1.001 1ST.BIN. Addresses and sizes only. Not runtime or hardware verified; see test_scenario_vm.py for trace validation.",
+ "target": {
+  "product": "T-20115G",
+  "version": "V1.001",
+  "executable": "1ST.BIN",
+  "bytes": 638352,
+  "sha256": "fb9f8484510437d89623a96fc4d0678cd525dd52f95934729cd2b74b6e44daa3",
+  "load_address": "0x6008400"
+ },
+ "vm": {
+  "dispatcher": "0x6062e5e",
+  "cursor_cell": "0x607e270",
+  "opcode_byte": "0x6097e80",
+  "main_table": "0x607b18c",
+  "sub15_table": "0x607b2ac",
+  "sub14_table": "0x607b2f8",
+  "sub14_handler": "0x6064788",
+  "sub15_handler": "0x6063ff8",
+  "cursor_after_opcode": "cursor points at the first operand byte when a handler runs",
+  "v1000_correspondence": "V1.000 dispatcher 0x06062cf6, cursor 0x0607e0ec, table 0x0607b008",
+  "member_entry_offset": 16,
+  "jump_target_rule": "member offset = 16 + BE32 (cursor = 0x20204010 + operand)",
+  "opcodes_above_71_are_not_main_opcodes": "table indices 72..181 are the opcode 15 and 14 sub-tables",
+  "expression_operand": "bytes until 0x00; 0x01 +BE16, 0x02 +BE32, other bytes consume only themselves (reader 0x6063098)",
+  "message_style": "r5 is read from halfword 0x608c12e at handler run time; not a script operand",
+  "two_byte_opcodes": "opcode 14 / 15 are followed by a sub-opcode byte (0 is unusable)"
+ },
+ "stats": {
+  "valid_handlers": 149,
+  "invalid_slots": 33,
+  "manual_rules": [
+   "14.56",
+   "16",
+   "18",
+   "2",
+   "20",
+   "21",
+   "22",
+   "3",
+   "32",
+   "61",
+   "65"
+  ],
+  "medium_confidence": [
+   "14.3",
+   "14.4",
+   "18",
+   "32",
+   "61",
+   "65"
+  ]
+ },
+ "opcodes": {
+  "0": {
+   "handler": 101069512,
+   "table_slot": 101167500,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101069512,
+    101069516
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "1": {
+   "handler": 101069586,
+   "table_slot": 101167504,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ],
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101069586,
+    101069592,
+    101069598
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2], [\"expr\"]]"
+   ]
+  },
+  "2": {
+   "handler": 101069752,
+   "table_slot": 101167508,
+   "kind": "branch",
+   "layout": [
+    [
+     "fixed",
+     4
+    ],
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "BE32 target then expression; if the expression is zero the cursor becomes member+16+target (handler 0x60633b8..0x60633da), otherwise it falls through",
+   "edges": [
+    {
+     "type": "fallthrough"
+    },
+    {
+     "type": "branch_if_zero",
+     "target": "16+be32(operand+0)"
+    }
+   ],
+   "evidence": [
+    101069752,
+    101069756,
+    101069766,
+    101069776,
+    101069782,
+    101069784
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4], [\"expr\"]]"
+   ]
+  },
+  "3": {
+   "handler": 101069794,
+   "table_slot": 101167512,
+   "kind": "jump",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor = member+16+BE32 operand (0x60633e2..0x60633f2)",
+   "edges": [
+    {
+     "type": "jump",
+     "target": "16+be32(operand+0)"
+    }
+   ],
+   "evidence": [
+    101069794,
+    101069796,
+    101069804,
+    101069810
+   ],
+   "observed_layouts": []
+  },
+  "4": {
+   "handler": 0,
+   "table_slot": 101167516,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "5": {
+   "handler": 0,
+   "table_slot": 101167520,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "6": {
+   "handler": 101069856,
+   "table_slot": 101167524,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101069856
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "7": {
+   "handler": 101069866,
+   "table_slot": 101167528,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101069866
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "8": {
+   "handler": 101069836,
+   "table_slot": 101167532,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101069836
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "9": {
+   "handler": 101069846,
+   "table_slot": 101167536,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101069846
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "10": {
+   "handler": 101069876,
+   "table_slot": 101167540,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101069876,
+    101069910
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "11": {
+   "handler": 101070012,
+   "table_slot": 101167544,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070012,
+    101070016
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "12": {
+   "handler": 101070032,
+   "table_slot": 101167548,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070032
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "13": {
+   "handler": 0,
+   "table_slot": 101167552,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14": {
+   "handler": 101074824,
+   "table_slot": null,
+   "kind": "prefix",
+   "layout": null,
+   "confidence": "high",
+   "rule": "dispatcher calls this sub-dispatcher directly (0x6062ec0..0x6062f38); the next byte selects a handler from sub-table 0x607b2f8"
+  },
+  "14.0": {
+   "handler": 0,
+   "table_slot": 101167864,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.1": {
+   "handler": 101074988,
+   "table_slot": 101167868,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101074988,
+    101075014
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.2": {
+   "handler": 101075060,
+   "table_slot": 101167872,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075060,
+    101075086
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.3": {
+   "handler": 101075218,
+   "table_slot": 101167876,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     16
+    ]
+   ],
+   "confidence": "medium",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075218,
+    101075248,
+    101075274,
+    101075282,
+    101075288,
+    101075298,
+    101075304
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 14]]",
+    "[[\"fixed\", 16]]",
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.4": {
+   "handler": 101075126,
+   "table_slot": 101167880,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     10
+    ]
+   ],
+   "confidence": "medium",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075126,
+    101075154,
+    101075180,
+    101075188
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 10]]",
+    "[[\"fixed\", 2]]",
+    "[[\"fixed\", 8]]",
+    "[]"
+   ]
+  },
+  "14.5": {
+   "handler": 0,
+   "table_slot": 101167884,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.6": {
+   "handler": 101075352,
+   "table_slot": 101167888,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075352,
+    101075356
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.7": {
+   "handler": 101075372,
+   "table_slot": 101167892,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075372,
+    101075376
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.8": {
+   "handler": 101075392,
+   "table_slot": 101167896,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075392,
+    101075418
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.9": {
+   "handler": 101077804,
+   "table_slot": 101167900,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077804
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.10": {
+   "handler": 101077830,
+   "table_slot": 101167904,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077830
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.11": {
+   "handler": 101077888,
+   "table_slot": 101167908,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077888,
+    101077920,
+    101077928
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "14.12": {
+   "handler": 101077732,
+   "table_slot": 101167912,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077732,
+    101077762
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.13": {
+   "handler": 101077718,
+   "table_slot": 101167916,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077718
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.14": {
+   "handler": 101077648,
+   "table_slot": 101167920,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ],
+    [
+     "expr"
+    ],
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077648,
+    101077658,
+    101077664,
+    101077670,
+    101077678
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4], [\"expr\"], [\"expr\"]]"
+   ]
+  },
+  "14.15": {
+   "handler": 0,
+   "table_slot": 101167924,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.16": {
+   "handler": 0,
+   "table_slot": 101167928,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.17": {
+   "handler": 0,
+   "table_slot": 101167932,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.18": {
+   "handler": 101074948,
+   "table_slot": 101167936,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101074948,
+    101074952
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.19": {
+   "handler": 101074968,
+   "table_slot": 101167940,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101074968,
+    101074972
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.20": {
+   "handler": 0,
+   "table_slot": 101167944,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.21": {
+   "handler": 101076508,
+   "table_slot": 101167948,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076508,
+    101076536,
+    101076540,
+    101076544
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]",
+    "[]"
+   ]
+  },
+  "14.22": {
+   "handler": 0,
+   "table_slot": 101167952,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.23": {
+   "handler": 101076362,
+   "table_slot": 101167956,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076362,
+    101076368,
+    101076376
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.24": {
+   "handler": 101077564,
+   "table_slot": 101167960,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077564,
+    101077570,
+    101077578
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.25": {
+   "handler": 101077600,
+   "table_slot": 101167964,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ],
+    [
+     "expr"
+    ],
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077600,
+    101077606,
+    101077614,
+    101077622
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2], [\"expr\"], [\"expr\"]]"
+   ]
+  },
+  "14.26": {
+   "handler": 0,
+   "table_slot": 101167968,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.27": {
+   "handler": 101077976,
+   "table_slot": 101167972,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077976
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.28": {
+   "handler": 101077994,
+   "table_slot": 101167976,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077994,
+    101078026,
+    101078034
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "14.29": {
+   "handler": 101078082,
+   "table_slot": 101167980,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078082
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.30": {
+   "handler": 101077528,
+   "table_slot": 101167984,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077528,
+    101077534,
+    101077542
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.31": {
+   "handler": 101076616,
+   "table_slot": 101167988,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076616
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.32": {
+   "handler": 101076598,
+   "table_slot": 101167992,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076598
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.33": {
+   "handler": 101077066,
+   "table_slot": 101167996,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     5
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077066,
+    101077102,
+    101077108,
+    101077116
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 5]]",
+    "[]"
+   ]
+  },
+  "14.34": {
+   "handler": 101077192,
+   "table_slot": 101168000,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     7
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077192,
+    101077222,
+    101077226,
+    101077234,
+    101077238
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 7]]",
+    "[]"
+   ]
+  },
+  "14.35": {
+   "handler": 101077292,
+   "table_slot": 101168004,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077292,
+    101077298,
+    101077306
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.36": {
+   "handler": 101076966,
+   "table_slot": 101168008,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     7
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076966,
+    101076996,
+    101077000,
+    101077008,
+    101077012
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 7]]",
+    "[]"
+   ]
+  },
+  "14.37": {
+   "handler": 101076724,
+   "table_slot": 101168012,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     5
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076724,
+    101076752,
+    101076758,
+    101076766
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 5]]",
+    "[]"
+   ]
+  },
+  "14.38": {
+   "handler": 101076630,
+   "table_slot": 101168016,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     8
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076630,
+    101076658,
+    101076662,
+    101076666,
+    101076670
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 8]]",
+    "[]"
+   ]
+  },
+  "14.39": {
+   "handler": 101076900,
+   "table_slot": 101168020,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076900,
+    101076926
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.40": {
+   "handler": 101077364,
+   "table_slot": 101168024,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077364
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.41": {
+   "handler": 101077380,
+   "table_slot": 101168028,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077380,
+    101077410,
+    101077416,
+    101077420
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]",
+    "[]"
+   ]
+  },
+  "14.42": {
+   "handler": 101077328,
+   "table_slot": 101168032,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101077328,
+    101077334,
+    101077342
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.43": {
+   "handler": 0,
+   "table_slot": 101168036,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.44": {
+   "handler": 0,
+   "table_slot": 101168040,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.45": {
+   "handler": 101078372,
+   "table_slot": 101168044,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     8
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078372,
+    101078380,
+    101078386,
+    101078392,
+    101078398
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 8]]"
+   ]
+  },
+  "14.46": {
+   "handler": 101076424,
+   "table_slot": 101168048,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076424,
+    101076452,
+    101076456,
+    101076460
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]",
+    "[]"
+   ]
+  },
+  "14.47": {
+   "handler": 101076404,
+   "table_slot": 101168052,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076404,
+    101076408
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.48": {
+   "handler": 101078096,
+   "table_slot": 101168056,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078096
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.49": {
+   "handler": 101078196,
+   "table_slot": 101168060,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078196,
+    101078222
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.50": {
+   "handler": 101079500,
+   "table_slot": 101168064,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101079500,
+    101079506,
+    101079514
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.51": {
+   "handler": 0,
+   "table_slot": 101168068,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.52": {
+   "handler": 0,
+   "table_slot": 101168072,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.53": {
+   "handler": 101076192,
+   "table_slot": 101168076,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076192
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.54": {
+   "handler": 101076210,
+   "table_slot": 101168080,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076210
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.55": {
+   "handler": 101076224,
+   "table_slot": 101168084,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076224,
+    101076230,
+    101076238
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.56": {
+   "handler": 101076266,
+   "table_slot": 101168088,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ],
+    [
+     "count_u16_list"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "BE16 a, BE16 n at +2, then n BE16 reads in a loop (0x6064d3c..0x6064d74): sub-operand length 4+2n",
+   "evidence": [
+    101076266,
+    101076284,
+    101076290,
+    101076320,
+    101076340
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 10]]",
+    "[[\"fixed\", 12]]",
+    "[[\"fixed\", 14]]",
+    "[[\"fixed\", 16]]",
+    "[[\"fixed\", 18]]",
+    "[[\"fixed\", 20]]",
+    "[[\"fixed\", 22]]",
+    "[[\"fixed\", 24]]",
+    "[[\"fixed\", 26]]",
+    "[[\"fixed\", 28]]",
+    "[[\"fixed\", 30]]",
+    "[[\"fixed\", 32]]",
+    "[[\"fixed\", 34]]",
+    "[[\"fixed\", 36]]",
+    "[[\"fixed\", 38]]",
+    "[[\"fixed\", 40]]",
+    "[[\"fixed\", 42]]",
+    "[[\"fixed\", 44]]",
+    "[[\"fixed\", 46]]",
+    "[[\"fixed\", 48]]",
+    "[[\"fixed\", 4]]",
+    "[[\"fixed\", 50]]",
+    "[[\"fixed\", 52]]",
+    "[[\"fixed\", 54]]",
+    "[[\"fixed\", 56]]",
+    "[[\"fixed\", 58]]",
+    "[[\"fixed\", 60]]",
+    "[[\"fixed\", 62]]",
+    "[[\"fixed\", 64]]",
+    "[[\"fixed\", 66]]",
+    "[[\"fixed\", 68]]",
+    "[[\"fixed\", 6]]",
+    "[[\"fixed\", 70]]",
+    "[[\"fixed\", 72]]",
+    "[[\"fixed\", 74]]",
+    "[[\"fixed\", 76]]",
+    "[[\"fixed\", 78]]",
+    "[[\"fixed\", 80]]",
+    "[[\"fixed\", 8]]"
+   ]
+  },
+  "14.57": {
+   "handler": 0,
+   "table_slot": 101168092,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.58": {
+   "handler": 101078584,
+   "table_slot": 101168096,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078584
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.59": {
+   "handler": 101078666,
+   "table_slot": 101168100,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078666,
+    101078670
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.60": {
+   "handler": 101078686,
+   "table_slot": 101168104,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078686,
+    101078690
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.61": {
+   "handler": 101078708,
+   "table_slot": 101168108,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078708
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.62": {
+   "handler": 101079180,
+   "table_slot": 101168112,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101079180,
+    101079222
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.63": {
+   "handler": 0,
+   "table_slot": 101168116,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.64": {
+   "handler": 101078722,
+   "table_slot": 101168120,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078722,
+    101078728,
+    101078736
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.65": {
+   "handler": 101078758,
+   "table_slot": 101168124,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078758,
+    101078764,
+    101078772
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.66": {
+   "handler": 0,
+   "table_slot": 101168128,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.67": {
+   "handler": 101078794,
+   "table_slot": 101168132,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078794
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.68": {
+   "handler": 101078808,
+   "table_slot": 101168136,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078808
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.69": {
+   "handler": 101078822,
+   "table_slot": 101168140,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078822,
+    101078834,
+    101078840,
+    101078844
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]"
+   ]
+  },
+  "14.70": {
+   "handler": 101079050,
+   "table_slot": 101168144,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101079050,
+    101079056,
+    101079064
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "14.71": {
+   "handler": 101075914,
+   "table_slot": 101168148,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075914,
+    101075932,
+    101075944,
+    101075954
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]"
+   ]
+  },
+  "14.72": {
+   "handler": 101075458,
+   "table_slot": 101168152,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075458,
+    101075554,
+    101075562
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "14.73": {
+   "handler": 101075654,
+   "table_slot": 101168156,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075654,
+    101075692,
+    101075696,
+    101075700
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]",
+    "[]"
+   ]
+  },
+  "14.74": {
+   "handler": 101075764,
+   "table_slot": 101168160,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075764,
+    101075772,
+    101075778,
+    101075784
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]"
+   ]
+  },
+  "14.75": {
+   "handler": 101075848,
+   "table_slot": 101168164,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075848,
+    101075874
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.76": {
+   "handler": 101078430,
+   "table_slot": 101168168,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078430,
+    101078456
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.77": {
+   "handler": 101078262,
+   "table_slot": 101168172,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078262
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.78": {
+   "handler": 101078332,
+   "table_slot": 101168176,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078332
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.79": {
+   "handler": 101078352,
+   "table_slot": 101168180,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078352,
+    101078356
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.80": {
+   "handler": 101075994,
+   "table_slot": 101168184,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101075994,
+    101076020
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.81": {
+   "handler": 101076060,
+   "table_slot": 101168188,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076060
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.82": {
+   "handler": 101076074,
+   "table_slot": 101168192,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076074
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "14.83": {
+   "handler": 101076088,
+   "table_slot": 101168196,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101076088,
+    101076114
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "14.84": {
+   "handler": 0,
+   "table_slot": 101168200,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.85": {
+   "handler": 101078496,
+   "table_slot": 101168204,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078496,
+    101078500
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.86": {
+   "handler": 101078516,
+   "table_slot": 101168208,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101078516,
+    101078520
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "14.87": {
+   "handler": 0,
+   "table_slot": 101168212,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.88": {
+   "handler": 0,
+   "table_slot": 101168216,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.89": {
+   "handler": 0,
+   "table_slot": 101168220,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "14.90": {
+   "handler": 101079382,
+   "table_slot": 101168224,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101079382,
+    101079458
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "15": {
+   "handler": 101072888,
+   "table_slot": null,
+   "kind": "prefix",
+   "layout": null,
+   "confidence": "high",
+   "rule": "dispatcher calls this sub-dispatcher directly (0x6062ec0..0x6062f38); the next byte selects a handler from sub-table 0x607b2ac"
+  },
+  "15.0": {
+   "handler": 0,
+   "table_slot": 101167788,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "15.1": {
+   "handler": 101074668,
+   "table_slot": 101167792,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101074668,
+    101074702,
+    101074710
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "15.2": {
+   "handler": 101073202,
+   "table_slot": 101167796,
+   "kind": "linear",
+   "layout": [
+    [
+     "expr"
+    ],
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073202,
+    101073208,
+    101073216
+   ],
+   "observed_layouts": [
+    "[[\"expr\"], [\"expr\"]]"
+   ]
+  },
+  "15.3": {
+   "handler": 101073238,
+   "table_slot": 101167800,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073238,
+    101073272,
+    101073276,
+    101073280
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]",
+    "[]"
+   ]
+  },
+  "15.4": {
+   "handler": 101073330,
+   "table_slot": 101167804,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073330,
+    101073374,
+    101073382,
+    101073386,
+    101073392,
+    101073398
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]",
+    "[]"
+   ]
+  },
+  "15.5": {
+   "handler": 101073466,
+   "table_slot": 101167808,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073466,
+    101073480,
+    101073488,
+    101073502,
+    101073508
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]"
+   ]
+  },
+  "15.6": {
+   "handler": 101074196,
+   "table_slot": 101167812,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101074196,
+    101074256,
+    101074262,
+    101074266
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]",
+    "[]"
+   ]
+  },
+  "15.7": {
+   "handler": 101074038,
+   "table_slot": 101167816,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     8
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101074038,
+    101074056,
+    101074068,
+    101074080,
+    101074090
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 8]]"
+   ]
+  },
+  "15.8": {
+   "handler": 101073956,
+   "table_slot": 101167820,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073956,
+    101073968,
+    101073980
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "15.9": {
+   "handler": 101073834,
+   "table_slot": 101167824,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073834,
+    101073852,
+    101073864,
+    101073874
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]"
+   ]
+  },
+  "15.10": {
+   "handler": 101073770,
+   "table_slot": 101167828,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073770,
+    101073782,
+    101073794
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "15.11": {
+   "handler": 101074142,
+   "table_slot": 101167832,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101074142
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "15.12": {
+   "handler": 101073574,
+   "table_slot": 101167836,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073574
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "15.13": {
+   "handler": 101073680,
+   "table_slot": 101167840,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073680,
+    101073720
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "15.14": {
+   "handler": 101073588,
+   "table_slot": 101167844,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073588
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "15.15": {
+   "handler": 101073544,
+   "table_slot": 101167848,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073544
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "15.16": {
+   "handler": 101073156,
+   "table_slot": 101167852,
+   "kind": "linear",
+   "layout": [
+    [
+     "expr"
+    ],
+    [
+     "expr"
+    ],
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073156,
+    101073164,
+    101073170,
+    101073176
+   ],
+   "observed_layouts": [
+    "[[\"expr\"], [\"expr\"], [\"expr\"]]"
+   ]
+  },
+  "15.17": {
+   "handler": 101073080,
+   "table_slot": 101167856,
+   "kind": "linear",
+   "layout": [
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073080,
+    101073112
+   ],
+   "observed_layouts": [
+    "[[\"expr\"]]",
+    "[]"
+   ]
+  },
+  "15.18": {
+   "handler": 101073004,
+   "table_slot": 101167860,
+   "kind": "linear",
+   "layout": [
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101073004,
+    101073036
+   ],
+   "observed_layouts": [
+    "[[\"expr\"]]",
+    "[]"
+   ]
+  },
+  "16": {
+   "handler": 101070056,
+   "table_slot": 101167564,
+   "kind": "member-load",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "BE16 member index stored on the member stack, category 1 reloaded to 0x20204000, cursor reset to +16 of the NEW member (0x60634e8..0x6063532)",
+   "edges": [
+    {
+     "type": "load-member",
+     "member": "be16(operand+0)",
+     "entry": 16
+    }
+   ],
+   "evidence": [
+    101070056,
+    101070076,
+    101070088,
+    101070112,
+    101070128
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "17": {
+   "handler": 0,
+   "table_slot": 101167568,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "18": {
+   "handler": 101070140,
+   "table_slot": 101167572,
+   "kind": "end",
+   "layout": [],
+   "confidence": "medium",
+   "rule": "sets the VM end/return flag 0x607e274 (0x606353c..0x6063540); the dispatcher then pops a saved member/cursor or ends the VM (0x6062f66..0x6062f90). No operand.",
+   "edges": [],
+   "evidence": [
+    101068646,
+    101070140,
+    101070144
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "19": {
+   "handler": 0,
+   "table_slot": 101167576,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "20": {
+   "handler": 101070220,
+   "table_slot": 101167580,
+   "kind": "message",
+   "layout": [
+    [
+     "skip_record"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "u8 skip, cursor += skip, record (BE16 count + count BE16 tokens) at opcode+2+skip; on completion cursor = message end pointer 0x608c130 (record end)",
+   "style_source": 101237038,
+   "evidence": [
+    101070220,
+    101070246,
+    101070252,
+    101070264,
+    101070288,
+    101070292
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "21": {
+   "handler": 101070306,
+   "table_slot": 101167584,
+   "kind": "message",
+   "layout": [
+    [
+     "skip_record"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "same operand shape as opcode 20; different poll function (0x604cd0a)",
+   "style_source": 101237038,
+   "evidence": [
+    101070306
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "22": {
+   "handler": 101070392,
+   "table_slot": 101167588,
+   "kind": "message",
+   "layout": [
+    [
+     "skip_record"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "same operand shape as opcode 20; poll function 0x604cbaa",
+   "style_source": 101237038,
+   "evidence": [
+    101070392
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "23": {
+   "handler": 101070480,
+   "table_slot": 101167592,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070480
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "24": {
+   "handler": 101070508,
+   "table_slot": 101167596,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070508
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "25": {
+   "handler": 101070522,
+   "table_slot": 101167600,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070522,
+    101070526
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "26": {
+   "handler": 101070544,
+   "table_slot": 101167604,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070544,
+    101070548,
+    101070560
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "27": {
+   "handler": 101070578,
+   "table_slot": 101167608,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070578
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "28": {
+   "handler": 101070592,
+   "table_slot": 101167612,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070592
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "29": {
+   "handler": 101070606,
+   "table_slot": 101167616,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070606
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "30": {
+   "handler": 101070620,
+   "table_slot": 101167620,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101070620
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "31": {
+   "handler": 0,
+   "table_slot": 101167624,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "32": {
+   "handler": 101070634,
+   "table_slot": 101167628,
+   "kind": "message",
+   "layout": [
+    [
+     "skip_record",
+     2
+    ]
+   ],
+   "confidence": "medium",
+   "rule": "u8 skip, cursor += skip, BE16 window parameter p, then a counted record (BE16 count + count tokens); handler stores the cursor after p as the text pointer (0x604e398 via 0x6063810) and finishes with cursor = 0x608c3d4 (0x6063882). Record extent inferred from the data shape (p, count, count tokens, next opcode) and walk consistency; not traced.",
+   "evidence": [
+    101070634,
+    101070782,
+    101070796,
+    101070806,
+    101070854,
+    101070978,
+    101070982
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "33": {
+   "handler": 0,
+   "table_slot": 101167632,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "34": {
+   "handler": 101071904,
+   "table_slot": 101167636,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071904
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "35": {
+   "handler": 101071918,
+   "table_slot": 101167640,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071918,
+    101071940
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "36": {
+   "handler": 101071980,
+   "table_slot": 101167644,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071980,
+    101072002
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "37": {
+   "handler": 101072594,
+   "table_slot": 101167648,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072594
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "38": {
+   "handler": 101072614,
+   "table_slot": 101167652,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072614
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "39": {
+   "handler": 101072628,
+   "table_slot": 101167656,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072628,
+    101072650
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]",
+    "[]"
+   ]
+  },
+  "40": {
+   "handler": 0,
+   "table_slot": 101167660,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "41": {
+   "handler": 101072688,
+   "table_slot": 101167664,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072688,
+    101072710
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "42": {
+   "handler": 101071048,
+   "table_slot": 101167668,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071048,
+    101071070
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "43": {
+   "handler": 101071106,
+   "table_slot": 101167672,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071106,
+    101071128
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "44": {
+   "handler": 101071164,
+   "table_slot": 101167676,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071164,
+    101071168
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "45": {
+   "handler": 101071184,
+   "table_slot": 101167680,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071184,
+    101071206
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "46": {
+   "handler": 101071242,
+   "table_slot": 101167684,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071242,
+    101071264
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]",
+    "[]"
+   ]
+  },
+  "47": {
+   "handler": 101071304,
+   "table_slot": 101167688,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071304
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "48": {
+   "handler": 101071330,
+   "table_slot": 101167692,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     8
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071330,
+    101071352,
+    101071360
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 8]]",
+    "[]"
+   ]
+  },
+  "49": {
+   "handler": 101071404,
+   "table_slot": 101167696,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071404
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "50": {
+   "handler": 101071418,
+   "table_slot": 101167700,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071418,
+    101071422
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "51": {
+   "handler": 101071454,
+   "table_slot": 101167704,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     8
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071454,
+    101071478,
+    101071486
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 8]]",
+    "[]"
+   ]
+  },
+  "52": {
+   "handler": 101071526,
+   "table_slot": 101167708,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     8
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071526,
+    101071532,
+    101071540
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 8]]"
+   ]
+  },
+  "53": {
+   "handler": 0,
+   "table_slot": 101167712,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "54": {
+   "handler": 101071632,
+   "table_slot": 101167716,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     8
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071632,
+    101071654,
+    101071662
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 8]]",
+    "[]"
+   ]
+  },
+  "55": {
+   "handler": 101071712,
+   "table_slot": 101167720,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071712
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "56": {
+   "handler": 101071754,
+   "table_slot": 101167724,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071754
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "57": {
+   "handler": 101071802,
+   "table_slot": 101167728,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101071802,
+    101071808
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "58": {
+   "handler": 101072042,
+   "table_slot": 101167732,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     4
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072042,
+    101072048
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 4]]"
+   ]
+  },
+  "59": {
+   "handler": 101014910,
+   "table_slot": 101167736,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101014910
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "60": {
+   "handler": 101015308,
+   "table_slot": 101167740,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101015308
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "61": {
+   "handler": 101009456,
+   "table_slot": 101167744,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "medium",
+   "rule": "state switch (braf at 0x6054856, 21 targets from table 0x6054864); each target was explored separately and none advances the cursor",
+   "evidence": [
+    101009456,
+    101009494,
+    101009508
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "62": {
+   "handler": 101072122,
+   "table_slot": 101167748,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072122
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "63": {
+   "handler": 101072324,
+   "table_slot": 101167752,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072324
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "64": {
+   "handler": 101072354,
+   "table_slot": 101167756,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     6
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072354,
+    101072358,
+    101072366
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 6]]"
+   ]
+  },
+  "65": {
+   "handler": 101072390,
+   "table_slot": 101167760,
+   "kind": "linear",
+   "layout": [
+    [
+     "fixed",
+     2
+    ]
+   ],
+   "confidence": "medium",
+   "rule": "one BE16 operand (0x6063e08); later indirect call via 0x600026c is not followed",
+   "evidence": [
+    101072390,
+    101072394
+   ],
+   "observed_layouts": [
+    "[[\"fixed\", 2]]"
+   ]
+  },
+  "66": {
+   "handler": 101072580,
+   "table_slot": 101167764,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072580
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "67": {
+   "handler": 101072750,
+   "table_slot": 101167768,
+   "kind": "linear",
+   "layout": [
+    [
+     "expr"
+    ],
+    [
+     "expr"
+    ]
+   ],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072750,
+    101072772,
+    101072780
+   ],
+   "observed_layouts": [
+    "[[\"expr\"], [\"expr\"]]",
+    "[]"
+   ]
+  },
+  "68": {
+   "handler": 101072818,
+   "table_slot": 101167772,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101072818
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  },
+  "69": {
+   "handler": 0,
+   "table_slot": 101167776,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "70": {
+   "handler": 0,
+   "table_slot": 101167780,
+   "kind": "invalid",
+   "layout": null,
+   "confidence": "high",
+   "rule": "null table entry; the dispatcher calls 0x600aab4 (error) with r4=5/6"
+  },
+  "71": {
+   "handler": 101014896,
+   "table_slot": 101167784,
+   "kind": "linear",
+   "layout": [],
+   "confidence": "high",
+   "rule": "cursor advance is the longest explored path (state-machine handlers read operands in the first call and poll in later calls)",
+   "evidence": [
+    101014896
+   ],
+   "observed_layouts": [
+    "[]"
+   ]
+  }
+ }
+}

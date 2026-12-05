@@ -1,0 +1,1427 @@
+{
+ "file": "SAKURA1/SK0202.BIN",
+ "rows": [
+  {
+   "id": "SK0202.BIN:1200",
+   "text": "It's Eisen Cloud.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (wrong answer)"
+  },
+  {
+   "id": "SK0202.BIN:1201",
+   "text": "It's Eisen Kreit.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (correct answer)"
+  },
+  {
+   "id": "SK0202.BIN:1202",
+   "text": "Right! Good job, Big Brother. You really remembered.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1203",
+   "text": "Of course I know. I'm the Flower Division captain.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1204",
+   "text": "It's Eisen Clyde.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1205",
+   "text": "So close! It's not \"Clyde,\" it's \"Kreit.\"",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1206",
+   "text": "Was it? Foreign names are hard to remember.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1207",
+   "text": "It's Eisen Cloud.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1208",
+   "text": "So close! It's not \"Cloud,\" it's \"Kreit.\"",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1209",
+   "text": "Was it? Foreign names are hard to remember.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1210",
+   "text": "...Huh? What was it called again?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1211",
+   "text": "Buzz! Time's up! Big Brother, did you forget?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1212",
+   "text": "Orihime's Koubu is \"Eisen Kreit.\"",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: 織姫のりょーしかっちゅう is an unclear word; guessed as her Koubu"
+  },
+  {
+   "id": "SK0202.BIN:1213",
+   "text": "W-was it? Foreign names are hard to remember.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1214",
+   "text": "Eisen Kreit means \"Iron Dress,\" apparently.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1215",
+   "text": "Orihime said she's been piloting it since she was in the Star Division.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1216",
+   "text": "An Iron Dress... interesting name.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1217",
+   "text": "Iris's Koubu is yellow, to match her battle uniform.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1218",
+   "text": "Big Brother's white Koubu matches his battle uniform too. It's so cool!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1219",
+   "text": "Ha ha, thanks, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1220",
+   "text": "Oh, Big Brother! Let me see your watch for a sec!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1221",
+   "text": "...Five minutes till twelve. The welcome party's about to start.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1222",
+   "text": "Huh? Is it that late already? Right, let's head back to the dressing room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1223",
+   "text": "Wow... it's amazing!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (code 148)"
+  },
+  {
+   "id": "SK0202.BIN:1224",
+   "text": "The party preparations look completely finished.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1225",
+   "text": "Hey, you've arrived.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1226",
+   "text": "We got here first. Sorry for intruding~",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content (code 7)"
+  },
+  {
+   "id": "SK0202.BIN:1227",
+   "text": "Ogami-san, Iris, thank you for your hard work.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1228",
+   "text": "You too, Sakura. Thanks for getting everything ready.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1229",
+   "text": "Hehe... I really like doing this kind of preparation.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1230",
+   "text": "Besides, Ogami-san and the others helped me out...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1231",
+   "text": "It really helped. Thank you so much.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1232",
+   "text": "No, it's nothing. Right, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1233",
+   "text": "Yeah! I was with Big Brother, so it was a lot of fun!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1234",
+   "text": "By the way, I asked Ogami-san and the others to bring the plates...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1235",
+   "text": "Oh, I brought them. Though I'm a bit late.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1236",
+   "text": "Oh, you didn't forget after all. Phew, I'm relieved.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1237",
+   "text": "It was a little late, but it really helped. Thank you so much.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1238",
+   "text": "No, it's nothing. Right, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1239",
+   "text": "Yeah! I was with Big Brother, so it was a lot of fun!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1240",
+   "text": "By the way, I asked Ogami-san and the others to bring the plates...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1241",
+   "text": "Oh? Now that you mention it...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1242",
+   "text": "Huh? You didn't bring them?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (unvoiced row)"
+  },
+  {
+   "id": "SK0202.BIN:1243",
+   "text": "Sorry... I completely forgot.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1244",
+   "text": "Iris forgot too... Sorry, Sakura.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1245",
+   "text": "...I suppose it can't be helped. Anyone can forget things.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1246",
+   "text": "I'll go get the plates. Come on in, Ogami-san and the others.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1247",
+   "text": "Excuse us.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri, code 12)"
+  },
+  {
+   "id": "SK0202.BIN:1248",
+   "text": "Oh, everyone... welcome.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1249",
+   "text": "Ogami-san and Iris invited us, so we've come in.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi, code 11)"
+  },
+  {
+   "id": "SK0202.BIN:1250",
+   "text": "Iris, Ogami-san, thank you very much!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: speaker inferred (Tsubaki, code 13)"
+  },
+  {
+   "id": "SK0202.BIN:1251",
+   "text": "Ogami-san, you did invite them properly. Thank you for your trouble.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (unvoiced row)"
+  },
+  {
+   "id": "SK0202.BIN:1252",
+   "text": "No, it's nothing. Right, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1253",
+   "text": "Yeah! I was with Big Brother, so it was a lot of fun!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1254",
+   "text": "Excuse us.",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred (Yuri, code 12)"
+  },
+  {
+   "id": "SK0202.BIN:1255",
+   "text": "Goodness... what amazing decorations.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred (Kasumi, code 11)"
+  },
+  {
+   "id": "SK0202.BIN:1256",
+   "text": "...Oh? I wonder what happened to Tsubaki?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1257",
+   "text": "Oh! I forgot to invite Tsubaki!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1258",
+   "text": "Is that so? That's a problem...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (unvoiced row)"
+  },
+  {
+   "id": "SK0202.BIN:1259",
+   "text": "Iris forgot too... Sorry, Sakura.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1260",
+   "text": "...All right. I'll go get her later myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1261",
+   "text": "Anyone can forget things, so please don't worry about it.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1262",
+   "text": "...Thanks, Sakura. Hearing that really helps.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1263",
+   "text": "Excuse us! Wow... what amazing decorations!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: speaker inferred (Tsubaki, code 13)"
+  },
+  {
+   "id": "SK0202.BIN:1264",
+   "text": "...Oh? I wonder what happened to Kasumi and Yuri?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1265",
+   "text": "Oh! I forgot to invite those two!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1266",
+   "text": "Is that so? That's a problem...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (unvoiced row)"
+  },
+  {
+   "id": "SK0202.BIN:1267",
+   "text": "Iris forgot too... Sorry, Sakura.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1268",
+   "text": "...All right. I'll go get her later myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1269",
+   "text": "Anyone can forget things, so please don't worry about it.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1270",
+   "text": "...Thanks, Sakura. Hearing that really helps.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1271",
+   "text": "It's nearly twelve, and Kasumi, Tsubaki, and the others still haven't come...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 917)"
+  },
+  {
+   "id": "SK0202.BIN:1272",
+   "text": "Oh... now that I think about it, I completely forgot to invite everyone!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1273",
+   "text": "Huh? Is that so?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (unvoiced row)"
+  },
+  {
+   "id": "SK0202.BIN:1274",
+   "text": "Iris forgot too... Sorry, Sakura.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1275",
+   "text": "...All right. I'll go get her later myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1276",
+   "text": "Anyone can forget things, so it can't be helped, but...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1277",
+   "text": "You didn't invite anyone at all... Ogami-san, please get it together.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1278",
+   "text": "S-sorry. I'll be more careful from now on.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1279",
+   "text": "Well... all that's left is to wait for the new recruit to arrive.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1280",
+   "text": "Oh! Since we're at it, shall we go to the entrance to greet her?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1281",
+   "text": "That's a good idea. I'm sure the new recruit will be glad.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1282",
+   "text": "Yay! Welcome, welcome!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1283",
+   "text": "Hmph... honestly, how can you get so excited over a mere new recruit~",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content (code 7)"
+  },
+  {
+   "id": "SK0202.BIN:1284",
+   "text": "I'll wait here. Leave the greeting to all of you~",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content (code 7)"
+  },
+  {
+   "id": "SK0202.BIN:1285",
+   "text": "All right. Shall we go, then?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1286",
+   "text": "Hey, Big Brother...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1287",
+   "text": "What is it, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1288",
+   "text": "Let's welcome her from the terrace with Iris.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1289",
+   "text": "If we shout \"Welcome!\" from the terrace, the new recruit will be surprised.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1290",
+   "text": "Right, let's go.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0202.BIN:1291",
+   "text": "Let's greet her at the entrance.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row"
+  },
+  {
+   "id": "SK0202.BIN:1292",
+   "text": "...Right, let's go. Today I'll go all the way with Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1293",
+   "text": "Yay! I get to be with Big Brother again!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1294",
+   "text": "...Honestly, how can you stand being around Japanese men all the time?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content (code 7)"
+  },
+  {
+   "id": "SK0202.BIN:1295",
+   "text": "...Then Manager Yoneda and I will head to the entrance.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1296",
+   "text": "Yes, please do.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1297",
+   "text": "Then, Big Brother, let's hurry!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1298",
+   "text": "Let's all greet her at the entrance together.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred (Ogami, code 923)"
+  },
+  {
+   "id": "SK0202.BIN:1299",
+   "text": "No! Iris wants to go with Big Brother, just the two of us!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1300",
+   "text": "...Honestly, what's so great about Japanese men?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content (code 7)"
+  },
+  {
+   "id": "SK0202.BIN:1301",
+   "text": "...It can't be helped. Once Iris makes up her mind, nothing will move her...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1302",
+   "text": "Ogami-san, please go with Iris.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1303",
+   "text": "Manager Yoneda and I will greet her at the entrance.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1304",
+   "text": "Is that right? Then I'll leave it to you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1305",
+   "text": "Yay, it's settled! Then, Big Brother, let's hurry!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1306",
+   "text": "Hmm... I wonder what to do.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (code 923)"
+  },
+  {
+   "id": "SK0202.BIN:1307",
+   "text": "Hey, Big Brother, come with me, okay?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1308",
+   "text": "Even if you say no, I'm taking you!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1309",
+   "text": "Whoa, hey, Iris! Don't pull so hard!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1310",
+   "text": "S-Sakura, I'm counting on you for the entrance greeting!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1311",
+   "text": "Y-yes. Understood!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1312",
+   "text": "Sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed vendor speaker"
+  },
+  {
+   "id": "SK0202.BIN:1313",
+   "text": "...I see. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1314",
+   "text": "I'm sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unnamed vendor speaker"
+  },
+  {
+   "id": "SK0202.BIN:1315",
+   "text": "Oh, that's right. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1316",
+   "text": "One of the Majinki: the Jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 無頼組 rendered as Burai-gumi, following the existing name"
+  },
+  {
+   "id": "SK0202.BIN:1317",
+   "text": "Spirit sword Arataka. A secret sword of the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1318",
+   "text": "Divine sword Shirahatori. A Fujieda family secret sword, entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1319",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: name 一馬 read as Kazuma, following the existing name"
+  },
+  {
+   "id": "SK0202.BIN:1320",
+   "text": "Shintou Mekkyaku. A secret sword entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1321",
+   "text": "Ogami's Imperial Theater uniform. Good for summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1322",
+   "text": "Lighter received for safekeeping from the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1323",
+   "text": "Flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1324",
+   "text": "Plates for the welcome party. Asked by Sakura to bring them over.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1325",
+   "text": "Sakura's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1326",
+   "text": "Sakura's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1327",
+   "text": "Sumire's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1328",
+   "text": "Sumire's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1329",
+   "text": "Maria's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1330",
+   "text": "Maria's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1331",
+   "text": "Kanna's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1332",
+   "text": "Kanna's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1333",
+   "text": "Iris's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1334",
+   "text": "Iris's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1335",
+   "text": "Kohran's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1336",
+   "text": "Kohran's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1337",
+   "text": "Orihime's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1338",
+   "text": "Orihime's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1339",
+   "text": "Reni's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1340",
+   "text": "Reni's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1341",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1342",
+   "text": "Flower vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1343",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1344",
+   "text": "Kinematron. Kohran's invention, a communicator to talk face to face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1345",
+   "text": "One of the Majinki: the sword. Recovered from the Oni King.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1346",
+   "text": "One of the Majinki: the mirror. Recovered from the Oni King.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1347",
+   "text": "Kinematron fragment. An inn child apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1348",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1349",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1350",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1351",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1352",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1353",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1354",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1355",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1356",
+   "text": "Scarf from Sakura. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1357",
+   "text": "Scarf from Sakura. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1358",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1359",
+   "text": "...",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1360",
+   "text": "Welcome to Pompadour Chikamatsu's fortunes. This is your destiny.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: fortune-teller greeting; speaker not named in the row"
+  },
+  {
+   "id": "SK0202.BIN:1361",
+   "text": "Lucky color is pink. A fated encounter may bring good luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1362",
+   "text": "Lucky color is purple. Your luck turns your way as a savvy shopper.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1363",
+   "text": "Lucky color is red. Only forward now. Take that first step boldly.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1364",
+   "text": "Lucky color is black. Choose a chic outfit for a different mood.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1365",
+   "text": "Lucky color is yellow. Don't overthink; trust your instincts today.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1366",
+   "text": "Lucky color is green. Routine won't do; challenge yourself with ideas.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1367",
+   "text": "Lucky color is pink. Relax and take a nap to lift your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1368",
+   "text": "Lucky color is blue. Chatter may cost you luck. Be quiet now and then.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1369",
+   "text": "Lucky color is white. The people around you will surely lend a hand.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1370",
+   "text": "Treasure new encounters, but don't neglect the friends you already have.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1371",
+   "text": "A great wall will appear before you. But a path will always open.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1372",
+   "text": "The place closest to heaven is your lucky spot today. What you seek may turn up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1373",
+   "text": "Those closest to you may understand each other least. Time may resolve it.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1374",
+   "text": "A bold move will bring luck. Act from the heart, not the head.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1375",
+   "text": "A strong partner will appear to help you. Leaning on them is good luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1376",
+   "text": "Today you may meet someone who will shape your life. Be careful.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1377",
+   "text": "Someone is looking to you for help. Treasure your kindness.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1378",
+   "text": "A sign of water danger shows, but a bold act will draw in your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1379",
+   "text": "You never stop worrying. Why not clear your head among greenery?",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1380",
+   "text": "Rest your body. Taking time to relax now and then matters too.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1381",
+   "text": "The quiet ones think things through deeply. Lend them a hand.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1382",
+   "text": "A big turning point for you. You may be betrayed by someone you trusted.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1383",
+   "text": "People can always understand one another. Never give up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1384",
+   "text": "A sign of fire danger shows. Take care to avoid burns and the like.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1385",
+   "text": "Be honest about your feelings. They're sure to understand you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1386",
+   "text": "White snow will bring you and your lover closer. Go out on a snowy night.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1387",
+   "text": "Keyword: \"wave.\" Go to the seaside today. A fated encounter may await.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1388",
+   "text": "Independence and ambition are rising. Be passionate in love to win.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1389",
+   "text": "Study and work go smoothly. Holding ambitions actively raises your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1390",
+   "text": "This week your money luck runs toward overspending. When in doubt, don't buy.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1391",
+   "text": "Watch what you eat. Avoid cold foods as much as you can.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1392",
+   "text": "Luck peaks this month, and love luck is strong this week. Act boldly!",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1393",
+   "text": "Luck and success will come. Starting something new this week will bring luck too.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1394",
+   "text": "Success and completion, the best fortune. Others will approve of you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1395",
+   "text": "Now is the time to take on what you've hesitated over. Things will go your way.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1396",
+   "text": "Watch what you eat. Avoid cold foods as much as you can.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1397",
+   "text": "Love luck soars this month. Venus is at a good angle; someone wonderful is close.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1398",
+   "text": "A chance will come again. Signs of rekindling with a former lover or friend.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1399",
+   "text": "If you act boldly this week, others will take notice. A new development may come.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1400",
+   "text": "A sign of unexpected income. Your interests widen, so watch your spending too.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1401",
+   "text": "A sign that you'll bump your little toe on a chest. Be careful.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1402",
+   "text": "If you're in unrequited love, make your move, then pull back a little.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1403",
+   "text": "Choose carefully. Giving in to a dangerous temptation on the spot may bring regret.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1404",
+   "text": "Circumstances change easily now. Hold back on rash moves and respond with caution.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1405",
+   "text": "Being too eager may come to nothing. Reviewing yourself once is also good luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1406",
+   "text": "Toward the weekend your health gradually improves. But don't stay up late.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1407",
+   "text": "Your \"sincerity\" shines now. Value caution and love will head in a good direction.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1408",
+   "text": "By serving others and giving advice, you'll become someone people rely on.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1409",
+   "text": "Doubts fade and misunderstandings clear. Your luck slowly turns.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1410",
+   "text": "Hold your ground rather than push forward. Carelessness and conceit lead to failure.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1411",
+   "text": "Saving is wise. By month's end you'll surely find what you want.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1412",
+   "text": "You'll meet many people, but romance may not develop. Don't rush this week.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1413",
+   "text": "Signs of losing confidence... Not moving on your own keeps your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1414",
+   "text": "Don't rush this period. Go with the flow of time, with a settled, unbothered heart.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1415",
+   "text": "Spend freely this week and it may come back doubled. Watch your spending.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1416",
+   "text": "Toward the weekend your health gradually improves. But don't stay up late.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1417",
+   "text": "Light talk draws popularity. Love luck rises, but keep to one person.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1418",
+   "text": "Stars draw you to changes of heart and mystery. Watch for love triangles.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1419",
+   "text": "A secret may come out, you may lose trust, an unexpected pitfall...",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1420",
+   "text": "Social expenses may pile up. Don't be stingy here; think of it as an investment.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1421",
+   "text": "Watch for injuries and illness from carelessness. Small things can add up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1422",
+   "text": "You give yourself to the other person. Your feelings are getting through.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1423",
+   "text": "Lack of experience may trip you up. Advice from an older person may open your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1424",
+   "text": "Your luck is trending down... Calm judgment will see you through.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1425",
+   "text": "Widen your range and you'll have more good company. Treasure small encounters.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1426",
+   "text": "Riding a bike along the riverbank may lead you into an interesting incident.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1427",
+   "text": "This week, you may meet your ideal person. Your favorite shop may be where you meet.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1428",
+   "text": "Expect opposition. Don't be too stubborn; listen to others' opinions.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1429",
+   "text": "Balanced relationships and sincere companionship will help you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1430",
+   "text": "If you act openly, outside interference may come in and it may end in nothing...",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1431",
+   "text": "This week your money luck is trending down. When in doubt, don't buy.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1432",
+   "text": "A chance to bring you two closer. A museum or art gallery date is recommended.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1433",
+   "text": "Energy overflows and you shine in any situation. In love, feelings are mutual.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1434",
+   "text": "Past efforts bear fruit. Work and relationships go smoothly.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1435",
+   "text": "Your luck peaks. You may go too far, so consideration for others also matters.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1436",
+   "text": "Watch your fingertips. A small injury may turn into something serious.",
+   "speaker": "unknown",
+   "note": ""
+  }
+ ]
+}

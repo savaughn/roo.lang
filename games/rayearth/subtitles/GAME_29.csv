@@ -1,13 +1,13 @@
 id,japanese,english,note,cue,start,end
-game29_001,お前はエメロード城の門番の聖獣だった,You were a holy beast|at Emeraude Castle's gate.,Japanese ASR supports this line. The opening name-like fragment is unclear and omitted.,1,187,467
-game29_002,はい、,Yes.,Japanese and English passes agree.,1,522,548
-game29_003,ザガート様に今の姿にしていただきました,Lord Zagato made me|this way.,Japanese source supports this translation; English ASR wording differs.,1,611,780
-game29_004,ひとたび聖獣の姿に戻れば,"If I return to beast form,",Japanese and English passes support the conditional; draft wording.,1,823,1001
-game29_005,二度とその姿にはなれないし,"I can never change back,",Raw Japanese ASR reads `二度とその姿にはなれるし`; the English pass says never able to return/see you again. “I can never change back” normalizes a possible dropped negative based on context; this is not audio-confirmed.,1,1003,1133
-game29_006,知恵も失われてしまう,and I will lose my wisdom.,Japanese and English passes support this clause.,1,1154,1264
-game29_007,その美しさも,"That beauty, too...",Fragment. Full Japanese timing is unreliable; focused pass and English pass support this phrase. Timing/meaning tentative.,1,1264,1339
-game29_008,構いません,...does not matter.,Tentative continuation supported by focused Japanese retry and English “I don’t mind.” Both focused Japanese segments have high no_speech_prob; review if precision is needed.,1,1418,1459
-game29_009,私はザガート様のそばにお仕えして幸せな時を過ごさせていただきました,Serving Lord Zagato|made me happy.,"Focused Japanese retry and independent English pass agree on the meaning; ASR no_speech_prob is high in this region, so wording/timing remain tentative.",1,1520,1868
-game29_010,今こそその御恩に報いる時,Time to repay|that kindness.,"Focused Japanese retry and English pass support this line; ASR no_speech_prob is high, so timing is draft.",1,1868,2006
-game29_011,ザガート様の意志を妨げる者どもを殺すことで,"I will kill those who oppose|Lord Zagato's will,",Japanese and English passes align on the content; high no_speech_prob makes wording and timing tentative.,1,2066,2280
-game29_012,返させていただきます,to repay him.,"Japanese and English passes support the sentence completion; high no_speech_prob, draft timing.",1,2328,2444
+game29_001,,You were a holy beast|at Emeraude Castle's gate.,Japanese ASR supports this line. The opening name-like fragment is unclear and omitted.,1,187,467
+game29_002,,Yes.,Japanese and English passes agree.,1,522,548
+game29_003,,Lord Zagato made me|this way.,Japanese source supports this translation; English ASR wording differs.,1,611,780
+game29_004,,"If I return to beast form,",Japanese and English passes support the conditional; draft wording.,1,823,1001
+game29_005,,"I can never change back,",Raw Japanese ASR reads `二度とその姿にはなれるし`; the English pass says never able to return/see you again. “I can never change back” normalizes a possible dropped negative based on context; this is not audio-confirmed.,1,1003,1133
+game29_006,,and I will lose my wisdom.,Japanese and English passes support this clause.,1,1154,1264
+game29_007,,"That beauty, too...",Fragment. Full Japanese timing is unreliable; focused pass and English pass support this phrase. Timing/meaning tentative.,1,1264,1339
+game29_008,,...does not matter.,Tentative continuation supported by focused Japanese retry and English “I don’t mind.” Both focused Japanese segments have high no_speech_prob; review if precision is needed.,1,1418,1459
+game29_009,,Serving Lord Zagato|made me happy.,"Focused Japanese retry and independent English pass agree on the meaning; ASR no_speech_prob is high in this region, so wording/timing remain tentative.",1,1520,1868
+game29_010,,Time to repay|that kindness.,"Focused Japanese retry and English pass support this line; ASR no_speech_prob is high, so timing is draft.",1,1868,2006
+game29_011,,"I will kill those who oppose|Lord Zagato's will,",Japanese and English passes align on the content; high no_speech_prob makes wording and timing tentative.,1,2066,2280
+game29_012,,to repay him.,"Japanese and English passes support the sentence completion; high no_speech_prob, draft timing.",1,2328,2444

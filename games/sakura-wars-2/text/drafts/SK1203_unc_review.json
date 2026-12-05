@@ -1,0 +1,40 @@
+{
+ "file": "SAKURA1/SK1203.BIN",
+ "rows": [
+  {
+   "id": "SK1203.BIN:3",
+   "text": "It's absorbing the city's energy, yet it's leaving the capital's skies. Strange.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone (Maria is code 3 in 15/68)"
+  },
+  {
+   "id": "SK1203.BIN:4",
+   "text": "Oh my, could Ichiro and the others have gone and done it?",
+   "speaker": "Serihiko",
+   "note": "",
+   "reason": "speaker: portrait code 24 = Serihiko (calls Ogami 一郎ちゃん as in SK0501); voice made flamboyant"
+  },
+  {
+   "id": "SK1203.BIN:5",
+   "text": "Maybe... Musashi is...",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "speaker: portrait code 26 = Kikunosuke"
+  },
+  {
+   "id": "SK1203.BIN:6",
+   "text": "...Yes. Maybe so.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone"
+  },
+  {
+   "id": "SK1203.BIN:77",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: Japanese is a punctuation-only glyph-sample row, nothing to translate (recommend leaving untranslated at merge)"
+  }
+ ]
+}

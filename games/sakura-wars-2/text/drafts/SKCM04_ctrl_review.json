@@ -1,0 +1,68 @@
+{
+ "file": "SAKURA1/SKCM04.BIN",
+ "rows": [
+  {
+   "id": "SKCM04.BIN:40",
+   "text": "A red shadow defies the capital's villains. His name: Shonen Red!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term: match SK0206:441"
+  },
+  {
+   "id": "SKCM04.BIN:41",
+   "text": "Shonen Red, a dashing hero of justice, fights on today for the capital's peace!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term: match SK0206:442"
+  },
+  {
+   "id": "SKCM04.BIN:42",
+   "text": "Serial Radio Drama\nShonen Red\nThe Terror of the Mummy Man, Part Three",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term: match SK0206:443 title"
+  },
+  {
+   "id": "SKCM04.BIN:44",
+   "text": "The inside of the building is a ruin, as if it hasn't been used for years.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM04.BIN:45",
+   "text": "The Mummy Man's footprints, coming and going, are plain on the dusty floor.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM04.BIN:49",
+   "text": "\"Y-you are the genius scientist, Dr. Kurokane! Are you the culprit?\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: quote style"
+  },
+  {
+   "id": "SKCM04.BIN:50",
+   "text": "\"Fufufu... As expected of you, Shonen Red. But it ends here.\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "voice: quote style/voice"
+  },
+  {
+   "id": "SKCM04.BIN:52",
+   "text": "\"Oh no!\" Shonen Red plunges into the yawning darkness below.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: quote style"
+  },
+  {
+   "id": "SKCM04.BIN:54",
+   "text": "Fight on, Shonen Red!\nGo, our Shonen Red! {FFFB:15}To be continued",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: match SK0206:455 (space added before pause)"
+  }
+ ]
+}

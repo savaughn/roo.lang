@@ -1,0 +1,1445 @@
+{
+ "file": "SAKURA1/SK0202.BIN",
+ "rows": [
+  {
+   "id": "SK0202.BIN:480",
+   "text": "Oh, Ogami-san. Did you let Kasumi and Tsubaki know?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:481",
+   "text": "Yes, I already passed on word about the welcome party.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:482",
+   "text": "All set, Sakura!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:483",
+   "text": "Thank you! That was a big help.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:484",
+   "text": "Ogami-san, what shall we do now?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:485",
+   "text": "I'll wait here.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0202.BIN:486",
+   "text": "I still have somewhere to go...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0202.BIN:487",
+   "text": "I'll wait here. I've got nothing else to do.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:488",
+   "text": "Then Iris is staying here too!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:489",
+   "text": "All right. Then let's wait for everyone to come.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:490",
+   "text": "No, I still have somewhere I need to go...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:491",
+   "text": "All right. But please be back here by twelve.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:492",
+   "text": "Of course.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:493",
+   "text": "Iris is coming with you too, Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:494",
+   "text": "Haha... all right. Let's go, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:495",
+   "text": "Yes!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:496",
+   "text": "Oh, Ogami-san. Did you let Kasumi and Tsubaki know?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:497",
+   "text": "Ah... sorry, not yet.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:498",
+   "text": "There's still time, so please do.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:499",
+   "text": "Oh, Ogami-san. What is it?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:500",
+   "text": "No, I thought everyone must be gathering by now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:501",
+   "text": "No one's here yet. We still have some time.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:502",
+   "text": "If anything else comes up, just ask me then.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:503",
+   "text": "I see... Well then, Iris, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:504",
+   "text": "Yes!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:505",
+   "text": "I wonder where everyone is. If we don't hurry, the new person will get here first!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:506",
+   "text": "Honestly, Iris... It's not time yet, so it's fine.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:507",
+   "text": "Maybe I came too early...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:508",
+   "text": "Oh, you lot. Huh, you're early for once.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:509",
+   "text": "I thought I'd be first, but everyone's so early.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:510",
+   "text": "It's thanks to Ogami-san and Iris for helping.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:511",
+   "text": "Excuse me!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: speaker inferred from content (entering the room, bright tone); code 12 unclear."
+  },
+  {
+   "id": "SK0202.BIN:512",
+   "text": "Oh, everyone... welcome.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:513",
+   "text": "Everyone, hurry! Let's start the welcome party!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:514",
+   "text": "Looks like everything's ready, huh.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:515",
+   "text": "I thought I'd be first, but everyone's so early.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:516",
+   "text": "It's thanks to Ogami-san and Iris for helping.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:517",
+   "text": "There's nobody here.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:518",
+   "text": "Of course nobody's here, with no show on.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:519",
+   "text": "Let's go, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:520",
+   "text": "Nobody's here... Should we go somewhere else?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:521",
+   "text": "Wow, there are sets and backdrops everywhere. It's all such a mess.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:522",
+   "text": "Before next month's show, we'll have to tidy this up a bit...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:523",
+   "text": "With all this clutter, it'd be hard to find anyone even if we played hide-and-seek.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:524",
+   "text": "Well, it does feel just like a theater prop room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:525",
+   "text": "I can't wait to see the Flower Division standing on this stage...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:526",
+   "text": "We have the summer show next month, so don't worry.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:527",
+   "text": "A summer show... I'm looking forward to it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:528",
+   "text": "An empty stage is so lonely, isn't it?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:529",
+   "text": "...Shall we go?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:530",
+   "text": "An empty audience... It's kind of creepy, isn't it?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:531",
+   "text": "Ahh! B-Big Brother, behind you...!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:532",
+   "text": "...What? W-is something there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:533",
+   "text": "Hehe, just kidding!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:534",
+   "text": "Don't scare me like that, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:535",
+   "text": "The seats here will be full of guests when there's a show, right?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:536",
+   "text": "Well, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:537",
+   "text": "Ahh, it's such nice weather...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:538",
+   "text": "Hehe, it's true that outside is nicer when the weather's this good, right?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:539",
+   "text": "Hmm, you're right. I'd really like to nap here, though...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:540",
+   "text": "If we did that, we'd be late for the welcome party. Let's go, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:541",
+   "text": "Yeah, let's go, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:542",
+   "text": "Wow, it's all warm and nice~!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:543",
+   "text": "Hey, Big Brother, let's nap here after all!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:544",
+   "text": "No way, Iris. We'll be late for the welcome party!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:545",
+   "text": "Yeah, then let's go somewhere else!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:546",
+   "text": "Ah, Big Brother. Let me see your watch!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:547",
+   "text": "...Five minutes to twelve. The welcome party's about to start!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:548",
+   "text": "Eh? Is it that late already? Right, let's head back to the dressing room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:549",
+   "text": "From here, you can see the road in front of the Imperial Theater.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:550",
+   "text": "I guess the new recruit must come to the theater along this road.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:551",
+   "text": "I see... If we stay here, we'll see her coming.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:552",
+   "text": "...Oh! Hehe, Iris just thought of something good!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:553",
+   "text": "What's this good idea?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:554",
+   "text": "Sec-ret. I'll tell you later. Okay, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:555",
+   "text": "I wonder when the new person will come. Then...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:556",
+   "text": "Then...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:557",
+   "text": "Hehe. It's still a secret!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:558",
+   "text": "Without a show, it's really quiet, isn't it?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:559",
+   "text": "There are no guests, after all. Iris wants to put on a show soon!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:560",
+   "text": "There are no guests this month, so it's quiet...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:561",
+   "text": "There doesn't seem to be anyone here. Let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:562",
+   "text": "Ogami-san.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:563",
+   "text": "Oh, Sakura. Did you find Orihime?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:564",
+   "text": "Yes! On the way to the music room, I ran into Orihime.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:565",
+   "text": "It was thanks to you, Ogami-san. Thank you.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:566",
+   "text": "I see, good. Did Orihime say she'd help?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:567",
+   "text": "Yes, when I asked, she said, 'Okay~'.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:568",
+   "text": "(Hmm... I can't help feeling it's all talk...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:569",
+   "text": "Well, I'm still getting ready, so I'll excuse myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:570",
+   "text": "Big Brother, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:571",
+   "text": "...Yeah. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:572",
+   "text": "Well... she wasn't in the music room.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:573",
+   "text": "I see... Sorry, I gave you the wrong information...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:574",
+   "text": "Well, I'm still getting ready, so I'll excuse myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:575",
+   "text": "Big Brother, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:576",
+   "text": "...Yeah. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:577",
+   "text": "Yes! Just a moment ago, I ran into her in front of Orihime's room.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:578",
+   "text": "It was thanks to you, Ogami-san. Thank you.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:579",
+   "text": "I see, good. Did Orihime say she'd help?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:580",
+   "text": "Yes, when I asked, she said, 'Okay~'.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:581",
+   "text": "(Hmm... I can't help feeling it's all talk...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:582",
+   "text": "Well, I'm still getting ready, so I'll excuse myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:583",
+   "text": "Big Brother, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:584",
+   "text": "...Yeah. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:585",
+   "text": "Well... she wasn't in Orihime's room.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:586",
+   "text": "I see... Sorry, I gave you the wrong information...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:587",
+   "text": "Well, I'm still getting ready, so I'll excuse myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:588",
+   "text": "Big Brother, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:589",
+   "text": "...Yeah. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:590",
+   "text": "Yes! Just a moment ago, I ran into her at the stairs.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:591",
+   "text": "It was thanks to you, Ogami-san. Thank you.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:592",
+   "text": "I see, good. Did Orihime say she'd help?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:593",
+   "text": "Also, when I said you'd heard she was up in the attic, she got really angry.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:594",
+   "text": "Did something happen?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:595",
+   "text": "Big Brother... Orihime probably wanted to keep it a secret.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:596",
+   "text": "I see... Oops.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:597",
+   "text": "Well, I'm still getting ready, so I'll excuse myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:598",
+   "text": "Big Brother, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:599",
+   "text": "...Yeah. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:600",
+   "text": "Well... she wasn't in the attic.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:601",
+   "text": "I see... Sorry, I gave you the wrong information...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:602",
+   "text": "Well, I'm still getting ready, so I'll excuse myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:603",
+   "text": "Big Brother, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:604",
+   "text": "...Yeah. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:605",
+   "text": "No... I couldn't find her.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:606",
+   "text": "But Orihime's probably helping somewhere too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:607",
+   "text": "(Hmm... I hope that's the case...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:608",
+   "text": "Well, I'm still getting ready, so I'll excuse myself.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:609",
+   "text": "Big Brother, let's go somewhere else.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:610",
+   "text": "...Yeah. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:611",
+   "text": "Iris, I'd like to see my own stage from out here, just once...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:612",
+   "text": "Haha... I see. That might be hard, though.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:613",
+   "text": "Nobody's here, after all.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:614",
+   "text": "Let's go to another room, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:615",
+   "text": "Mm.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:616",
+   "text": "Ah, Ogami-san.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:617",
+   "text": "What's up, Sakura?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:618",
+   "text": "Did you two happen to see Orihime?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:619",
+   "text": "I was looking for her, hoping she'd help me get ready for a bit...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:620",
+   "text": "She was in the music room.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0202.BIN:621",
+   "text": "She was in her room.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0202.BIN:622",
+   "text": "She was in the attic.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0202.BIN:623",
+   "text": "If it's Orihime, I saw her in the music room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:624",
+   "text": "I see. Thank you. I'll go look for her.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:625",
+   "text": "Maybe the music room... I think. Probably.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:626",
+   "text": "I see. Thank you. I'll go look for her.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:627",
+   "text": "If it's Orihime, she was in her own room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:628",
+   "text": "I see. Thank you. I'll go check.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:629",
+   "text": "Maybe she's in her room... I think. Probably.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:630",
+   "text": "I see. Thank you. I'll go check.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:631",
+   "text": "If it's Orihime, she was in the attic.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:632",
+   "text": "I see. Thank you. I'll go check.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:633",
+   "text": "Maybe she's in the attic... I think. Probably.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:634",
+   "text": "I see. Thank you. I'll go check.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:635",
+   "text": "Sorry, I'm not sure where she is.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:636",
+   "text": "I see... Then I'll keep looking on my own.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:637",
+   "text": "Well, I'll be going. You two, do your best too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:638",
+   "text": "Ah. See you later.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:639",
+   "text": "...Nobody's here.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:640",
+   "text": "Let's try another room. We don't have much time before twelve.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:641",
+   "text": "Yeah! Let's go, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:642",
+   "text": "Iris hates this room! This table is too high for me to reach!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:643",
+   "text": "Hey, Big Brother, let's go to another room!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:644",
+   "text": "...Ah, right. Let's go, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:645",
+   "text": "I thought Orihime might be here, but... she isn't.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:646",
+   "text": "Let's try another room. We don't have much time before twelve.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:647",
+   "text": "Yay, Big Brother's room! Excuse us~!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:648",
+   "text": "Haha, go on in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:649",
+   "text": "...Huh? Big Brother, what's this machine?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:650",
+   "text": "Ah, this... It's the communicator Kohran made, the Kinematron.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:651",
+   "text": "With this, you can talk to people far away.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:652",
+   "text": "Wow, amazing! Hey, hey, Big Brother, show me!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:653",
+   "text": "Big Brother, are you going to use it?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:654",
+   "text": "Hmm, what should I do...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:655",
+   "text": "Make contact.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0202.BIN:656",
+   "text": "Maybe another time.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0202.BIN:657",
+   "text": "Okay, then let's try it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:658",
+   "text": "Yay! Hurry, hurry!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:659",
+   "text": "We don't have much time, so let's do it another time.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:660",
+   "text": "Aww... that's no fun.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:661",
+   "text": "Sakura and the others are getting ready. We shouldn't play around, right?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:662",
+   "text": "...Okay, I get it. Iris will be patient.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:663",
+   "text": "Good girl, Iris. Now, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:664",
+   "text": "Here... this is the room Big Sister Ayame used to use, right?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:665",
+   "text": "...Even though we can never see Ayame again...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:666",
+   "text": "Ayame is always in our hearts, isn't she? Right, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:667",
+   "text": "Yeah... you're right.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:668",
+   "text": "Come on, let's go. If you keep making that face, Ayame will scold you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:669",
+   "text": "...Let's go, Iris. Right now, we have other things to do.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:670",
+   "text": "...Nobody's here.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:671",
+   "text": "There's no point staying here. Let's go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:672",
+   "text": "Huh... Why would Orihime be in a place like this?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:673",
+   "text": "Really! I wonder what Orihime's doing?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:674",
+   "text": "Hey, hey, Orihime! What are you doing?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:675",
+   "text": "Eek!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:676",
+   "text": "W-was there something you needed from me?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:677",
+   "text": "Well, not really. It's just...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:678",
+   "text": "Hey, Orihime. What were you doing?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:679",
+   "text": "N-nothing! It's none of your business, is it?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:680",
+   "text": "Well, I have somewhere to be, so I'll excuse myself!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:681",
+   "text": "Orihime, wait a... Hey!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:682",
+   "text": "...She's gone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:683",
+   "text": "But what was she doing, really?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:684",
+   "text": "Yeah, I'm curious, but she didn't look like she'd tell us.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:685",
+   "text": "Let's go back downstairs. There's no point staying here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:686",
+   "text": "...Orihime's not here. What was she doing before, anyway?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:687",
+   "text": "...So we still don't know. For now, let's go back downstairs.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:688",
+   "text": "What kind of books do you like, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:689",
+   "text": "Hmm... I like books with lots of pictures.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:690",
+   "text": "Haha, I see. Next time, I'll read one to you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:691",
+   "text": "Maria often read books here, didn't she...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:692",
+   "text": "Knowing Maria, she's probably reading all sorts of books in New York, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:693",
+   "text": "I wonder if this is the new person's room?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:694",
+   "text": "When Orihime came, a lot of luggage arrived, remember...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:695",
+   "text": "Nothing seems to have arrived yet today.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:696",
+   "text": "Maybe that person doesn't keep many things in her room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:697",
+   "text": "Big Brother, there shouldn't be anyone here yet.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:698",
+   "text": "R-right. Let's go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:699",
+   "text": "Sakura... I wonder if she's in her room?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:700",
+   "text": "(What a girly, cute nameplate.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:701",
+   "text": "Big Brother, weren't you here to see Sakura?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:702",
+   "text": "Sakura's busy with the welcome party, so she's probably not in her room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:703",
+   "text": "Then we shouldn't have come in the first place, huh~",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:704",
+   "text": "...Sakura's not here, it seems.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:705",
+   "text": "She was getting ready for the welcome party, so she's probably not in her room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:706",
+   "text": "All right, let's head there too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:707",
+   "text": "Kanna's gone to Okinawa for training, so she's not here right now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:708",
+   "text": "But if Kanna were here, the preparations might have been finished in no time.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:709",
+   "text": "Surely... Kanna would clear away all the heavy work in no time.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:710",
+   "text": "Kanna... I wish she'd come back soon.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:711",
+   "text": "She'll be back in summer, right? Summer's just around the corner.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:712",
+   "text": "...Yeah, that's right.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:713",
+   "text": "Orihime... I wonder if she's in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:714",
+   "text": "It's Orihime's nameplate.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:715",
+   "text": "Hey, Big Brother, don't you have business with Orihime?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:716",
+   "text": "No... I've decided not to call out to her after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:717",
+   "text": "Let's go, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:718",
+   "text": "...Doesn't look like she's here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:719",
+   "text": "Orihime said she was going somewhere just now and left, didn't she?",
+   "speaker": "Iris",
+   "note": ""
+  }
+ ]
+}

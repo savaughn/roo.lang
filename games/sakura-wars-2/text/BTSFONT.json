@@ -1,0 +1,3051 @@
+{
+ "format": "roo-translation-batch",
+ "version": 1,
+ "sourceId": "340ec8211a10a06b4fee35f36d8d6b858519482d2007f5753b72a16c09928b3f",
+ "file": "SAKURA1/BTSFONT.BIN",
+ "rows": [
+  {
+   "id": "BTSFONT.BIN:0",
+   "original": "",
+   "text": "Good luck, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 0,
+   "glyphs": "000b 000c 000d 000e 000f 0010 0000 0011 0012 0013 000c 0010",
+   "scriptHint": {
+    "voice": 24,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:1",
+   "original": "",
+   "text": "I'm counting on you, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 1,
+   "glyphs": "0011 0012 0013 000c 000b 0014 0015 0016 0017 0010",
+   "scriptHint": {
+    "voice": 25,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:2",
+   "original": "",
+   "text": "Please don't overdo it, Ogami-san...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 2,
+   "glyphs": "0018 0019 001a 001b 001c 0016 001d 001e 0013 001c 001f/0011 0012 0013 000c 0020 0020",
+   "scriptHint": {
+    "voice": 26,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:3",
+   "original": "",
+   "text": "I'll do my best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 3,
+   "glyphs": "000b 000c 000d 0015 0021 0017 0010",
+   "scriptHint": {
+    "voice": 27,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:4",
+   "original": "",
+   "text": "I'll do this for you, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 4,
+   "glyphs": "0011 0012 0013 000c 0022 0023 0024 0025 0020 0020/0026 0023 001a 001f 0027 0015 0021 0017 0010",
+   "scriptHint": {
+    "voice": 28,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:5",
+   "original": "",
+   "text": "I have to do my best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 5,
+   "glyphs": "0026 0023 001a 000b/000b 000c 000d 0028 001b 001d 000e 0029 002a 0010",
+   "scriptHint": {
+    "voice": 29,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:6",
+   "original": "",
+   "text": "I won't lose...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 6,
+   "glyphs": "0026 0023 001a 0020 0020 002b 002c 001b 001c 002d 0020 0020",
+   "scriptHint": {
+    "voice": 30,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:7",
+   "original": "",
+   "text": "...Thank you, Ogami-san.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 7,
+   "glyphs": "0020 0020 0026 0015 000b 002e 002f 0030 0031 001c 0021 0017 0032/0011 0012 0013 000c 0032",
+   "scriptHint": {
+    "voice": 31,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:8",
+   "original": "",
+   "text": "With you here, Ogami-san, I can do my best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 8,
+   "glyphs": "0011 0012 0013 000c 000b 001c 000f 001d 0033 0034 0035 0028 001f/0026 0023 001a 001f 000b 000c 000d 0033 0021 0017 0010",
+   "scriptHint": {
+    "voice": 32,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:9",
+   "original": "",
+   "text": "Are you all right, Ogami-san...?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 9,
+   "glyphs": "0011 0036 0037 0016 0017 0035 0020 0020 0011 0012 0013 000c 0032",
+   "scriptHint": {
+    "voice": 593,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:10",
+   "original": "",
+   "text": "Ogami-san... I'm sorry...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 10,
+   "glyphs": "0011 0012 0013 000c 0020 0020/0030 0024 000c 001b 0013 001c 0020 0020",
+   "scriptHint": {
+    "voice": 34,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:11",
+   "original": "",
+   "text": "I'll leave this to you, Ogami-san... I'm sorry.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 11,
+   "glyphs": "0038 0038 0039 0011 0012 0013 000c 0025/003a 003b 003c 001a 0021 0017 0020 0020/0020 0020 0030 0024 000c 001b 0013 001c 0032",
+   "scriptHint": {
+    "voice": 35,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:12",
+   "original": "",
+   "text": "We did it, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 12,
+   "glyphs": "0027 0015 0021 001a 0023 003d 001f 0011 0012 0013 000c 0010",
+   "scriptHint": {
+    "voice": 36,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:13",
+   "original": "",
+   "text": "You're a cut above today, Ogami-san.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 13,
+   "glyphs": "003e 003f 0022 0011 0012 0013 000c 001f/0040 0041 0042 001c 0021 0017 003d 0032",
+   "scriptHint": {
+    "voice": 37,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:14",
+   "original": "",
+   "text": "We did it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 14,
+   "glyphs": "0027 0015 0021 001a 0023 0010",
+   "scriptHint": {
+    "voice": 38,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:15",
+   "original": "",
+   "text": "It's thanks to you, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 15,
+   "glyphs": "0011 0012 0013 000c 0022 003a 0035 0043 0016 0017 0010",
+   "scriptHint": {
+    "voice": 39,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:16",
+   "original": "",
+   "text": "Ogami-san... I believe in you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 16,
+   "glyphs": "0011 0012 0013 000c 0020 0020/0026 0023 001a 001f 0044 0045 000f 001c 0021 0017 0032",
+   "scriptHint": {
+    "voice": 40,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:17",
+   "original": "",
+   "text": "Here's your chance to shine, Ensign.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 17,
+   "glyphs": "0046 003c 0047 000b 0048 0021 001a 000f 0049 001f 004a 004b 0032",
+   "scriptHint": {
+    "voice": 56,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:18",
+   "original": "",
+   "text": "Do your best... for my sake.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 18,
+   "glyphs": "000b 000c 000d 000e 000f 001d 001e 0013 001c 001f/002d 0023 001d 001a 0022 0023 0024 0025 0020 0020",
+   "scriptHint": {
+    "voice": 57,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:19",
+   "original": "",
+   "text": "Don't overdo it, you know...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 19,
+   "glyphs": "0018 0019 0039 004c 004d 0016 0017 002d 0020 0020",
+   "scriptHint": {
+    "voice": 58,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:20",
+   "original": "",
+   "text": "Now then, here I come!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 20,
+   "glyphs": "0013 0026 001f 001c 0048 0021 0017 002d 0049 0010",
+   "scriptHint": {
+    "voice": 59,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:21",
+   "original": "",
+   "text": "Ensign, watch me, won't you?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 21,
+   "glyphs": "004a 004b 001f 002d 0023 001d 001a 004e/0046 000f 001c 000f 001d 001e 0013 001c 001b 0032",
+   "scriptHint": {
+    "voice": 60,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:22",
+   "original": "",
+   "text": "It won't do without me, will it?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 22,
+   "glyphs": "002d 0023 001d 001a 0016 001b 001d 000f 0039/004f 0050 0016 0017 002d 003d 0032",
+   "scriptHint": {
+    "voice": 61,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:23",
+   "original": "",
+   "text": "Th-this much is nothing...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 23,
+   "glyphs": "0038 001f 0038 0022 0051 0052 0016 0020 0020",
+   "scriptHint": {
+    "voice": 62,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:24",
+   "original": "",
+   "text": "I'm so happy... Ensign...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 24,
+   "glyphs": "002f 0033 001a 001c 0016 0017 002d 0020 0020/004a 004b 0020 0020",
+   "scriptHint": {
+    "voice": 63,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:25",
+   "original": "",
+   "text": "Only you, Ensign, can protect me.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 25,
+   "glyphs": "002d 0023 001d 001a 004e 0053 0034 0038 002e 000b/0016 0048 0034 0022 0039 004a 004b 001e 002c 0016 0017 002d 0032",
+   "scriptHint": {
+    "voice": 64,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:26",
+   "original": "",
+   "text": "M-my body just moved on its own, that's all...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 26,
+   "glyphs": "0035 000e 001f 0054 0055 000b 0056 0057 0025/0058 001c 0023 001e 002c 0016 0017 002d 0020 0020",
+   "scriptHint": {
+    "voice": 594,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:27",
+   "original": "",
+   "text": "For me to slip like this...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 27,
+   "glyphs": "002d 0023 001d 001a 002e 001a 0023 0038 002e 000b 0020 0020",
+   "scriptHint": {
+    "voice": 66,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:28",
+   "original": "",
+   "text": "I can't leave you behind, Ensign!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 28,
+   "glyphs": "004a 004b 004e 0020 0020/0020 0020 0059 001c 000f 0039 001c 002c 001b 001c 0022 0025 0010",
+   "scriptHint": {
+    "voice": 67,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:29",
+   "original": "",
+   "text": "Splendid work, Ensign.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 29,
+   "glyphs": "003a 0046 005a 0016 0017 002d 001f 004a 004b",
+   "scriptHint": {
+    "voice": 68,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:30",
+   "original": "",
+   "text": "You look so dashing, Ensign.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 30,
+   "glyphs": "0015 0015 001a 001c 0016 0017 002d 0049 001f 004a 004b 0032",
+   "scriptHint": {
+    "voice": 69,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:31",
+   "original": "",
+   "text": "That was nothing much, was it?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 31,
+   "glyphs": "0023 001c 001a 0023 0038 002e 0026 0015 0021 003c 000c 002d 003d 0032",
+   "scriptHint": {
+    "voice": 70,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:32",
+   "original": "",
+   "text": "Did you see that, Ensign?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 32,
+   "glyphs": "0046 000f 001d 001e 0013 001c 0021 001a 0023 005b 0000 004a 004b 0032",
+   "scriptHint": {
+    "voice": 71,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:33",
+   "original": "",
+   "text": "Heh, a piece of cake. Right, Ensign...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 33,
+   "glyphs": "000c 005c 000e 001f/0029 005d 005e 001c 005f 000c 0016 0017 002d 003d 0032/003d 0060 001f 004a 004b 0020 0020",
+   "scriptHint": {
+    "voice": 72,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:34",
+   "original": "",
+   "text": "Captain, please.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 34,
+   "glyphs": "0061 0062 001f 003a 0063 001c 001a 0021 0017 0032",
+   "scriptHint": {
+    "voice": 88,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:35",
+   "original": "",
+   "text": "Captain... I believe in you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 35,
+   "glyphs": "0061 0062 0020 0020/0044 0045 000f 001c 0021 0017 0032",
+   "scriptHint": {
+    "voice": 89,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:36",
+   "original": "",
+   "text": "Captain... let's proceed with caution.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 36,
+   "glyphs": "0061 0062 0020 0020/0064 0065 0025 001c 0048 0021 001a 005d 002f",
+   "scriptHint": {
+    "voice": 90,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:37",
+   "original": "",
+   "text": "Now, prepare yourself.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 37,
+   "glyphs": "0013 0066 001f 0067 0068 001a 001b 0013 001c 0032",
+   "scriptHint": {
+    "voice": 91,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:38",
+   "original": "",
+   "text": "I have you with me, Captain...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 38,
+   "glyphs": "0069 0025 0039 001f 0061 0062 000b/006a 001c 000f 001c 000f 001d 0033 0034 0020 0020",
+   "scriptHint": {
+    "voice": 92,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:39",
+   "original": "",
+   "text": "I must hold myself together...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 39,
+   "glyphs": "0069 000b 001a 000e 0035 0015 001a 001b 001d 000f 0039 0020 0020",
+   "scriptHint": {
+    "voice": 93,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:40",
+   "original": "",
+   "text": "Ugh... I can still fight!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 40,
+   "glyphs": "001d 000e 001f 0021 001e 0020 0020 0027 0033 0034 0010",
+   "scriptHint": {
+    "voice": 94,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:41",
+   "original": "",
+   "text": "Sorry, Captain.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 41,
+   "glyphs": "0017 001c 0021 003c 000c 001f 0061 0062 0032",
+   "scriptHint": {
+    "voice": 95,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:42",
+   "original": "",
+   "text": "Captain, your back looks so big...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 42,
+   "glyphs": "0061 0062 0022 006b 006c 0020 0020/002e 000f 005f 0011 0048 001d 0046 006d 0021 0017 0020 0020",
+   "scriptHint": {
+    "voice": 96,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:43",
+   "original": "",
+   "text": "I'm glad you're safe, Captain...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 43,
+   "glyphs": "0061 0062 000b 0018 005a 0016 0049 0035 000e 0023 0020 0020",
+   "scriptHint": {
+    "voice": 595,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:44",
+   "original": "",
+   "text": "Captain... I'm so sorry...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 44,
+   "glyphs": "0061 0062 0020 0020 006e 001a 006f 0026 0015 0021 003c 000c 0020 0020",
+   "scriptHint": {
+    "voice": 98,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:45",
+   "original": "",
+   "text": "Just a little more... with you, Captain...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 45,
+   "glyphs": "005f 002f 004a 001a 0020 0020/0061 0062 002e 0070 0025 0020 0020",
+   "scriptHint": {
+    "voice": 99,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:46",
+   "original": "",
+   "text": "Impressive, Captain.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 46,
+   "glyphs": "0027 0015 0021 0017 003d 001f 0061 0062 0032",
+   "scriptHint": {
+    "voice": 100,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:47",
+   "original": "",
+   "text": "I'm glad you're here, Captain...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 47,
+   "glyphs": "0061 0062 000b/001c 000f 001d 001e 0013 000e 000f 0049 0035 000e 0023 0020 0020",
+   "scriptHint": {
+    "voice": 101,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:48",
+   "original": "",
+   "text": "Hmph! Is that all there is?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 48,
+   "glyphs": "005c 000c 000e 0010 0000 0038 0022 0051 0052 0020 0020 005b",
+   "scriptHint": {
+    "voice": 605,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:49",
+   "original": "",
+   "text": "Captain, what a splendid command!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 49,
+   "glyphs": "0061 0062 001f 0017 000d 0028 001a 001c 0071 0072 0016 0017 0010",
+   "scriptHint": {
+    "voice": 103,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:50",
+   "original": "",
+   "text": "Captain, you multiply my strength many times over.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 50,
+   "glyphs": "0061 0062 000b 001f 0069 0022 0073 004e/0074 0075 0025 005f 001a 000f 001d 0033 0021 0017 0032",
+   "scriptHint": {
+    "voice": 104,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:51",
+   "original": "",
+   "text": "Go for it, Captain!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 51,
+   "glyphs": "0027 000e 0029 0021 006d 0010 0000 0061 0062 0010",
+   "scriptHint": {
+    "voice": 120,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:52",
+   "original": "",
+   "text": "I've got your back, Captain.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 52,
+   "glyphs": "0026 0023 001c 000b 006a 001c 000f 0034 0076 001f 0061 0062 0032",
+   "scriptHint": {
+    "voice": 121,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:53",
+   "original": "",
+   "text": "Show us your fighting spirit, Captain!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 53,
+   "glyphs": "0061 0062 0022 0077 0078 004e 0046 003c 000f 001d 0033 0010",
+   "scriptHint": {
+    "voice": 122,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:54",
+   "original": "",
+   "text": "My turn, then!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 54,
+   "glyphs": "0026 0023 001c 0022 0079 001e 001b 0010",
+   "scriptHint": {
+    "voice": 123,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:55",
+   "original": "",
+   "text": "Watch me, Captain!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 55,
+   "glyphs": "007a 000f 001c 000f 001d 0033 0049 001b 000e 0010/0061 0062 0010",
+   "scriptHint": {
+    "voice": 124,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:56",
+   "original": "",
+   "text": "I'll take care of the whole lot!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 56,
+   "glyphs": "0021 002e 0024 000f 007b 007c 007a 0034 0076 0010",
+   "scriptHint": {
+    "voice": 125,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:57",
+   "original": "",
+   "text": "Keep 'em coming, bring it on!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 57,
+   "glyphs": "0021 001e 0021 001e 001f/007d 000c 007d 000c 0035 0035 000e 000f 0038 001c 000e 0010",
+   "scriptHint": {
+    "voice": 126,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:58",
+   "original": "",
+   "text": "Sorry about that, Captain.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 58,
+   "glyphs": "0017 0021 003d 0060 001b 001f 0061 0062 0032",
+   "scriptHint": {
+    "voice": 127,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:59",
+   "original": "",
+   "text": "Heh, being protected isn't so bad.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 59,
+   "glyphs": "007e 007e 000e 001f/0053 0028 0033 0034 000e 000f 0022 005f 007f 001d 001b 001c 001b 0032",
+   "scriptHint": {
+    "voice": 128,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:60",
+   "original": "",
+   "text": "Heh, that's not like you, Captain!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 60,
+   "glyphs": "007e 007e 000e 001f 0028 001a 001d 001b 001c 0076 0060 005b/0061 0062 0010",
+   "scriptHint": {
+    "voice": 596,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:61",
+   "original": "",
+   "text": "Damn it... not here of all places...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 61,
+   "glyphs": "0029 001d 001a 005d 002f 0020 0020/0038 000c 001b 002e 0038 005e 0016 0020 0020",
+   "scriptHint": {
+    "voice": 130,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:62",
+   "original": "",
+   "text": "Captain, do your best for me too!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 62,
+   "glyphs": "0061 0062 001f 0026 0023 001c 0022 0080 0021 0016/000b 000c 000d 000e 000f 001d 0033 0010",
+   "scriptHint": {
+    "voice": 131,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:63",
+   "original": "",
+   "text": "Now you're talking, Captain!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 63,
+   "glyphs": "0027 0034 0045 002a 003d 0060 0035 0010 0000 0061 0062 0010",
+   "scriptHint": {
+    "voice": 132,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:64",
+   "original": "",
+   "text": "Damn, you're good, Captain!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 64,
+   "glyphs": "0081 0033 0082 0033 0017 0034 0076 0010 0000 0061 0062 0010",
+   "scriptHint": {
+    "voice": 133,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:65",
+   "original": "",
+   "text": "That's about how it's done!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 65,
+   "glyphs": "0031 000e 002e 0038 000c 001b 005f 000c 001e 0076 0010",
+   "scriptHint": {
+    "voice": 134,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:66",
+   "original": "",
+   "text": "Heh-heh! How about that, Captain!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 66,
+   "glyphs": "007e 000e 007e 0083 000c 0010/007d 002f 001e 001c 0010 0061 0062 0010",
+   "scriptHint": {
+    "voice": 135,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:67",
+   "original": "",
+   "text": "Nobody can stop us now!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 67,
+   "glyphs": "0084 005f 0026 0023 001c 0023 0029 004e/0085 0024 0028 0033 003d 0060 0076 0010",
+   "scriptHint": {
+    "voice": 136,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:68",
+   "original": "",
+   "text": "Let's do our best, Big Brother.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 68,
+   "glyphs": "000b 000c 000d 005e 002f 003d 001f 003a 0086 0029 002a 000c 0032",
+   "scriptHint": {
+    "voice": 152,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:69",
+   "original": "",
+   "text": "Big Brother, go for it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 69,
+   "glyphs": "003a 0086 0029 002a 000c 001f 001c 000e 002c 0060 0083 0010",
+   "scriptHint": {
+    "voice": 153,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:70",
+   "original": "",
+   "text": "Big Brother... don't lose!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 70,
+   "glyphs": "003a 0086 0029 002a 000c 0020 0020 002b 002c 001b 001c 0016 0010",
+   "scriptHint": {
+    "voice": 154,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:71",
+   "original": "",
+   "text": "Iris, here I come!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 71,
+   "glyphs": "0087 0088 0089 008a 001f 001c 0048 0021 0083 0017 0010",
+   "scriptHint": {
+    "voice": 155,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:72",
+   "original": "",
+   "text": "Hehe, Iris will do her best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 72,
+   "glyphs": "006d 007e 007e 000e 001f/0087 0088 0089 008a 000b 000c 000d 0034 0049 0010",
+   "scriptHint": {
+    "voice": 156,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:73",
+   "original": "",
+   "text": "Iris has to do her best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 73,
+   "glyphs": "0087 0088 0089 008a 000b/000b 000c 000d 0028 001b 001d 0029 002a 0010",
+   "scriptHint": {
+    "voice": 604,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:74",
+   "original": "",
+   "text": "Iris... I can't go on...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 74,
+   "glyphs": "0087 0088 0089 008a 0020 0020 005f 002f 001e 0024 0020 0020",
+   "scriptHint": {
+    "voice": 158,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:75",
+   "original": "",
+   "text": "You came all this way for Iris!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 75,
+   "glyphs": "0087 0088 0089 008a 0022 0023 0024 0025/008b 000f 001d 0033 0023 000c 001e 0066 0083 0010",
+   "scriptHint": {
+    "voice": 159,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:76",
+   "original": "",
+   "text": "Big Brother, you're my white-horse prince!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 76,
+   "glyphs": "003a 0086 0029 002a 000c 0039 001f/008c 008d 0022 003a 002f 0045 0013 0021 001e 003d 0010",
+   "scriptHint": {
+    "voice": 160,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:77",
+   "original": "",
+   "text": "Big Brother... Iris has got your back.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 77,
+   "glyphs": "003a 0086 0029 002a 000c 0020 0020/0087 0088 0089 008a 000b 006a 001c 000f 0034 0035 0028 003d 0032",
+   "scriptHint": {
+    "voice": 597,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:78",
+   "original": "",
+   "text": "Oh... it stopped...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 78,
+   "glyphs": "0026 0020 0020 0085 0021 000e 0029 002a 000e 0023 0020 0020",
+   "scriptHint": {
+    "voice": 162,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:79",
+   "original": "",
+   "text": "Big Brother... sorry...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 79,
+   "glyphs": "003a 0086 0029 002a 000c 0020 0020/0030 0024 000c 003d 0020 0020",
+   "scriptHint": {
+    "voice": 163,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:80",
+   "original": "",
+   "text": "Yay, we did it, Big Brother!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 80,
+   "glyphs": "002d 0083 001c 001f 0027 000e 0023 003d 0010/003a 0086 0029 002a 000c 0010",
+   "scriptHint": {
+    "voice": 164,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:81",
+   "original": "",
+   "text": "Big Brother, wow, so amazing!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 81,
+   "glyphs": "003a 0086 0029 002a 000c 001f/0017 0030 001c 001f 0017 000e 0030 0083 001c 0010",
+   "scriptHint": {
+    "voice": 165,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:82",
+   "original": "",
+   "text": "Iris is amazing, right?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 82,
+   "glyphs": "0087 0088 0089 008a 001f 0017 0030 001c 0016 001a 005d 0010",
+   "scriptHint": {
+    "voice": 166,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:83",
+   "original": "",
+   "text": "Hey, hey! Praise me, praise me!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 83,
+   "glyphs": "003d 0060 001f 003d 0060 0010/0081 0024 000f 0081 0024 000f 0010",
+   "scriptHint": {
+    "voice": 167,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:84",
+   "original": "",
+   "text": "With Big Brother, Iris isn't scared of anything!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 84,
+   "glyphs": "003a 0086 0029 002a 000c 000b 001c 0033 000d 001f/0087 0088 0089 008a 001b 000c 0025 005f 008e 001d 001b 001c 0049 0010",
+   "scriptHint": {
+    "voice": 168,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:85",
+   "original": "",
+   "text": "Over to you, Ogami-san.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 85,
+   "glyphs": "0014 000c 001e 0016 001f 0011 0012 0039 000c 0032",
+   "scriptHint": {
+    "voice": 184,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:86",
+   "original": "",
+   "text": "We'll show 'em what we've got!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 86,
+   "glyphs": "008f 0090 0028 0022 0073 001f 0046 003c 0023 005e 002f 0016 0010",
+   "scriptHint": {
+    "voice": 185,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:87",
+   "original": "",
+   "text": "A-are you all right, Ogami-san?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 87,
+   "glyphs": "001e 001f 0011 0036 0037 0035 001c 001b 001f 0011 0012 0039 000c 0032",
+   "scriptHint": {
+    "voice": 186,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:88",
+   "original": "",
+   "text": "Right then, let's go for it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 88,
+   "glyphs": "0081 001b 001f 001c 000e 000f 007a 0049 0035 0010",
+   "scriptHint": {
+    "voice": 187,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:89",
+   "original": "",
+   "text": "Leave it to me, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 89,
+   "glyphs": "0011 0012 0039 000c 001f/008f 0090 0025 0021 0083 0035 001a 002e 0048 0010",
+   "scriptHint": {
+    "voice": 188,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:90",
+   "original": "",
+   "text": "I've gotta do my bit!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 90,
+   "glyphs": "008f 0090 000b 000b 000c 000d 0028 000c 002e 0010",
+   "scriptHint": {
+    "voice": 189,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:91",
+   "original": "",
+   "text": "Uh-oh... this is bad...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 91,
+   "glyphs": "0027 001f 0027 000d 001c 0016 0020 0020",
+   "scriptHint": {
+    "voice": 190,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:92",
+   "original": "",
+   "text": "Th-thanks, Ogami-san...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 92,
+   "glyphs": "003a 001f 003a 003a 0048 0025 001f/0011 0012 0039 000c 0020 0020",
+   "scriptHint": {
+    "voice": 191,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:93",
+   "original": "",
+   "text": "Keep that up and I'll... I'll...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 93,
+   "glyphs": "005f 002f 001f 0091 001b 001c 001b 0038 002e 0013 0033 0023 0028 001f/008f 0090 0020 0020",
+   "scriptHint": {
+    "voice": 192,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:94",
+   "original": "",
+   "text": "Without you, Ogami-san, I'd be in trouble.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 94,
+   "glyphs": "0011 0012 0039 000c 000b 003a 0028 000c 002e 001f/008f 0090 0020 0020 0038 0021 0034 000c 0027 0032",
+   "scriptHint": {
+    "voice": 598,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:95",
+   "original": "",
+   "text": "That's enough, have mercy...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 95,
+   "glyphs": "0091 0022 007e 000c 0016 001f 0092 0093 0027 0020 0020",
+   "scriptHint": {
+    "voice": 194,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:96",
+   "original": "",
+   "text": "Ogami-san, I'm sorry.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 96,
+   "glyphs": "0011 0012 0039 000c 001f 0017 000c 0021 007e 000c 0032",
+   "scriptHint": {
+    "voice": 195,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:97",
+   "original": "",
+   "text": "Keep it up, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 97,
+   "glyphs": "0011 0012 0039 000c 001f 0091 0022 0094 0095 0027 0010",
+   "scriptHint": {
+    "voice": 196,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:98",
+   "original": "",
+   "text": "Looking good, Ogami-san!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 98,
+   "glyphs": "006d 006d 0096 0045 0027 0016 0010 0000 0011 0012 0039 000c 0010",
+   "scriptHint": {
+    "voice": 197,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:99",
+   "original": "",
+   "text": "That's one down!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 99,
+   "glyphs": "001c 000e 0029 005d 0026 000b 0015 0027 0010",
+   "scriptHint": {
+    "voice": 198,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:100",
+   "original": "",
+   "text": "Ogami-san, we did it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 100,
+   "glyphs": "0011 0012 0039 000c 001f/0027 000e 0023 0016 001f 008f 0090 0010",
+   "scriptHint": {
+    "voice": 199,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:101",
+   "original": "",
+   "text": "With our powers combined, we're a thousand strong!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 101,
+   "glyphs": "008f 0090 0028 0022 0073 004e 0078 002d 003c 0033 000d 001f/0097 0098 0073 0027 0010",
+   "scriptHint": {
+    "voice": 200,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:102",
+   "original": "",
+   "text": "Ensign, let's see how you handle this!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 102,
+   "glyphs": "004a 004b 0013 000c 001f/003a 0057 0099 007a 009a 0046 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 216,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:103",
+   "original": "",
+   "text": "Let's finish this quickly and go home.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 103,
+   "glyphs": "009b 001d 009c 002d 0028 003c 000f 009d 0015 0021 001a 005d 0083 0032",
+   "scriptHint": {
+    "voice": 217,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:104",
+   "original": "",
+   "text": "Hey, this looks kinda dangerous!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 104,
+   "glyphs": "0029 005d 000e 002e 001f/009e 009f 0091 002f 000e 000f 00a0 00a1 00a2 0010",
+   "scriptHint": {
+    "voice": 218,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:105",
+   "original": "",
+   "text": "This is fun!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 105,
+   "glyphs": "0023 0022 001a 001c 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 219,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:106",
+   "original": "",
+   "text": "Keep your eyes on me!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 106,
+   "glyphs": "002d 0023 001a 004e 0046 000f 001c 000f 001d 001e 0013 0083 001c 0010",
+   "scriptHint": {
+    "voice": 220,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:107",
+   "original": "",
+   "text": "I'm doing this my way!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 107,
+   "glyphs": "0056 0057 0025 0027 0028 003c 000f 005f 0028 001c 0021 0083 0017 0010",
+   "scriptHint": {
+    "voice": 601,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:108",
+   "original": "",
+   "text": "I want a shower!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 108,
+   "glyphs": "00a3 00a4 00a5 0083 00a6 00a7 0023 001c 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 222,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:109",
+   "original": "",
+   "text": "Ha! Thanks, Ensign!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 109,
+   "glyphs": "0026 0039 000e 0010/004a 004b 0013 000c 001f 00a8 00a1 00a9 00aa 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 602,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:110",
+   "original": "",
+   "text": "Ensign, you don't have to push yourself...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 110,
+   "glyphs": "004a 004b 0013 000c 001f/0018 0019 001a 001b 001d 000f 001c 001c 0016 0083 0017 0020 0020",
+   "scriptHint": {
+    "voice": 224,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:111",
+   "original": "",
+   "text": "Honestly, what a useless man!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 111,
+   "glyphs": "0021 000e 0023 001d 001f/004f 0050 001b 00ab 00ac 00ad 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 599,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:112",
+   "original": "",
+   "text": "No more of this, please!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 112,
+   "glyphs": "0038 0033 00ae 00af 0039 00a0 00a1 00b0 00a1 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 226,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:113",
+   "original": "",
+   "text": "It's no use. Retreating... Captain...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 113,
+   "glyphs": "005f 002f 001e 0024 0016 0017 0032/00b1 00b2 001a 0021 0017 0020 0020 0061 0062 0020 0020",
+   "scriptHint": {
+    "voice": 227,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:114",
+   "original": "",
+   "text": "Looks like you're pretty good!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 114,
+   "glyphs": "001b 0035 001b 0035 0027 0034 000e 000f 00a0 00a1 00a2 0010",
+   "scriptHint": {
+    "voice": 228,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:115",
+   "original": "",
+   "text": "Ensign, you're super cool!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 115,
+   "glyphs": "004a 004b 0013 000c 001f/0029 005d 0083 0035 000e 0038 001c 001c 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 229,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:116",
+   "original": "",
+   "text": "Easy win!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 116,
+   "glyphs": "00b3 0056 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 230,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:117",
+   "original": "",
+   "text": "Heh! Give me a round of applause!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 117,
+   "glyphs": "002f 005c 000e 0010/00b4 0057 004e 001d 001e 0013 0083 001c 0010",
+   "scriptHint": {
+    "voice": 231,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:118",
+   "original": "",
+   "text": "This duo is the best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 118,
+   "glyphs": "0038 0022 00b5 00aa 00ab 0039 00b6 00b7 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 232,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:119",
+   "original": "",
+   "text": "...Moving out.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 119,
+   "glyphs": "0020 0020 00b8 0058 00b9 00ba 0032",
+   "scriptHint": {
+    "voice": 245,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:120",
+   "original": "",
+   "text": "Captain, be careful.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 120,
+   "glyphs": "0061 0062 001f 0077 004e 00bb 002c 000f 0032",
+   "scriptHint": {
+    "voice": 246,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:121",
+   "original": "",
+   "text": "...It's dangerous.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 121,
+   "glyphs": "0020 0020 00bc 00bd 001e 0049 0032",
+   "scriptHint": {
+    "voice": 247,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:122",
+   "original": "",
+   "text": "Here I go!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 122,
+   "glyphs": "001c 001d 0049 0010",
+   "scriptHint": {
+    "voice": 248,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:123",
+   "original": "",
+   "text": "Your orders, please.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 123,
+   "glyphs": "0071 00be 001f 0049 005e 001a 001d 0032",
+   "scriptHint": {
+    "voice": 249,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:124",
+   "original": "",
+   "text": "I'll take it down with my power...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 124,
+   "glyphs": "00bf 00c0 0022 0073 0016 0020 0020 007c 0017 0020 0020",
+   "scriptHint": {
+    "voice": 603,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:125",
+   "original": "",
+   "text": "The machine's badly damaged...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 125,
+   "glyphs": "00c1 0055 0022 00c2 00c3 000b 00c4 001a 001c 0020 0020",
+   "scriptHint": {
+    "voice": 251,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:126",
+   "original": "",
+   "text": "...Thank you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 126,
+   "glyphs": "0020 0020 0026 0015 000b 002e 002f 0032",
+   "scriptHint": {
+    "voice": 252,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:127",
+   "original": "",
+   "text": "Captain... hold on...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 127,
+   "glyphs": "0061 0062 0020 0020 001a 000e 0035 0015 0020 0020",
+   "scriptHint": {
+    "voice": 600,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:128",
+   "original": "",
+   "text": "Retreating for now...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 128,
+   "glyphs": "0040 00c5 001f 00b1 00b2 0020 0020",
+   "scriptHint": {
+    "voice": 254,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:129",
+   "original": "",
+   "text": "Captain, the rest is up to you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 129,
+   "glyphs": "0061 0062 001f/0026 002e 0039 0020 0020 0049 005e 001a 001d 0032",
+   "scriptHint": {
+    "voice": 255,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:130",
+   "original": "",
+   "text": "Target down, confirmed...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 130,
+   "glyphs": "00c6 00c7 001f 00c8 00c9 00ca 00cb 0020 0020",
+   "scriptHint": {
+    "voice": 256,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:131",
+   "original": "",
+   "text": "Not bad, Captain.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 131,
+   "glyphs": "0027 0034 003d 001f 0061 0062 0032",
+   "scriptHint": {
+    "voice": 257,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:132",
+   "original": "",
+   "text": "Target destroyed...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 132,
+   "glyphs": "00c6 00c7 00c8 00c9 0020 0020",
+   "scriptHint": {
+    "voice": 258,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:133",
+   "original": "",
+   "text": "Captain... your next orders?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 133,
+   "glyphs": "0061 0062 0020 0020/00cc 0022 0071 00be 004e 0020 0020",
+   "scriptHint": {
+    "voice": 259,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:134",
+   "original": "",
+   "text": "This is... our power!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 134,
+   "glyphs": "0038 0033 000b 0020 0020 00bf 00c0 0028 0022 0073 0020 0020 0010",
+   "scriptHint": {
+    "voice": 260,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:135",
+   "original": "",
+   "text": "Here we go!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 135,
+   "glyphs": "0091 00cd 0028 001f 001c 001d 0076 0010",
+   "scriptHint": {
+    "voice": 273,
+    "op102": null
+   },
+   "speaker": "Kongou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:136",
+   "original": "",
+   "text": "Come on, give me some fun.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 136,
+   "glyphs": "0013 0066 001f 00b3 001a 0021 003c 000f 001d 0033 0049 0032",
+   "scriptHint": {
+    "voice": 274,
+    "op102": null
+   },
+   "speaker": "Kongou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:137",
+   "original": "",
+   "text": "The real fight starts now!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 137,
+   "glyphs": "0056 002b 0039 0020 0020 0038 0033 0035 0028 001e 0076 0010",
+   "scriptHint": {
+    "voice": 275,
+    "op102": null
+   },
+   "speaker": "Kongou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:138",
+   "original": "",
+   "text": "Not bad at all!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 138,
+   "glyphs": "001b 0035 001b 0035 001f/0027 0034 0045 002a 003d 0060 0035 0010",
+   "scriptHint": {
+    "voice": 276,
+    "op102": null
+   },
+   "speaker": "Kongou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:139",
+   "original": "",
+   "text": "Heh, this is getting interesting...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 139,
+   "glyphs": "003a 005f 001a 0033 0060 0020 0020",
+   "scriptHint": {
+    "voice": 277,
+    "op102": null
+   },
+   "speaker": "Kongou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:140",
+   "original": "",
+   "text": "Are you all right, Suiko?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 140,
+   "glyphs": "0011 0036 0037 0035 001f 00ce 00cf 0032",
+   "scriptHint": {
+    "voice": 278,
+    "op102": null
+   },
+   "speaker": "Kongou",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:141",
+   "original": "",
+   "text": "I'll burn you up in style...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 141,
+   "glyphs": "00d0 00d1 0025 00d2 0027 001a 000f 0026 0043 0021 0017 0049 0020 0020",
+   "scriptHint": {
+    "voice": 287,
+    "op102": null
+   },
+   "speaker": "Kasha",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:142",
+   "original": "",
+   "text": "Brace yourself.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 142,
+   "glyphs": "0067 0068 001a 000f 001d 001e 0013 001c 0032",
+   "scriptHint": {
+    "voice": 288,
+    "op102": null
+   },
+   "speaker": "Kasha",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:143",
+   "original": "",
+   "text": "Ahahaha!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 143,
+   "glyphs": "0026 0039 0039 0039 0039 0039 0010",
+   "scriptHint": {
+    "voice": 289,
+    "op102": null
+   },
+   "speaker": "Kasha",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:144",
+   "original": "",
+   "text": "I'll burn you to ash!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 144,
+   "glyphs": "00d2 0027 001a 006a 001d 001a 000f 0027 0034 0010",
+   "scriptHint": {
+    "voice": 290,
+    "op102": null
+   },
+   "speaker": "Kasha",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:145",
+   "original": "",
+   "text": "T-trash...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 145,
+   "glyphs": "0030 0020 0020 00d3 00d4 000b 0020 0020",
+   "scriptHint": {
+    "voice": 291,
+    "op102": null
+   },
+   "speaker": "Kasha",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:146",
+   "original": "",
+   "text": "Let me show you my battle.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 146,
+   "glyphs": "0069 0022 00d5 001c 004e 0046 003c 000f 0026 0043 0034 0032",
+   "scriptHint": {
+    "voice": 300,
+    "op102": null
+   },
+   "speaker": "Suiko",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:147",
+   "original": "",
+   "text": "I'll be gentle with you.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 147,
+   "glyphs": "0027 0013 001a 001d 001a 000f 0026 0043 0034 002d 0032",
+   "scriptHint": {
+    "voice": 301,
+    "op102": null
+   },
+   "speaker": "Suiko",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:148",
+   "original": "",
+   "text": "Heh heh... I won't lose.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 148,
+   "glyphs": "005c 005c 005c 0020 0020/002b 002c 001b 001c 002d 0049 0032",
+   "scriptHint": {
+    "voice": 302,
+    "op102": null
+   },
+   "speaker": "Suiko",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:149",
+   "original": "",
+   "text": "You're good. As expected of the Assault Force...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 149,
+   "glyphs": "0027 0034 002d 003d 0032/0013 0017 000b 00d0 00c8 00d6 0020 0020",
+   "scriptHint": {
+    "voice": 303,
+    "op102": null
+   },
+   "speaker": "Suiko",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:150",
+   "original": "",
+   "text": "Ugh... I never expected this much...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 150,
+   "glyphs": "001d 000e 0020 0020/0038 0033 0081 007d 002e 0039 003d 0020 0020",
+   "scriptHint": {
+    "voice": 304,
+    "op102": null
+   },
+   "speaker": "Suiko",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:151",
+   "original": "",
+   "text": "Now, it's my turn.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 151,
+   "glyphs": "0013 0066 001f 00a5 00a3 0022 0079 0045 002a 001b 0032",
+   "scriptHint": {
+    "voice": 313,
+    "op102": null
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:152",
+   "original": "",
+   "text": "My calculations are flawless.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 152,
+   "glyphs": "00a5 00a3 0022 00d7 00d8 0025 00d9 0035 0015 0039 001b 001c 00da 0032",
+   "scriptHint": {
+    "voice": 314,
+    "op102": null
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:153",
+   "original": "",
+   "text": "It won't end like this...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 153,
+   "glyphs": "0038 001f 0038 0022 0021 0021 0016 0039/009c 002d 0028 00d9 00da 0020 0020",
+   "scriptHint": {
+    "voice": 315,
+    "op102": null
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:154",
+   "original": "",
+   "text": "This too is part of my calculations.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 154,
+   "glyphs": "0038 0033 005f 00d7 00d8 0022 002f 0029 0045 002a 0032",
+   "scriptHint": {
+    "voice": 316,
+    "op102": null
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:155",
+   "original": "",
+   "text": "Gah... this was not in my calculations...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 155,
+   "glyphs": "00d9 002f 000e 0020 0020/0038 0033 0039 00d7 00d8 00db 0045 002a 0020 0020",
+   "scriptHint": {
+    "voice": 317,
+    "op102": null
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:156",
+   "original": "",
+   "text": "I'll hunt you down!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 156,
+   "glyphs": "00dc 0015 002e 000e 000f 0027 0034 0010",
+   "scriptHint": {
+    "voice": 326,
+    "op102": null
+   },
+   "speaker": "Tsuchigumo",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:157",
+   "original": "",
+   "text": "I'll put you out of your misery now.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 157,
+   "glyphs": "003e 001f 00b3 0025 001a 000f 0027 0034 0035 0028 001b 0032",
+   "scriptHint": {
+    "voice": 327,
+    "op102": null
+   },
+   "speaker": "Tsuchigumo",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:158",
+   "original": "",
+   "text": "I'll crush you to death!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 158,
+   "glyphs": "00dd 001f 00dd 003d 0015 00de 001a 000f 0027 0034 0010",
+   "scriptHint": {
+    "voice": 328,
+    "op102": null
+   },
+   "speaker": "Tsuchigumo",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:159",
+   "original": "",
+   "text": "Don't think you've won...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 159,
+   "glyphs": "0056 000e 0023 002e 00df 002f 001b 0049 0020 0020",
+   "scriptHint": {
+    "voice": 329,
+    "op102": null
+   },
+   "speaker": "Tsuchigumo",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:160",
+   "original": "",
+   "text": "It's not over yet!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 160,
+   "glyphs": "0021 001e 001f 009c 002d 0015 0016 0039 001b 001c 00da 0010",
+   "scriptHint": {
+    "voice": 330,
+    "op102": null
+   },
+   "speaker": "Tsuchigumo",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:161",
+   "original": "",
+   "text": "I'll end this.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 161,
+   "glyphs": "009c 002d 0015 0025 001a 000f 0027 0034 0032",
+   "scriptHint": {
+    "voice": 339,
+    "op102": null
+   },
+   "speaker": "Tsuchigumo",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:162",
+   "original": "",
+   "text": "Here I come, Assault Force!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 162,
+   "glyphs": "001c 001d 00da 0010 00d0 00c8 00d6 000e 0010",
+   "scriptHint": {
+    "voice": 340,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:163",
+   "original": "",
+   "text": "Not yet, not yet!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 163,
+   "glyphs": "0021 001e 001f 0021 001e 001e 000e 0010",
+   "scriptHint": {
+    "voice": 341,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:164",
+   "original": "",
+   "text": "You've improved...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 164,
+   "glyphs": "00e0 004e 00af 0043 0023 001b 0020 0020",
+   "scriptHint": {
+    "voice": 342,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:165",
+   "original": "",
+   "text": "Gah... my revenge...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 165,
+   "glyphs": "00e1 000e 0020 0020/002d 0023 001a 0022 00e2 00e3 000b 0020 0020",
+   "scriptHint": {
+    "voice": 343,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:166",
+   "original": "",
+   "text": "I'll show no mercy...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 166,
+   "glyphs": "00e4 00e5 0039 003c 00d9 00da 0020 0020",
+   "scriptHint": {
+    "voice": 350,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:167",
+   "original": "",
+   "text": "Know your sins...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 167,
+   "glyphs": "003a 00e6 0023 0029 0022 00e7 004e 00e8 0033 0020 0020",
+   "scriptHint": {
+    "voice": 351,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:168",
+   "original": "",
+   "text": "War is always fleeting...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 168,
+   "glyphs": "00d5 001c 002e 0039 001c 006a 005f 0018 00e9 001e 0020 0020",
+   "scriptHint": {
+    "voice": 352,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:169",
+   "original": "",
+   "text": "Love is dead...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 169,
+   "glyphs": "00ea 0039 00eb 000c 001e 0020 0020",
+   "scriptHint": {
+    "voice": 353,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:170",
+   "original": "",
+   "text": "Gah... you're good...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 170,
+   "glyphs": "00d9 00ec 0020 0020 0027 0034 001b 0020 0020",
+   "scriptHint": {
+    "voice": 354,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:171",
+   "original": "",
+   "text": "Don't touch me!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 171,
+   "glyphs": "0069 0025 00ed 0033 0034 001b 0010",
+   "scriptHint": {
+    "voice": 363,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:172",
+   "original": "",
+   "text": "My grudge against the capital runs deeper than this...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 172,
+   "glyphs": "00ee 00ef 0022 00f0 007a 0039 001f/0038 0022 0051 0052 0016 0039 001b 001c 00da 0020 0020",
+   "scriptHint": {
+    "voice": 364,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:173",
+   "original": "",
+   "text": "The one who wins in the end is me!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 173,
+   "glyphs": "00b6 00f1 0025 0056 006a 0022 0039 0020 0020 0069 001e 0010",
+   "scriptHint": {
+    "voice": 365,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:174",
+   "original": "",
+   "text": "Just this much... gah!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 174,
+   "glyphs": "0038 0022 0051 0052 0016 0020 0020 00d9 002f 000e 0010",
+   "scriptHint": {
+    "voice": 366,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:175",
+   "original": "",
+   "text": "Don't get carried away... you hypocrite!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 175,
+   "glyphs": "00df 001c 00af 000b 0034 001b 0020 0020/00f2 00f3 00f4 0024 000e 0010",
+   "scriptHint": {
+    "voice": 367,
+    "op102": null
+   },
+   "speaker": "Aoi Satan",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "BTSFONT.BIN:176",
+   "original": "",
+   "text": "Japanese men are unreliable!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 176,
+   "glyphs": "003f 00f5 0022 00ab 00ac 00ad 001f/0014 0015 0025 001b 0028 001b 001c 0016 0083 0017 0010",
+   "scriptHint": {
+    "voice": 221,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:177",
+   "original": "",
+   "text": "Being protected by a Japanese man...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 177,
+   "glyphs": "003f 00f5 0022 00ab 00ac 00ad 0025 001f/0035 000d 000e 000f 005f 0028 002f 001b 000c 000f 0020 0020",
+   "scriptHint": {
+    "voice": 223,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "BTSFONT.BIN:178",
+   "original": "",
+   "text": "Only myself can I depend on...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/BTSFONT.BIN",
+   "record": 178,
+   "glyphs": "0014 0033 0034 0022 0039 00f6 0080 001e 002c 0020 0020",
+   "scriptHint": {
+    "voice": 250,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  }
+ ]
+}

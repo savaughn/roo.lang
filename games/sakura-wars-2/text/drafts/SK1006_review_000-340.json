@@ -1,0 +1,159 @@
+{
+ "file": "SAKURA1/SK1006.BIN",
+ "rows": [
+  {
+   "id": "SK1006.BIN:8",
+   "text": "At last... the day has come when the capital kneels at my feet...",
+   "speaker": "Kiou",
+   "note": "UNCERTAIN: speaker swapped with row 9 based on portrait codes 17/16.",
+   "reason": "speaker (code 17 = Kiou)"
+  },
+  {
+   "id": "SK1006.BIN:9",
+   "text": "This... the capital at Kyogoku's feet, yes...",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: speaker from portrait code.",
+   "reason": "speaker (code 16 = Kyogoku); wording"
+  },
+  {
+   "id": "SK1006.BIN:13",
+   "text": "During the Kouma War, the Army secretly recovered the bodies of the Kouma...",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: code 16 suggests Kyogoku, not Kiou.",
+   "reason": "speaker (code 16)"
+  },
+  {
+   "id": "SK1006.BIN:14",
+   "text": "Drained of spirit power and rebuilt as machines: the Army's ultimate weapon...",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: code 16 suggests Kyogoku, not Kiou.",
+   "reason": "speaker (code 16)"
+  },
+  {
+   "id": "SK1006.BIN:22",
+   "text": "Now is the time to activate the Hakkimon Fuuma-jin!",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK1006.BIN:48",
+   "text": "Breakfast at Sakura's house, huh...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1006.BIN:56",
+   "text": "Fufu, Ogami-san has fallen sound asleep again...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1006.BIN:81",
+   "text": "Sakura, I think you should make the miso soup a little lighter.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "wording/consistency with row 75"
+  },
+  {
+   "id": "SK1006.BIN:91",
+   "text": "Not at all.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "speaker (reply to Ogami's thanks, code 1); meaning"
+  },
+  {
+   "id": "SK1006.BIN:99",
+   "text": "No one outside the Shinguji clan is supposed to see it.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1006.BIN:104",
+   "text": "Today, Ogami Ichiro-san, captain of the Flower Division, came with me.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning (dropped name)"
+  },
+  {
+   "id": "SK1006.BIN:142",
+   "text": "Sakura, I'll teach you how to season the miso soup then.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "meaning (Wakana speaks for herself)"
+  },
+  {
+   "id": "SK1006.BIN:152",
+   "text": "Oh, Mr. Ogami. Are you alone?",
+   "speaker": "Miyata",
+   "note": "",
+   "reason": "voice (butler)"
+  },
+  {
+   "id": "SK1006.BIN:157",
+   "text": "Leave her alone.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1006.BIN:162",
+   "text": "Then, Mr. Ogami. Why not take a stroll in the garden after your meal?",
+   "speaker": "Miyata",
+   "note": "",
+   "reason": "voice (butler)"
+  },
+  {
+   "id": "SK1006.BIN:166",
+   "text": "Mr. Ogami. Why not take a stroll in the garden after your meal?",
+   "speaker": "Miyata",
+   "note": "",
+   "reason": "voice (butler)"
+  },
+  {
+   "id": "SK1006.BIN:184",
+   "text": "First he tricked me with a story that he was ill, then forced a marriage on me...",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1006.BIN:203",
+   "text": "M-Mr. Ogami! So you're here!",
+   "speaker": "Miyata",
+   "note": "",
+   "reason": "voice (butler)"
+  },
+  {
+   "id": "SK1006.BIN:211",
+   "text": "Wasn't it some oddly shaped machine?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker (code 0; Ogami asks about the machine)"
+  },
+  {
+   "id": "SK1006.BIN:214",
+   "text": "N-never! I would not make such a fuss over a mere alarm clock!",
+   "speaker": "Miyata",
+   "note": "",
+   "reason": "voice (butler)"
+  },
+  {
+   "id": "SK1006.BIN:262",
+   "text": "Off you go. And do come home again, won't you?",
+   "speaker": "Hinako",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1006.BIN:282",
+   "text": "But I ran... even from myself. So now... I'm rootless, adrift...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "meaning (根無し草)"
+  }
+ ]
+}

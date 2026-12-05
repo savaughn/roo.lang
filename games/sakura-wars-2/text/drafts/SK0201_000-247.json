@@ -1,0 +1,1493 @@
+{
+ "file": "SAKURA1/SK0201.BIN",
+ "rows": [
+  {
+   "id": "SK0201.BIN:0",
+   "text": "...Since the battle in Ginza last month, Manager Yoneda seems to be lost in thought.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:1",
+   "text": "When I ask why, he gives vague answers. What should I do...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:2",
+   "text": "Ah! A call on the communicator... Who could it be?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:3",
+   "text": "Oh, Ogami, there you are.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:4",
+   "text": "Manager! What is it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:5",
+   "text": "Ah, I want to talk about something. Come down to the underground command room?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:6",
+   "text": "Yes, understood.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:7",
+   "text": "Manager...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:8",
+   "text": "What could this be... Calling me on the communicator like this...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:9",
+   "text": "Alright, I'll go see.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:10",
+   "text": "Manager, are you in?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:11",
+   "text": "Oh, you made it, Ogami.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:12",
+   "text": "For now, take a look at this screen.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:13",
+   "text": "...T-this man!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:14",
+   "text": "M-Manager Yoneda! This man is...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:15",
+   "text": "That's right. The man who led the enemy that hit the theater last month...",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: OCR reads 裝 (likely a misread of 襲, 'attacked'); translated as attacked."
+  },
+  {
+   "id": "SK0201.BIN:16",
+   "text": "His name is Yamazaki Shinnosuke. An old comrade who fought alongside me.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:17",
+   "text": "The enemy that has appeared in this capital again... Just who are they?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:18",
+   "text": "And why Yamazaki came before us as an enemy... I've been thinking about it.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:19",
+   "text": "Anything you want to ask? I'll share my theories if you like.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:20",
+   "text": "Ask about the new enemy.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:21",
+   "text": "Ask about Yamazaki Shinnosuke.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:22",
+   "text": "Nothing in particular to ask.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:23",
+   "text": "Who exactly was that enemy that showed up the other day?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:24",
+   "text": "I don't know that myself. What kind of group it is, what they want...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:25",
+   "text": "But Yamazaki said it. That this capital is a cursed city...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:26",
+   "text": "And that masked man who killed Yamazaki in one blow...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:27",
+   "text": "I'd guess the new enemy is after this capital, Tokyo, too.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:28",
+   "text": "...Do you know anything about 'Yamazaki Shinnosuke'?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:29",
+   "text": "Yes, I know him.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:30",
+   "text": "Only his name...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:31",
+   "text": "No, I don't know him.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:32",
+   "text": "Yes, I know. He was your comrade in the Kouma War, right, Manager Yoneda?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:33",
+   "text": "...Yeah, that's right.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:34",
+   "text": "I know the name, but I don't know the details.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:35",
+   "text": "Then, I may have told you this before, but let's talk about Yamazaki.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:36",
+   "text": "No, I don't know him.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:37",
+   "text": "Well, no wonder you don't know him.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:38",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:39",
+   "text": "Well, it can't be helped. It's all ancient history now.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:40",
+   "text": "Fourteen years ago, the Imperial Army formed the Anti-Kouma Unit.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:41",
+   "text": "A combat unit to fight the capital's demons. Forerunner of the Assault Force.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:42",
+   "text": "And seven years ago... we fought a giant Kouma that appeared in Nihonbashi.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:43",
+   "text": "That's what they call the 'Kouma War.'",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:44",
+   "text": "And that Kouma War became the last battle for our Anti-Kouma Unit.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:45",
+   "text": "A photo from back then. Fujieda Ayame, of the Assault Force, is in it too.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:46",
+   "text": "Ayame kept working as the Assault Force's deputy commander after the war...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:47",
+   "text": "In the last great war, she gave her life for peace. She never came back.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:48",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:49",
+   "text": "Far right is Shinguji Kazuma, Sakura's father. He died after the Kouma War.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:50",
+   "text": "In the middle are me and Ayame. And the man on the far left is... Yamazaki.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:51",
+   "text": "Did you know? Yamazaki came up with the basic design for the spirit armor.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:52",
+   "text": "It wasn't just in battle... He was a true genius in every sense.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:53",
+   "text": "But after the Kouma War, Yamazaki vanished...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:54",
+   "text": "What happened to him after that... I don't know.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:55",
+   "text": "I never imagined we'd meet again like that, and end up parting ways this way...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:56",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:57",
+   "text": "Kazuma... Ayame... and even Yamazaki... have all passed on from this world.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:58",
+   "text": "In the end, I'm the only one left.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:59",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:60",
+   "text": "Nothing's more pitiful than a soldier who got the timing of his death wrong.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:61",
+   "text": "Manager Yoneda...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:62",
+   "text": "What are you talking about!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:63",
+   "text": "Come on, cheer up.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:64",
+   "text": "That's pathetic, you know.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:65",
+   "text": "What are you talking about! You're not alone, Manager Yoneda.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:66",
+   "text": "What did you say?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:67",
+   "text": "You've got us, the Flower Division, right behind you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:68",
+   "text": "Before I came back, I got separated from my Flower Division comrades.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:69",
+   "text": "But because we're alive, I was able to reunite with everyone and share the joy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:70",
+   "text": "Ogami...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:71",
+   "text": "Surviving is no shame.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:72",
+   "text": "So don't go calling yourself a survivor who should have died.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:73",
+   "text": "...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:74",
+   "text": "Ha ha ha! You idiot, I was joking. Don't take it so seriously.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:75",
+   "text": "...Yes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:76",
+   "text": "Come on, cheer up. Getting so down doesn't suit you, Manager.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:77",
+   "text": "What... Doesn't suit me?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:78",
+   "text": "That's right. You're most like yourself drinking and laughing heartily.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:79",
+   "text": "If you get down, the Flower Division gets worried and down too, you know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:80",
+   "text": "...Ha ha. You're right... Things got gloomy, didn't they?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:81",
+   "text": "But, Ogami. So I'm only the sort who drinks and laughs, huh?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:82",
+   "text": "Huh?! N-no, I didn't mean it like that... Um...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:83",
+   "text": "Well, never mind. Let's just leave it at that.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:84",
+   "text": "Yeah, you really are pathetic.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:85",
+   "text": "...What?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:86",
+   "text": "You taught me the way forward opens if you never show weakness.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:87",
+   "text": "And now you're the one showing weakness?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:88",
+   "text": "...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:89",
+   "text": "Ha ha ha! You idiot, I was joking. Don't take it so seriously.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:90",
+   "text": "...Yes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:91",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:92",
+   "text": "Hey, what's wrong, Ogami? Quit making that gloomy face.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:93",
+   "text": "N-no...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:94",
+   "text": "Ha ha ha, don't worry about it.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:95",
+   "text": "If you, the captain, make a face like that, it'll hurt the men's morale.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:96",
+   "text": "...Manager.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:97",
+   "text": "There's still plenty you have to do, you know.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:98",
+   "text": "I'll keep working you to the bone from here on, so be ready.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:99",
+   "text": "Y-yes!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:100",
+   "text": "...I'm staying here a while. You go get the new recruit's welcome party ready.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:101",
+   "text": "Huh? Another new recruit is coming?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:102",
+   "text": "That's right. One new member is being assigned here as of noon today. Now get moving!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:103",
+   "text": "Y-yes! Excuse me!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:104",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:105",
+   "text": "Don't go calling yourself a survivor who should have died... huh.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:106",
+   "text": "Getting lectured by him... Heh, looks like he got one over on me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:107",
+   "text": "Ogami-san. Just as you asked, I've gathered Iris and Orihime too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:108",
+   "text": "Big Brother. What did you want to talk about?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:109",
+   "text": "Yeah. Actually, I just heard from the Manager...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:110",
+   "text": "Another new member is joining the Flower Division.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:111",
+   "text": "Eh, really? Hey, hey, what kind of person is coming?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:112",
+   "text": "Hmm... I don't know the details either.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:113",
+   "text": "Then let's throw another big welcome party!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:114",
+   "text": "I think we just had one a while ago~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:115",
+   "text": "Oh, come on, let's do it! Iris loves parties!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:116",
+   "text": "Yeah...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:117",
+   "text": "Alright, let's do it!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:118",
+   "text": "We already did one, didn't we?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:119",
+   "text": "Alright, let's do it!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:120",
+   "text": "We already did one, didn't we?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:121",
+   "text": "I hope it's a cute girl.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:122",
+   "text": "Alright, let's do it! Besides, I got a welcome party myself the other day.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:123",
+   "text": "Yes! That's what the Flower Division is all about, right?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:124",
+   "text": "I knew Big Brother was kind!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no speaker code; speaker inferred as Iris from content."
+  },
+  {
+   "id": "SK0201.BIN:125",
+   "text": "We already did one, didn't we? Do we really need to keep doing it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:126",
+   "text": "But that was Orihime's and Ogami-san's welcome party, wasn't it!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no speaker code; speaker inferred as Sakura from content."
+  },
+  {
+   "id": "SK0201.BIN:127",
+   "text": "Come on, Big Brother, let's do it. The new person would feel bad!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no speaker code; speaker inferred as Iris from content."
+  },
+  {
+   "id": "SK0201.BIN:128",
+   "text": "Y-yeah, alright.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:129",
+   "text": "A new member... I hope it's a cute girl.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no speaker code; speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0201.BIN:130",
+   "text": "Here you go again, Ogami-san. You said that when Orihime joined, too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:131",
+   "text": "Huh?! You remember that?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:132",
+   "text": "Of course I do. Hmph, I don't care anymore!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no speaker code; speaker inferred as Sakura from content."
+  },
+  {
+   "id": "SK0201.BIN:133",
+   "text": "Ogami-san's been in awfully high spirits lately!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:134",
+   "text": "Ugh... Japanese men really are so flighty and weak, huh!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: no speaker code; speaker inferred as Orihime from content."
+  },
+  {
+   "id": "SK0201.BIN:135",
+   "text": "...Ogami-san, do you only think about things like that?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:136",
+   "text": "N-no, that's... I was only joking.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:137",
+   "text": "Look at him flustered... Looks like I hit the mark~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:138",
+   "text": "Hey, hey! If we don't hurry, the new person's going to come!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:139",
+   "text": "R-right. Alright, let's all get ready together.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:140",
+   "text": "Hmm...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:141",
+   "text": "Let's do it, Big Brother! They're a new friend, so we have to throw them a party!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:142",
+   "text": "Yeah... Alright, let's do it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:143",
+   "text": "Yes. Let's make it a fun welcome party.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:144",
+   "text": "...It would have been nice if the whole Flower Division could be here.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:145",
+   "text": "(Right... some members aren't at the theater, like Maria...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:146",
+   "text": "(Maybe I'll go back to the captain's office later and try the Kinematron.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:147",
+   "text": "Hey, Big Brother. What time does the welcome party start?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:148",
+   "text": "According to the Manager, the new member will arrive around noon.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:149",
+   "text": "It's eleven now... so about an hour left. Let's hurry and get ready.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:150",
+   "text": "Then let's split up and get everything ready.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:151",
+   "text": "This dressing room, same as before, will do for the place...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:152",
+   "text": "Ogami-san, would you mind helping someone?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:153",
+   "text": "Alright, got it. Now, who should I help...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:154",
+   "text": "I'll help Sakura.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:155",
+   "text": "I'll help Orihime.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:156",
+   "text": "I'll help Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker Ogami."
+  },
+  {
+   "id": "SK0201.BIN:157",
+   "text": "I'll help Sakura.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:158",
+   "text": "Really? Thank you so much!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:159",
+   "text": "Then I'll clean the dressing room, so would you mind...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:160",
+   "text": "Could you go and call Tsubaki, Yuri, and Kasumi?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:161",
+   "text": "I think Yuri and the others are in the office, and Tsubaki's at the shop.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:162",
+   "text": "Got it. I'll go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:163",
+   "text": "...Hey, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:164",
+   "text": "...Hm? What is it, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:165",
+   "text": "Iris wants to go with Big Brother too...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:166",
+   "text": "Huh... I don't mind, though...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:167",
+   "text": "Yay! So it's settled!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:168",
+   "text": "Iris will get ready with Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:169",
+   "text": "Fine, I suppose. Then you two go call Tsubaki and the others.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:170",
+   "text": "Iris. Don't give Ogami-san any trouble.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:171",
+   "text": "I'll be fine! Iris will do her best with Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:172",
+   "text": "...What's so great about Japanese men, anyway? Unbelievable~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:173",
+   "text": "A-anyway, let's get ready for the welcome party. Everyone, do your best!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:174",
+   "text": "Well... I think I'll help Orihime.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:175",
+   "text": "No thanks! I don't need any help from the Ensign!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:176",
+   "text": "R-really? Well, don't say it like that...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:177",
+   "text": "You're so pushy. Please stop with the unwanted meddling!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:178",
+   "text": "Hmm... I wasn't trying to meddle, though...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:179",
+   "text": "Hey, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:180",
+   "text": "...Hm? What is it, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:181",
+   "text": "Big Brother, let's get ready together with Iris.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:182",
+   "text": "Hmm... What should I do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:183",
+   "text": "Come on, please? Please, Big Brother. Let's do it together!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:184",
+   "text": "...If you're going to beg like that, I have no choice. Alright, I'll help.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:185",
+   "text": "Yay! It's settled!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:186",
+   "text": "...Then, Ogami-san, please bring the plates from the kitchen with Iris.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:187",
+   "text": "The venue is this dressing room, so please bring them here. Sorry for the trouble.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:188",
+   "text": "Got it. So I just bring the plates here from the kitchen?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:189",
+   "text": "Yay, yay! I'm with Big Brother! I'm so happy!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:190",
+   "text": "...What's so great about Japanese men, anyway? Unbelievable~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:191",
+   "text": "A-anyway, let's get ready for the welcome party. Everyone, do your best!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:192",
+   "text": "Well... I think I'll help Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:193",
+   "text": "Yay, thanks! Let's do our best, Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:194",
+   "text": "...Then, Ogami-san, please bring the plates from the kitchen with Iris.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:195",
+   "text": "The venue is this dressing room, so please bring them here. Sorry for the trouble.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:196",
+   "text": "Got it. So I just bring the plates from the kitchen to the dressing room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:197",
+   "text": "Hey, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:198",
+   "text": "...Hm? What is it, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:199",
+   "text": "Hehe. Let's do our best together, Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:200",
+   "text": "Yeah, that's right. Let's do our best, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:201",
+   "text": "Yeah! Because I'm with Big Brother, Iris will do her best!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:202",
+   "text": "...What's so great about Japanese men, anyway? Unbelievable~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:203",
+   "text": "A-anyway, let's get ready for the welcome party. Everyone, do your best!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:204",
+   "text": "One of the Majinki: the Jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:205",
+   "text": "Spirit sword Arataka. A secret sword of the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:206",
+   "text": "Divine sword Shirahatori. A Fujieda family secret sword, entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:207",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:208",
+   "text": "Divine sword Metsukyaku. A secret sword entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: romanized name Metsukyaku is my guess from 滅却."
+  },
+  {
+   "id": "SK0201.BIN:209",
+   "text": "Ogami's Imperial Theater uniform. Good for summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:210",
+   "text": "Lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:211",
+   "text": "Flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:212",
+   "text": "Plates for the welcome party. Sakura asked for them to be brought.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:213",
+   "text": "Sakura photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:214",
+   "text": "Sakura photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:215",
+   "text": "Sumire photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:216",
+   "text": "Sumire photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:217",
+   "text": "Maria photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:218",
+   "text": "Maria photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:219",
+   "text": "Kanna photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:220",
+   "text": "Kanna photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:221",
+   "text": "Iris photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:222",
+   "text": "Iris photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:223",
+   "text": "Kohran photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:224",
+   "text": "Kohran photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:225",
+   "text": "Orihime photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:226",
+   "text": "Orihime photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:227",
+   "text": "Reni photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:228",
+   "text": "Reni photo. New Year's-only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:229",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:230",
+   "text": "Vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:231",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:232",
+   "text": "Kinematron. Kohran's invention: a video communicator to see faces.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:233",
+   "text": "One of the Majinki, the sword. Recovered from the Oni King.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:234",
+   "text": "One of the Majinki, the mirror. Recovered from the Oni King.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:235",
+   "text": "Kinematron fragment. An inn child apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:236",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:237",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:238",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:239",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:240",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:241",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:242",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:243",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:244",
+   "text": "Scarf from Sakura. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:245",
+   "text": "Scarf from Sakura. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:246",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0201.BIN:247",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: glyph-table row of punctuation marks, not dialogue; placeholder text."
+  }
+ ]
+}

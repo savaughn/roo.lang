@@ -1,0 +1,1559 @@
+{
+ "file": "SAKURA1/SK0502.BIN",
+ "rows": [
+  {
+   "id": "SK0502.BIN:0",
+   "text": "Anyway, looks like we got off safely.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:1",
+   "text": "Yes. It's only a few hours to Atami, I hear.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:2",
+   "text": "Is that so? Then let's enjoy the bus trip at an easy pace.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:3",
+   "text": "Hey, hey, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:4",
+   "text": "...Hm? What is it, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:5",
+   "text": "We were playing cards in the back with Sakura and the others.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:6",
+   "text": "If you want, Big Brother and Maria could play too.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:7",
+   "text": "Oh, me too? So what were you playing?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:8",
+   "text": "We were playing Daifugou. You and Maria look like good players.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:9",
+   "text": "Hey, hey, Big Brother! Come play with us!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:10",
+   "text": "Okay, let's play!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:11",
+   "text": "Teach me the rules.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:12",
+   "text": "I'll pass.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:13",
+   "text": "Alright, I'll join. It's a good way to kill time until Atami.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:14",
+   "text": "Really? I'm glad I invited you, Ogami-san.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:15",
+   "text": "Alright! Iris won't lose!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:16",
+   "text": "If I'm playing, I'll give it everything.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:17",
+   "text": "Then let the game begin!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:18",
+   "text": "Daifugou, huh... Teach me the rules.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:19",
+   "text": "Sure. I'll explain it simply for you.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:20",
+   "text": "Since we're here... Captain, shall we play?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:21",
+   "text": "Yes, good. After the rules, let's all give it a try!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:22",
+   "text": "Hmm... I'll pass. I want to get some sleep before Atami.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:23",
+   "text": "Aww... So disappointing...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:24",
+   "text": "It can't be helped, Iris. Ogami-san is tired too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:25",
+   "text": "Then let's play Old Maid with Saki and the others. Right, Iris?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:26",
+   "text": "...Yeah.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:27",
+   "text": "Sorry, Ogami-san. Please rest well.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:28",
+   "text": "Ahh... Now that I turned down the game, I'm actually getting sleepy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:29",
+   "text": "It'll be a while before we arrive... Guess I'll nap a little.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:30",
+   "text": "...Captain. Wake up, Captain.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:31",
+   "text": "Mm... mmm...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:32",
+   "text": "Ahh... I slept well.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:33",
+   "text": "Hmm... what should I do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:34",
+   "text": "Big Brother, let's play! Come on, pretty please?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:35",
+   "text": "Iris. Ogami-san seems tired, so let's do it another time.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:36",
+   "text": "Let's play Old Maid with Saki and the others. Right, Iris?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:37",
+   "text": "Aww, no fun...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:38",
+   "text": "Sorry, Ogami-san. Please rest well.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:39",
+   "text": "Ahh... Now that I turned down the game, I'm actually getting sleepy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:40",
+   "text": "It'll be a while before we arrive... Guess I'll nap a little.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:41",
+   "text": "...Captain. Wake up, Captain.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:42",
+   "text": "Mm... mmm...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:43",
+   "text": "Ahh... I slept well.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:44",
+   "text": "Impressive, Ogami-san. You're good at cards, too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:45",
+   "text": "Really, really! Big Brother, you're so strong!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:46",
+   "text": "Of course, you're strong at games that take brains.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:47",
+   "text": "Ha ha... thanks.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:48",
+   "text": "Ogami-san, you did alright.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:49",
+   "text": "Well, that's about what you'd expect.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:50",
+   "text": "Still, it was a good way to pass the time.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:51",
+   "text": "Ahh, that was fun! Big Brother, let's play again!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:52",
+   "text": "Ogami-san... that's too bad.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:53",
+   "text": "Hmm... too bad.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:54",
+   "text": "Big Brother, cheer up.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:55",
+   "text": "Winning is a matter of luck, after all...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:56",
+   "text": "...Yeah. Thanks, everyone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:57",
+   "text": "Hey, Captain! The bus should reach Atami soon.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:58",
+   "text": "Oh... I didn't notice how much time has passed.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:59",
+   "text": "We should be seeing the sea any moment now, you know.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:60",
+   "text": "Here we are... Alright, we've arrived!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:61",
+   "text": "'Kenryokuen,' huh... It's a building with real history.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:62",
+   "text": "Ken... roku... en?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:63",
+   "text": "Apparently it's a respectable inn that's been around since the Edo period.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:64",
+   "text": "We're the only guests tonight, so we should be able to relax, ne.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:65",
+   "text": "It's so quiet and nice... We can really relax here.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:66",
+   "text": "Hey, everyone! How about we go see the sea right away?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:67",
+   "text": "From the bus, it looks close by... Hey, Captain, that's fine, right?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:68",
+   "text": "Then let's go take a look.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:69",
+   "text": "I'd like to take a breather...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:70",
+   "text": "Yeah... then let's go take a look.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:71",
+   "text": "That's what I like to hear! Then let's head out right away!",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: no voice or portrait code; speaker inferred from content."
+  },
+  {
+   "id": "SK0502.BIN:72",
+   "text": "Hmm... we just got here, I'd like to take a breather...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:73",
+   "text": "Come on, Captain... what a slacker.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:74",
+   "text": "Ogami-san. Since we're here, let's go check it out.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:75",
+   "text": "A short walk and a deep breath of sea air will help you feel better, I'm sure.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:76",
+   "text": "That's right, Big Brother! Let's go see the sea!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:77",
+   "text": "If everyone's that insistent... I guess we'll go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:78",
+   "text": "Hmm... what should I do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:79",
+   "text": "Come on, Captain. We still have time before dinner.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:80",
+   "text": "If we take a walk, we'll work up an appetite and get back right on time.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:81",
+   "text": "That's right, Big Brother! Let's go see the sea!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:82",
+   "text": "...Yeah. Then let's go take a look.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:83",
+   "text": "Well then, let's leave our bags at the inn and go see the sea, shall we?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:84",
+   "text": "The sea... I'm looking forward to it.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:85",
+   "text": "Oh, I see... Maria was born in Russia, so the sea must be rare for you.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:86",
+   "text": "Yes. In cold Russia, swimming in the sea is hard to imagine.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:87",
+   "text": "Heh! Then we really have to go now.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:88",
+   "text": "Alright! Flower Division, off to the sea!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:89",
+   "text": "Yahoo! The sea!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:90",
+   "text": "Wow... What a beautiful sea!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:91",
+   "text": "Starting tomorrow, we'll have lots and lots of fun at the sea!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:92",
+   "text": "There's all sorts of things to do at the sea, but what'll you do, Ogami-san?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:93",
+   "text": "I'll swim nonstop, of course.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:94",
+   "text": "Guess I'll sunbathe on the beach, then.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:95",
+   "text": "Maybe smashing a watermelon?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:96",
+   "text": "Of course I'll swim nonstop. I did come from the navy, after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:97",
+   "text": "Hey, Captain! That looks cool.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: no voice or portrait code; speaker inferred from content."
+  },
+  {
+   "id": "SK0502.BIN:98",
+   "text": "That's impressive, Ogami-san. Please teach me to swim well, too.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: no voice or portrait code; speaker inferred from casual speech (Kasumi, Yuri or Tsubaki)."
+  },
+  {
+   "id": "SK0502.BIN:99",
+   "text": "Ha ha, sure. If it's me, I'd be glad to.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:100",
+   "text": "Guess I'll sunbathe on the beach, then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:101",
+   "text": "Huh... Ensign, you have quite a European taste~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:102",
+   "text": "On a European vacation, sunbathing on a private beach is the norm~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:103",
+   "text": "I'd rather take a swim, then relax gracefully on the shore.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:104",
+   "text": "Though I'd be careful not to get sunburned, of course.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:105",
+   "text": "I see... That's so like you, Sumire.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:106",
+   "text": "Maybe we'll smash watermelons together, for some fun?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:107",
+   "text": "Yeah! Iris wants to smash watermelons too!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:108",
+   "text": "I'd rather do that, honestly. Everyone can get rowdy together.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:109",
+   "text": "Then, when we all go swimming, let's smash a watermelon.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:110",
+   "text": "Sounds good! Then I'll get the watermelon ready.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:111",
+   "text": "Hee hee! Yay, can't wait!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:112",
+   "text": "What's wrong, Ogami-san?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:113",
+   "text": "Oh... sorry, sorry. I just zoned out...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:114",
+   "text": "Ha ha! Pull yourself together, Ogami-san.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:115",
+   "text": "Well, staring at the sea without thinking isn't so bad, either.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:116",
+   "text": "Well... shall we head back to the inn?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:117",
+   "text": "Yeah! Then let's go back to the inn and eat, eat!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:118",
+   "text": "Sea this, food that... How simple-minded can you be?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:119",
+   "text": "What was that?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:120",
+   "text": "Ohoho! Over here, ogre!",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:121",
+   "text": "That's it, I'm mad now! Get back here!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:122",
+   "text": "Honestly... those two are the same as ever.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:123",
+   "text": "Well, let's head back too.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:124",
+   "text": "Yeah. Reni, let's go together!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:125",
+   "text": "...Mm.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:126",
+   "text": "I just want to hurry back and take a shower~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:127",
+   "text": "Hee hee, Orihime. You mean the hot spring, not a shower, right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:128",
+   "text": "Well then, let's go. Ogami-san, we'll head on ahead.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:129",
+   "text": "Right. I'll be along soon.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:130",
+   "text": "The sea... It brings back memories of my days in the navy...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:131",
+   "text": "...Yo, Ogami!",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:132",
+   "text": "...W-who's that?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:133",
+   "text": "K-Kayama?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:134",
+   "text": "Man, Ogami... the real sea is nice, huh...",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:135",
+   "text": "To be looking at the sea with you like this... I'm happy, you know...",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:136",
+   "text": "Yeah, the sea is nice.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:137",
+   "text": "...Why are you here?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:138",
+   "text": "Yeah, the sea really is nice...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:139",
+   "text": "Mm.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:140",
+   "text": "...Why are you here?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:141",
+   "text": "Ogami... does a man need a reason to come see the sea?",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:142",
+   "text": "Hmm... I think he does, somehow...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:143",
+   "text": "...",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: silent line; speaker inferred from the exchange."
+  },
+  {
+   "id": "SK0502.BIN:144",
+   "text": "...That's fine, Ogami. Standing before the sea, we don't need extra words.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:145",
+   "text": "You and I are here, and the sea is here... That alone is enough.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:146",
+   "text": "Uh... right...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:147",
+   "text": "A man must hold himself with a heart as wide and big as the sea.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:148",
+   "text": "And you must have a broad view, one that takes in this vast sea.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:149",
+   "text": "Don't end up like the frog in the well who knows nothing of the great sea.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:150",
+   "text": "I get what you're saying, but... what's with you, anyway?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:151",
+   "text": "Ha ha ha! Well, I must be going.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:152",
+   "text": "Adios, Ogami! See you again!",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:153",
+   "text": "Kayama... what on earth was that guy?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:154",
+   "text": "Itadakimaaasu!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:155",
+   "text": "Alright, dig in! Ora ora!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:156",
+   "text": "Kanna, if you don't eat calmly, you'll choke.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:157",
+   "text": "Ngh... gurk!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:158",
+   "text": "See? Didn't I tell you so!",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:159",
+   "text": "Ha ha... Kanna, the food isn't going anywhere, you know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:160",
+   "text": "This fish... it's raw~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:161",
+   "text": "Orihime, this is called 'sashimi.'",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:162",
+   "text": "Sashimi? How do you eat it~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:163",
+   "text": "Just eat it as is.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:164",
+   "text": "Use soy sauce and wasabi.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:165",
+   "text": "It's for display, you can't eat it.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:166",
+   "text": "Just eat it as is.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:167",
+   "text": "Use soy sauce and wasabi.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:168",
+   "text": "If you don't want it, give it to me.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:169",
+   "text": "Orihime, you just eat the sashimi as it is.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:170",
+   "text": "...Really~? Then... I'll try it.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:171",
+   "text": "...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:172",
+   "text": "...It doesn't taste like anything~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:173",
+   "text": "Orihime, you dip it in this soy sauce. That's how you eat it, and it's delicious.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:174",
+   "text": "Oh, so there was a sauce you're supposed to put on it~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:175",
+   "text": "...Ensign. You really tricked me, didn't you~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:176",
+   "text": "W-well... to taste sashimi's pure flavor, eat it plain...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:177",
+   "text": "I don't want to hear excuses~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:178",
+   "text": "Put a little wasabi on it, then dip it in this soy sauce and eat it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:179",
+   "text": "Hmm... well then, I'll try it.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:180",
+   "text": "...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:181",
+   "text": "Ugh... S-something stings my nose!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:182",
+   "text": "Ha ha, that's wasabi. It's sharp, but tasty, right?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:183",
+   "text": "...Phew. What a kick. Tears are coming out~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:184",
+   "text": "...Still, it's a fresh taste you won't find in Europe. I like it~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:185",
+   "text": "It's for display, you can't eat it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:186",
+   "text": "Is that right~? But Kohran looks like she's enjoying it...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:187",
+   "text": "Ogami-san, you can't go teasing Orihime like that.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:188",
+   "text": "Orihime, you dip it in this soy sauce. That's how you eat it, and it's delicious.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:189",
+   "text": "...Ensign. You really tricked me, didn't you~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:190",
+   "text": "S-sorry, sorry. I was only joking.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:191",
+   "text": "If you don't want it, give it to me. I love sashimi, you know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:192",
+   "text": "Oh, I do want it~! I'm not giving anything to a Japanese man!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:193",
+   "text": "I-I see...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:194",
+   "text": "Big Brother, want some of Iris's sashimi?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:195",
+   "text": "Huh? Are you sure, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:196",
+   "text": "Honestly... Mooching off a little kid. You're the worst~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:197",
+   "text": "Now, now, Orihime, don't pick on Ogami-san so much.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:198",
+   "text": "Orihime, you dip sashimi in soy sauce after adding wasabi.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from polite speech; portrait code does not match."
+  },
+  {
+   "id": "SK0502.BIN:199",
+   "text": "Hmm... well then, I'll try it.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:200",
+   "text": "...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:201",
+   "text": "Ugh... S-something stings my nose!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:202",
+   "text": "So the wasabi got you, huh? I was surprised too, the first time.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:203",
+   "text": "But once you're used to it, that sharp feeling is irresistible.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:204",
+   "text": "...Phew. What a kick. Tears are coming out~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:205",
+   "text": "...Still, it's a fresh taste you won't find in Europe. I like it~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:206",
+   "text": "Hee hee... Reni seems totally fine with wasabi, too, ne.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred from the ne ending shared with Saki's lines; portrait code does not match."
+  },
+  {
+   "id": "SK0502.BIN:207",
+   "text": "Wasabi... a perennial of the mustard family. Its root contains a pungent compound.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:208",
+   "text": "...As long as it's nutritious, taste doesn't matter.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:209",
+   "text": "Reni... you're as unchanged as ever.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:210",
+   "text": "Hey, seconds, please!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:211",
+   "text": "Hee hee... those two are at it again, too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:212",
+   "text": "Ha ha ha ha...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:213",
+   "text": "Ahh, that was delicious! Iris is full.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:214",
+   "text": "Heh! They say you should stop at eighty percent, so I'll quit here.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:215",
+   "text": "Honestly... three whole tubs of rice? She can't be human.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:216",
+   "text": "By the way... where's the bedroom~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:217",
+   "text": "Orihime, at an inn we all lay futons out in this one room.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:218",
+   "text": "Eh? Everyone, including the Ensign~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:219",
+   "text": "Of course not! I'm staying in a separate room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:220",
+   "text": "Oh, what's the harm? Let's all sleep together. ...Right, Ogami-san?",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:221",
+   "text": "Then I'll take you up on that offer...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:222",
+   "text": "No, that wouldn't be right.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:223",
+   "text": "Then I'll take you up on that offer...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:224",
+   "text": "O-Ogami-san! What are you saying?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:225",
+   "text": "Saki... please stop joking.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:226",
+   "text": "Sleeping in the same room as a Japanese man? No way~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:227",
+   "text": "I-I see... What a shame.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:228",
+   "text": "No, that's not right. Even as captain, there are limits.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:229",
+   "text": "Oh, really... What a shame.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:230",
+   "text": "But a principled man like Ogami-san is wonderful too, ne.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:231",
+   "text": "Uh... right...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:232",
+   "text": "(A room with everyone, huh...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:233",
+   "text": "...Ogami-san. Why are you looking so lecherous?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:234",
+   "text": "I bet he was thinking something improper~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:235",
+   "text": "H-hey, that's mean, everyone! Making things up like that...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:236",
+   "text": "...Alright, enough chatter. Let's get ready for bed.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:237",
+   "text": "Now, now, Maria. You've forgotten one important thing.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:238",
+   "text": "When you stay at an inn... we have to do that, of course.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:239",
+   "text": "Don't tell me... Kohran...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:240",
+   "text": "That's right, pillow fights! A 4,000-year-old tradition!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:241",
+   "text": "Alright, I'm in! Sumire, you better be ready.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:242",
+   "text": "How interesting. Make sure you're not the one left in tears.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:243",
+   "text": "W-wait, everyone!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:244",
+   "text": "Don't worry, don't worry! Alright, ready, set, go!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:245",
+   "text": "Yikes! Who was it? Who just threw that at me?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:246",
+   "text": "Ha ha! Don't let your guard down, Kohran.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:247",
+   "text": "Alright, Sumire! Let's start our counterattack!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:248",
+   "text": "Sparks that land on me must be swatted away! ...Prepare yourself!",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:249",
+   "text": "Look out!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:250",
+   "text": "Protect Sakura.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:251",
+   "text": "Protect Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:252",
+   "text": "Protect Kanna.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option); Ogami's line"
+  },
+  {
+   "id": "SK0502.BIN:253",
+   "text": "Sakura, I'll protect you!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:254",
+   "text": "Please, do it!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:255",
+   "text": "Leave it to me!",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0502.BIN:256",
+   "text": "Gah...",
+   "speaker": "Sumire",
+   "note": "UNCERTAIN: grunt; speaker from portrait code, could be Ogami."
+  },
+  {
+   "id": "SK0502.BIN:257",
+   "text": "Thank you so much, Ogami-san!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no voice or portrait code; speaker inferred from polite speech and the protect choice."
+  },
+  {
+   "id": "SK0502.BIN:258",
+   "text": "Iris... I'm right here with you, so you can relax.",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

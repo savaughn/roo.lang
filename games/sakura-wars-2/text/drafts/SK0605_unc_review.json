@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK0605.BIN",
+ "rows": [
+  {
+   "id": "SK0605.BIN:233",
+   "text": "My body moves into the bath on its own...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: first choice option, now matches 715 of SK0206 and the follow-up row 235"
+  },
+  {
+   "id": "SK0605.BIN:294",
+   "text": "With a name like 'armor,' it's gotta be armor-ably cool! Get it? Ahahaha!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0605.BIN:346",
+   "text": "Oh, Ogami-san! What brings you here at this hour?",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait 25 = Kotone; in row 352 she asks Kikunosuke (26) a question, Serihiko is 24"
+  },
+  {
+   "id": "SK0605.BIN:360",
+   "text": "Oh, Ogami-san. Did you decide to join our review meeting after all?",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait 25 = Kotone; in row 352 she asks Kikunosuke (26) a question, Serihiko is 24"
+  },
+  {
+   "id": "SK0605.BIN:379",
+   "text": "Flower Division, assembled... except for Reni.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0605.BIN:383",
+   "text": "...Then that woman was a Kokki-kai spy, wasn't she?",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0605.BIN:423",
+   "text": "Imperial Assault Force, sortie!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0605.BIN:428",
+   "text": "Fighting in a typhoon is not bad at all, is it?",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0605.BIN:525",
+   "text": "3. Light",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: debug/macro menu item 光 (Light); only the running game's macro menu or the scene script would show what it is",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK0605.BIN:527",
+   "text": "... \"\" '' () . , ! ? ?!",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed"
+  }
+ ]
+}

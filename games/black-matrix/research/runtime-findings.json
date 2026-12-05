@@ -1,0 +1,20 @@
+{
+  "evidence": "emulator final RAM comparison, not hook or hardware validation",
+  "dumps": "build/black-matrix/newgame-stock",
+  "executable_sha256": "038136d962e55b85751e64e8e61e348eaafc0b0443a15d6a6f29e74e877f1c37",
+  "font": {
+    "source_bytes": 49152,
+    "source_bytes_per_glyph": 24,
+    "glyph_count": 2048,
+    "exact_raw_member_match": true,
+    "sha256": "a45d4e630c36325ebba8aca14686b63c81ffe11136517f2b79a11c87bea294c4"
+  },
+  "scenario_exact_raw_member_matches": [
+    {
+      "index": 5,
+      "bytes": 2048,
+      "sha256": "7e89e594ad141cfffb4f7fa469d7e772f59693ddd4826eecab3fdc9f9b728503"
+    }
+  ],
+  "vm_cursor": "0x202040c0"
+}

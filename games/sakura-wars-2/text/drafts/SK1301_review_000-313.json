@@ -1,0 +1,201 @@
+{
+ "file": "SAKURA1/SK1301.BIN",
+ "rows": [
+  {
+   "id": "SK1301.BIN:14",
+   "text": "Manager Yoneda has sent me a sudden summons.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK1301.BIN:41",
+   "text": "Did you do something bad and get made to stand out here by the Manager?",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1301.BIN:106",
+   "text": "Hey, Sumire. Ogami's not an Ensign anymore. He's a Lieutenant now. Lieutenant!",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1301.BIN:107",
+   "text": "O-oh my, how dreadful... how unlike me, to say it out of habit...",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK1301.BIN:159",
+   "text": "I get that you don't want to leave Sakura and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:160",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Sakura!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:163",
+   "text": "I get that you don't want to leave Sumire and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:164",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Sumire!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:167",
+   "text": "I get that you don't want to leave Maria and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:168",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Maria!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:171",
+   "text": "I get that you don't want to leave Kanna and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:172",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Kanna!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:175",
+   "text": "I get that you don't want to leave Iris and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:176",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Iris!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:179",
+   "text": "I get that you don't want to leave Kohran and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:180",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Kohran!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:183",
+   "text": "I get that you don't want to leave Orihime and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:184",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Orihime!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:187",
+   "text": "I get that you don't want to leave Reni and the Flower Division.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: no voice/portrait data; 'X-ya, Hanagumi no renchuu' read as 'X and the Flower Division gang' (Yoneda), possibly a menu line",
+   "reason": "speaker/meaning"
+  },
+  {
+   "id": "SK1301.BIN:188",
+   "text": "I don't want to leave the Imperial Theater, the Flower Division... or you, Reni!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK1301.BIN:205",
+   "text": "What you must protect... is that only the Theater and the Flower Division?",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1301.BIN:208",
+   "text": "Our fight never ends. We have to keep protecting this peace...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1301.BIN:224",
+   "text": "Our fight never ends. We have to keep protecting this peace...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1301.BIN:233",
+   "text": "Our fight never ends. We have to keep protecting this peace...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1301.BIN:251",
+   "text": "Oh... forgive me. It's Lieutenant now, not Ensign, isn't it?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1301.BIN:284",
+   "text": "Sniff... sob... sob...",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1301.BIN:289",
+   "text": "Big Brother, you promised Iris when you came back to the theater!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK1301.BIN:290",
+   "text": "That you'd never leave Iris all alone again... that we'd be together forever...",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "voice"
+  }
+ ]
+}

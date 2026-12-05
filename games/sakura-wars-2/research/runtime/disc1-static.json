@@ -1,0 +1,62 @@
+{
+  "cue": "build/sakura-wars-2/disc1/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Rev A).cue",
+  "product_version": "GS-9169   V1.004",
+  "ip_first_read_address": "0x6005000",
+  "executable_size": 549968,
+  "executable_sha256": "d99677c92a7f757f7f07a8168ce18ca2e3512c7e5a633ddea52879fa81343b0f",
+  "bss_clear_start": "0x0608b450",
+  "bss_clear_end_exclusive": "0x060a9224",
+  "candidates": {
+    "filename_read_entry": {
+      "address": "0x6008368",
+      "expected_bytes": "2f862f962fa62fb6",
+      "status": "static candidate; no execution trace"
+    },
+    "filename_read_return": {
+      "address": "0x6008408",
+      "expected_bytes": "6fe34f266ef66df6",
+      "status": "static candidate; no execution trace"
+    },
+    "cached_overlay_read_entry": {
+      "address": "0x600d2c4",
+      "expected_bytes": "2f862f962fa62fb6",
+      "status": "static candidate; no execution trace"
+    },
+    "cached_overlay_read_commit": {
+      "address": "0x600d2fc",
+      "expected_bytes": "2a926fe34f266ef6",
+      "status": "static candidate; no execution trace"
+    }
+  },
+  "SK0101": {
+    "size": 143748,
+    "sha256": "7ae8933d7ef33b1e2d260afcb1805a271055bf468efe3d885fc95a23c54084a5",
+    "header_be32": [
+      "0x518",
+      "0x18",
+      "0x6754",
+      "0x7418",
+      "0x10584",
+      "0x12c00"
+    ],
+    "message_offset_table_count": 817,
+    "first_16_glyph_words": [
+      11,
+      12,
+      13,
+      12,
+      14,
+      15,
+      16,
+      17,
+      12,
+      18,
+      13,
+      19,
+      20,
+      21,
+      65534,
+      22
+    ]
+  }
+}

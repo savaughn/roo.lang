@@ -1,0 +1,28 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Separate stock checkpoints, each restored using the same image and emulator configuration as its cold replay.",
+  "checkpoint_seconds": 1040.01,
+  "end_seconds": 1122,
+  "case_results": [
+    {
+      "image": "original",
+      "frame_hash_matches": 82,
+      "matching_dumps": {
+        "blob.bin": "f7fe78be0d03fceef74f1747e216a274a26031e7cff767617f6cd2fb1022dc7d",
+        "lowram.bin": "a0ab3b22d3fb17f8c5e1738126d2859dfe5b9653f0ccb87935d7552093e5af94",
+        "highram.bin": "04535cab874ad7d7ab79a7195cbd5aa04a2735fb4efd70e2ec26392a175e8a77",
+        "map.bin": "221a11a950ff9deef90115fe0f62571dec4c324507a7bcbc8bce97d6e94a8217"
+      }
+    },
+    {
+      "image": "v11",
+      "frame_hash_matches": 82,
+      "matching_dumps": {
+        "blob.bin": "c3a399976b959717c28a907e653332b7bb0c9665815aa7932dda8d03fb0e3f46",
+        "lowram.bin": "3ae26029378bce6aaacca2275041e12b5c06d658e0a325a3d2380cf30e8264dd",
+        "highram.bin": "5b927ff6b4d12d96d406247a36d8755f232a856102f81f2618e2fbb3b08429bd",
+        "map.bin": "221a11a950ff9deef90115fe0f62571dec4c324507a7bcbc8bce97d6e94a8217"
+      }
+    }
+  ]
+}

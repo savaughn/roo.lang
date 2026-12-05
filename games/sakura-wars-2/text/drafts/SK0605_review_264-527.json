@@ -1,0 +1,271 @@
+{
+ "file": "SAKURA1/SK0605.BIN",
+ "rows": [
+  {
+   "id": "SK0605.BIN:288",
+   "text": "Honest, spirit armor's a real well-made piece of work, ya know.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0605.BIN:289",
+   "text": "The Koubu that the Koubu Kai is built on was designed by that Yamazaki Shinnosuke.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:294",
+   "text": "With a name like 'armor,' it's gotta be armor-ably cool! Get it? Ahahaha!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: pun adapted (kacchuu / kacchuu ii); English only approximates the Japanese wordplay",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:298",
+   "text": "Ahahaha! Classic Kohran. That's a funny one.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:300",
+   "text": "...Ahahaha! Classic Kohran. That's a funny one.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:305",
+   "text": "Hey, lady, knock it off!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker (Ogami imitates Kohran comeback, see next row)"
+  },
+  {
+   "id": "SK0605.BIN:316",
+   "text": "Well, I'll go clean up now. See you, Ogami-san.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:317",
+   "text": "Yeah, good work today.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:329",
+   "text": "Well, I'll go clean up now. See you, Ogami-san.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:330",
+   "text": "Yeah, good work today.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:332",
+   "text": "Don't overdo it. You'll be in real trouble if you catch a cold.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:334",
+   "text": "Well, I'll go clean up now. See you, Ogami-san.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:335",
+   "text": "Yeah, good work today.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:338",
+   "text": "Well, I'll go clean up now. See you, Ogami-san.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:339",
+   "text": "Yeah, good work today.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:343",
+   "text": "Sure thing. Then good luck with your patrol, Ogami-san.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0605.BIN:348",
+   "text": "Good work. We were just holding our own review meeting for today.",
+   "speaker": "Actor",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0605.BIN:350",
+   "text": "We each reflect on today's makeup and speech, and critique one another.",
+   "speaker": "Serihiko",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:352",
+   "text": "That's it! Let's have Ogami-san join us too. Right, Kikunosuke?",
+   "speaker": "Actor",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0605.BIN:353",
+   "text": "Eh... ah... I... I'm embarrassed...",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0605.BIN:354",
+   "text": "Oh, come on, Kiku. I think it's a brilliant idea!",
+   "speaker": "Serihiko",
+   "note": "",
+   "reason": "meaning (菊ちゃん nickname) / term"
+  },
+  {
+   "id": "SK0605.BIN:364",
+   "text": "Why do I keep finding myself going back to that room...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:370",
+   "text": "It's so quiet in here, you'd never guess there's a storm outside.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0605.BIN:379",
+   "text": "Flower Division, assembled... except for Reni.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker; portrait code 0 and a captain report to Kaede suggest Ogami, drafter had Maria",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0605.BIN:383",
+   "text": "...Then that woman was a Kokki-kai spy, wasn't she?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker from code 7 and the ですね ending",
+   "reason": "speaker (portrait code 7)"
+  },
+  {
+   "id": "SK0605.BIN:384",
+   "text": "Seen that way, every Kokki-kai move so far finally adds up.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:385",
+   "text": "The burning of the Fukagawa restaurant, the ambush at Atami on our trip...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0605.BIN:387",
+   "text": "Shot Manager Yoneda... took Reni... it was Saki all along?!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:389",
+   "text": "Damn it! Those Kokki-kai punks fight dirty!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0605.BIN:392",
+   "text": "Why did Saki take Reni?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0605.BIN:393",
+   "text": "Where did the Saki info come from?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0605.BIN:394",
+   "text": "Why did Saki take Reni, I wonder?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker (サキくん is Ogami address)"
+  },
+  {
+   "id": "SK0605.BIN:400",
+   "text": "What the Vaxtoom program demanded of Reni was to become a superb war machine.",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0605.BIN:402",
+   "text": "In her most impressionable years, Reni learned only to fight...",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0605.BIN:407",
+   "text": "Where did you get the information about Saki?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker (サキくん is Ogami address)"
+  },
+  {
+   "id": "SK0605.BIN:423",
+   "text": "Imperial Assault Force, sortie!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker; code 1 is normally Sakura",
+   "reason": "speaker (same order line as 421; code 1 also sits on Ogami)"
+  },
+  {
+   "id": "SK0605.BIN:427",
+   "text": "Right on! Time to show 'em the Flower Division's power!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0605.BIN:428",
+   "text": "Fighting in a typhoon is not bad at all, is it?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred from tone; no code",
+   "reason": "speaker (ですねー, not Sakura)"
+  }
+ ]
+}

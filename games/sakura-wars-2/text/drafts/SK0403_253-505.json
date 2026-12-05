@@ -1,0 +1,1523 @@
+{
+ "file": "SAKURA1/SK0403.BIN",
+ "rows": [
+  {
+   "id": "SK0403.BIN:253",
+   "text": "Don't panic! The exit's just ahead!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:254",
+   "text": "Sakura?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:255",
+   "text": "Oh! ...Ogami-san?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:256",
+   "text": "Sakura... what's with that outfit?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:257",
+   "text": "I'll explain later! Ogami-san, Kohran is...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:258",
+   "text": "Come to think of it, Kohran's not here. What happened to her?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:259",
+   "text": "She said she'd catch the arsonist... She's still back in there...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:260",
+   "text": "W-what?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:261",
+   "text": "Ogami-san... what should we do?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:262",
+   "text": "I'll go save Kohran!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:263",
+   "text": "Let's both go save Kohran!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:264",
+   "text": "Let's both run away!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:265",
+   "text": "I'll go save Kohran! Sakura, get Yamaguchi somewhere safe!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:266",
+   "text": "Then I'll go too!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:267",
+   "text": "Don't be silly, missy. Going in like that is asking to burn.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:268",
+   "text": "I'll save Kohran, no matter what! Sakura, don't worry!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:269",
+   "text": "...Yes, I understand!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura (no portrait code)."
+  },
+  {
+   "id": "SK0403.BIN:270",
+   "text": "Ogami-san, be careful! Come back with Kohran!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:271",
+   "text": "Got it! Then I'm off!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:272",
+   "text": "Right, Sakura. Let's go save Kohran together.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:273",
+   "text": "Hold on, hold on. Young man, think this through a bit more.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:274",
+   "text": "Going in dressed like that, missy, is just asking to be burned alive.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:275",
+   "text": "Besides, I'd feel awfully lonely on my own.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:276",
+   "text": "...Understood. I'll take this old man somewhere safe!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:277",
+   "text": "That's the way. Missy, the name's Yamaguchi. Nice to meet you.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:278",
+   "text": "Then, Sakura. Look after Yamaguchi for me!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:279",
+   "text": "Ogami-san, be careful! Come back with Kohran!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:280",
+   "text": "Got it! Then I'm off!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:281",
+   "text": "Right, since it's come to this, let's run together!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:282",
+   "text": "Ogami-san! Stop joking at a time like this!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura (no portrait code; reply to the escape choice)."
+  },
+  {
+   "id": "SK0403.BIN:283",
+   "text": "What about Kohran, still in there?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:284",
+   "text": "Missy can't go in dressed like that. Only you, young man, can save your friend.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:285",
+   "text": "Missy, you and I will run to a safe place.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:286",
+   "text": "...Understood. I guess there's no other way.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:287",
+   "text": "Come on, young man! Hurry up! Your friend's waiting!",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:288",
+   "text": "Y-yes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:289",
+   "text": "Ogami-san, I'm counting on you!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:290",
+   "text": "All right. Then I'm going!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:291",
+   "text": "What's wrong, young man? There's no time to dawdle.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:292",
+   "text": "Y-yeah... but I don't know what to do...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:293",
+   "text": "No way... Ogami-san!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura (no portrait code)."
+  },
+  {
+   "id": "SK0403.BIN:294",
+   "text": "Can't be helped... well, how about this?",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:295",
+   "text": "Missy can't go in like that. You go save your friend, young man.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:296",
+   "text": "Missy, you and I will run to a safe place.",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:297",
+   "text": "...Understood. I guess there's no other way.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:298",
+   "text": "Come on, young man! Hurry up! Your friend's waiting!",
+   "speaker": "Yamaguchi",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:299",
+   "text": "Y-yes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:300",
+   "text": "Ogami-san, I'm counting on you!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:301",
+   "text": "All right. Then I'm going!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:302",
+   "text": "Damn... this restaurant is huge.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:303",
+   "text": "I have to remember the way I came, or I won't get out...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:304",
+   "text": "Right, left, straight, left. I'd better remember that order.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:305",
+   "text": "Damn... the fire's getting stronger.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:306",
+   "text": "...! That's... Kohran!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:307",
+   "text": "Kohran! Kohran, wait!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:308",
+   "text": "...Ah, Ogami-san!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:309",
+   "text": "Kohran, what are you doing?! We have to get out of here!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:310",
+   "text": "Ogami-san... why?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:311",
+   "text": "Trying to kill Yoneda...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:312",
+   "text": "And setting the house on fire...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:313",
+   "text": "I can't take it anymore! All these people getting hurt!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:314",
+   "text": "Calm down, Kohran!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:315",
+   "text": "Let go, Ogami-san!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:316",
+   "text": "I'm done fighting! I'm gonna burn to death in this fire!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:317",
+   "text": "Kohran...!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:318",
+   "text": "Slap her cheek.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:319",
+   "text": "...!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:320",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:321",
+   "text": "That's enough, Kohran!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:322",
+   "text": "Ogami-san...?",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred as Kohran (no portrait code; her shocked reaction after the slap)."
+  },
+  {
+   "id": "SK0403.BIN:323",
+   "text": "Ogami-san, let go! Don't get in my way!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:324",
+   "text": "(...Can't be helped. It's rough, but...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:325",
+   "text": "Ah...!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:326",
+   "text": "Kohran...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:327",
+   "text": "Ogami-san...?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:328",
+   "text": "...Sorry. I couldn't help slapping you... But understand, Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:329",
+   "text": "...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:330",
+   "text": "No, I'm sorry, Ogami-san. I...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:331",
+   "text": "I... seeing this fire brought back memories from when I was little...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:332",
+   "text": "Back then, fire was everywhere. Then came gunshots and screams...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:333",
+   "text": "...My dad and mom were in that fire...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:334",
+   "text": "Kohran...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:335",
+   "text": "For me, the Flower Division is like family... and the Imperial Theater is my home.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:336",
+   "text": "I won't let some senseless people wreck it.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:337",
+   "text": "Kohran... if that's how you feel, you need to stay calm.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:338",
+   "text": "Listen, Kohran, you're not alone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:339",
+   "text": "You have the Flower Division. And right now, I'm here beside you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:340",
+   "text": "Right... I have my Flower Division friends... I had my precious family all along.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:341",
+   "text": "Thanks, Ogami-san... Well, no more reckless stuff.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:342",
+   "text": "...Right. Let's get out before this place burns down, Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:343",
+   "text": "...Yeah.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:344",
+   "text": "...Ogami-san, do you know the way out?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:345",
+   "text": "If we retrace the way we came, we should be fine...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:346",
+   "text": "...There's no time. We'll have to rely on your memory, Ogami-san.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:347",
+   "text": "If I open the doors in reverse order from how we came, it should work...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:348",
+   "text": "But watch out, the doors should be facing the other way too.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:349",
+   "text": "Right, let's go! We'll get out before this place burns down!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:350",
+   "text": "So, which door should I open first?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:351",
+   "text": "Open the right door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:352",
+   "text": "Open the door straight ahead.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:353",
+   "text": "Open the left door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:354",
+   "text": "Right, I'm opening the right door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:355",
+   "text": "All right! We made it through one room!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:356",
+   "text": "First hurdle cleared!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:357",
+   "text": "Right, on to the next room!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:358",
+   "text": "Ogami-san, which door should we open next?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:359",
+   "text": "Right, opening the door straight ahead!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:360",
+   "text": "Ouch, ouch! This won't work, the fire's too strong to get through!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:361",
+   "text": "Wasn't it the door straight ahead...? If that's not it, then...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:362",
+   "text": "Right, opening the left door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:363",
+   "text": "Whoa! The fire's too strong, we can't get through!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:364",
+   "text": "Guess it wasn't this door. Then...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:365",
+   "text": "Uh... which door was it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:366",
+   "text": "Ogami-san! Hurry, or we won't get out!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:367",
+   "text": "Even if you don't know, just guess and open one! The odds are one in three!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:368",
+   "text": "Th-then...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:369",
+   "text": "Open the right door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:370",
+   "text": "Open the door straight ahead.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:371",
+   "text": "Open the left door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:372",
+   "text": "Right, opening the right door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:373",
+   "text": "No good! Ogami-san, beyond that is a sea of fire!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:374",
+   "text": "Damn, wrong door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:375",
+   "text": "Right, opening the door straight ahead!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:376",
+   "text": "Yes! The door straight ahead was right!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:377",
+   "text": "Nice, Ogami-san! Keep it up!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:378",
+   "text": "Right, let's hurry, Kohran!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:379",
+   "text": "Ogami-san, this is the crucial moment. Which door do we open?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:380",
+   "text": "The left door! Here goes!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:381",
+   "text": "Whoa! No good, the fire's already spread everywhere!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:382",
+   "text": "Guess that wasn't it... then...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:383",
+   "text": "Uh... which door was it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:384",
+   "text": "Ogami-san! If we keep dawdling, we'll both end up charred!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:385",
+   "text": "...Right. All or nothing...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:386",
+   "text": "Open the right door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:387",
+   "text": "Open the door straight ahead.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:388",
+   "text": "Open the left door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:389",
+   "text": "Right, opening the right door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:390",
+   "text": "Yahoo! Ogami-san, we're fine!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:391",
+   "text": "Right! The exit should be just a bit further.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:392",
+   "text": "Kohran, you okay? I know it's hard to run, but hang in there!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:393",
+   "text": "I'm fine. Let's hurry, Ogami-san!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:394",
+   "text": "This is probably the last door. The one that leads to the exit is...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:395",
+   "text": "Right, opening the door straight ahead!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:396",
+   "text": "No good! Ogami-san, we can't possibly get past that!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:397",
+   "text": "Not this one... damn, no time!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:398",
+   "text": "Right, opening the left door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:399",
+   "text": "Ouch, ouch! No good, wrong one!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:400",
+   "text": "Damn! Wrong again.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:401",
+   "text": "Uh... which door was it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:402",
+   "text": "Ogami-san, there's no time! Even if you don't know, pick one by gut and open it!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:403",
+   "text": "Open the right door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:404",
+   "text": "Open the door straight ahead.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:405",
+   "text": "Open the left door.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:406",
+   "text": "Right, opening the right door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:407",
+   "text": "No good, Ogami-san! The fire's too strong, we can't go any further!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:408",
+   "text": "Gah... damn it!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:409",
+   "text": "Right, opening the door straight ahead!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:410",
+   "text": "Ah... no good, the fire's already spread!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:411",
+   "text": "Damn! Not here!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:412",
+   "text": "Right, opening the left door!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:413",
+   "text": "We did it! Ogami-san, we got out!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:414",
+   "text": "Impressive, Ogami-san, you kept a cool head! I'm impressed.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred as Kohran (no portrait code)."
+  },
+  {
+   "id": "SK0403.BIN:415",
+   "text": "Whew, we barely escaped with our lives, it seems.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:416",
+   "text": "Oh? There are still some left unburned...",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:417",
+   "text": "Ogami-san, there's no time! Even if you don't know, pick one by gut and open it!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:418",
+   "text": "Whoa! No, the fire's spreading to us already!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:419",
+   "text": "Th-that heat! And this fire... it's not normal...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:420",
+   "text": "Are you all right, Kohran!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:421",
+   "text": "...I'm fine! Don't worry about me. Let's get out of this restaurant!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:422",
+   "text": "B-but... with the fire this strong...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:423",
+   "text": "Oh? There are still some left unburned...",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:424",
+   "text": "...Who's there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:425",
+   "text": "Kukuku...",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:426",
+   "text": "My name is... Kasha. One of the Five Elements of the Kokki-kai...",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:427",
+   "text": "Kokki-kai? Did you start this fire?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:428",
+   "text": "Kukuku...",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:429",
+   "text": "Now, shall I burn up the Imperial Assault Force along with that trash, Yamaguchi?",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:430",
+   "text": "Yamaguchi...? Why are you going after him?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:431",
+   "text": "Kuku... now, why would that be...?",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:432",
+   "text": "Think about it in hell. Enjoy the Five Elements' flames while they last.",
+   "speaker": "Kasha",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:433",
+   "text": "Wait, Kasha!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:434",
+   "text": "N-no good! Ogami-san! We're surrounded by fire!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:435",
+   "text": "...! A section of the fire just collapsed!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:436",
+   "text": "...Then it's all or nothing. We're jumping through!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:437",
+   "text": "...We did it! We got through that fire!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:438",
+   "text": "W-what's that sound?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:439",
+   "text": "It's the Shougei-maru! The Shougei-maru came for us!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:440",
+   "text": "Ogami-san, Kohran! Thank goodness... you're safe.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:441",
+   "text": "Sakura!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:442",
+   "text": "Thanks, Sakura!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:443",
+   "text": "That's right, Sakura. Yamaguchi... what happened to him?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:444",
+   "text": "Grandpa Yamaguchi was evacuated by car.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:445",
+   "text": "Oh no! The Kokki-kai is after Yamaguchi!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:446",
+   "text": "Running off by car will only make him prey for the Masou Kihei!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:447",
+   "text": "Huh? Th-then...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:448",
+   "text": "...There are two plans we could take.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:449",
+   "text": "One: I act as bait, draw the enemy in, and use the gap to get Yamaguchi out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:450",
+   "text": "The other: escort Yamaguchi's car and take down all attackers.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:451",
+   "text": "So... what do we do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:452",
+   "text": "Let's go with the decoy plan.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:453",
+   "text": "Let's go with the escort plan.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0403.BIN:454",
+   "text": "Right, the decoy plan. We'll use the opening to get Yamaguchi out!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:455",
+   "text": "Right, the escort plan. We'll protect Yamaguchi from the Kokki-kai!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:456",
+   "text": "Got it! Ogami-san, let's go all out!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:457",
+   "text": "Ogami-san, Kohran, let's do our best!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:458",
+   "text": "Sorry, Ogami-san. We can only sell one of each person's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:459",
+   "text": "...I see. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:460",
+   "text": "Too bad, Ogami-san. We can only sell one of each person's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:461",
+   "text": "Oh, right. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:462",
+   "text": "One of the Majinki, the Jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:463",
+   "text": "Spirit sword Arataka. A secret sword handed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:464",
+   "text": "Divine sword Shirahatori. Entrusted by Kaede, a secret sword of the Fujieda family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:465",
+   "text": "Koutou Mukei. Originally Yamazaki Shinnosuke's. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:466",
+   "text": "Shintou Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:467",
+   "text": "Ogami's Imperial Theater uniform. Usable in both summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:468",
+   "text": "Lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:469",
+   "text": "A flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:470",
+   "text": "Plate for the welcome party. Sakura asked for it to be brought.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:471",
+   "text": "Sakura's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:472",
+   "text": "Sakura's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:473",
+   "text": "Sumire's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:474",
+   "text": "Sumire's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:475",
+   "text": "Maria's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:476",
+   "text": "Maria's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:477",
+   "text": "Kanna's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:478",
+   "text": "Kanna's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:479",
+   "text": "Iris's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:480",
+   "text": "Iris's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:481",
+   "text": "Kohran's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:482",
+   "text": "Kohran's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:483",
+   "text": "Orihime's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:484",
+   "text": "Orihime's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:485",
+   "text": "Reni's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:486",
+   "text": "Reni's photo. Special limited New Year's edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:487",
+   "text": "Decorative ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:488",
+   "text": "Vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:489",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:490",
+   "text": "Kinematron. Kohran's invention: a radio that shows the caller's face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:491",
+   "text": "One of the Majinki, the sword. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:492",
+   "text": "One of the Majinki, the mirror. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:493",
+   "text": "Kinematron fragment. An inn child apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:494",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:495",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:496",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:497",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:498",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:499",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:500",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:501",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:502",
+   "text": "Scarf from Sakura. Knitted in red, the color Ogami likes.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:503",
+   "text": "Scarf from Sakura. Knitted in blue, the color Ogami likes.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:504",
+   "text": "Scarf from Sakura. Knitted in yellow, the color Ogami likes.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0403.BIN:505",
+   "text": "...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation sample only (brackets and marks); no spoken meaning to translate."
+  }
+ ]
+}

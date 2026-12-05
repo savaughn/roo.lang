@@ -1,0 +1,1247 @@
+{
+ "file": "SAKURA1/SK0702.BIN",
+ "rows": [
+  {
+   "id": "SK0702.BIN:828",
+   "text": "Yes. Well then, I'll be going. Sorry for intruding.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:829",
+   "text": "Good to have talked with Kaede. Maybe I'll drop by now and then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:830",
+   "text": "It's Ogami... Kaede, are you there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:831",
+   "text": "Oh, Ogami?",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:832",
+   "text": "...I'm sorry. I'm writing a report and can't spare a moment.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:833",
+   "text": "...I see. Then I'll come back another time.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:834",
+   "text": "I'm sorry, Ogami. Let's talk properly another time.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:835",
+   "text": "...No one's here. Well, there's no reason to come to a place like this.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:836",
+   "text": "...No point staying here. Time to go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:837",
+   "text": "Autumn is for reading... Reading a book now and then isn't bad.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:838",
+   "text": "Let's see... what kind of books are there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:839",
+   "text": "Poetry collection \"Masked Fighter\"",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:840",
+   "text": "Tactics book \"Principles of Tactics\"",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:841",
+   "text": "Practical guide \"Dating Guide\"",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:842",
+   "text": "\"Masked Fighter,\" huh... Sounds like an interesting poetry collection.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:843",
+   "text": "The author is Ubekata Keiko... a woman writer, huh.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: romanized author name (宇部片ケイ子) is a guess."
+  },
+  {
+   "id": "SK0702.BIN:844",
+   "text": "Oh, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:845",
+   "text": "Autumn is for reading, isn't it? What book were you looking at?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:846",
+   "text": "Ah, this? It's a book called Masked Fighter, but...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:847",
+   "text": "Captain, you're reading poetry? You really are a bookworm.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Maria)."
+  },
+  {
+   "id": "SK0702.BIN:848",
+   "text": "I love this author's passionate writing.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:849",
+   "text": "I'd recommend reading slowly, savoring each line.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:850",
+   "text": "I see... Then I'll read it properly when I have free time.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:851",
+   "text": "Yes, I think that's best.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:852",
+   "text": "...Then, I'll be going.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:853",
+   "text": "Captain, I can play billiards with you until 2:30.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:854",
+   "text": "Figures Maria has already read this one too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:855",
+   "text": "...Well. Reading can wait. Time to go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:856",
+   "text": "Principles of Tactics, huh... As Flower Division captain, I should study too.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Ogami's thought)."
+  },
+  {
+   "id": "SK0702.BIN:857",
+   "text": "Oh, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:858",
+   "text": "Autumn is for reading, isn't it? What book were you looking at?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:859",
+   "text": "Ah, this? It's a tactics book called Principles of Tactics, but...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:860",
+   "text": "Captain, you never neglect your tactical studies.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Maria)."
+  },
+  {
+   "id": "SK0702.BIN:861",
+   "text": "But that book is a six-volume set, so it'll be quite a task.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:862",
+   "text": "Oh, right... I don't think I can get through this anytime soon.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:863",
+   "text": "...Well, I'll read it bit by bit when I have free time.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:864",
+   "text": "Yes, I think that's best.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:865",
+   "text": "...Then, I'll be going.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:866",
+   "text": "Captain, I can play billiards with you until 2:30.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:867",
+   "text": "Six volumes, huh... The road to learning tactics is a long one.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:868",
+   "text": "...Well then. I should head to another room soon, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:869",
+   "text": "...This book is... \"Dating Guide\"?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Ogami)."
+  },
+  {
+   "id": "SK0702.BIN:870",
+   "text": "...Let's see.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:871",
+   "text": "Gentlemen who can't ask a woman out! Gentlemen who agonize over where to go!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:872",
+   "text": "First, read this book!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:873",
+   "text": "...What kind of book is this? Maybe I'll give it a try...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:874",
+   "text": "Oh, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:875",
+   "text": "Oh... Maria!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:876",
+   "text": "Autumn is for reading, isn't it? What book were you looking at?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:877",
+   "text": "Wh-what?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:878",
+   "text": "...'Dating Guide'?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:879",
+   "text": "\"The ultimate dating primer. With this, her heart is yours.\"",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:880",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: silent line; speaker inferred from context."
+  },
+  {
+   "id": "SK0702.BIN:881",
+   "text": "...Sorry for interrupting your precious reading time.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:882",
+   "text": "M-Maria... this is, well...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:883",
+   "text": "Then, I'll be leaving now.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:884",
+   "text": "Of all times for Maria to walk in, it had to be as I picked this up...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:885",
+   "text": "Well, I guess I'll just have to accept my bad luck...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:886",
+   "text": "Hmm... There are so many books, I can't decide right away.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:887",
+   "text": "Oh, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:888",
+   "text": "Autumn is for reading, isn't it? Are you looking for a book?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:889",
+   "text": "I am, but... I can't find one that looks interesting.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:890",
+   "text": "True, finding a good book isn't easy.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:891",
+   "text": "A book you've searched for ages can turn out surprisingly dull...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:892",
+   "text": "And a book you pick up on a whim can be really good, too.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:893",
+   "text": "Yeah... I'll take my time and keep looking.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:894",
+   "text": "Yes, I think that's best.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:895",
+   "text": "...Then, I'll be going.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:896",
+   "text": "Captain, I can play billiards with you until 2:30.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:897",
+   "text": "Just like Maria. Sounds like a true bookworm.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:898",
+   "text": "...Well then. I should head to another room soon, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:899",
+   "text": "...Hmm, looks like no one's here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:900",
+   "text": "Well, I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:901",
+   "text": "Reni, is she in?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:902",
+   "text": "...Doesn't seem like she's in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:903",
+   "text": "Reni... still using scraps of notebook paper for her name tag?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:904",
+   "text": "Right, let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:905",
+   "text": "Sakura, is she in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:906",
+   "text": "...Doesn't seem like she's in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:907",
+   "text": "A cute nameplate, just like Sakura.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:908",
+   "text": "Right, let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:909",
+   "text": "Kanna, is she in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:910",
+   "text": "...Doesn't seem like she's in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:911",
+   "text": "Kanna's... it's more of a name tag than a nameplate.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:912",
+   "text": "Right, let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:913",
+   "text": "Orihime... is she in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:914",
+   "text": "...Who's there?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:915",
+   "text": "It's Ogami...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:916",
+   "text": "Um... what happened earlier?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:917",
+   "text": "...It's none of your business, Ensign, right?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:918",
+   "text": "B-but...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:919",
+   "text": "None of your business! Please just leave me alone!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:920",
+   "text": "(Sigh... she's not giving me an inch.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:921",
+   "text": "Oh, Ogami-san! So you were here?",
+   "speaker": "Tsubomi",
+   "note": "UNCERTAIN: script code 23 unidentified; speaker inferred as Tsubomi from Ogami's reply."
+  },
+  {
+   "id": "SK0702.BIN:922",
+   "text": "Tsubomi... what's wrong?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:923",
+   "text": "Well... there's a weird man standing out front.",
+   "speaker": "Tsubomi",
+   "note": "UNCERTAIN: script code 23 unidentified; speaker inferred as Tsubomi from Ogami's reply."
+  },
+  {
+   "id": "SK0702.BIN:924",
+   "text": "He's been standing there, staring up at the theater the whole time...",
+   "speaker": "Tsubomi",
+   "note": "UNCERTAIN: script code 23 unidentified; speaker inferred as Tsubomi from Ogami's reply."
+  },
+  {
+   "id": "SK0702.BIN:925",
+   "text": "Ogami-san, what should we do?",
+   "speaker": "Tsubomi",
+   "note": "UNCERTAIN: script code 23 unidentified; speaker inferred as Tsubomi from Ogami's reply."
+  },
+  {
+   "id": "SK0702.BIN:926",
+   "text": "...Alright. I'll go take a look.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:927",
+   "text": "Please!",
+   "speaker": "Tsubomi",
+   "note": "UNCERTAIN: script code 23 unidentified; speaker inferred as Tsubomi from Ogami's reply."
+  },
+  {
+   "id": "SK0702.BIN:928",
+   "text": "Simple, but it looks like a fancy nameplate.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:929",
+   "text": "Guess I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:930",
+   "text": "It's past three already...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:931",
+   "text": "Right, I'll knock. Will Orihime talk to me...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:932",
+   "text": "Maria... is she in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:933",
+   "text": "That's Maria's nameplate.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:934",
+   "text": "Right, let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:935",
+   "text": "...Too bad. She doesn't seem to be in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:936",
+   "text": "Yes... who is it?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:937",
+   "text": "It's Ogami... may I come in for a moment?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:938",
+   "text": "...Captain? Go ahead, it's open.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:939",
+   "text": "Then... excuse me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:940",
+   "text": "Captain, I was just thinking about the Kokki-kai.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:941",
+   "text": "...The Kokki-kai?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:942",
+   "text": "It's been half a year since the Kokki-kai first appeared in Ginza.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:943",
+   "text": "But... we still have no idea what their goal is.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:944",
+   "text": "Captain... what do you think the Kokki-kai's goal is?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:945",
+   "text": "Destroy the capital?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: player-choice row; menu option, not confirmed as spoken."
+  },
+  {
+   "id": "SK0702.BIN:946",
+   "text": "Defeat the Imperial Assault Force?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: player-choice row; menu option, not confirmed as spoken."
+  },
+  {
+   "id": "SK0702.BIN:947",
+   "text": "It's just a guess, but... destroying the capital, maybe?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:948",
+   "text": "You think so too, Captain? I agree.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Maria)."
+  },
+  {
+   "id": "SK0702.BIN:949",
+   "text": "But... when, where, or how they'll do it, I have no idea at all.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:950",
+   "text": "Just a guess, but maybe they're after us, the Imperial Assault Force?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:951",
+   "text": "If that's so, why didn't Suiko Saki kill us?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:952",
+   "text": "If they wanted our lives, they could have taken them any time.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:953",
+   "text": "Hmm... now that you mention it, you're right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:954",
+   "text": "A sniper at the Manager made to look like a third party, funding cut, a spy...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:955",
+   "text": "They're trying to bring the Imperial Assault Force down from the side, not head on.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:956",
+   "text": "Perhaps they have some reason they can't act openly...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:957",
+   "text": "...A reason they can't act openly? What could it be?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:958",
+   "text": "I don't know. It's only a guess, after all...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:959",
+   "text": "Hmm... honestly, I'm not sure.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:960",
+   "text": "Besides, careless guessing might be exactly what the enemy wants.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:961",
+   "text": "...You're right. At least let's not bring this up in front of everyone.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:962",
+   "text": "Either way, we have an important mission to protect this capital.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:963",
+   "text": "We can't let our guard down from here on.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:964",
+   "text": "...Yes.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:965",
+   "text": "Sorry for interrupting your thoughts. Well, I'll be going.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:966",
+   "text": "I should be thanking you for listening to me.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:967",
+   "text": "The Kokki-kai's goal, huh... There are far too many mysteries.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:968",
+   "text": "Since we can't tell how they'll move... all we can do is wait?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:969",
+   "text": "Maria said she was thinking about the Kokki-kai earlier...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:970",
+   "text": "I don't want to disturb her thinking... I'll leave her be.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:971",
+   "text": "Iris... is she in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:972",
+   "text": "Iris's nameplate is shaped like Jean-Paul...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:973",
+   "text": "...Guess I'll try another room after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:974",
+   "text": "It's Ogami... Iris, are you there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:975",
+   "text": "...",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: silent line; speaker inferred as Iris from context."
+  },
+  {
+   "id": "SK0702.BIN:976",
+   "text": "...Sorry about before. I'll never peek in the bath again...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:977",
+   "text": "...Promise, okay?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:978",
+   "text": "...Yeah, I promise I won't peek.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:979",
+   "text": "...Then I'll forgive you. Iris didn't want to fight with Big Brother either.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:980",
+   "text": "Then, Big Brother. Come inside!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:981",
+   "text": "Coming! Big Brother, I've been waiting for you!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:982",
+   "text": "Then... excuse me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:983",
+   "text": "Now then, Iris. Shall we start your usual studying?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:984",
+   "text": "Big Brother, I finished all my studying this morning.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:985",
+   "text": "...Oh? That's a shame... I mean, good job, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:986",
+   "text": "Then I guess I won't be needed today.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:987",
+   "text": "Oh, Big Brother. Wait a moment!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:988",
+   "text": "Um... Iris wrote you a letter, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:989",
+   "text": "A letter... for me?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:990",
+   "text": "Yeah. It's a bit embarrassing, but I'll read it.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:991",
+   "text": "To my dearest Big Brother,",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:992",
+   "text": "Thank you, Big Brother, for always helping Iris with her studies.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:993",
+   "text": "Even when Iris was about to doze off, you woke her up, remember?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:994",
+   "text": "Sorry for whining during lessons that I was sleepy.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:995",
+   "text": "You used counting beads to teach me the times tables, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:996",
+   "text": "You taught me the times tables by making me recite them over and over.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:997",
+   "text": "You wrote the times tables on paper and stuck them on the wall, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:998",
+   "text": "Thanks to you, I solved Big Sister Kaede's problems one after another.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:999",
+   "text": "Three pages a day... I did that every day for a whole week...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1000",
+   "text": "Three times seven... I got through 21 pages.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1001",
+   "text": "Three pages a day... I did that every day for a whole week...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1002",
+   "text": "Three times seven... I got through 28 pages.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1003",
+   "text": "(Ugh... she's wrong after all.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1004",
+   "text": "When studying was over, you praised Iris...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1005",
+   "text": "Iris was really happy.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1006",
+   "text": "Even after studying, when homework was assigned, I wanted to cry, but...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1007",
+   "text": "But when I worked hard and finished my homework, it felt so good.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1008",
+   "text": "There were times I fell asleep right after studying, but...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1009",
+   "text": "Like how you taught me to tie our legs together...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1010",
+   "text": "Still doing my best with Big Brother in the \"Two-Person Three-Legged Race.\"",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1011",
+   "text": "Like the little monkey you drew for me and taught me about...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1012",
+   "text": "Still doing my best with Big Brother in the \"Two-Person Three-Legged Race.\"",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1013",
+   "text": "Like the old couple pulling up the giant carrot you told me about...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1014",
+   "text": "Still doing my best with Big Brother in the \"Two-Person Three-Legged Race.\"",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1015",
+   "text": "Still doing my best with Big Brother in the \"Two-Person Three-Legged Race.\"",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Iris)."
+  },
+  {
+   "id": "SK0702.BIN:1016",
+   "text": "Imperial Opera Troupe, Flower Division... Iris.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1017",
+   "text": "...Hehe! That's the end of it.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1018",
+   "text": "Iris... thank you. I'm really happy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1019",
+   "text": "Let's keep at it together, like a two-person three-legged race.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1020",
+   "text": "Mm-hm!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Iris)."
+  },
+  {
+   "id": "SK0702.BIN:1021",
+   "text": "I never knew Iris could write a letter like that...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1022",
+   "text": "Somehow... it moved me a little.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1023",
+   "text": "Didn't Iris say she finished her studying this morning?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1024",
+   "text": "It's Ogami... Iris, are you there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1025",
+   "text": "Zzz... Zzz...",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: snoring line; speaker inferred as Iris from context."
+  },
+  {
+   "id": "SK0702.BIN:1026",
+   "text": "Iris... she seems to be napping.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1027",
+   "text": "She was so excited at the festival... she must be tired.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1028",
+   "text": "...I'll leave her be so I don't wake her.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1029",
+   "text": "Iris was napping, if I remember right. Let's leave her be.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1030",
+   "text": "It's Ogami... Iris, are you there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1031",
+   "text": "She doesn't seem to be here... Well, I'll try somewhere else.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1032",
+   "text": "Kohran... is she in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1033",
+   "text": "No answer... she doesn't seem to be in her room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0702.BIN:1034",
+   "text": "A gear-shaped nameplate, huh... So very Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

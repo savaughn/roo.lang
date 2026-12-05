@@ -1,0 +1,40 @@
+{
+ "file": "SAKURA1/SK1201.BIN",
+ "rows": [
+  {
+   "id": "SK1201.BIN:23",
+   "text": "Please wake up!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker (player choice option, no speaker code; Ogami's option)"
+  },
+  {
+   "id": "SK1201.BIN:37",
+   "text": "He has lost his mind under a powerful spell.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "speaker (Reni's spell analysis, portrait 8)"
+  },
+  {
+   "id": "SK1201.BIN:38",
+   "text": "Breaking that binding takes a power greater than the spell that was cast.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "speaker (Reni's spell analysis, portrait 8)"
+  },
+  {
+   "id": "SK1201.BIN:39",
+   "text": "For that... we have no choice but to fight.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "speaker + meaning (\u305d\u306e\u305f\u3081\u306b\u306f dropped)"
+  },
+  {
+   "id": "SK1201.BIN:58",
+   "text": "A lighter the inn asked me to hold.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording (item text read oddly)"
+  }
+ ]
+}

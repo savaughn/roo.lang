@@ -1,0 +1,26 @@
+{
+ "file": "SAKURA1/SK1004.BIN",
+ "rows": [
+  {
+   "id": "SK1004.BIN:75",
+   "text": "I did lock the door properly... didn't I?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "confirmed: Sumire (code 2) checking the lock to herself or aloud; English fits either"
+  },
+  {
+   "id": "SK1004.BIN:267",
+   "text": "Even my Japanese was drilled into me by Howard.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording: ホワードはん仕込み = Howard-trained; glyph じ (0066) is consistent, so not OCR; Kohran learned Japanese in Howard's house (SK1005:1023)"
+  },
+  {
+   "id": "SK1004.BIN:550",
+   "text": "Yo... Serihiko!",
+   "speaker": "Kikunosuke",
+   "note": "UNCERTAIN: stammer よ…… before 芹彦さん (glyph よ consistent, so not OCR); could be a cut-off よして or a \"yo\" call; \"S-\" was wrong; needs the voice/audio or the running game",
+   "reason": "wording: \"S-Serihiko\" wrongly implied an S stammer; glyph is よ"
+  }
+ ]
+}

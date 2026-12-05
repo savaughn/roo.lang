@@ -1,0 +1,8 @@
+id,japanese,english,note,cue,start,end
+mv47_01,,Hot springs: rest for|the body.,ASR-draft; no human listening; stronger-model text review; UNCERTAIN: reviewer inference (no listening) that ASR 本戦 is 温泉; timing hand-split,48,111,256
+mv47_02,,Summer vacation: rest for|the soul.,ASR-draft; no human listening; stronger-model text review; Timing hand-split from one ASR segment,48,256,330
+mv47_03,,"A warm time, at long last.",ASR-draft; no human listening; stronger-model text review; Timing hand-split from one ASR segment,48,330,401
+mv47_04,,Next time on Sakura Wars 2,ASR-draft; no human listening; stronger-model text review; ASR 開戦 read as 大戦 (title),48,435,504
+mv47_05,,"A Happy, Bashful|Summer Vacation",ASR-draft; no human listening; stronger-model text review; Episode title from ASR,48,504,567
+mv47_06,,Taisho cherry blossoms|in a storm of romance!,ASR-draft; no human listening; stronger-model text review; Reviewer inference (no listening): series tagline 太正桜に浪漫の嵐; ASR text was garbled,48,567,628
+mv47_07,,"For now, I want you|to protect only me.",ASR-draft; no human listening; stronger-model text review,48,643,711

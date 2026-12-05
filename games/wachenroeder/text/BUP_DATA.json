@@ -1,0 +1,1031 @@
+{
+ "file": "BUP_DATA.PAC",
+ "sections": [
+  {
+   "index": 4,
+   "header_len": 52,
+   "slots": [
+    {
+     "index": 0,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 1,
+     "jp": "",
+     "en": ""
+    }
+   ],
+   "records": [
+    {
+     "index": 0,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　　　新規保存"
+      ]
+     ],
+     "en": "  New Save",
+     "en_ref": "New Save          ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 1,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "アート・オブ・ノイズ"
+      ]
+     ],
+     "en": "Art Noise ",
+     "en_ref": "Art of Noise      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 2,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "アート・オブ・ノイズ"
+      ]
+     ],
+     "en": "Art Noise ",
+     "en_ref": "Art of Noise      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 3,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ドラゴンアシュー　"
+      ]
+     ],
+     "en": "Dragon Ash",
+     "en_ref": "Dragon’s Ash      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 4,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　霧都　　　　"
+      ]
+     ],
+     "en": "Foggy City",
+     "en_ref": "Foggy City        ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 5,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ムーンフラワーズ　"
+      ]
+     ],
+     "en": "Moon Flwrs",
+     "en_ref": "Moon Flowers      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 6,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　彩都　　　　"
+      ]
+     ],
+     "en": "Color City",
+     "en_ref": "Ayato             ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 7,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　ジュアム　　　"
+      ]
+     ],
+     "en": " Juam Vlg ",
+     "en_ref": "Juam              ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 8,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　蒼都　　　　"
+      ]
+     ],
+     "en": "Blue City ",
+     "en_ref": "Souto             ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 9,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　ヘビィ・Ｄ　　"
+      ]
+     ],
+     "en": " Heavy D ",
+     "en_ref": "Heavy D           ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 10,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　皇都　　　　"
+      ]
+     ],
+     "en": "Imp. City ",
+     "en_ref": "Imperial City     ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 11,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　煙都　　　　"
+      ]
+     ],
+     "en": "Smoke City",
+     "en_ref": "Smoke City        ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 12,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　皇都　　　　"
+      ]
+     ],
+     "en": "Imp. City ",
+     "en_ref": "Imperial City     ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 13,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　杜人の森　　　"
+      ]
+     ],
+     "en": "Woods Frst",
+     "en_ref": "Dujin no Mori     ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 14,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　煙都　　　　"
+      ]
+     ],
+     "en": "Smoke City",
+     "en_ref": "Smoke City        ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 15,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　さまよえる塔　　"
+      ]
+     ],
+     "en": "Wndr Tower",
+     "en_ref": "Wandering Tower   ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 16,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　暴都　　　　"
+      ]
+     ],
+     "en": "Violent Ct",
+     "en_ref": "Stormy City       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 17,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　霧都　　　　"
+      ]
+     ],
+     "en": "Foggy City",
+     "en_ref": "Fog City          ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 18,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　皇都　　　　"
+      ]
+     ],
+     "en": "Imp. City ",
+     "en_ref": "Imperial City     ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 19,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　暴都　　　　"
+      ]
+     ],
+     "en": "Violent Ct",
+     "en_ref": "Stormy City       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 20,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　煙都　　　　"
+      ]
+     ],
+     "en": "Smoke City",
+     "en_ref": "Smoke City        ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 21,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　Ｉ・カーペッツ　"
+      ]
+     ],
+     "en": "InspiralC",
+     "en_ref": "Inspiral Carpets  ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 22,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　皇都　　　　"
+      ]
+     ],
+     "en": "Imp. City ",
+     "en_ref": "Imperial City     ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 23,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "　　　　　　−−−−",
+     "jp_pages": [
+      [
+       "　　　　　　−−−−"
+      ]
+     ],
+     "en": "      ----",
+     "en_ref": "−−−−              ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002",
+     "en_source": "punctuation only, same glyphs in English"
+    },
+    {
+     "index": 24,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "保存　　　取消"
+      ]
+     ],
+     "en": "OK   NO",
+     "en_ref": "OK   NO          ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 25,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "読込　　　取消"
+      ]
+     ],
+     "en": "OK   NO",
+     "en_ref": "OK   NO          ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 26,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　小道　　　　"
+      ]
+     ],
+     "en": "   Path   ",
+     "en_ref": "Path              ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 27,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　裏路地　　　"
+      ]
+     ],
+     "en": "Backalley",
+     "en_ref": "Back Alley        ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 28,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ドラゴンアシュー　"
+      ]
+     ],
+     "en": "Dragon Ash",
+     "en_ref": "Dragon’s Ash      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 29,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ドラゴンアシュー　"
+      ]
+     ],
+     "en": "Dragon Ash",
+     "en_ref": "Dragon’s Ash      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 30,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　処刑場　　　"
+      ]
+     ],
+     "en": "Exec Site",
+     "en_ref": "Execution Site    ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 31,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　地下水道　　　"
+      ]
+     ],
+     "en": "Und. Sewer",
+     "en_ref": "Underground Sewer ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 32,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ムーンフラワーズ　"
+      ]
+     ],
+     "en": "Moon Flwrs",
+     "en_ref": "Moon Flowers      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 33,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ジュアム村広場　"
+      ]
+     ],
+     "en": "Juam Sqr.",
+     "en_ref": "Juam Square       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 34,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　採掘場　　　"
+      ]
+     ],
+     "en": "  Mine   ",
+     "en_ref": "Mining            ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 35,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　繰車場　　　"
+      ]
+     ],
+     "en": "Rail Yard",
+     "en_ref": "Pulley Yard       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 36,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　プラットホーム　"
+      ]
+     ],
+     "en": "Platform ",
+     "en_ref": "Platform          ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 37,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　プラットホーム　"
+      ]
+     ],
+     "en": "Platform ",
+     "en_ref": "Platform          ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 38,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　裁きの塔　　　"
+      ]
+     ],
+     "en": "Judge Twr ",
+     "en_ref": "Tower of Judgment ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 39,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　城門　　　　"
+      ]
+     ],
+     "en": "Castle Gt ",
+     "en_ref": "Castle gate       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 40,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　杜人の隠れ里　　"
+      ]
+     ],
+     "en": "Woods Vlge",
+     "en_ref": "Woodmen’s Village ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 41,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　レオーメ宮　　"
+      ]
+     ],
+     "en": "Leome Pal",
+     "en_ref": "Palace of Leome   ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 42,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　制御室　　　"
+      ]
+     ],
+     "en": "Ctrl Room",
+     "en_ref": "Control Room      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 43,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　砂漠／塔入口　　"
+      ]
+     ],
+     "en": "Desert/Twr",
+     "en_ref": "Desert Tower      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 44,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "さまよえる塔内部Ａ"
+      ]
+     ],
+     "en": "WndrTwr A",
+     "en_ref": "Wandering Tower A ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 45,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "さまよえる塔内部Ｂ"
+      ]
+     ],
+     "en": "WndrTwr B",
+     "en_ref": "Wandering Tower B ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 46,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　地下水道　　　"
+      ]
+     ],
+     "en": "Und. Sewer",
+     "en_ref": "Underground Supply",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 47,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　重水処理施設　　"
+      ]
+     ],
+     "en": "Water Fac.",
+     "en_ref": "Water Facility    ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 48,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　レオーメ救出　　"
+      ]
+     ],
+     "en": "Save Leome",
+     "en_ref": "Leome Rescue      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 49,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　制御室　　　"
+      ]
+     ],
+     "en": "Ctrl Room",
+     "en_ref": "Control Room      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 50,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　飛行船ハンガー　"
+      ]
+     ],
+     "en": "Air Hngr ",
+     "en_ref": "Airship Hangar    ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 51,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　列車砲内部Ａ　　"
+      ]
+     ],
+     "en": "Trn Gun A ",
+     "en_ref": "Train Gun A       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 52,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　列車砲内部Ｂ　　"
+      ]
+     ],
+     "en": "Trn Gun B ",
+     "en_ref": "Train Gun B       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 53,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　城門　　　　"
+      ]
+     ],
+     "en": "Castle Gt ",
+     "en_ref": "Castle Gate       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 54,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　宮殿内　　　"
+      ]
+     ],
+     "en": " Palace  ",
+     "en_ref": "Palace            ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 55,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　　ラボ　　　　"
+      ]
+     ],
+     "en": "   Lab    ",
+     "en_ref": "Lab               ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 56,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　　ヴラド　　　"
+      ]
+     ],
+     "en": "  Vlad   ",
+     "en_ref": "Vlad              ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 57,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ここの記録を更新いたします　　よろしいですか？　　　　　　　　　　　　　　　　　　　　　"
+      ]
+     ],
+     "en": " Update record. Are you sure?                ",
+     "en_ref": "Update this    record?                       ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 58,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　ゲームの記録を保存中です　　　電源を切ると記録を正しく　　　保存できない恐れがあります　"
+      ]
+     ],
+     "en": " Saving game.   Power off may  corrupt saves.",
+     "en_ref": "Saving game    Do not power   down system    ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0004"
+    }
+   ],
+   "en_ref_slots": [
+    "Kane:",
+    "Master:"
+   ]
+  }
+ ]
+}

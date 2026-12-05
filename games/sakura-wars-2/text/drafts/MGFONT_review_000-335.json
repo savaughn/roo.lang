@@ -1,0 +1,369 @@
+{
+ "file": "SAKURA1/MGFONT.BIN",
+ "rows": [
+  {
+   "id": "MGFONT.BIN:61",
+   "text": "Things are looking ominous.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "MGFONT.BIN:80",
+   "text": "If it isn't first place, it means nothing.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "MGFONT.BIN:84",
+   "text": "Shall we begin?",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: speaker Maria inferred from block order (after Sumire, before Kanna) and formal/military voice",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:85",
+   "text": "Shall I go first?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:86",
+   "text": "Fufufu...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:87",
+   "text": "Hmm...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:88",
+   "text": "Pass.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:89",
+   "text": "I give up.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:90",
+   "text": "I'll wait and see...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:91",
+   "text": "I'll hold back for now.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:92",
+   "text": "For now, let's not.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:93",
+   "text": "Is this... the one?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:94",
+   "text": "This is difficult, isn't it.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:95",
+   "text": "What do you think?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:96",
+   "text": "Fufu, can you counter that?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker+voice"
+  },
+  {
+   "id": "MGFONT.BIN:97",
+   "text": "That settles it, then.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:98",
+   "text": "I hadn't thought of that move.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:99",
+   "text": "I see.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:100",
+   "text": "There's no end to thinking about it.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:101",
+   "text": "Whew.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:102",
+   "text": "I'm beaten, it seems...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:103",
+   "text": "I'm being cornered now.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:104",
+   "text": "Is it too early to celebrate?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:105",
+   "text": "Everyone, is that all right?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:106",
+   "text": "Ugh!",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:107",
+   "text": "This is my chance.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:108",
+   "text": "Are you ready?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:109",
+   "text": "Total victory, is it...?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:110",
+   "text": "I feel rather bad about this.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:111",
+   "text": "The plan worked.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:112",
+   "text": "Just one step short, am I...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:113",
+   "text": "One step forward.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:114",
+   "text": "If I keep this up for the next one...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:115",
+   "text": "Hmm, I was careless.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:116",
+   "text": "Grr...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:117",
+   "text": "It's a struggle, isn't it.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:118",
+   "text": "A total defeat...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:119",
+   "text": "I lacked the strength.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:120",
+   "text": "I let my guard down!",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:121",
+   "text": "The key to victory is judgment.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:122",
+   "text": "I fought hard.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:123",
+   "text": "For today, at least...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:124",
+   "text": "Perhaps this just isn't for me...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "MGFONT.BIN:132",
+   "text": "How come I've got nothing!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "MGFONT.BIN:141",
+   "text": "How're you doing, Captain?",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "MGFONT.BIN:151",
+   "text": "You've got ten years to go before you can beat me!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "MGFONT.BIN:193",
+   "text": "Win streak! Win streak! Biiig win streak!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "MGFONT.BIN:247",
+   "text": "This is the power of China's 4,000 years!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "MGFONT.BIN:274",
+   "text": "Like, what do you think you're doing~?",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "MGFONT.BIN:276",
+   "text": "Like, pardon me, madam~!",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "MGFONT.BIN:288",
+   "text": "Like, the absolute worst~!",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "MGFONT.BIN:316",
+   "text": "I blundered...",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "voice"
+  }
+ ]
+}

@@ -1,0 +1,3350 @@
+[
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 0,
+  "field_offset": 18,
+  "offset": 34,
+  "source_sha256": "b694390f57f5e0b1f534d55909e0048b84d5260695d93c62d5bec43fff816ecf",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Abel"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 29,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 1,
+  "field_offset": 18,
+  "offset": 170,
+  "source_sha256": "4579881546c090a4c0f4862c7cc5b7c400ca80ad70d381cacd3b3663a0a10136",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Reblobus"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   5
+  ],
+  "fit": {
+   "px": 59,
+   "native_px": 80,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 2,
+  "field_offset": 18,
+  "offset": 306,
+  "source_sha256": "142677250910aa6c7dd32d0f8ee8376ca6c94a77a0180d5cd2a57698bd469d66",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Gaius"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 37,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 3,
+  "field_offset": 18,
+  "offset": 442,
+  "source_sha256": "f23eb5aece563ccb3e8d4e0aa4a83f2884b7e460f3aa2032d5fa1a326a6d74df",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Philip"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 33,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 4,
+  "field_offset": 18,
+  "offset": 578,
+  "source_sha256": "6fd6f82a6668b45ce6b0a71b359b9e7158a8ea78d05988cc69386e4aa19a1230",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "John"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 31,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 5,
+  "field_offset": 18,
+  "offset": 714,
+  "source_sha256": "5b0811784f014f7a0b171f6dc6c00c17c3a7341fc945c113c3251148aea07e28",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Rupirupi"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 51,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 6,
+  "field_offset": 18,
+  "offset": 850,
+  "source_sha256": "1e4cbd6d44e57ade324a314dc2003e29a152b0547b0d3cd520761db5b761a081",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Marco"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 41,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": "Glossary Marco (terms-batch Mark)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 7,
+  "field_offset": 18,
+  "offset": 986,
+  "source_sha256": "a453ab0e06e65779a6eb82f804b5eb2d1cd8ce63af66f3634fc4beca868d9b9e",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Jel"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 18,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": "terms-batch Jel."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 8,
+  "field_offset": 18,
+  "offset": 1122,
+  "source_sha256": "cd5def57bd3794c68670b0788e67bb4e81bef5be9436404ba78fada3830f431d",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Archen"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   5
+  ],
+  "fit": {
+   "px": 47,
+   "native_px": 80,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: アークエン could be Archen/Arcen/Arc-en; no glossary entry."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 9,
+  "field_offset": 18,
+  "offset": 1258,
+  "source_sha256": "7152007f1895b30b4d7598dc92511351d2a5c170b86a486de0a09d28bd1cc8ca",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Parity"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 37,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 10,
+  "field_offset": 18,
+  "offset": 1394,
+  "source_sha256": "694d4078a282d1df4176a3f27ae8bf146484880068d2bf865872a76c289a89e0",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Duna"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 34,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 11,
+  "field_offset": 18,
+  "offset": 1530,
+  "source_sha256": "eecc9b7fea7f6945c55b2f5f7e1a4348bcf5bf8f300374e07c21af6f71273fea",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Tarsis"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 40,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 12,
+  "field_offset": 18,
+  "offset": 1666,
+  "source_sha256": "735d5c9c6da0961eaae6c1092e227070684839a0f24fc0a73c6b874f1ab279a7",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Rin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   2
+  ],
+  "fit": {
+   "px": 19,
+   "native_px": 32,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 13,
+  "field_offset": 18,
+  "offset": 1802,
+  "source_sha256": "2a09eb0768a1eaa9888dd74ab77a1bf7e77029f65bb6ca7efbc0dd702c7695d6",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Minion"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 42,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 14,
+  "field_offset": 18,
+  "offset": 1938,
+  "source_sha256": "37419c88ca8f91df6c1fb4cc43b6bed0516b26222970758801891c13ef15df10",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Ruby"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 32,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 15,
+  "field_offset": 18,
+  "offset": 2074,
+  "source_sha256": "9ff26ffc68b162503a58c3ccde6340d14016a3d308ab72019f7e4fc68dfa976f",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Fim"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 22,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 16,
+  "field_offset": 18,
+  "offset": 2210,
+  "source_sha256": "a0ef1e45a0fc660720b07d559982cf8db6a192b9ef18a91613a11df6be86d030",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Cherubim"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 60,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": "terms-batch spelling Cherubim."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 24,
+  "field_offset": 18,
+  "offset": 3298,
+  "source_sha256": "11f1d3bf91aa0436714902b5de1c84fad3723daa502a2b59cfba7f0c3cd1a3be",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Charon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 46,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 34,
+  "field_offset": 18,
+  "offset": 4658,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 48,
+  "field_offset": 18,
+  "offset": 6562,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 49,
+  "field_offset": 18,
+  "offset": 6698,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 50,
+  "field_offset": 18,
+  "offset": 6834,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 51,
+  "field_offset": 18,
+  "offset": 6970,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 53,
+  "field_offset": 18,
+  "offset": 7242,
+  "source_sha256": "56504a0e5cd0e7d1f0f93de87139d977eb19f5ae899dc3c45928a4d9ac1b5a5f",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Judas"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   2
+  ],
+  "fit": {
+   "px": 39,
+   "native_px": 32,
+   "fits_native": false
+  },
+  "notes": "Judas (glossary). Over native width (39 > 32 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 62,
+  "field_offset": 18,
+  "offset": 8466,
+  "source_sha256": "56504a0e5cd0e7d1f0f93de87139d977eb19f5ae899dc3c45928a4d9ac1b5a5f",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Judas"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   2
+  ],
+  "fit": {
+   "px": 39,
+   "native_px": 32,
+   "fits_native": false
+  },
+  "notes": "Judas (glossary). Over native width (39 > 32 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 67,
+  "field_offset": 18,
+  "offset": 9146,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 68,
+  "field_offset": 18,
+  "offset": 9282,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 89,
+  "field_offset": 18,
+  "offset": 12138,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 90,
+  "field_offset": 18,
+  "offset": 12274,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 97,
+  "field_offset": 18,
+  "offset": 13226,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 98,
+  "field_offset": 18,
+  "offset": 13362,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 101,
+  "field_offset": 18,
+  "offset": 13770,
+  "source_sha256": "f0d43a6bc696f2c7e2858984516d75ac06683c010d6d53d5086fbc4e25b64e09",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Mammon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 58,
+   "native_px": 48,
+   "fits_native": false
+  },
+  "notes": "Over native width (58 > 48 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 102,
+  "field_offset": 18,
+  "offset": 13906,
+  "source_sha256": "f0d43a6bc696f2c7e2858984516d75ac06683c010d6d53d5086fbc4e25b64e09",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Mammon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 58,
+   "native_px": 48,
+   "fits_native": false
+  },
+  "notes": "Over native width (58 > 48 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 113,
+  "field_offset": 18,
+  "offset": 15402,
+  "source_sha256": "f0d43a6bc696f2c7e2858984516d75ac06683c010d6d53d5086fbc4e25b64e09",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Mammon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 58,
+   "native_px": 48,
+   "fits_native": false
+  },
+  "notes": "Over native width (58 > 48 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 114,
+  "field_offset": 18,
+  "offset": 15538,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 115,
+  "field_offset": 18,
+  "offset": 15674,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 136,
+  "field_offset": 18,
+  "offset": 18530,
+  "source_sha256": "ff85afe7ca8d37d57b06626340091531d8a42a92c775643abab0461c5dd47115",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Head Cook"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 71,
+   "native_px": 64,
+   "fits_native": false
+  },
+  "notes": "Head cook; 4 cells = 64 px. Over native width (71 > 64 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 137,
+  "field_offset": 18,
+  "offset": 18666,
+  "source_sha256": "fa626a330bb3b0a1012be8a8f853f8745e4f7733286663376d7d1997cfb2e629",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Cook"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 33,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 138,
+  "field_offset": 18,
+  "offset": 18802,
+  "source_sha256": "fa626a330bb3b0a1012be8a8f853f8745e4f7733286663376d7d1997cfb2e629",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Cook"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 33,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 139,
+  "field_offset": 18,
+  "offset": 18938,
+  "source_sha256": "fa626a330bb3b0a1012be8a8f853f8745e4f7733286663376d7d1997cfb2e629",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Cook"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 33,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 140,
+  "field_offset": 18,
+  "offset": 19074,
+  "source_sha256": "fa626a330bb3b0a1012be8a8f853f8745e4f7733286663376d7d1997cfb2e629",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Cook"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 33,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 141,
+  "field_offset": 18,
+  "offset": 19210,
+  "source_sha256": "fa626a330bb3b0a1012be8a8f853f8745e4f7733286663376d7d1997cfb2e629",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Cook"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 33,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 142,
+  "field_offset": 18,
+  "offset": 19346,
+  "source_sha256": "f65728ea89bd5fcc1646bcc80442f25c7bdf7cfde13c7431301e500f4498f9a9",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Baal"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 27,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 152,
+  "field_offset": 18,
+  "offset": 20706,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 153,
+  "field_offset": 18,
+  "offset": 20842,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 156,
+  "field_offset": 18,
+  "offset": 21250,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 157,
+  "field_offset": 18,
+  "offset": 21386,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 158,
+  "field_offset": 18,
+  "offset": 21522,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 159,
+  "field_offset": 18,
+  "offset": 21658,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 160,
+  "field_offset": 18,
+  "offset": 21794,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 161,
+  "field_offset": 18,
+  "offset": 21930,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 171,
+  "field_offset": 18,
+  "offset": 23290,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 172,
+  "field_offset": 18,
+  "offset": 23426,
+  "source_sha256": "f65728ea89bd5fcc1646bcc80442f25c7bdf7cfde13c7431301e500f4498f9a9",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Baal"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 27,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 177,
+  "field_offset": 18,
+  "offset": 24106,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 178,
+  "field_offset": 18,
+  "offset": 24242,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 179,
+  "field_offset": 18,
+  "offset": 24378,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 180,
+  "field_offset": 18,
+  "offset": 24514,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 181,
+  "field_offset": 18,
+  "offset": 24650,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 182,
+  "field_offset": 18,
+  "offset": 24786,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 183,
+  "field_offset": 18,
+  "offset": 24922,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 201,
+  "field_offset": 18,
+  "offset": 27370,
+  "source_sha256": "03d0bb54a912132c690ef6cc7e8ebc1669fe2038267a3ad225178dee0ac2a48a",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Xaphan"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   5
+  ],
+  "fit": {
+   "px": 49,
+   "native_px": 80,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 211,
+  "field_offset": 18,
+  "offset": 28730,
+  "source_sha256": "aca22843b4c1393bf79048b653fe0b0d4e2ec64ea0f560e22f69e832698cc442",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Stan"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 28,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 223,
+  "field_offset": 18,
+  "offset": 30362,
+  "source_sha256": "fd5181d74c09a133c57256e83300510e502603f2b193772b98d5caff0e65361c",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Belphe"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 43,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": "Short form of Belphegor (glossary Belphe)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 279,
+  "field_offset": 18,
+  "offset": 37978,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 280,
+  "field_offset": 18,
+  "offset": 38114,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 281,
+  "field_offset": 18,
+  "offset": 38250,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 282,
+  "field_offset": 18,
+  "offset": 38386,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 283,
+  "field_offset": 18,
+  "offset": 38522,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 284,
+  "field_offset": 18,
+  "offset": 38658,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 285,
+  "field_offset": 18,
+  "offset": 38794,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 286,
+  "field_offset": 18,
+  "offset": 38930,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 287,
+  "field_offset": 18,
+  "offset": 39066,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 288,
+  "field_offset": 18,
+  "offset": 39202,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 289,
+  "field_offset": 18,
+  "offset": 39338,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 290,
+  "field_offset": 18,
+  "offset": 39474,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 306,
+  "field_offset": 18,
+  "offset": 41650,
+  "source_sha256": "698697f31898a8f03b3f512cf0604ae96bbf0c014ce2f341f361404375420f6f",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Variel"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   5
+  ],
+  "fit": {
+   "px": 37,
+   "native_px": 80,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 307,
+  "field_offset": 18,
+  "offset": 41786,
+  "source_sha256": "08d800d98b1f2f66bae695dca769cd8114a7ef9931679c2b8ded6b76f0ab5aaa",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "D-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter D/P/H on Paladin classes (Dark/Poison/Holy?) not decoded; letter kept."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 308,
+  "field_offset": 18,
+  "offset": 41922,
+  "source_sha256": "022179e52e60977be380bfd2ceb4ea6ef1aac357e81f313d25e3ef1b777ec2af",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "P-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 64,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 309,
+  "field_offset": 18,
+  "offset": 42058,
+  "source_sha256": "022179e52e60977be380bfd2ceb4ea6ef1aac357e81f313d25e3ef1b777ec2af",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "P-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 64,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 310,
+  "field_offset": 18,
+  "offset": 42194,
+  "source_sha256": "022179e52e60977be380bfd2ceb4ea6ef1aac357e81f313d25e3ef1b777ec2af",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "P-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 64,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 321,
+  "field_offset": 18,
+  "offset": 43690,
+  "source_sha256": "9fb390ed55694870000b724a6be8eedee7865be624269d31319a36745f602597",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "H-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 322,
+  "field_offset": 18,
+  "offset": 43826,
+  "source_sha256": "9fb390ed55694870000b724a6be8eedee7865be624269d31319a36745f602597",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "H-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 323,
+  "field_offset": 18,
+  "offset": 43962,
+  "source_sha256": "022179e52e60977be380bfd2ceb4ea6ef1aac357e81f313d25e3ef1b777ec2af",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "P-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 64,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 324,
+  "field_offset": 18,
+  "offset": 44098,
+  "source_sha256": "022179e52e60977be380bfd2ceb4ea6ef1aac357e81f313d25e3ef1b777ec2af",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "P-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 64,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 336,
+  "field_offset": 18,
+  "offset": 45730,
+  "source_sha256": "9fb390ed55694870000b724a6be8eedee7865be624269d31319a36745f602597",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "H-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 337,
+  "field_offset": 18,
+  "offset": 45866,
+  "source_sha256": "9fb390ed55694870000b724a6be8eedee7865be624269d31319a36745f602597",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "H-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 338,
+  "field_offset": 18,
+  "offset": 46002,
+  "source_sha256": "9fb390ed55694870000b724a6be8eedee7865be624269d31319a36745f602597",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "H-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 350,
+  "field_offset": 18,
+  "offset": 47634,
+  "source_sha256": "08d800d98b1f2f66bae695dca769cd8114a7ef9931679c2b8ded6b76f0ab5aaa",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "D-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter D/P/H on Paladin classes (Dark/Poison/Holy?) not decoded; letter kept."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 355,
+  "field_offset": 18,
+  "offset": 48314,
+  "source_sha256": "08d800d98b1f2f66bae695dca769cd8114a7ef9931679c2b8ded6b76f0ab5aaa",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "D-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter D/P/H on Paladin classes (Dark/Poison/Holy?) not decoded; letter kept."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 356,
+  "field_offset": 18,
+  "offset": 48450,
+  "source_sha256": "08d800d98b1f2f66bae695dca769cd8114a7ef9931679c2b8ded6b76f0ab5aaa",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "D-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter D/P/H on Paladin classes (Dark/Poison/Holy?) not decoded; letter kept."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 357,
+  "field_offset": 18,
+  "offset": 48586,
+  "source_sha256": "08d800d98b1f2f66bae695dca769cd8114a7ef9931679c2b8ded6b76f0ab5aaa",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "D-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter D/P/H on Paladin classes (Dark/Poison/Holy?) not decoded; letter kept."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 358,
+  "field_offset": 18,
+  "offset": 48722,
+  "source_sha256": "08d800d98b1f2f66bae695dca769cd8114a7ef9931679c2b8ded6b76f0ab5aaa",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "D-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter D/P/H on Paladin classes (Dark/Poison/Holy?) not decoded; letter kept."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 359,
+  "field_offset": 18,
+  "offset": 48858,
+  "source_sha256": "9fb390ed55694870000b724a6be8eedee7865be624269d31319a36745f602597",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "H-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 360,
+  "field_offset": 18,
+  "offset": 48994,
+  "source_sha256": "9fb390ed55694870000b724a6be8eedee7865be624269d31319a36745f602597",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "H-Paladin"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 65,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "UNCERTAIN: prefix letter, see Dパラディン."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 366,
+  "field_offset": 18,
+  "offset": 49810,
+  "source_sha256": "56504a0e5cd0e7d1f0f93de87139d977eb19f5ae899dc3c45928a4d9ac1b5a5f",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Judas"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   2
+  ],
+  "fit": {
+   "px": 39,
+   "native_px": 32,
+   "fits_native": false
+  },
+  "notes": "Judas (glossary). Over native width (39 > 32 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 367,
+  "field_offset": 18,
+  "offset": 49946,
+  "source_sha256": "f65728ea89bd5fcc1646bcc80442f25c7bdf7cfde13c7431301e500f4498f9a9",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Baal"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 27,
+   "native_px": 48,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 368,
+  "field_offset": 18,
+  "offset": 50082,
+  "source_sha256": "f0d43a6bc696f2c7e2858984516d75ac06683c010d6d53d5086fbc4e25b64e09",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Mammon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   3
+  ],
+  "fit": {
+   "px": 58,
+   "native_px": 48,
+   "fits_native": false
+  },
+  "notes": "Over native width (58 > 48 px)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 369,
+  "field_offset": 18,
+  "offset": 50218,
+  "source_sha256": "a0ef1e45a0fc660720b07d559982cf8db6a192b9ef18a91613a11df6be86d030",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Cherubim"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 60,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": "terms-batch spelling Cherubim."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 370,
+  "field_offset": 18,
+  "offset": 50354,
+  "source_sha256": "1ee42347f6751a88de253fe56e77706081d9a57eb9bf3b82e7b9bb35edc61432",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Astarte"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   5
+  ],
+  "fit": {
+   "px": 48,
+   "native_px": 80,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 379,
+  "field_offset": 18,
+  "offset": 51578,
+  "source_sha256": "f6a879eb8317c3e7a8145d66b27020edf811c074b7767898f53ef6c906224096",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Luca"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   2
+  ],
+  "fit": {
+   "px": 32,
+   "native_px": 32,
+   "fits_native": true
+  },
+  "notes": "Glossary spells it Luca (terms-batch uses Luke)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 433,
+  "field_offset": 18,
+  "offset": 58922,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 434,
+  "field_offset": 18,
+  "offset": 59058,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 435,
+  "field_offset": 18,
+  "offset": 59194,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 443,
+  "field_offset": 18,
+  "offset": 60282,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 444,
+  "field_offset": 18,
+  "offset": 60418,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 445,
+  "field_offset": 18,
+  "offset": 60554,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 453,
+  "field_offset": 18,
+  "offset": 61642,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 454,
+  "field_offset": 18,
+  "offset": 61778,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 455,
+  "field_offset": 18,
+  "offset": 61914,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 456,
+  "field_offset": 18,
+  "offset": 62050,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 464,
+  "field_offset": 18,
+  "offset": 63138,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 465,
+  "field_offset": 18,
+  "offset": 63274,
+  "source_sha256": "dee7bc10ad11bd3e699d0b355d9122bf16ff1a516d590b46a4be4663563c5559",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Summoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   8
+  ],
+  "fit": {
+   "px": 117,
+   "native_px": 128,
+   "fits_native": true
+  },
+  "notes": "Unit class (demon summoner). FIT (13 px cells): 'Demon Summoner' -> 'Summoner'."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 466,
+  "field_offset": 18,
+  "offset": 63410,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 467,
+  "field_offset": 18,
+  "offset": 63546,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 469,
+  "field_offset": 18,
+  "offset": 63818,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 470,
+  "field_offset": 18,
+  "offset": 63954,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 471,
+  "field_offset": 18,
+  "offset": 64090,
+  "source_sha256": "58394cfe1f0fc0ef729a69dc16c7ff220dee110137993ca1655d2adf68576aec",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Poisoner"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   6
+  ],
+  "fit": {
+   "px": 57,
+   "native_px": 96,
+   "fits_native": true
+  },
+  "notes": "Unit class (poison user)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 477,
+  "field_offset": 18,
+  "offset": 64906,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 478,
+  "field_offset": 18,
+  "offset": 65042,
+  "source_sha256": "711092b9f77a483a423a57be74c930b2a74c65adba7a5f3789fd1fb262b6cb00",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Heal Master"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   7
+  ],
+  "fit": {
+   "px": 79,
+   "native_px": 112,
+   "fits_native": true
+  },
+  "notes": "Unit class (healer)."
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 486,
+  "field_offset": 18,
+  "offset": 66130,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 498,
+  "field_offset": 18,
+  "offset": 67762,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 499,
+  "field_offset": 18,
+  "offset": 67898,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 500,
+  "field_offset": 18,
+  "offset": 68034,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ },
+ {
+  "file": "PARAMETA.DAT",
+  "member": 8,
+  "also_members": [
+   9
+  ],
+  "record": 501,
+  "field_offset": 18,
+  "offset": 68170,
+  "source_sha256": "79e0e24e3bad788e51981507bb8e68bc728ff574049bf7462f7707f3e074bee5",
+  "japanese": [
+   ""
+  ],
+  "english_lines": [
+   "Demon"
+  ],
+  "text_layout": "proportional",
+  "native_cells": [
+   4
+  ],
+  "fit": {
+   "px": 44,
+   "native_px": 64,
+   "fits_native": true
+  },
+  "notes": ""
+ }
+]

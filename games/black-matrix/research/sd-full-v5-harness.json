@@ -1,0 +1,52 @@
+{
+ "task": "sd-full-v5: default character names as native Latin glyph cells",
+ "pack": "build/black-matrix/sd-full-v5/Black-Matrix (Japan) (Rerelease).eng",
+ "pack_sha256": "f5aa914927656c8318c2728f0bba07eb0a16a3b170f553425ed7d667dc108f93",
+ "build": {
+  "command": "CROSS_COMPILE=.../sh-elf- python3 games/black-matrix/translation/build_full.py --out build/black-matrix/sd-full-v5",
+  "failures": 0,
+  "unique_tiles": 13376,
+  "blob_bytes": 1284640,
+  "default_names_applied": "7 / 7",
+  "source": "translation/system/default-names.json (builder option --default-name-rows, build_sd.replace_default_names)"
+ },
+ "table": {
+  "file": "1ST.BIN (T-20115G V1.001)",
+  "first_record": 462532,
+  "stride": 18,
+  "records": 7,
+  "layout": "BE16 count + 8 BE16 cells; unused cells native blank 0x0020",
+  "consumer": "function at 0x06053ec0 (V1.001 load 0x06008400): memcpy of the 126-byte table (7 x 18) from literal 0x060792c4 to the stack, then 18 bytes (9 words, count + 8 cells) copied whole into the name buffer pointed to by 0x608c7a4 (record index from a field at +28 of the struct at 0x607e268; special case index 30 uses record 0). The copy is a fixed 18 bytes, so count <= 8 is not checked there; the count value is honoured by the name entry screen (cursor after the last letter) and by F1xx expansion.",
+  "names": {
+   "462532": "Abel",
+   "462550": "Domina",
+   "462568": "Purika",
+   "462586": "Courage",
+   "462604": "Michette",
+   "462622": "Praha",
+   "462640": "Zero"
+  },
+  "uncertain": "Romanizations other than Abel are UNCERTAIN (no glossary entries except m8 names Domina/Purika/Zero); see notes in default-names.json"
+ },
+ "tests": [
+  "tests/test_black_matrix_text.py: 74 ok (new test_default_names_*)",
+  "research/test_scenario_vm.py: all checks passed"
+ ],
+ "emulator": {
+  "runs": 6,
+  "image": "build/black-matrix/sd-full-v5/stock-test/stock-test.cue",
+  "probe": "build/black-matrix/sd-full-v5/stock-probe (--font-base 0x02400000 --paired-font)",
+  "dirs": [
+   "build/black-matrix/checkpoint-runner/full-v5-name1..name6"
+  ],
+  "timing": "stock replay timings (replay_opening.py minus 4.3 s): name entry 'Your name? (up to 8)' appears ~397 s; the replay's A presses type katakana A into the field, so the clean run (name6) stops them at 397 s, then Start at 405 (goes to 'Is this OK?'), A at 409 (Yes), master name screen ~417 s, Start 421, A 426, then A every 3 s.",
+  "screenshots": [
+   "build/black-matrix/checkpoint-runner/full-v5-name-entry-abel.png",
+   "build/black-matrix/checkpoint-runner/full-v5-name-entry-domina.png",
+   "build/black-matrix/checkpoint-runner/full-v5-dialogue-names.png",
+   "build/black-matrix/checkpoint-runner/full-v5-name6/mosaic.png"
+  ],
+  "result": "Name entry shows 'Abel_' (4 letters, cursor after them) then 'Domina_' for the master; both accepted unedited; the first dialogue boxes show [Domina] and [Abel] in native glyphs (opening member 6 F1xx responses)."
+ },
+ "does_not_prove": "Other 5 records visually (Purika, Courage, Michette, Praha, Zero) were not displayed; SAROO or hardware behaviour; typing over a default name with the Latin grid (earlier name4 run only showed katakana typed after Abel)"
+}

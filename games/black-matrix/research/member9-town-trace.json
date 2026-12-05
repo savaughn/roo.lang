@@ -1,0 +1,172 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Cold south replay plus separate original stock checkpoints at (10,10) for events 4–6.",
+  "events": [
+    {
+      "event_id": 3,
+      "tile": [
+        7,
+        18
+      ],
+      "observed_calls": 6,
+      "records": [
+        {
+          "trace": 98,
+          "offset": 1238,
+          "style": 1,
+          "count": 45,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "ffb14b29f71a9b35d733740d11629760ca561d99391a657073cdc78bde4226de"
+        }
+      ]
+    },
+    {
+      "event_id": 4,
+      "tile": [
+        16,
+        5
+      ],
+      "observed_calls": 4,
+      "records": [
+        {
+          "trace": 98,
+          "offset": 1372,
+          "style": 1,
+          "count": 43,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "ca6e76ba898db35423070744c3db6ff3cc014abec203cd4fc4267e283865ad63"
+        },
+        {
+          "trace": 99,
+          "offset": 1464,
+          "style": 1,
+          "count": 31,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "7fd18127ce61bea9e2564882d623b7c1aae752fb34083ba107a3332d4b0390e8"
+        }
+      ]
+    },
+    {
+      "event_id": 5,
+      "tile": [
+        14,
+        11
+      ],
+      "observed_calls": 8,
+      "records": [
+        {
+          "trace": 98,
+          "offset": 1570,
+          "style": 1,
+          "count": 13,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "b37f9dbc48b724d0b14189c671f67a60eccafad3689d1643f444bc619ccdf8b9"
+        },
+        {
+          "trace": 99,
+          "offset": 1602,
+          "style": 1,
+          "count": 49,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "5d3c740e77b6f1ec458d978c453b6d9c1edacf5ebb26db6909d2079cf68e1640"
+        }
+      ]
+    },
+    {
+      "event_id": 6,
+      "tile": [
+        6,
+        8
+      ],
+      "observed_calls": 11,
+      "records": [
+        {
+          "trace": 98,
+          "offset": 1744,
+          "style": 1,
+          "count": 14,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "e4a41091b2a395d9ad7e522fc16f53d906f0fe46a194a93d0511c80b3f135b25"
+        },
+        {
+          "trace": 99,
+          "offset": 1778,
+          "style": 1,
+          "count": 4,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "e67cc7fe1094cbfbd028a11acd6e71b1a1daaeac6b5defa98ae5fdbb4c2bf597"
+        },
+        {
+          "trace": 100,
+          "offset": 1792,
+          "style": 1,
+          "count": 8,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "c66f467b9581301e45df84df8534e936c5bae0c8a416e88eac737dc25cb8ea08"
+        },
+        {
+          "trace": 101,
+          "offset": 1814,
+          "style": 1,
+          "count": 35,
+          "members": [
+            9,
+            26,
+            43,
+            60,
+            77
+          ],
+          "source_sha256": "d38072e60281cabc9dc65e212767aec103bb54c343c569ba9b075371ae6092a1"
+        }
+      ]
+    }
+  ]
+}

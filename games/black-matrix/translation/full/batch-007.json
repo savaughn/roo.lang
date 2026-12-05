@@ -1,0 +1,704 @@
+[
+  {
+    "source_sha256": "0748d7974a0c9e216e20bad8f4eb3eebba652df1c32a78de9b6f6185670b9dde",
+    "english": "More to the point, you hurt?"
+  },
+  {
+    "source_sha256": "efaf60950393b36592b4ee04aa00738fe8a266a37305f2699eb732fa864fcd4b",
+    "english_lines": [
+      "M/D",
+      "...",
+      "..."
+    ],
+    "notes": "○月○日 date placeholder, rendered 'M/D'; rest is ellipsis diary text."
+  },
+  {
+    "source_sha256": "db6050cf66a7d75cec3a783e69256c4b5175b95b86ffa2f08a0c03affba82e28",
+    "english_lines": [
+      "...",
+      "...",
+      "..."
+    ]
+  },
+  {
+    "source_sha256": "40bc506b8408a870a45313e0f0f84cecfe413702e32d6bd97445e8ef345c4fb7",
+    "english_lines": [
+      null,
+      "I-idiot!!"
+    ]
+  },
+  {
+    "source_sha256": "6927abf2222fd07cce0a1cf944768b47de76db3084eaf3edb598aaa5a5a379ed",
+    "english": "Don't tell me... you read that?!"
+  },
+  {
+    "source_sha256": "89f5d29fb32c37f1cdbf415e2d0dca017b3a93d8a1ef0bf459ef03af04e7821d",
+    "english_lines": [
+      null,
+      "H-hey!!"
+    ]
+  },
+  {
+    "source_sha256": "d338c800964bb47f954eb42e392e93906ff7fb5bfc64cd2851353b74009e53a3",
+    "english": "This is good! Seriously!"
+  },
+  {
+    "source_sha256": "62e7fa9d896eb66d1ab1e897505ef42fd00b66d07714eaea1881c82143468034",
+    "english": "Hmm, rainbow trout and matsutake steamed in strawberry jam with tartar sauce? Don't get it, but",
+    "speaker": "{f101}"
+  },
+  {
+    "source_sha256": "d03e7529be731c6f2fecd7aa75617716c26e31c87204d44d48483a015f80efdd",
+    "english": "it's not to my taste, at least."
+  },
+  {
+    "source_sha256": "3e02dc9eaf47069acaba069287266b21a08f53760c73fa21a32873d4b44ec863",
+    "english": "Hmm, hanasaki crab cured in kelp, eaten with kabosu and chives!",
+    "speaker": "{f101}",
+    "review": "'tied with kelp' -> cured in kelp (昆布締め)."
+  },
+  {
+    "source_sha256": "7bdb63d199788cd35b8138d1701b88a6cc7c3c2f8dc1812e924febd33acef31d",
+    "english": "A new flavor! Teach me how to make it!"
+  },
+  {
+    "source_sha256": "60db088135c30bfc779889c48facc43c19f765d8cf01b1a0bcdc73cedab283e1",
+    "english": "Hey, you're good at cooking too?!",
+    "speaker": "{f101}"
+  },
+  {
+    "source_sha256": "ae6a27450acc29eec86eaa892d6ac0f9a252f0fa7d34adb733defbfb8d68c350",
+    "english": "So you went walking.",
+    "speaker": "{f101}"
+  },
+  {
+    "source_sha256": "aa81a18c2292cc8d81b730fe0a80660c6fc68b91224435fda42bfa3ad07c7085",
+    "english": "You've gotten so much better!"
+  },
+  {
+    "source_sha256": "92d652de3b995b1dd022e84f73c1b8d48ff3d955e96f9c8eeb7d109a3d870a2a",
+    "english": "Is it okay to move that much?!",
+    "speaker": "{f101}"
+  },
+  {
+    "source_sha256": "a37e36f3e24cf956ac0d06fea35e17a334f7b99f319828ac7e98d25fd4143ad0",
+    "english": "You're something else!!"
+  },
+  {
+    "source_sha256": "468b10a97e9de6f310bb3fda547a7f8b50c7c12ce719bc52ab102f3edae76833",
+    "english_lines": [
+      null,
+      "A walk feels",
+      "nice, doesn't it~."
+    ]
+  },
+  {
+    "source_sha256": "1235a46b4fb565e43a05b3e8c13dfe822b5da579e5620b31f29d7365037daa48",
+    "english": "Let's go sometime!"
+  },
+  {
+    "source_sha256": "de5e00d8a2d5ae96bae35d4875d18a84cdff9e4b31310bbfe96207320f77bfb4",
+    "english_columns": [
+      [
+        "Save",
+        "Don't save"
+      ]
+    ],
+    "notes": "resolved: 10-cell item grid per README; both options fit their spans in check."
+  },
+  {
+    "source_sha256": "cb08fb593d84ae275234e9cf426b74fd63ab4ce4d7f6780fcd83818690877661",
+    "speaker": "{f100}",
+    "english": "{f101} is gone!"
+  },
+  {
+    "source_sha256": "dcb80720c518f581952017337450c80ae1486a2a8e4119610bb334fb0669d4b4",
+    "english": "This is no time for this.",
+    "speaker": "{f100}"
+  },
+  {
+    "source_sha256": "ccff2a3f0a2793f7ba33d0af76e7438a8477a84d3b81d974f8444b32d6c97cae",
+    "speaker": "{f101}",
+    "english": "{f100}!!"
+  },
+  {
+    "source_sha256": "b54c019527540fc26fe697317bf8c9f02800cd61e6039aec9d5f2ac08d28ceaf",
+    "notes": "Speaker is f101 (younger sibling calling her big brother).",
+    "english": "Big brother!! Where are you?",
+    "speaker": "{f101}"
+  },
+  {
+    "source_sha256": "8231394a03bd6ea3204afec488f435a8afc50355ac994c976fdcb0889fed1e6c",
+    "english": "Can you even beat me in a head-on attack?!",
+    "speaker": "Muscular man"
+  },
+  {
+    "source_sha256": "00548fe7ac0d7aa57461e4b179e2403f41f60fbfa4852de4d6d73a30e0835a42",
+    "english": "Heh! Flanking me to attack, you're not bad!!",
+    "speaker": "Muscular man"
+  },
+  {
+    "source_sha256": "92ef7e7cced0e269bb37c2c85249b55329464a9c7f8397682749d8b6bcbda7f5",
+    "english": "That one stung a little... even for me!"
+  },
+  {
+    "source_sha256": "605344eec1515bce9537e3097622a6ee5e94fe1ac1fe5be91a66011614ef5864",
+    "english": "Circling behind me, damn it! That was a real 'slash'!",
+    "speaker": "Muscular man"
+  },
+  {
+    "source_sha256": "88d5d37b920ed59876a1297b8f95671a8b73cec74ef0eb547fe8af85c95e68a2",
+    "english": "You're pretty good!",
+    "speaker": "Muscular man"
+  },
+  {
+    "source_sha256": "3c6cbed285983293f5a01a647a8092359177c544b91943cef937efc8ee2e55cc",
+    "english": "The name's Reblobus."
+  },
+  {
+    "source_sha256": "fc2841624ba1f446b32246f2695bfcdc44d0809521654e6918b3817b8beca56e",
+    "english": "Back on the outside, they even called me the strongest White-wing."
+  },
+  {
+    "source_sha256": "20f858955439cb384f73ea3f54fc8be1d3d5950e89dbd08b75d30ff3536b0458",
+    "english": "If they put you in this waiting room too,",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "d89997710eba8ca5604833cf2697b4ab46402389fad2f15e34b265686734bf12",
+    "english": "you're a death-row con of the 'Seven Sins' like us?",
+    "review": "Restored 'death row' (死刑囚)."
+  },
+  {
+    "source_sha256": "00affc599dda859d81caa5ff28da33f3125a89d2411500073f89ff831dc104e6",
+    "english": "What! You didn't know?",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "b4e8c0e69bcbb939fbe51d74df289f0c47f7455faabb63e80f567aec39a02d12",
+    "english": "This place is called the 'Sacrifice Waiting Room,' a dump for the condemned!",
+    "review": "Fixed stray quote; 生け贄 resolved."
+  },
+  {
+    "source_sha256": "3c30d509bb5b6395a9d75b83929f068b61dcdcc3fb51fe8af1534d45aed31680",
+    "english": "Hey, 'big guy'! Know the saying 'Those who know don't tell, those who tell don't know'?",
+    "speaker": "Apple-thrower",
+    "notes": "resolved: label リンゴを投げた男 = Apple-thrower until he names himself Gaius two records later."
+  },
+  {
+    "source_sha256": "6796725d319bf7f80016a94db76be91a49df386e538867296009e621cc8eeb44",
+    "english": "Those involved in an 'incident' are always happier not knowing the truth!"
+  },
+  {
+    "source_sha256": "702f694a810c2ae97644ad981e0ed52ca7d94a97f87bbc86697d12d1a4034c50",
+    "english": "Who the hell are you?!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "3c7c02a4f04763cf6aa2484d9708eb9652888c7ac13ea5b75f0f15efbd651fb4",
+    "english": "My name is Gaius! They call me Gai the Gale!!",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "2e4480aecc01a1a4845110846ae22413f232a5359ec25bc075564dfe8d8a9d9f",
+    "english": "It's you! You raided 200+ big shots' homes, slaughtering again and again,",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "30ae04283480f574a0c4a6ecaa3baf785368ad517c046deb373b36357b1658a5",
+    "english": "then went around giving the stolen money to worthless paupers, they say,"
+  },
+  {
+    "source_sha256": "f634d35440e3c1e38b3254567204dd1aeaa6c68c3772707cf0e925a75558dfd4",
+    "english": "that Gai the hypocrite?!"
+  },
+  {
+    "source_sha256": "595770c8982bdbb3fee274fca83771ef39f81287fe7c992779134a2a1c25ef26",
+    "english": "'No shame before heaven.'",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "9e1ee50ffca1e1982c273f525c5e87e1c65a0e87e4ab474ca9a014254beb6f1c",
+    "english": "I've never been ashamed of what I've done!"
+  },
+  {
+    "source_sha256": "42cb72c69970513989d4f799d42193ae418fa0613d30432e0545f9b6f19647e6",
+    "english": "But I've heard of you too."
+  },
+  {
+    "source_sha256": "047b60a12a5965f49d16451e4ac4aab8f32ff0bed1a776cb020c9c5a6efb26f4",
+    "english": "A slave from Pandemonium who killed even his master, the Lord,"
+  },
+  {
+    "source_sha256": "0ec58e89651df2dbcc4cec642f8e7d2a1903411988c1d5dec24a5c1b9cd1c5be",
+    "english": "who wanders chasing 'freedom,' which never existed in this world to begin with,"
+  },
+  {
+    "source_sha256": "efdfb1bfab367beb0524abd38dcde912233ad676a527b674d55598255c91546c",
+    "english": "a brainless runaway slave named Reblobus, that ungrateful wretch!!",
+    "notes": "腕力バカ read as brute-strength fool (腕 glyph low-confidence)."
+  },
+  {
+    "source_sha256": "bf2e8cae6b7e14982147811abc7d6b8e3d560aac921485b56618c7860c8b726e",
+    "english": "What, you bastard~!!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "a1cdde9e08ac4ac2791013166cdd68a08149c2a0852bf02560fe922b87544446",
+    "english": "Shut up, you two!!",
+    "speaker": "Guard"
+  },
+  {
+    "source_sha256": "34b550e9cc010999dede5add5af4a38c59e7e96b8ed395463d613fa2c12a16e3",
+    "english": "Where the hell is that idiot Philip, who's supposed to guard this cell?!",
+    "speaker": "Guard"
+  },
+  {
+    "source_sha256": "b1ebb9ff9280fb410ca5970f4417006ed384f0a2993acb6e2ebae8550e489594",
+    "english": "I'm right here!"
+  },
+  {
+    "source_sha256": "595423920c3155159bd6c9198d11175c82e5e05f92cf21d13a34065f930ac6f1",
+    "english": "You rat! Were you cowering in hiding again?!",
+    "speaker": "Guard B"
+  },
+  {
+    "source_sha256": "a25012d44128cdcdfbec0db810b1bb2277f9e7ffa44b13fe0f27799f1070c5ec",
+    "english": "Why are you such a coward?!"
+  },
+  {
+    "source_sha256": "b859769db7f67301cb57708c9ba974c4861f3fa04da53c894049852a6b55265a",
+    "english": "You make me sick too!"
+  },
+  {
+    "source_sha256": "3c1401265a0346c6773906ce671dc2459bfec58ba8a18eb555feeb3cc4298f10",
+    "english": "That guard Philip is a born weakling,",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "49869ccea82e86d1c65bfdab531eb871a387399d1349e9ee18af90c7ee46bca9",
+    "english": "so the other guards always beat him up badly!"
+  },
+  {
+    "source_sha256": "c9cdd7c65336004439e49d7deba5dae460f20773dc2eaf94a59a1909eb0a2581",
+    "english": "Tch! Damn weakling! Always letting them push him around, I'm sick of it!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "d114371336be11a32ffa9e5a2bc6400a455a2cc162a2f6655b7c8073d17cdc8b",
+    "english": "Heh. To the Black-wings, being weak is already a sin in itself.",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "72884d6a06a7d6b4c3c9634d432b32484f826d3deca21469d6ad2c156903880f",
+    "english": "We're jailed criminals, but next to that weakling Philip, we may be a hundred times better!"
+  },
+  {
+    "source_sha256": "66dc7bfc4820b94decd63760f27c98abefc22bf2cccf77b826f34e3a97d0bcfb",
+    "english": "Gwa ha ha ha! How do you feel, gentlemen?"
+  },
+  {
+    "source_sha256": "17743ae3882b9a2f2af95bd5715a778e80cac1b3c43087cbf01f455029e8fb82",
+    "english": "Hmph! If you're gonna kill us, get on with it!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "33a7a883ea474a886ad9350bb459f9420d33b7ffcdf814e05fad7d3046383904",
+    "english": "After committing such grave sins, you expect an easy death?",
+    "speaker": "Charon"
+  },
+  {
+    "source_sha256": "47d40bc84b14dd96fa3073a18f087ec083bb3a7872032da1361d91f75260e1a7",
+    "english": "That is far too convenient."
+  },
+  {
+    "source_sha256": "52c52ebdf1532a8c01ae2517b43fe54f57f2596e706660a6fd45c13bd800e9d1",
+    "english": "As sacrifices sealing the Great Evil God, you'll taste endless hellish suffering!",
+    "review": "Glossary: Great Evil God."
+  },
+  {
+    "source_sha256": "fb9eff39e797e8cb3be87a68e928be79022cd9c11d115f3253e4dc0890df1c10",
+    "english": "Fools who babble of love and freedom!"
+  },
+  {
+    "source_sha256": "c9ecaa5e41d354b5ce5185fbae7306c591701876d458e396605bf5dec58d8cf1",
+    "english": "Be grateful for this undeserved treatment! Gwa ha ha ha!"
+  },
+  {
+    "source_sha256": "a3562b46b5a74b2a9beba024f9648a294107716ed79333f4ea77e1b5ac3ca4fc",
+    "english": "Guards!",
+    "speaker": "Charon"
+  },
+  {
+    "source_sha256": "f4bdae8c237ccaf0243d6242d679462b483b150e0ae354c56f2f63752d9cbdd7",
+    "english": "Watch them carefully so they make no more noise!"
+  },
+  {
+    "source_sha256": "f05d20c8a07d4a1aa9f130cac02c343ad6f80976694b4fc653cf3978f582dba2",
+    "english": "Listen up, you 'sacrifices'!! In the solitary cell at the back",
+    "speaker": "Guard"
+  },
+  {
+    "source_sha256": "684359fc9d8d4254759c4501bd71bb48359ac472fcab7047c7873b18ad0fe618",
+    "english": "is a person of 'exalted rank,' far above the likes of you!"
+  },
+  {
+    "source_sha256": "511c6dbfb5bc43a53cc0d38759869d14d125339efd51a6b63b8cbd7364891a28",
+    "english": "Make any more noise and we'll show no mercy!!"
+  },
+  {
+    "source_sha256": "3ad0ae1f09ee4c41418c1468b3e39e9b52b2080f4c66027e20e31037e8b6ac1f",
+    "english": "Hmph! 'Exalted' my ass?",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "02b8fc73189062e3590cc021de1907fa1c7e19d38d6a316f1a38e37235dc8a87",
+    "english": "Bullshit!!"
+  },
+  {
+    "source_sha256": "1dafd17bdbb1e2a7b2671c7bbc754b7d9d96dc9f0ca0a123b37d7c59a4683d61",
+    "english": "Now I recall a rumor.",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "ea0dd3c32dbfe297faa6503f5cb0b29d64b64cae28a3bfa9b7c90942a01bb85a",
+    "english": "Decades ago, the High Priest of the 'Temple of the Sun' lost a power struggle"
+  },
+  {
+    "source_sha256": "1ed1cdb4f28ab27b4fcef85ec84e99d4407c23a3b60123f9863649666d413496",
+    "english": "and was locked up in this Golgotha Prison, they say!"
+  },
+  {
+    "source_sha256": "e56adb0bbf8d9c9ad15373f51d380a5ceb27e305073d92df72e89f7f0865620e",
+    "english": "Huh? A High Priest?!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "943fbd04bcc3d068c26b9df25502a4b5f168b9c62992eddb31c7288bf8ed3b87",
+    "english": "What's so great about a priest?!"
+  },
+  {
+    "source_sha256": "65820c3b7e9c26341eb6b675b9b0424194437092b27e4f26a6bb5202b6e71c3f",
+    "english": "...",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "4b8d4e09563bd1b191fccdfa877bee5ce3d81aec587ec828878752ae20debbd3",
+    "english": "You muscle-head probably don't know,"
+  },
+  {
+    "source_sha256": "38d0982220c997229f50939725414d0880f17cf5d05cf3b0a073dc33a56c726c",
+    "english": "but Black-wings think they descend from the winners of the 'Genesis War' of myth,"
+  },
+  {
+    "source_sha256": "f8cb7daf04e880a5a4a1ea410cbd5b70c5431969d3f3aafd0a2759490412ba4f",
+    "english": "the descendants of the gods."
+  },
+  {
+    "source_sha256": "fa4c4e0fddb21d622ca340f7bf454a80048d6706ba2df54e6f39b9824f31f39c",
+    "english": "And among those Black-wings, 'High Priests' especially",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "2b83c8765a8c3fb8757ad3f2c61645eb212ae4528a48067b08523a13d9d90c68",
+    "english": "are 'the closest to the gods,' objects of 'awe' and 'terror.'"
+  },
+  {
+    "source_sha256": "9fc7e89f575af310148409ba59ad502b63987dca80bf8d0ba36a1057cb8b5b88",
+    "english": "...",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "0881497543da0a80f3d0803ac9e457419067dd0e7ce334737185de97a4a2bac9",
+    "english": "Those 'High Priests' have 'horns' on their heads,",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "b76fc6ebeb66f1377c490ac2e06418e3463dd48dbc79c6b222475891744c31cf",
+    "english": "and they say they wield 'magic power' beyond common men!"
+  },
+  {
+    "source_sha256": "3e32905cc405ef8703d8f819a3d1defdb9502a2aceae3cf492978b78aa0a9a27",
+    "english": "Hmph, sounds like a lie!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "2d9e97b6938d0f33ab4d580d8a4f45ccda8ea37e0bd93237ed61d28a332eab75",
+    "english": "If he had such amazing power, he'd have escaped from this place long ago!"
+  },
+  {
+    "source_sha256": "ca5f17724adbc6214cbae3051e78875495ac16cdefe0fd52d5a9484b7c949982",
+    "english": "A hoax, a hoax!!"
+  },
+  {
+    "source_sha256": "51fbd5162597125bac48a8b688532332b8dbecb7ab1e3ce1011e691b26b91f05",
+    "english": "He's surely some phony old windbag!!"
+  },
+  {
+    "source_sha256": "38a50768bef0318d21e095d7b2dc846aaf2e5bb09bd800d9051468970c55ce7c",
+    "english": "Besides, this is the infamous Sacrifice Waiting Room!"
+  },
+  {
+    "source_sha256": "7d472b1207ac986eda26406fd6afcd57a813943de7710bdae0fc6193ea9d7076",
+    "english": "Hoh hoh hoh!",
+    "speaker": "Old man"
+  },
+  {
+    "source_sha256": "6fbf1e64e9b790eda80e912fd8c5b8f3c4f4d32c6c153988abd6d9354a29f448",
+    "english": "If I wanted to leave this cell, I could do it anytime!"
+  },
+  {
+    "source_sha256": "59c119ac2ed5698410be3c334558261a6e4810ffb998ae9297d6b5257f84a49e",
+    "english": "As this old man sees it,",
+    "speaker": "Old man"
+  },
+  {
+    "source_sha256": "fbb4f130f89e136f0437c90ef6f4f2ff48e5f3812fe4fc9bf5e99f9ca5025567",
+    "english": "when you speak ill of someone, you should do it louder and more openly."
+  },
+  {
+    "source_sha256": "63c63c28ead1a6122c0aa6b86b7e8ea22a26c97661b9e3325d084757b84e2124",
+    "english": "Besides, for today you'd better get to bed soon."
+  },
+  {
+    "source_sha256": "285477a6dd8275be61855609c3bcd360e6815520006bbe35eafc058d88fbe0f5",
+    "english": "If you keep making noise, that cowering"
+  },
+  {
+    "source_sha256": "a0c382776d5983baeb90e79bc6a5537119bbdcdf31a73d48e958d6a53cc74273",
+    "english": "'weakling guard' will get hurt again, I can't bear it!"
+  },
+  {
+    "source_sha256": "af49e1797d891d6c0b2438251044110b6ad7e84b07b52adfae333fae424bf55c",
+    "english": "Surely you don't want to bully 'the weak' either?"
+  },
+  {
+    "source_sha256": "feb2e21af0d8f49bbd04d5414de2ef4bbb73bf4f3a700a15f2c1c99f501f328f",
+    "english": "Tch, how stupid! I'm going to sleep!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "0b178e52b8be39f72485360f2e5b99420844d2ab68420a032e0597f88ef0104b",
+    "english": "Can't sleep?!",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "f95ce327cc407587813b0057334dcd6c933eeeaa7b804e2ffbad464f6e76fb79",
+    "english": "You were moaning so much, I got worried.",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "13d2c92d06699045ea1e97edfae87dda80ce2d1aca3fb269a42ff6073cb76b0c",
+    "english": "You're a good person, so why were you put in here?"
+  },
+  {
+    "source_sha256": "f0c696ccb54b2faabfce561647bb28b2737e87573754f203e13d7e3be31d4d5d",
+    "english_lines": [
+      null,
+      "......"
+    ]
+  },
+  {
+    "source_sha256": "4ae719ba654db9efd09254adecbc7434dc42f2aca63bf5f9ce749e8be4909f8e",
+    "english": "..., ......! ......, ....!!"
+  },
+  {
+    "source_sha256": "f3f92337a6bec342961d9a3e2157d9bb6714c395116e8260b6075a30e879e691",
+    "english": "......, ....! ...., ........!!"
+  },
+  {
+    "source_sha256": "be9f19697684538865ad4dd4d7fc787838c7feadf14009ff5347bfd63fd34b20",
+    "english": "I see...",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "a001e3bd3734226d8d6997c61ea76bf342dc95d24e618b615be856de66de3023",
+    "english": "Your master is from the Black-wings, but"
+  },
+  {
+    "source_sha256": "626a6cfdd5b0182f12c85b5639f70610fafb3f762e61e2e077b616c05d137269",
+    "english": "she fell in love with you, a slave of the White-wings."
+  },
+  {
+    "source_sha256": "5d3afcfbe5a42405d6217980fa90b22ea672e8faf2e939fe15acb966ac1d3273",
+    "english": "You worry about your master,",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "48d6489576d5ffa271ad18ae288b87bddfdbb13624fbb5e933b9c216fa093c1e",
+    "english": "so you want to get out of here."
+  },
+  {
+    "source_sha256": "c1b9e7d2b6f2786a8f10cdff3333c3b283fa7f059704ac8089e7434bedc00844",
+    "english": "I don't get",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "a7635b3f5997a924ada34407241c99138f74292a3fe4e796de81a3a448275ef0",
+    "english": "this thing called 'love,' but"
+  },
+  {
+    "source_sha256": "6dd71d636b67b61047f9e0d6c5b35144a0e36ca7e638fb07fefa1b7c6c2abb7e",
+    "english": "sounds enviable."
+  },
+  {
+    "source_sha256": "31abbdb0ae649288beded2f76c3653cc6c59be983eaed53512a40a86de8b5918",
+    "english": "Thanks to a rather wealthy 'Black-wing' family,",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "a44811b8b63755c6f900b0e66818e8adac557b3c443df3ea7b2a7a0f434a6219",
+    "english": "I haven't yet been charged with 'the sin of the weak,' one of the Seven Deadly Sins,"
+  },
+  {
+    "source_sha256": "b7f8bfb871b1853b8949d8c25b7b199f544af56ff4c652f3bd791b65e79ddea3",
+    "english": "but my parents didn't want people to see me, weak since birth,"
+  },
+  {
+    "source_sha256": "75bf56687220f155c095d0cfc9abf909c80edf4682f1274ca94f5f16265ef6c9",
+    "english": "so they made me a guard in this sunless dungeon."
+  },
+  {
+    "source_sha256": "ecf94e531dca5feef74bc5b3aff54749022cf53c88ad9b70ddd8c918285ba087",
+    "english": "If people knew about me, it would trouble them..."
+  },
+  {
+    "source_sha256": "4a5f6d8fc193c71a2e44985e04de5b4fb9b9d5bbf98b19b80fca5846ed22f8ed",
+    "english": "Hey?! Does 'love' really exist in this world?!",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "bb1d9bb776e4f8771c29d60069e492541ee0bff800f4d6ea9cba072e02ff4934",
+    "english": "(Tch...)",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "f9f571e9f97938aef464ef170353aea0b9a04caad1ec42616ff418bb59d92e55",
+    "english": "Hurry up... run away!!",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "b62001278bdf7ad3fe01f9da4250a060838448c509eeea48cd695ca0cd12495f",
+    "english": "Earlier, when I was being bullied,",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "8c72f4797367180c4ddde9c54714f5248588354566bf4a8d4772e7ba591a3916",
+    "english": "you were the only one who didn't laugh at me."
+  },
+  {
+    "source_sha256": "f75e013815ff989374af9015dc103f2f60e310a74ae3e8e112670766aa4c04d5",
+    "english": "A 'spineless' guy like me will be bullied to death sooner or later, even left alone...",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "d38bee727dd67ce3bb766dcf3e6a402e9ca65f98bd389414e321a8eda2aaed6a",
+    "english": "My parents wanted that from the start."
+  },
+  {
+    "source_sha256": "eb8c6b7035e3ba3782c8dbda76c7450aa24bc5f19784fbe0ab2be703844e7d7a",
+    "english": "I'm kind of jealous of you."
+  },
+  {
+    "source_sha256": "4ed9cb542d86076e04582835c204140f5e48f26a033e2199d88aa0b205a973ad",
+    "english": "If only I"
+  },
+  {
+    "source_sha256": "3464898f8681bf9d8268aeeb028e18b932e48901e3af4248842df265189b9e0d",
+    "english": "could be reborn with a healthy body like you all,"
+  },
+  {
+    "source_sha256": "6041b5f8518ce709acf63d68c152f5a0fab515bf4328a1eff24b320d8c2899d9",
+    "english": "and a master I could love appeared for me too,"
+  },
+  {
+    "source_sha256": "0668dbd8a365ea02528f17f054139a642e8783e8b0b2ebdd11861d0057f3ee96",
+    "english": "even if I were a White-wing of the slave class like you,"
+  },
+  {
+    "source_sha256": "57144e50d1dc717fca9435242e5cb14a05721ac889752a20482043c374ffc430",
+    "english": "I'm sure I wouldn't regret it!!"
+  },
+  {
+    "source_sha256": "85dc60d14cbff64c4b736558a765660094f8f9b081ca89f44099315c891cc0f3",
+    "english": "Hey! Does 'love' really exist?",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "7bcf0c760685239aa6069409ab9fc03eed1c5acae413b39ba57ef165b4429328",
+    "english": "Wha-?!",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "99be10150a339848877e8dfc204d9a92b0c2df5f92ffe1f557f456926c29f7fd",
+    "english_lines": [
+      null,
+      "....!?"
+    ]
+  },
+  {
+    "source_sha256": "7e28dd3749896eb5c6758467531bd67ff964c1738039472020431f86c8c0ee35",
+    "english": "(Ohh!)",
+    "speaker": "Old man"
+  },
+  {
+    "source_sha256": "a5dd6ac8d225f5f2a02e229dc2dd6824e24a7804810eeff25405cd5cc0ae0f4c",
+    "english": "(No doubt! The 'Evil God' has descended!!)",
+    "notes": "No speaker label; context says the Old man (老人) is speaking aloud to himself. 邪神 rendered 'Evil God'."
+  },
+  {
+    "source_sha256": "c7ee28b684ef852ba6870a1ca2db612599bf93d851ce23265e8c285bf49a3340",
+    "english": "The wounds that hurt so much are healed!",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "905037d15a2b82f02d0dbb47aa8765b333873edd50f5be5813cab35024dfe6e0",
+    "english": "Hey, Philip!",
+    "speaker": "Gaius"
+  },
+  {
+    "source_sha256": "d21692f024788cc6e7f1a951152d677d23a705b40e136b58e511beac9d0f5587",
+    "english": "Y-you've turned into a White-wing!?"
+  },
+  {
+    "source_sha256": "bb4a319e01008218bd59967ecf87ef12740039809bdb3bf413845ea9b571d345",
+    "english": "What's happened to me?!",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "a1c35e9e7e95eed5bfe223c3387e748825a6a3f1d57882c4aef9c222573d5db8",
+    "english": "What are you doing! Get out!!",
+    "speaker": "Old man"
+  },
+  {
+    "source_sha256": "59011111a81548c255014fb72a9ac50ceb4f53ee4673d14db4f728d3bb31635c",
+    "english": "Hurry, or the other guards will be here any moment!!"
+  },
+  {
+    "source_sha256": "d0d0ed28e9ef28792d44d31aae09afa0507925d65fd5a2cf49bf456918b19b1a",
+    "english": "What, how...?! What should I do?",
+    "speaker": "Philip"
+  },
+  {
+    "source_sha256": "c1dd955726a7d4b45bfe4ef72865b86c693f0eb16346ed6c3d7cecc05adcf5fc",
+    "english": "It's obvious! You're breaking out with us!",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "60001d5e4e59e48c44ef18cbd3cfa2d33e9c8d8491a5cb1fe1d9cc135e76fe66",
+    "english": "If you, a White-wing now, stay in a place like this,",
+    "speaker": "Reblobus"
+  },
+  {
+    "source_sha256": "374a1bd792d0671b2ebbee13bccad0e2a4a7b9a95c8e9b93af1f5cdaf85a155b",
+    "english": "Warden Charon won't just stay quiet!!"
+  },
+  {
+    "source_sha256": "6c42967570d73a48d678f348f8e5ac6096fe6121371bc60ae519d5e61d53bed1",
+    "english": "Hurry, open the other cells!"
+  },
+  {
+    "source_sha256": "4d2eb2bd6138d5a0cb9b1639e0f6623b544870d1e8241b5969b1b286d154a6f8",
+    "english": "We two alone can't manage!!"
+  }
+]

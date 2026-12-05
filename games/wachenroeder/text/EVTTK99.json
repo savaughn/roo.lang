@@ -1,0 +1,626 @@
+{
+ "file": "EVTTK99.PAC",
+ "sections": [
+  {
+   "index": 1,
+   "header_len": 244,
+   "slots": [
+    {
+     "index": 0,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 1,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 2,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 3,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 4,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 5,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 6,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 7,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 8,
+     "jp": "ＰＦＭ",
+     "en": ""
+    },
+    {
+     "index": 9,
+     "jp": "",
+     "en": ""
+    }
+   ],
+   "records": [
+    {
+     "index": 0,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "しまった！５１ターンだ！！",
+       "時間をかけすぎた・・・"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Oh no, turn 51!    / I took too long…….",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 1,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "一刻も早く",
+       "採掘装置を停止させなければ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "We need to shut    | down the mining / equipment as soon  | as possible.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 2,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "っていっても停止スイッチは",
+       "あんなとこだしな"
+      ]
+     ],
+     "en": "",
+     "en_ref": "The switch is      | right there!",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 3,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "このダクトを通って",
+       "いくしかないか"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Through this       | duct, there is no / choice but to go   | through it.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 4,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "といっても俺には小さすぎて",
+       "中に入れんしな・・・・"
+      ]
+     ],
+     "en": "",
+     "en_ref": "It’s too small     | for me, I can’t / fit.              ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 5,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "あによぉその視線・・・"
+      ],
+      [
+       "ま！まさか",
+       "あたいに入れっていうのぉ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Ummmm, your gaze…  | Oh, no! / You don’t          | mean…You want me | to enter?",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 6,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "そのとおり"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Exactly.          ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 7,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "こぉ〜んなかわいい",
+       "スモールちゃんに"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Looks cute enough  | for Small.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 8,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "あぁ〜んな汚いとこに",
+       "入れっていうのぉ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "I didn’t mean to   | put it in such a / dirty way.         / You want me to go  | in there?",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 9,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "まったくもってそのとおり"
+      ]
+     ],
+     "en": "",
+     "en_ref": "You’re absolutely  | right",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 10,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "しかもしかもしかもしかも",
+       "なによあれぇ〜"
+      ]
+     ],
+     "en": "",
+     "en_ref": "And yet, and yet…  | What the hell is / that?              / −",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 11,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "何かややこしいのが",
+       "がんばってるじゃないのよぉ"
+      ],
+      [
+       "あれじゃスイッチに着くまでに",
+       "ねらい撃ちじゃないのよぉ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "There’s something  | complicated. / You’re doing your  | best. / That’s because by  | the time we get | to the / switch…It’s not a  | target shot.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 12,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "何から何までそのとおり"
+      ],
+      [
+       "しかし安心しろスモールくん",
+       "そのややこしいのは",
+       "俺たちが知恵と勇気で撃破する"
+      ],
+      [
+       "あとは心おきなくあのスイッチを",
+       "切ってくれたまえ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Everything is      | exactly as it / should be.         / But don’t worry,   | Mr. / Small.             / That complicated   | thing…We’ll | defeat it with / our wisdom and     | courage Now, | please don’t / worry about        | turning that | switch off Please / turn it off.      ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 13,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "しぃ〜んじらんない",
+       "人ごとだと思ってさぁ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "I can’t stand      | this, I thought / this was somebody  | else’s problem.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 14,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ねぇねぇ聞いた聞いたぁ",
+       "なんか言ってやってよぉもぉ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "I heard him say    | something.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 15,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "げげぇ！みんなもあたいが",
+       "行けばいいって思ってるのぉ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Great, everbody    | thinks I should / go.               ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 16,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "シャキ〜ン",
+       "〜ってこの音は・・・"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Shaking…this       | sound is?",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 17,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "じょ冗談よぉルッシーちゃん",
+       "そんな怖い顔しないでさぁ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "I’m just kidding,  | Ruthie Don’t look / so scared.        ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 18,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "いいわよいいわよ",
+       "行けばいいんでしょぉもぉ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Okay, okay, okay.  / I’m sure you’ll    | be fine.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 19,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "でも約束よ"
+      ],
+      [
+       "あいつはずぇったいやっつけてよ",
+       "じゃないと行かないからね"
+      ]
+     ],
+     "en": "",
+     "en_ref": "OK.                / But please be      | sure to take out | that guy before I / get over there.    / If you don’t do    | that I am not | going to get / outta the duct!   ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 20,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "はぁ〜"
+      ],
+      [
+       "なんであたいばっかりが",
+       "こんなめに・・・"
+      ],
+      [
+       "やっぱりスモールちゃん",
+       "かわいいからかなぁ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Eh!                / I’m the only one   | who’s going into | that dirty duct? / I gues it’s        | because I am a | small girl. / Maybe it is        | because he is | cute.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 21,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "そうね。きっとそうよ"
+      ],
+      [
+       "ヴェルベッチューなんて",
+       "かくれてなにやってるか",
+       "わかんないしぃ"
+      ],
+      [
+       "アイドルなんて",
+       "ただのガキじゃない"
+      ],
+      [
+       "やっぱりいい女って",
+       "いつの時代もつらいのね",
+       "美人革命とはよくいったわね"
+      ]
+     ],
+     "en": "",
+     "en_ref": "That’s right.      / I’m sure it’s      | Bellebete. / What are you       | doing in this way | I don’t know Idol / is Not just a kid  | After all a good | woman is It’s / hard at any time   | I used to say the | beauty revolution",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 22,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "・・・・・・・・・・・・・・"
+      ],
+      [
+       "スモ〜ルさん",
+       "それをいうなら",
+       "美人薄命だぞ"
+      ]
+     ],
+     "en": "...... Mr. / Small?             / If you say so you  | sure make a | beautiful woman.",
+     "en_ref": "・・・・・・・・・・・・・・ Mr. / Small?             / If you say so you  | sure make a | beautiful woman.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 23,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "やっほホ〜イ",
+       "スモールちゃんはここだよ〜ぃ"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Hey, hey!          / Small is here.    ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 24,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "くっ！！",
+       "こんなところで・・・"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Damn it!           / I can’t do         | anything……",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 25,
+     "lead": "0001",
+     "speaker": "選択",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "しまった！",
+       "時間切れだ！！"
+      ]
+     ],
+     "en": "",
+     "en_ref": "It’s over, time    | is up.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 26,
+     "lead": "000a",
+     "speaker": null,
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ちょっとちょっとちょっと",
+       "ル〜シア〜ン"
+      ],
+      [
+       "こいつまだがんばってるじゃない",
+       "早くやっつけちゃってよぉ"
+      ],
+      [
+       "じゃないとあたい",
+       "ここを動かないからねぇ〜"
+      ]
+     ],
+     "en": "",
+     "en_ref": "Hey, hey, hey.     / Lucian!            / This guy is still  | operational. / Destroy him        | quickly! / If you don’t I     | won’t move an | inch outta here.",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 27,
+     "lead": "0000",
+     "speaker": "ルシアン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "文章終わり"
+      ]
+     ],
+     "en": "",
+     "en_ref": "End of sentence.  ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0004"
+    }
+   ],
+   "en_ref_slots": [
+    "Lucian:",
+    "Choice:",
+    "Choice:",
+    "Choice:",
+    "Choice:",
+    "Choice:",
+    "Pick Bag:",
+    "Style:",
+    "PFM:",
+    "Small:"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+id,japanese,english,note,cue,start,end
+mv00_01,,Even dreams are torn away|in the frozen capital,ASR-draft; no human listening; stronger-model text review; SONG; reviewer inference (no listening): テイト = 帝都 (the Imperial Capital),1,934,1138
+mv00_02,,Embracing the flame of love|Warriors dance forth,ASR-draft; no human listening; SONG; UNCERTAIN: sung ASR; wording not checked,1,1138,1341
+mv00_03,,"Even our lives, in steel|we pledge together",ASR-draft; no human listening; stronger-model text review; SONG; UNCERTAIN: ending のかも is probably an ASR error; needs listening,1,1341,1515
+mv00_04,,Scatter evil|and show justice,ASR-draft; no human listening; stronger-model text review; SONG; UNCERTAIN: reviewer inference (no listening) that ASR 白を切り捨てて is 悪を蹴散らして; needs listening,1,1546,1746
+mv00_05,,Run at the speed of light|Imperial Assault Force,ASR-draft; no human listening; stronger-model text review; SONG; UNCERTAIN: reviewer inference (no listening) that the garbled ASR is 走れ 光速の 帝国華撃団; timing hand-split; needs listening,1,1746,1953
+mv00_06,,Roar with a shock|Imperial Assault Force,ASR-draft; no human listening; stronger-model text review; SONG; UNCERTAIN: reviewer inference (no listening) that the garbled ASR is 唸れ 衝撃の 帝国華撃団; timing hand-split; needs listening,1,1953,2161
+mv00_07,,Run at the speed of light|Imperial Assault Force,ASR-draft; no human listening; stronger-model text review; SONG; UNCERTAIN: repeat of the ASR text for mv00_05 (possible ASR loop); same inference; needs listening,1,2161,2355
+mv00_08,,Roar with a shock|Imperial Assault Force,ASR-draft; no human listening; stronger-model text review; SONG; UNCERTAIN: repeat of the ASR text for mv00_06 (possible ASR loop); same inference; needs listening,1,2355,2548

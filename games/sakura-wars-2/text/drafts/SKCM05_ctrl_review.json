@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SKCM05.BIN",
+ "rows": [
+  {
+   "id": "SKCM05.BIN:21",
+   "text": "A red shadow defies the capital's lurking villains: Shonen Red!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: identical Japanese, identical English in all Shonen Red banks"
+  },
+  {
+   "id": "SKCM05.BIN:22",
+   "text": "Shonen Red, a gallant hero of justice, fights on today for the capital's peace!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: identical Japanese, identical English in all Shonen Red banks"
+  },
+  {
+   "id": "SKCM05.BIN:27",
+   "text": "\"Is everyone all right?\" Shonen Red shoots the lock off with his Colt.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: double quotes for quoted speech as in SK0206/SKCM02"
+  },
+  {
+   "id": "SKCM05.BIN:28",
+   "text": "\"Thank you. Dr. Kurogane means to sell us to a foreign country!\"",
+   "speaker": "Radio",
+   "note": "UNCERTAIN: romanization of 黒金博士 (Kurogane or Kurokane) is a guess; no confirmed spelling.",
+   "reason": "consistency: double quotes for quoted speech as in SK0206/SKCM02"
+  },
+  {
+   "id": "SKCM05.BIN:29",
+   "text": "\"What?! I won't let such wickedness go unpunished!\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: double quotes for quoted speech as in SK0206/SKCM02"
+  },
+  {
+   "id": "SKCM05.BIN:30",
+   "text": "\"There's a secret ladder to the doctor's room back here!\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: double quotes for quoted speech as in SK0206/SKCM02"
+  },
+  {
+   "id": "SKCM05.BIN:31",
+   "text": "\"Understood. It's dangerous, so please stay here.\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: double quotes for quoted speech as in SK0206/SKCM02"
+  },
+  {
+   "id": "SKCM05.BIN:32",
+   "text": "He climbed the ladder to the fireplace in Dr. Kurogane's laboratory.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "meaning: wrong subject (the ladder was climbed by Shonen Red)"
+  },
+  {
+   "id": "SKCM05.BIN:33",
+   "text": "Shonen Red appears in the lab, Colt drawn. \"That's far enough, Dr. Kurogane!\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: double quotes for quoted speech as in SK0206/SKCM02"
+  },
+  {
+   "id": "SKCM05.BIN:35",
+   "text": "Fight on, Shonen Red! Do your best, our Shonen Red!{FFFB:6} To be continued",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "consistency: identical sign-off wording in all mummy-man episodes"
+  }
+ ]
+}

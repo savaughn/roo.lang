@@ -1,0 +1,412 @@
+{
+ "fonts": {
+  "ending": [
+   "/System/Library/Fonts/Optima.ttc",
+   0
+  ]
+ },
+ "clips": {
+  "ENDING_A": {
+   "kind": "fade",
+   "font": "ending",
+   "cards": [
+    {
+     "id": "actually",
+     "t": [
+      27,
+      28.5
+     ],
+     "lines": [
+      "A-actually..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "eden",
+     "t": [
+      47,
+      49.5
+     ],
+     "lines": [
+      "The Garden of Eden"
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "but",
+     "t": [
+      68.9,
+      70.3
+     ],
+     "lines": [
+      "But..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "gone",
+     "t": [
+      70.4,
+      72.8
+     ],
+     "lines": [
+      "Everyone but us...",
+      "has disappeared."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    }
+   ],
+   "note": "Vertical (tategaki) white text on black; replaced by horizontal English centred on the Japanese block. Latin 'epilogue', '!!' and dot-only cards are untouched."
+  },
+  "ENDING_B": {
+   "kind": "fade",
+   "font": "ending",
+   "cards": [
+    {
+     "id": "actually",
+     "t": [
+      15,
+      17
+     ],
+     "lines": [
+      "A-actually..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "eden",
+     "t": [
+      29,
+      31.2
+     ],
+     "lines": [
+      "The Garden of Eden"
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "but",
+     "t": [
+      51.8,
+      55.6
+     ],
+     "lines": [
+      "But..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "gone",
+     "t": [
+      55.7,
+      60.6
+     ],
+     "lines": [
+      "Everyone but us...",
+      "has disappeared."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    }
+   ],
+   "note": "Vertical (tategaki) white text on black; replaced by horizontal English centred on the Japanese block. Latin 'epilogue', '!!' and dot-only cards are untouched."
+  },
+  "ENDING_C": {
+   "kind": "fade",
+   "font": "ending",
+   "cards": [
+    {
+     "id": "actually",
+     "t": [
+      15.6,
+      18.7
+     ],
+     "lines": [
+      "A-actually..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "this-eden",
+     "t": [
+      42.5,
+      51.4
+     ],
+     "lines": [
+      "This...",
+      "Garden of Eden"
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "but",
+     "t": [
+      70.3,
+      73.6
+     ],
+     "lines": [
+      "But..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "gone",
+     "t": [
+      73.7,
+      82.2
+     ],
+     "lines": [
+      "Everyone but us...",
+      "has disappeared."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    }
+   ],
+   "note": "Vertical (tategaki) white text on black; replaced by horizontal English centred on the Japanese block. Latin 'epilogue', '!!' and dot-only cards are untouched."
+  },
+  "ENDING_D": {
+   "kind": "fade",
+   "font": "ending",
+   "cards": [
+    {
+     "id": "this-eden",
+     "t": [
+      40.2,
+      44
+     ],
+     "lines": [
+      "This...",
+      "Garden of Eden"
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "but",
+     "t": [
+      60.9,
+      63.5
+     ],
+     "lines": [
+      "But..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "gone",
+     "t": [
+      63.6,
+      67.3
+     ],
+     "lines": [
+      "Everyone but us...",
+      "has disappeared."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    }
+   ],
+   "note": "Vertical (tategaki) white text on black; replaced by horizontal English centred on the Japanese block. Latin 'epilogue', '!!' and dot-only cards are untouched."
+  },
+  "ENDING_E": {
+   "kind": "fade",
+   "font": "ending",
+   "cards": [
+    {
+     "id": "actually",
+     "t": [
+      25.3,
+      28.8
+     ],
+     "lines": [
+      "A-actually..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "eden",
+     "t": [
+      44.2,
+      48.2
+     ],
+     "lines": [
+      "The Garden of Eden"
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "but",
+     "t": [
+      65.4,
+      67.9
+     ],
+     "lines": [
+      "But..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "gone",
+     "t": [
+      68.3,
+      71.4
+     ],
+     "lines": [
+      "Everyone but us...",
+      "has disappeared."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    }
+   ],
+   "note": "Vertical (tategaki) white text on black; replaced by horizontal English centred on the Japanese block. Latin 'epilogue', '!!' and dot-only cards are untouched."
+  },
+  "ENDING_F": {
+   "kind": "fade",
+   "font": "ending",
+   "cards": [
+    {
+     "id": "actually",
+     "t": [
+      20.2,
+      25.6
+     ],
+     "lines": [
+      "A-actually..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "but",
+     "t": [
+      64.6,
+      69.3
+     ],
+     "lines": [
+      "But..."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    },
+    {
+     "id": "gone",
+     "t": [
+      69.9,
+      77.4
+     ],
+     "lines": [
+      "Everyone but us...",
+      "has disappeared."
+     ],
+     "center_box": [
+      236,
+      64
+     ],
+     "max_size": 16,
+     "font": "ending"
+    }
+   ],
+   "note": "Vertical (tategaki) white text on black; replaced by horizontal English centred on the Japanese block. Latin 'epilogue', '!!' and dot-only cards are untouched."
+  }
+ }
+}

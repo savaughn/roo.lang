@@ -1,0 +1,180 @@
+{
+ "file": "SAKURA1/SK0206.BIN",
+ "rows": [
+  {
+   "id": "SK0206.BIN:606",
+   "text": "I bet you came to say something about Iris from earlier, didn't you?",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "wording: spurious 'again'"
+  },
+  {
+   "id": "SK0206.BIN:609",
+   "text": "Scold Orihime.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: warn -> scold (注意する)"
+  },
+  {
+   "id": "SK0206.BIN:618",
+   "text": "But your attitude toward Iris today went too far, I think.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0206.BIN:644",
+   "text": "If Kohran were here, she might whip up some handy machine to find people...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: Kohran"
+  },
+  {
+   "id": "SK0206.BIN:652",
+   "text": "(Ah... Iris... there she is.)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0206.BIN:657",
+   "text": "Yeah. I had a feeling you might be here.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: referent (you, not she)"
+  },
+  {
+   "id": "SK0206.BIN:659",
+   "text": "(Ah... Iris... there she is.)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording; identical to 652"
+  },
+  {
+   "id": "SK0206.BIN:683",
+   "text": "Okay, Iris will change and come to Big Brother's room! Wait for me!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "voice: Iris uses own name"
+  },
+  {
+   "id": "SK0206.BIN:715",
+   "text": "My body moves into the bath on its own...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: choice or narration; tense unclear",
+   "reason": "choice: tense"
+  },
+  {
+   "id": "SK0206.BIN:718",
+   "text": "Hmm. Japanese baths aren't bad at all, surprisingly~",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0206.BIN:719",
+   "text": "(O-Orihime is... in the bath...)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: stray 'Th-'"
+  },
+  {
+   "id": "SK0206.BIN:754",
+   "text": "Anyway, if you peek again, you won't get off easy, so be ready~",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning: タダじゃすまない, not 'bath bucket'"
+  },
+  {
+   "id": "SK0206.BIN:767",
+   "text": "Yes. I just got out of the bath~",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0206.BIN:773",
+   "text": "Not bad, surprisingly. But the Mt. Fuji painting on the wall has zero sense.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0206.BIN:799",
+   "text": "I'm checking the Eisenkleid.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "term: note stale"
+  },
+  {
+   "id": "SK0206.BIN:852",
+   "text": "This is... the prop room. What could you want to talk about here?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: 道具部屋 = prop room (matches 562)"
+  },
+  {
+   "id": "SK0206.BIN:874",
+   "text": "You'll get used to the theater soon. You won't need a hug to stop worrying.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: dropped clause"
+  },
+  {
+   "id": "SK0206.BIN:909",
+   "text": "No... don't look at my face right now...",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0206.BIN:958",
+   "text": "You stayed with me after I fell over... you're so kind.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "meaning: tense/sequence"
+  },
+  {
+   "id": "SK0206.BIN:976",
+   "text": "Sakura scolded you, how unlucky. Well then, good night.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0206.BIN:984",
+   "text": "What, what, what?! You forgot? What a lousy friend you are.",
+   "speaker": "Kayama",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0206.BIN:1074",
+   "text": "You're prone to waste money this week. If in doubt, don't buy.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0206.BIN:1093",
+   "text": "Doubts and misunderstandings clear. Luck turns slowly. Stay careful.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: dropped clause"
+  },
+  {
+   "id": "SK0206.BIN:1095",
+   "text": "Saving money is wise. By month's end you'll surely find something you want.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: OCR 懸命 likely 賢明",
+   "reason": "OCR"
+  },
+  {
+   "id": "SK0206.BIN:1118",
+   "text": "Past efforts bear fruit. Work and relationships go smoothly. You feel well.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: 人間関係"
+  }
+ ]
+}

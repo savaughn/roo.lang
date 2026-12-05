@@ -1,0 +1,1823 @@
+{
+ "file": "SAKURA1/SK1004.BIN",
+ "rows": [
+  {
+   "id": "SK1004.BIN:303",
+   "text": "Oh, right. Then let's stop by the Manager's office.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:304",
+   "text": "Doors are locked, and everything's set~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:305",
+   "text": "Hey, Orihime. Are you heading out already?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:306",
+   "text": "Ah, Ensign!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:307",
+   "text": "Your mother is visiting, isn't she?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:308",
+   "text": "Yes, it's true~ Mama came to Japan from Italy.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:309",
+   "text": "Papa and Mama... We can finally, finally be reunited!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:310",
+   "text": "Give my best to your parents.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:311",
+   "text": "Orihime... I'm glad for you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:312",
+   "text": "I can't go see them, but please give my regards to your parents.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:313",
+   "text": "Okay. I'll tell Mama all about you, Ensign.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:314",
+   "text": "Orihime... I'm glad for you. You're finally going to see your parents again.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:315",
+   "text": "Yes! This is all thanks to you, Ensign, really!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:316",
+   "text": "Unfortunately, I can't go see them myself...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:317",
+   "text": "Go on, take your time and enjoy some time with your family.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:318",
+   "text": "Ensign... Thank you~",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:319",
+   "text": "Actually... I wanted to go with you, Ensign, but...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:320",
+   "text": "Sorry, Orihime. I really should go and say hello too, but...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:321",
+   "text": "It's all right!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:322",
+   "text": "I'll be sure to tell Papa and Mama about you, Ensign!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:323",
+   "text": "Well then, Ensign. I'll be going now.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:324",
+   "text": "Take care, and have a good time.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:325",
+   "text": "Her parents are reunited after ten years. Orihime must be so happy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:326",
+   "text": "Well... I should get changed and ready to head out, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:327",
+   "text": "Orihime left a while ago, didn't she...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:328",
+   "text": "I should be getting ready to go out, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:329",
+   "text": "Oh... I haven't changed yet.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:330",
+   "text": "Since I'm going to a New Year's shrine visit, I'll change into proper clothes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:331",
+   "text": "Reni... I wonder if she's in her room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:332",
+   "text": "It's New Year's, after all. I'll invite Reni to the first shrine visit.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:333",
+   "text": "Reni... Is she still using a scrap of notebook paper for her name tag?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:334",
+   "text": "It's Ogami... Reni, are you in?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:335",
+   "text": "...Captain. Hold on a moment.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:336",
+   "text": "...Sorry to keep you waiting.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:337",
+   "text": "...Captain. Those aren't your usual clothes.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:338",
+   "text": "Yeah. I got changed because I was going to the first shrine visit with you, Reni.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:339",
+   "text": "Me... to the first shrine visit?",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:340",
+   "text": "Yes. It's New Year's, after all, so why don't we go out?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:341",
+   "text": "But...",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:342",
+   "text": "Come on, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:343",
+   "text": "You don't want to go?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:344",
+   "text": "Come on, let's go. Meiji Shrine is close by.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:345",
+   "text": "You've never been to a New Year's shrine visit, right, Reni? There's lots to see.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:346",
+   "text": "...True. We may see all sorts of unfamiliar customs.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:347",
+   "text": "Then, Captain. I'll go too.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:348",
+   "text": "I see... All right, let's go!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:349",
+   "text": "Reni... You don't want to go?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:350",
+   "text": "It's not that...",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:351",
+   "text": "It's New Year's, so don't stay shut up in the Imperial Theater. Let's go out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:352",
+   "text": "...Okay. You're right, we may see lots of unfamiliar customs.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:353",
+   "text": "Haha... I see, unfamiliar customs. That's so like you, Reni.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:354",
+   "text": "Well then, Reni. Shall we get going?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:355",
+   "text": "...Captain. Is it really all right for me to come along?",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:356",
+   "text": "What are you talking about, Reni? Of course it's all right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:357",
+   "text": "I want to go with you, Reni. That's why I asked you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:358",
+   "text": "Captain...",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:359",
+   "text": "Come on, Reni. Let's get going.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:360",
+   "text": "O-okay.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:361",
+   "text": "Reni... I wonder if she's in her room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:362",
+   "text": "...Captain.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:363",
+   "text": "Hey, Reni. Did you just get back to your room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:364",
+   "text": "Yes. Captain, did you need something?",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:365",
+   "text": "No... I was wondering what you'll do for New Year's, Reni.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:366",
+   "text": "...I'm going to the first shrine visit with Kaede later.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:367",
+   "text": "It's an unknown event for me, so I think it'll be a good experience.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:368",
+   "text": "Have a good time.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:369",
+   "text": "Where are you going for the first shrine visit?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:370",
+   "text": "True, it's your first Japanese New Year too, Reni. Enjoy the shrine visit.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:371",
+   "text": "Yes, I'll do that.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:372",
+   "text": "Where are you going for the first shrine visit?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:373",
+   "text": "It's a place called Meiji Shrine.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:374",
+   "text": "I see. Lots of people go there for the first shrine visit every year.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:375",
+   "text": "...By the way, Captain. Did you need something from me?",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:376",
+   "text": "No, I didn't really have anything in particular to ask...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:377",
+   "text": "I see. Well, that's fine, then.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:378",
+   "text": "Well, I'll go back to my room now.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:379",
+   "text": "I see... Reni, look after things while I'm gone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:380",
+   "text": "Understood. Take care on the way, Captain.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:381",
+   "text": "So Reni's staying at the theater, and going to the shrine...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:382",
+   "text": "...Well, I should be getting ready to go out soon, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:383",
+   "text": "Reni said she's going to the first shrine visit with Kaede, didn't she...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:384",
+   "text": "I should be getting ready to go out, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:385",
+   "text": "Well... I'll get ready to go out, too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:386",
+   "text": "Yo, Ogami. Long time no see.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:387",
+   "text": "That voice... is that Kayama?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:388",
+   "text": "Ogami... New Year's is great, isn't it?",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:389",
+   "text": "Being able to welcome the new year with you like this... I'm so happy.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:390",
+   "text": "You haven't changed a bit. Is the Moon Division off for New Year's?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:391",
+   "text": "Yes. But if anything happens, we deploy at once.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:392",
+   "text": "'A year's plans begin on New Year's Day.' Which is why we have to stay sharp.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:393",
+   "text": "I see...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:394",
+   "text": "Well then... Farewell, Ogami. I hope we both have a good New Year.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:395",
+   "text": "He's even wearing a tuxedo... What a show-off.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:396",
+   "text": "...It's been a while since I put on my going-out clothes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:397",
+   "text": "Okay, now I'm all set.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:398",
+   "text": "Go to Sakura's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:399",
+   "text": "Go to Sumire's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:400",
+   "text": "Go to Maria's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:401",
+   "text": "Go to Kanna's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:402",
+   "text": "Go to Iris's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:403",
+   "text": "Go to Kohran's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:404",
+   "text": "Go to Orihime's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:405",
+   "text": "Take the Kinematron.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:406",
+   "text": "Oh... If I'm going far, I'd better take the Kinematron.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:407",
+   "text": "With this, I can reach the Imperial Theater if anything happens.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:408",
+   "text": "Well, I don't think I need to take the Kinematron. Right, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:409",
+   "text": "Then I'll head to Reni's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:410",
+   "text": "Kaede... I wonder if she's in her room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:411",
+   "text": "Right, let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:412",
+   "text": "It's Ogami... Kaede, are you there?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:413",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:414",
+   "text": "Huh, she's not here? Kaede... I wonder where she went.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:415",
+   "text": "Manager Yoneda... I wonder if he's in?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:416",
+   "text": "...I guess I'll try another room after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:417",
+   "text": "It's Ogami... Manager, are you in?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:418",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:419",
+   "text": "...Huh? The Manager doesn't seem to be in his room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:420",
+   "text": "Ah, Ogami-san! Happy New Year!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:421",
+   "text": "Hey, Tsubaki. Happy New Year.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:422",
+   "text": "Hehe... Ogami-san, you came at a good time.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:423",
+   "text": "...Huh?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:424",
+   "text": "Actually... for our valued customers who always buy our photos...",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:425",
+   "text": "We have special New Year's-only photos!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:426",
+   "text": "I prepared these especially for you, since you always buy our photos!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:427",
+   "text": "Now, Ogami-san, pick out just one photo you like.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:428",
+   "text": "This one is Sakura's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:429",
+   "text": "It's a cute photo of Sakura in a swimsuit, with a mischievous smile.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:430",
+   "text": "Then I'll take Sakura's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:431",
+   "text": "Sakura's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:432",
+   "text": "This is Sumire's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:433",
+   "text": "It's a rare photo of her as Goneril in 'King Lear'.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:434",
+   "text": "Then I'll take Sumire's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:435",
+   "text": "Sumire's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:436",
+   "text": "This is Maria's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:437",
+   "text": "Maria in her yukata is so alluring!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:438",
+   "text": "Then I'll take Maria's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:439",
+   "text": "Maria's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:440",
+   "text": "This is Kanna's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:441",
+   "text": "The 'King Lear' costume looks so cool, doesn't it?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:442",
+   "text": "Then I'll take Kanna's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:443",
+   "text": "Kanna's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:444",
+   "text": "This is Iris's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:445",
+   "text": "It's Michiru from 'Blue Bird'. She's so cute!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:446",
+   "text": "Then I'll take Iris's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:447",
+   "text": "Iris's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:448",
+   "text": "This is Kohran's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:449",
+   "text": "A private photo of Kohran in her work clothes. It's truly a limited item!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:450",
+   "text": "Then I'll take Kohran's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:451",
+   "text": "Kohran's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:452",
+   "text": "This is Orihime's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:453",
+   "text": "A swimsuit photo that only Orihime's great figure could pull off.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:454",
+   "text": "Then I'll take Orihime's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:455",
+   "text": "Orihime's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:456",
+   "text": "This is Reni's special photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:457",
+   "text": "It's from when Reni played Tyltyl in 'Blue Bird'.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:458",
+   "text": "Then I'll take Reni's.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:459",
+   "text": "Reni's special photo, coming right up. Thank you for buying!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:460",
+   "text": "Ogami-san, don't hold back. Please choose whichever photo you like.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:461",
+   "text": "Thanks, Tsubaki. I'll treasure this photo.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:462",
+   "text": "No, thank you for always using our shop.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:463",
+   "text": "This year too, we'll keep stocking new photos, so look forward to them!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:464",
+   "text": "Well, I still have some work, so I'll excuse myself now.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:465",
+   "text": "Oh. Good luck.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:466",
+   "text": "Well... what should I do?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:467",
+   "text": "Oh, Ogami-san!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:468",
+   "text": "Hey, Tsubaki. Happy New Year.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:469",
+   "text": "Happy New Year! Please take care of me again this year!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:470",
+   "text": "...Huh? Isn't the shop open?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:471",
+   "text": "Well... we're closed during the New Year's holidays.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:472",
+   "text": "Oh, I see... What a shame.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:473",
+   "text": "Once the holidays are over, we'll sell photos again as usual...",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:474",
+   "text": "Until then, please be patient.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:475",
+   "text": "...Right. Then I'll come back after the holidays.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:476",
+   "text": "Yes! We'll be waiting.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:477",
+   "text": "Okay... so, what should I do now?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:478",
+   "text": "Hey, Tsubaki. You're working hard.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:479",
+   "text": "Yes! I'm on my New Year's break from tomorrow, too.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:480",
+   "text": "I'm sorting the goods so I can start work fresh after the break.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:481",
+   "text": "Oh... Good luck.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:482",
+   "text": "Ah, Ogami-san! Happy New Year, yes, indeed!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:483",
+   "text": "Hi, Tsubomi. Happy New Year.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:484",
+   "text": "It's been a whole month since I started working as a waitress.",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:485",
+   "text": "I'm slowly getting used to the job, somehow.",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:486",
+   "text": "I see... That's good.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:487",
+   "text": "My resolution this year is... 'to fix my clumsiness'!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:488",
+   "text": "What's your goal for this year, Ogami-san?",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:489",
+   "text": "I'll work for peace, I think.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:490",
+   "text": "Maybe to master the ticket-taking job.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:491",
+   "text": "Smile, smile, I think.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:492",
+   "text": "To work for peace, I think. This year, I'll do my best as Flower Division captain.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:493",
+   "text": "Just like you, Ogami-san! That's so cool!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:494",
+   "text": "I'll work hard to be like everyone in the Flower Division, too!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:495",
+   "text": "Well... this year, I'd like to master ticket-taking.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:496",
+   "text": "The path of ticket-taking is still long and steep...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:497",
+   "text": "Wow... There's a path to ticket-taking? It runs deep...",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:498",
+   "text": "Then I'll work hard to master waitressing, too!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:499",
+   "text": "I'll work with smile, smile, just like you, Tsubomi.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:500",
+   "text": "Yes! I'll work with smile, smile, too!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:501",
+   "text": "Hmm... I haven't really decided yet.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:502",
+   "text": "No, Ogami-san, that won't do. Setting a goal is important.",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:503",
+   "text": "...You're right. I'll think about it later, slowly.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:504",
+   "text": "Yes, that's a good idea!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:505",
+   "text": "Last month, I left a pot on the stove and ruined the meal...",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:506",
+   "text": "",
+   "speaker": "Tsubomi",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1004.BIN:507",
+   "text": "Ah!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:508",
+   "text": "W-what's wrong?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:509",
+   "text": "This time, I forgot to turn it on! Aaah, what a big mistake!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:510",
+   "text": "Hey, Tsubomi! The kitchen isn't that way! This way, this way!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:511",
+   "text": "Aah, I got it wrong! Thank you! And, goodbye!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:512",
+   "text": "...Well, she's the same as ever.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:513",
+   "text": "Ah, Ogami-san... Sorry you saw me being so embarrassing just now...",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:514",
+   "text": "Haha... You were clumsy right off the bat, huh.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:515",
+   "text": "That last one doesn't count! From now on, I'm absolutely not going to be clumsy!",
+   "speaker": "Tsubomi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:516",
+   "text": "Haha, I see. Anyway, do your best.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:517",
+   "text": "Oh, Ogami-san. What do you need this time?",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:518",
+   "text": "You came for my gossip, didn't you? Hey, Ogami-san.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:519",
+   "text": "Oh, Ogami-san. You came by again.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:520",
+   "text": "As for gossip, I'm all out of stories. Sorry~",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:521",
+   "text": "I see... What a shame.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:522",
+   "text": "Next time I'll dig up something interesting, so look forward to it!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:523",
+   "text": "Ah, Ogami-san! Happy New Year!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:524",
+   "text": "Please look after me this year, too.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:525",
+   "text": "Happy New Year. Likewise, I'm counting on you this year.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:526",
+   "text": "We're in a fresh new year, a fresh mood! I've got loads of new gossip!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:527",
+   "text": "Everyone... Happy New Year.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:528",
+   "text": "Well, if it isn't Ichiro!",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:529",
+   "text": "Ogami-san... Happy... New Year.",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:530",
+   "text": "Please take care of me this year, Ensign Ogami.",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:531",
+   "text": "Likewise... Please take care of me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:532",
+   "text": "Ichiro, I saw 'Miracle Bell' too~.",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:533",
+   "text": "Um... I... I was truly moved.",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:534",
+   "text": "Choosing the lead must have been... quite difficult, I'm sure.",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:535",
+   "text": "Yes, it was...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:536",
+   "text": "Oh, that's right! Speaking of choosing, I've been wanting to ask you, Ichiro!",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:537",
+   "text": "...Hey, Ichiro. Of the three of us, who's your type?",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:538",
+   "text": "Kotone, I think.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:539",
+   "text": "Serihiko, I think.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:540",
+   "text": "Kikunosuke, I think.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:541",
+   "text": "If I had to pick... Kotone, I think?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:542",
+   "text": "Just as I'd expect from the Ensign... You have a good eye.",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:543",
+   "text": "This beauty of mine drives even men mad...",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:544",
+   "text": "I'd say it's practically a crime.",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:545",
+   "text": "Ogami-san...",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:546",
+   "text": "Oh, Ichiro! You have no eye for men!",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:547",
+   "text": "If I had to pick... Serihiko, I think?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:548",
+   "text": "Ichiro! I knew you'd say that!",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:549",
+   "text": "Now, today's the day for the hot kiss I've been waiting for...",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:550",
+   "text": "Y-Serihiko!",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:551",
+   "text": "Serihiko, stop! Ensign Ogami looks scared!",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:552",
+   "text": "Honestly! Everyone's getting jealous.",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:553",
+   "text": "If I had to pick... Kikunosuke, I think?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:554",
+   "text": "Ogami-san... Really?",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:555",
+   "text": "I... I'm so happy...",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:556",
+   "text": "Oh, Ichiro... You're always so soft on Kiku...",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:557",
+   "text": "To appreciate my beauty... Ensign Ogami, you're still so green.",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:558",
+   "text": "But... even if you ask about my type...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:559",
+   "text": "Oh, Ichiro! Honestly, you're so indecisive.",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:560",
+   "text": "If you can't pick out my beauty without hesitating, you've got a long way to go.",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:561",
+   "text": "B-but... I didn't hear your answer... Somehow, I'm... relieved.",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:562",
+   "text": "Ah, um... I have something to do, so I should be going...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:563",
+   "text": "Ogami-san... Are you really leaving?",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:564",
+   "text": "Since you're here, why not spend a lovely New Year with us?",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:565",
+   "text": "Oh, that sounds lovely! Ichiro, I won't let you sleep tonight!",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:566",
+   "text": "Huh?! I-I'd better get going!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:567",
+   "text": "Phew... I had a terrifying start to the New Year.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:568",
+   "text": "Still... I wonder how the Burai-gumi spend their New Year...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:569",
+   "text": "Ah... Ogami-san.",
+   "speaker": "Kikunosuke",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:570",
+   "text": "Ensign Ogami... You came back after all.",
+   "speaker": "Kotone",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:571",
+   "text": "Everyone! This time we're going to catch Ichiro!",
+   "speaker": "Serihiko",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:572",
+   "text": "Huh?! H-help!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:573",
+   "text": "Phew... I somehow managed to escape.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:574",
+   "text": "Still... Why do I keep ending up in this room?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:575",
+   "text": "...Hm? Someone seems to be in the bath...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:576",
+   "text": "Everyone should be getting ready to go home... Who could it be?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:577",
+   "text": "...Hm? Ogami, what are you doing?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:578",
+   "text": "M-Manager Yoneda!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:579",
+   "text": "...Hm? Someone's in the bath, it seems.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:580",
+   "text": "These clothes... They look like Kaede's.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:581",
+   "text": "What! Kaede?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:582",
+   "text": "My body's moving toward the bath on its own...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:583",
+   "text": "I should get out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:584",
+   "text": "N-no... My body's moving toward the bath on its own...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:585",
+   "text": "...Hey! Ogami, where do you think you're going?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:586",
+   "text": "N-no! My body won't stop!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:587",
+   "text": "Hmm... A bath first thing in the morning isn't bad at all.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:588",
+   "text": "(Kaede...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:589",
+   "text": "(...Hey! Get back here, Ogami!)",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:590",
+   "text": "(Well, you're watching too, Manager!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:591",
+   "text": "(That's not the point, is it? Come on, get back before someone sees you!)",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:592",
+   "text": "Ow ow! Manager Yoneda, I get it, so let go already!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:593",
+   "text": "You idiot! Don't shout!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:594",
+   "text": "...!",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:595",
+   "text": "That voice... could it be?",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:596",
+   "text": "(Oh no... I'm done for!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:597",
+   "text": "Make an excuse.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:598",
+   "text": "Run away.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:599",
+   "text": "Make an excuse.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:600",
+   "text": "K-Kaede... This, um... it was an accident.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:601",
+   "text": "S-sorry, Kaede. I tried to stop him, though...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:602",
+   "text": "Enough, you two! Get out, right now!",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:603",
+   "text": "Y-yes!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:604",
+   "text": "I never imagined it would come to this with Manager Yoneda here...",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK1004.BIN:605",
+   "text": "N-no, actually...",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

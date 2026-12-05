@@ -1,0 +1,26 @@
+{
+  "target": "T-20115G V1.001",
+  "pack_sha256": "29ed486341b32fa689d1d71c5f473f7313516dc0ea9b992c8fa1457dc35dae59",
+  "evidence": "SAROO emulator from the unchanged rerelease image and the SD pack, without RAM injection.",
+  "replay_seconds": 294.29,
+  "sdk_boot_status": "DONE",
+  "sdk_install_status": 1,
+  "renderer_pointer": "0x0280015c",
+  "record": {
+    "member": 6,
+    "offset": 78,
+    "count": 15,
+    "text": "My whole body hurts.",
+    "paired_tiles": 10
+  },
+  "member_matches_rebuilt_archive": true,
+  "cursors": {
+    "vm": "0x2020406f",
+    "message": "0x2020406e"
+  },
+  "cursors_match_unpatched_replay": true,
+  "matched_tile_bytes_per_buffer": 960,
+  "staging_ram_exact": true,
+  "vdp1_exact": true,
+  "tile_sha256": "db64f5ce96b16fcf4aa961ee9ef8bf1371846c245ef6e1127e5cefe433f99b77"
+}

@@ -1,0 +1,4783 @@
+{
+ "reviewed": {
+  "2a8fcde00b57cf17751b63b48a751dd7b7a0c68c": {
+   "cell": 24,
+   "old": "無",
+   "char": "無",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6eb06228313ab9c0930eb00fcad43bbbbab33496": {
+   "cell": 28,
+   "old": "い",
+   "char": "い",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7e543f92547b0610b06ab8bd80da4956db096172": {
+   "cell": 32,
+   "old": "・",
+   "char": "…",
+   "confidence": "high",
+   "note": "three-dot ellipsis cell used doubled as ……"
+  },
+  "2269855f5cfab4dc9d777606e9db3cb4fab3fc4b": {
+   "cell": 60,
+   "old": "せ",
+   "char": "せ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8d6774b5545452da3909af1467049a5c4d00c6cb": {
+   "cell": 65,
+   "old": "味",
+   "char": "味",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1b6f37eab3b480b65019adfa4fa9e06e77a1e042": {
+   "cell": 67,
+   "old": "げ",
+   "char": "げ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "336794ddb8ea5ce4cb969cefd100346064a4457e": {
+   "cell": 72,
+   "old": "き",
+   "char": "き",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1305aef0d936941c2d860cabdc27b0acf40b6874": {
+   "cell": 103,
+   "old": "覚",
+   "char": "覚",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "13f4220d81a2b95666b2fa379d4ac5f1ee0e7d5c": {
+   "cell": 109,
+   "old": "え",
+   "char": "え",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ea490e771df3ca7d38f1edc727288282353f5c44": {
+   "cell": 114,
+   "old": "挿",
+   "char": "揮",
+   "confidence": "high",
+   "note": "rendered cell read by the parent on 2026-11-09: 揮 (指揮官/発揮 in all 12 uses), not 挿"
+  },
+  "093c031ad821a633ffc1700bdeb8c76d58b449a5": {
+   "cell": 117,
+   "old": "倍",
+   "char": "倍",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f7c24505a14bac49fc867244104bf80e90073000": {
+   "cell": 118,
+   "old": "せ",
+   "char": "ぜ",
+   "confidence": "high",
+   "note": "dakuten visible top right; same shape as せ#60 otherwise"
+  },
+  "51b76f3ec95eb664731d16c911f51390579e2fb9": {
+   "cell": 121,
+   "old": "番",
+   "char": "番",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5da34b98bd4e9ce7c5a184803503562c5ebdf770": {
+   "cell": 142,
+   "old": "恐",
+   "char": "恐",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "197f85359f1d76506e2f300da798e89915ecbbbf": {
+   "cell": 145,
+   "old": "そ",
+   "char": "そ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c17794451b62588517ff33dfa74205e15dbb908d": {
+   "cell": 146,
+   "old": "〓",
+   "char": "堪",
+   "confidence": "high",
+   "note": "堪忍 in context"
+  },
+  "c291b35d855f9c02a3de320a21d212c1521af478": {
+   "cell": 147,
+   "old": "恐",
+   "char": "忍",
+   "confidence": "high",
+   "note": "堪忍/お忍び"
+  },
+  "0deeada0205aaff14373caaee45e2e81509dcf9c": {
+   "cell": 151,
+   "old": "千",
+   "char": "千",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b0db545dc9d6ae3253446d1085625a7aadc2d572": {
+   "cell": 154,
+   "old": "拝",
+   "char": "拝",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4c7ad02da1c17a8c10bd6b636d6187ee90b9d9c8": {
+   "cell": 177,
+   "old": "撤",
+   "char": "撤",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7958dd464310f5ec4d73ca0ae46604489bcfce6b": {
+   "cell": 185,
+   "old": "開",
+   "char": "開",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "dbbf4eb9eec99d6882ad7060fd6f483a4b5c6ce0": {
+   "cell": 191,
+   "old": "ボ",
+   "char": "ボ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9e6df3a8ccfb73999678382ab524e8ab3801a405": {
+   "cell": 194,
+   "old": "損",
+   "char": "損",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "add26c9efb54ac7714f5463fd245f2f78ec7f9c9": {
+   "cell": 198,
+   "old": "目",
+   "char": "目",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "603181ff0ab28eb9bbe2b1f5323414fa222e525a": {
+   "cell": 199,
+   "old": "標",
+   "char": "標",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "100ce57973c58f897fd83142416b2c97e7453ea7": {
+   "cell": 209,
+   "old": "爵",
+   "char": "麗",
+   "confidence": "high",
+   "note": "華麗; bitmap not 爵"
+  },
+  "34780ef31c3b909373d06fe345d8c00792a852c5": {
+   "cell": 218,
+   "old": "そ",
+   "char": "ぞ",
+   "confidence": "high",
+   "note": "dakuten in bitmap"
+  },
+  "8ed8b8d2cca1b1612b9e922631ca074a6f745ba0": {
+   "cell": 220,
+   "old": "狩",
+   "char": "狩",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6a18c2e079333ea2dd76e4666301ba1f9803f80a": {
+   "cell": 223,
+   "old": "思",
+   "char": "思",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d59a213e10a1f00ddd2101636d4ba013760d08e1": {
+   "cell": 227,
+   "old": "〓",
+   "char": "讐",
+   "confidence": "medium",
+   "note": "復讐 in context, dense glyph"
+  },
+  "545627542535bc9dab9e54b691262888c7313d2b": {
+   "cell": 229,
+   "old": "〓",
+   "char": "赦",
+   "confidence": "medium",
+   "note": "容赦 in context"
+  },
+  "63ffd754e1dd342a07f66c74447c3e99d0fd4f39": {
+   "cell": 231,
+   "old": "罪",
+   "char": "罪",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5d3cd564ab81b9e52bdc0a30a39fd6716265403f": {
+   "cell": 233,
+   "old": "常",
+   "char": "常",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "84bdce232f5eb4bed1338d1c234af9f74e7ee547": {
+   "cell": 234,
+   "old": "愛",
+   "char": "愛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "04b2d62e80dd8a30e6b6e72600f3e6bffd44e752": {
+   "cell": 236,
+   "old": "ぅ",
+   "char": "ぅ",
+   "confidence": "medium",
+   "note": "smaller than う#47, used for trailing ぬぅ/ですぅ; only 2 OCR votes"
+  },
+  "bf547140210efaaf5868ea0c94b77499a2857915": {
+   "cell": 237,
+   "old": "触",
+   "char": "触",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3e38c3292d4a73ce78e99050df63ae2bdf00c19a": {
+   "cell": 238,
+   "old": "常",
+   "char": "帝",
+   "confidence": "high",
+   "note": "帝都/帝劇"
+  },
+  "dc552debb46ceb62ab13e1f9aeb4e004f8c122a8": {
+   "cell": 240,
+   "old": "恨",
+   "char": "恨",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e4b924abe1dd022c4af62f10cea79de843aeb426": {
+   "cell": 242,
+   "old": "偽",
+   "char": "偽",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "17b517acfb2db6be74f4d9e5c422a1237456120a": {
+   "cell": 243,
+   "old": "善",
+   "char": "善",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e853b0948296f373739c13fb1dbc1edcb760cf4a": {
+   "cell": 257,
+   "old": "嬉",
+   "char": "嬉",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "80a839e223b35577a120a3ab12aeb84688fee3fb": {
+   "cell": 260,
+   "old": "挽",
+   "char": "挽",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e4f9a9c3bbd25d6165963b020b1c503e74815097": {
+   "cell": 263,
+   "old": "賞",
+   "char": "賞",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e6eda00090a50997645af4c0eafbdbed146db12b": {
+   "cell": 264,
+   "old": "ツ",
+   "char": "ツ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d36e03ff17f5878859171adc82fbacd00957caf6": {
+   "cell": 267,
+   "old": "運",
+   "char": "運",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d65ece8e6297928f8c62fd0ce09641e77060e7e4": {
+   "cell": 269,
+   "old": "パ",
+   "char": "パ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a3b40d2b617ff6ff04e532902d8905ac361bd51f": {
+   "cell": 270,
+   "old": "札",
+   "char": "札",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6b8dfcd8b0b68442d59b1252db50aa301b3294f3": {
+   "cell": 273,
+   "old": "意",
+   "char": "意",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0ea79d6497faafeff42a2660f9ba84d63757e67e": {
+   "cell": 277,
+   "old": "菜",
+   "char": "茶",
+   "confidence": "high",
+   "note": "rendered cell read by the parent on 2026-11-09: 茶 (お茶/紅茶/麦茶/無茶/茶わん in 129 uses), not a heavier 菜"
+  },
+  "8cf62ac89324f48ced8c711e3cd95a7f22ca4ad3": {
+   "cell": 281,
+   "old": "雲",
+   "char": "雲",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8f82a89358e385807d852aa62f47346e2ed50095": {
+   "cell": 295,
+   "old": "序",
+   "char": "序",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "69d390796e61ee56c22960c8ff81e95e6fdf6ed5": {
+   "cell": 298,
+   "old": "べ",
+   "char": "べ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "312880f950a49b27382769a5c831b7b3b090c652": {
+   "cell": 300,
+   "old": "圧",
+   "char": "屈",
+   "confidence": "high",
+   "note": "屈辱"
+  },
+  "c8afaa1d12128934b96d83a9cf7159a986f16fe9": {
+   "cell": 301,
+   "old": "写",
+   "char": "辱",
+   "confidence": "high",
+   "note": "屈辱"
+  },
+  "e612b3ba6b08eb4cd1ef61e86c4aed6617cc38d8": {
+   "cell": 304,
+   "old": "庶",
+   "char": "庶",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a680d8e8400c1b00cee7dd51319a3a3fb63a9d73": {
+   "cell": 311,
+   "old": "間",
+   "char": "間",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1e1252503375330745fa76abdc3d411e00507dd1": {
+   "cell": 317,
+   "old": "参",
+   "char": "参",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9f9e53b42e312ca5893f97efc8a391360cee046e": {
+   "cell": 323,
+   "old": "作",
+   "char": "作",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1859928107c811cff087d0813a91d51600c0cebb": {
+   "cell": 327,
+   "old": "及",
+   "char": "及",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5309f25793ae95537745b7d57515b766425d70a1": {
+   "cell": 336,
+   "old": "蛮",
+   "char": "奮",
+   "confidence": "high",
+   "note": "rendered by the parent 2026-11-09: 奮 (興奮), not 蛮"
+  },
+  "e26f4c5aa747ae2f87f2a20fc1f4c256040698ad": {
+   "cell": 344,
+   "old": "教",
+   "char": "教",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "91d9ef5562ff1eb06d3f1c51c0bec5d26fb4d7fe": {
+   "cell": 347,
+   "old": "裕",
+   "char": "裕",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9bf49db5e1c65c8e6669ec68f8b477a7e144320b": {
+   "cell": 349,
+   "old": "年",
+   "char": "年",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "22b68090ae13cdd88fa39fbd5a883bf4dcda7d0e": {
+   "cell": 350,
+   "old": "フ",
+   "char": "プ",
+   "confidence": "medium",
+   "note": "handakuten pixels faint but present; トップ/パープル; dup of フ#385 which lacks them"
+  },
+  "ab3e6d7586a95f2fc2af1fdd45f497b10146881e": {
+   "cell": 351,
+   "old": "憧",
+   "char": "修",
+   "confidence": "high",
+   "note": "修行"
+  },
+  "542da0b1f67ad7cc7023b66a64e185d9463d241e": {
+   "cell": 354,
+   "old": "ボ",
+   "char": "ポ",
+   "confidence": "high",
+   "note": "handakuten ring at top right; ポンパドゥール"
+  },
+  "92d9f729031d2ba84daf41a037ebc782d1e42089": {
+   "cell": 357,
+   "old": "ハ",
+   "char": "ハ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8225c8cae4136a144a8b5450a4e6977c96072fd3": {
+   "cell": 359,
+   "old": "い",
+   "char": "ぃ",
+   "confidence": "medium",
+   "note": "smaller than い#28; used for trailing 終わりぃ？ "
+  },
+  "d8131bd7519fced91876600841670f52481e76a9": {
+   "cell": 369,
+   "old": "富",
+   "char": "富",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8a0a9fd873e050609c261464e7d126e35db79d1d": {
+   "cell": 370,
+   "old": "家",
+   "char": "豪",
+   "confidence": "high",
+   "note": "大富豪/豪華"
+  },
+  "74ac7cc90883febf6a71c716a2a58b19ee9970e7": {
+   "cell": 372,
+   "old": "譲",
+   "char": "譲",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4e48de8f1abff0df9ea0934c78e0a5206ffe2a23": {
+   "cell": 378,
+   "old": "賞",
+   "char": "貧",
+   "confidence": "high",
+   "note": "貧民/貧しさ"
+  },
+  "e109376f0a9f5eb86d131ddd85370745b16cd129": {
+   "cell": 382,
+   "old": "秒",
+   "char": "秒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d312e0191aa2d4637a3b99cb9105b6695e478ef9": {
+   "cell": 383,
+   "old": "陰",
+   "char": "陰",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "558e97c3e3b10fd35e778c3f60fc8b170dcd313a": {
+   "cell": 385,
+   "old": "フ",
+   "char": "フ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c4da0f38451fc8802c1af6cfc64d4e12e82bb316": {
+   "cell": 401,
+   "old": "取",
+   "char": "取",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a00b1f6e24ff6ccec733fae84bb6c93e231b234a": {
+   "cell": 403,
+   "old": "充",
+   "char": "充",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8ba1a3bcf6b94681aae162327c6d9359c061eba8": {
+   "cell": 408,
+   "old": "維",
+   "char": "維",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0ff983e1e91a7d3e76cdbd3e068954bc49706b5f": {
+   "cell": 412,
+   "old": "勢",
+   "char": "勢",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1d959d09a1767adbc7af5788f5a68fc9920fff89": {
+   "cell": 415,
+   "old": "単",
+   "char": "革",
+   "confidence": "high",
+   "note": "革命; 革 not 単"
+  },
+  "394d312095c57e79ae7fabd382250fc9cc57d820": {
+   "cell": 416,
+   "old": "勃",
+   "char": "勃",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "bdad70807724425a1756cb44f31385f5dcb5fd55": {
+   "cell": 417,
+   "old": "了",
+   "char": "了",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6dc5e62b3d77a251febd8dddb1778665a7ce346a": {
+   "cell": 424,
+   "old": "旦",
+   "char": "旦",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b34fd140365551100f226ebb368b4417d17ef4bc": {
+   "cell": 425,
+   "old": "却",
+   "char": "却",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "01b33266fce85f4b04fdacc455c09b7565dc0d48": {
+   "cell": 426,
+   "old": "変",
+   "char": "変",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "292ce3f4ccb31b98e54cbabadd1acd3c29d24786": {
+   "cell": 431,
+   "old": "遂",
+   "char": "遂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f4ca0007cb47b68e4dfdd32a870cecc3cab11d1c": {
+   "cell": 433,
+   "old": "致",
+   "char": "致",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ce050b1630c3104c48a9240db8dcf67ae585185d": {
+   "cell": 435,
+   "old": "欠",
+   "char": "欠",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "29133c2271b96ee400067668591fc154043849a9": {
+   "cell": 436,
+   "old": "陥",
+   "char": "陥",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "86eadffea94cbc63ea64e5a92d3848d8718f82ec": {
+   "cell": 441,
+   "old": "「",
+   "char": "『",
+   "confidence": "medium",
+   "note": "double-stroke corner (inner hook) unlike single 「#593; contexts are titles ｢『サクラ大戦２』｣"
+  },
+  "71d4d491ace496428df9279dfc3760d6963a5834": {
+   "cell": 442,
+   "old": "」",
+   "char": "』",
+   "confidence": "medium",
+   "note": "double-stroke corner unlike single 」#594"
+  },
+  "f38a95baaa2d7106dc3841461b150777293c672e": {
+   "cell": 444,
+   "old": "・",
+   "char": "・",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "68b9027189002b44f85ec46a78c471276c108091": {
+   "cell": 447,
+   "old": "版",
+   "char": "版",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d46de3b820c52ee04015cea9cf8b1548641c287f": {
+   "cell": 473,
+   "old": "情",
+   "char": "情",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c754b17e65265137f7098eee286043601f7874e8": {
+   "cell": 474,
+   "old": "織",
+   "char": "織",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "040d67bfbc77d4cd9434285d779e22ef46f75721": {
+   "cell": 478,
+   "old": "ソ",
+   "char": "ソ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8615b924d33775456436156797387fbd64422a48": {
+   "cell": 480,
+   "old": "責",
+   "char": "責",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6c8b304480d9dcbb5548953b0b3a4e875b521848": {
+   "cell": 489,
+   "old": "堂",
+   "char": "堂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8b4ab4cc43709212d2b32c245dbae443ab92b142": {
+   "cell": 494,
+   "old": "桜",
+   "char": "桜",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4d88a2e60820f2329f0f0ca5e6b1d75a811a2a60": {
+   "cell": 496,
+   "old": "漫",
+   "char": "漫",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ed3cf125e34346d8257a3fc6555571814b47239d": {
+   "cell": 503,
+   "old": "N",
+   "char": "N",
+   "confidence": "high",
+   "note": "full-width style Ｎ glyph; map uses ASCII N"
+  },
+  "81fc52d1bc35b7ad722f93e36bc33df69b16508e": {
+   "cell": 504,
+   "old": "B",
+   "char": "B",
+   "confidence": "high",
+   "note": "full-width style Ｂ glyph; map uses ASCII B"
+  },
+  "c1fbb0dc3e6b8bdc9c8b95fbd24d434ee1ffb1b3": {
+   "cell": 505,
+   "old": "G",
+   "char": "G",
+   "confidence": "high",
+   "note": "full-width style Ｇ glyph; map uses ASCII G"
+  },
+  "856493c264a4dc26ad0877c6bde150eafc549d5a": {
+   "cell": 516,
+   "old": "乾",
+   "char": "乾",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7ec898785d80383ee655f3afd953d08e4f442b58": {
+   "cell": 518,
+   "old": "南",
+   "char": "南",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "84f13316c9d7ed0a865fe595955eb2e9f5e1ae64": {
+   "cell": 523,
+   "old": "海",
+   "char": "海",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5aec73b76ce046f41b0938ad3835e2f038682536": {
+   "cell": 531,
+   "old": "単",
+   "char": "単",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0ff4732899add75ba84c6e4be6a68b2a0e36cd3f": {
+   "cell": 533,
+   "old": "砂",
+   "char": "砂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "da2445cbd23d7f1db3411ac800a8d2779f7ea79a": {
+   "cell": 534,
+   "old": "糖",
+   "char": "糖",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "280b714ccc60372859fe00a0cf9f7a842f4f865e": {
+   "cell": 543,
+   "old": "辞",
+   "char": "辞",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b0b9624c355bf2556b186f7b445e15bad4d42ed3": {
+   "cell": 548,
+   "old": "責",
+   "char": "貴",
+   "confidence": "high",
+   "note": "貴殿/貴族"
+  },
+  "9f840485246053024371c330ac75dbf1417ec807": {
+   "cell": 558,
+   "old": "砕",
+   "char": "砕",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "853888a90ffd1cdeddff89973868d9d8b341bc85": {
+   "cell": 565,
+   "old": "赴",
+   "char": "赴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1b8eec4040e8b0bd9bf6d7370874b62bc7121bc5": {
+   "cell": 572,
+   "old": "顔",
+   "char": "顔",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5ddd88256f11f21db78f27e67fed1dfb8f10d2b6": {
+   "cell": 584,
+   "old": "恋",
+   "char": "恋",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "65b58f3ba782126bb106c28b622c5a37cc3b19f2": {
+   "cell": 588,
+   "old": "構",
+   "char": "構",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "56a59306f1bef782d88352d275f05784755498f6": {
+   "cell": 592,
+   "old": "装",
+   "char": "装",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c54da90f1612c473240021dbf29246d10d8efb09": {
+   "cell": 593,
+   "old": "「",
+   "char": "「",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f10aa614663923ed617608307430ff842f20bbdd": {
+   "cell": 594,
+   "old": "」",
+   "char": "」",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "110c93d1f08dda93b65c2c41b9e64031c09753e2": {
+   "cell": 598,
+   "old": ")",
+   "char": ")",
+   "confidence": "high",
+   "note": "closing paren, bulges right; full-width ） vs ASCII is a map convention"
+  },
+  "1f1102ded745967bbad701ed499863c63d8b7402": {
+   "cell": 604,
+   "old": "門",
+   "char": "胆",
+   "confidence": "high",
+   "note": "大胆"
+  },
+  "1fbd9f622af216ba3985f59fef0f78cdb2bfc910": {
+   "cell": 609,
+   "old": "健",
+   "char": "健",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "aa8073cb34b80eb6617f1126385cfb48ac2e7750": {
+   "cell": 612,
+   "old": "支",
+   "char": "支",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6e71037d9fb18bda4e308f088c665944d6e8a7da": {
+   "cell": 619,
+   "old": "路",
+   "char": "路",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "41521b2cc9c942df067c4374736052565922b846": {
+   "cell": 621,
+   "old": "爵",
+   "char": "爵",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "800b1fb65953fe8a654ffa36f69148843c7ea126": {
+   "cell": 624,
+   "old": "安",
+   "char": "安",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e815875f9658a977bac29a18cac4614813b041b9": {
+   "cell": 626,
+   "old": "栄",
+   "char": "栄",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "deab5e577dd39c8cd9e6abe7bc46c79e77763907": {
+   "cell": 630,
+   "old": "月",
+   "char": "月",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "dab79da90a5842fcf07daf8ef31e42a486aabbab": {
+   "cell": 637,
+   "old": "湿",
+   "char": "湿",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "618d8faf7a37df5bbeb050c5b61cb93c3cee14b2": {
+   "cell": 638,
+   "old": "ぽ",
+   "char": "ぽ",
+   "confidence": "high",
+   "note": "湿っぽい/よっぽど; ring at top right"
+  },
+  "7253dc07d2906db7845d4177181ee254bba957c1": {
+   "cell": 640,
+   "old": "供",
+   "char": "供",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "56ffd0aa5eed5875475f2f83cc7f1d164a1e1edb": {
+   "cell": 656,
+   "old": "念",
+   "char": "念",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d9265b1b90fdb79dd77775fd48460cc297551e4d": {
+   "cell": 662,
+   "old": "世",
+   "char": "世",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "751a716593b78729cc9134f4cc095b7b7c27a628": {
+   "cell": 666,
+   "old": "丁",
+   "char": "丁",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "161038cd1dc5928a32e84424df78f87092ee323c": {
+   "cell": 667,
+   "old": "交",
+   "char": "交",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4bff11a7b34e5b502ab1cc1c1c5e3fc4108a47f7": {
+   "cell": 673,
+   "old": "商",
+   "char": "脅",
+   "confidence": "high",
+   "note": "脅かす/脅威"
+  },
+  "837da256d56624eb1dbf98e3ca67fc3de1ccf21c": {
+   "cell": 680,
+   "old": "扱",
+   "char": "扱",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8c53b7a433ad35adf4d94ff621afeeae7f4a51db": {
+   "cell": 681,
+   "old": "否",
+   "char": "否",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "279b85ffeee07d5313442ff2dc4a450058865b23": {
+   "cell": 682,
+   "old": "誤",
+   "char": "誤",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c31babbde27f8fe84dfc49627913e2251626fc34": {
+   "cell": 683,
+   "old": "整",
+   "char": "整",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3a9cc79f9530c9cc6ca6b5d06a4991ba4897a5c4": {
+   "cell": 684,
+   "old": "育",
+   "char": "育",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "802c31551b22211afdebbe170e0b325996fa830c": {
+   "cell": 685,
+   "old": "消",
+   "char": "消",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ec0016b8c7258a181c72ed7b486f3fdb713a426e": {
+   "cell": 687,
+   "old": "＆",
+   "char": "蹴",
+   "confidence": "high",
+   "note": "蹴られて/蹴りの威力"
+  },
+  "f514711adbb08b6136cd584ff032d2bc41e331f4": {
+   "cell": 691,
+   "old": "家",
+   "char": "家",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "34bce6bd6bb25f5574c5d5055b38fe78d1e778f0": {
+   "cell": 697,
+   "old": "鉄",
+   "char": "鉄",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "57ac6c13e27d072aa2c3b55611b33bbde19f5029": {
+   "cell": 700,
+   "old": "鍛",
+   "char": "鍛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9290ceab04457665f220131a831c5765512a71fb": {
+   "cell": 701,
+   "old": "録",
+   "char": "錬",
+   "confidence": "high",
+   "note": "鍛錬; metal radical left"
+  },
+  "5b9fbe5b5be68766ef1dda826f1fe3b63f980822": {
+   "cell": 716,
+   "old": "品",
+   "char": "品",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9e05b9579ecd0f9f3ff2e96fc71c283905b32ce9": {
+   "cell": 718,
+   "old": "慣",
+   "char": "慣",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7d07e520139d6da66c247cb353c4b1878e97273b": {
+   "cell": 722,
+   "old": "無",
+   "char": "無",
+   "confidence": "medium",
+   "note": "thin/hollow-style duplicate of 無#24 (same char, different palette/weight); context 無頼組"
+  },
+  "c2175bef18378c9293969942f55d6fd39b609924": {
+   "cell": 723,
+   "old": "o",
+   "char": "頼",
+   "confidence": "medium",
+   "note": "thin/hollow-style duplicate of 頼#20; 無頼組 context"
+  },
+  "1c78126cfe572753bbdb6a3650758cfa575e04c4": {
+   "cell": 727,
+   "old": "際",
+   "char": "鷹",
+   "confidence": "high",
+   "note": "荒鷹; 霊剣荒鷹 (Sakura Wars sword name)"
+  },
+  "1993df114a43818bc89468d2a860927486b7aee4": {
+   "cell": 729,
+   "old": "鳥",
+   "char": "鳥",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2bbed3ecdaee3240b58db3c549c77547a9df258c": {
+   "cell": 740,
+   "old": "き",
+   "char": "冬",
+   "confidence": "high",
+   "note": "夏・冬兼用"
+  },
+  "cba8fb9e18fb08f7fd7c167e9c4e7cd17748dbdd": {
+   "cell": 741,
+   "old": "兼",
+   "char": "兼",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d4290a1502f336a786189d9de2bdf78e6a4c5831": {
+   "cell": 744,
+   "old": "預",
+   "char": "預",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d387e9ec723af203cfeaa8cf9cd1196986dab4f7": {
+   "cell": 754,
+   "old": "捨",
+   "char": "拾",
+   "confidence": "high",
+   "note": "拾った; hand radical + 合, not 捨#1391"
+  },
+  "af2caf54dced15fd13d0db7acf4f5936dd787a97": {
+   "cell": 757,
+   "old": "育",
+   "char": "青",
+   "confidence": "high",
+   "note": "青い鳥/青"
+  },
+  "fe22b3b64978e930341cef50bd8a7bb6aa973bea": {
+   "cell": 759,
+   "old": "色",
+   "char": "色",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "837920ba2e4579ed5164fafb195f4f88bfbfca7f": {
+   "cell": 760,
+   "old": "ヘ",
+   "char": "ヘ",
+   "confidence": "high",
+   "note": "katakana ヘ in ヘンな"
+  },
+  "3e1d688c5264a1d1072658f284438eccccbe99d4": {
+   "cell": 763,
+   "old": "情",
+   "char": "精",
+   "confidence": "medium",
+   "note": "精いっぱい/精が出る; rice radical left"
+  },
+  "5b0a5b8358ae997ad74f536f72d709cfa73cc20e": {
+   "cell": 765,
+   "old": "〇",
+   "char": "〇",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6f69e4d3a3699d5ae8f2cc2a4672155ac8ef4ac3": {
+   "cell": 768,
+   "old": "室",
+   "char": "室",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0cdb2371fa8e9e629b5dcc43dbcbfcd74655fd30": {
+   "cell": 770,
+   "old": "盤",
+   "char": "響",
+   "confidence": "high",
+   "note": "台風の影響/響; 鄉+音; not 盤#1671"
+  },
+  "5ce96f17157b0164ef11f306d40991bfe0e3b325": {
+   "cell": 777,
+   "old": "協",
+   "char": "榊",
+   "confidence": "high",
+   "note": "榊原由里"
+  },
+  "6906d7927ad26399b282ac94eda1e2ca5ca8c6a3": {
+   "cell": 782,
+   "old": "倍",
+   "char": "椿",
+   "confidence": "high",
+   "note": "高村椿"
+  },
+  "beef08774f96658c0fe46228b2f4bd4e3fdf4458": {
+   "cell": 783,
+   "old": "買",
+   "char": "買",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b1b8148418981d21c8b17fa67d0fd83976a21fde": {
+   "cell": 786,
+   "old": "硬",
+   "char": "硬",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ce117900742fd4030dd61cac2d63081ac296a614": {
+   "cell": 787,
+   "old": "軟",
+   "char": "軟",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1f9e6808adc7752be9a09e1622dd802e1cb9197d": {
+   "cell": 789,
+   "old": "態",
+   "char": "態",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4aaef0647c4b2a163a63a2be9df7993ae4e81089": {
+   "cell": 791,
+   "old": "増",
+   "char": "増",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "daf3b2823ee943dcd4db2c65c99221d73b74176c": {
+   "cell": 792,
+   "old": "円",
+   "char": "円",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c3c61f238e97d6436ed8316f2651f8472246aff8": {
+   "cell": 797,
+   "old": "壁",
+   "char": "墜",
+   "confidence": "high",
+   "note": "墜落/墜とさせる"
+  },
+  "7f59e0de35fd7dbad1a232cafaa137acf875546d": {
+   "cell": 798,
+   "old": "避",
+   "char": "艦",
+   "confidence": "high",
+   "note": "空中戦艦ミカサ"
+  },
+  "2c1571e5768cedbcd5e9a3324ef2017d951eeb36": {
+   "cell": 799,
+   "old": "胎",
+   "char": "船",
+   "confidence": "high",
+   "note": "船首/船旅"
+  },
+  "f499366d0b8e7c2c18fb7000ba1f54710fca592e": {
+   "cell": 803,
+   "old": "湾",
+   "char": "湾",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "71af851c85d2c18a64ab85790e5f010df74db203": {
+   "cell": 804,
+   "old": "数",
+   "char": "数",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ee8f7677e3689cdc5f30af551fbbe4dd836009bb": {
+   "cell": 807,
+   "old": "音",
+   "char": "音",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d0098f3ee2d1328bb0797222fb52aff0fa8c8f45": {
+   "cell": 820,
+   "old": "瞳",
+   "char": "瞳",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3ddbc4067bfd1f6e626d7fed78f0afe866d91a4d": {
+   "cell": 822,
+   "old": "映",
+   "char": "映",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a6a8e3b9470ee7e76ffedcab8d25beadcb60701e": {
+   "cell": 823,
+   "old": "季",
+   "char": "季",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e956a2431c1fc283d6860d2fd0c8294299802a75": {
+   "cell": 829,
+   "old": "袋",
+   "char": "銭",
+   "confidence": "high",
+   "note": "50銭; metal radical"
+  },
+  "f33f98cd6d2f11608d32bffefac5bcc8c4987d60": {
+   "cell": 836,
+   "old": "変",
+   "char": "賓",
+   "confidence": "high",
+   "note": "来賓"
+  },
+  "fc989f627f003ce674e5c3f6ac27781bb3ae50d7": {
+   "cell": 846,
+   "old": "干",
+   "char": "干",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "81dd3ab3226af68bed8ef12234fbe3e0083506af": {
+   "cell": 853,
+   "old": "雑",
+   "char": "雑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d2df6a2d0bd5cb3e28009246f01e6d3444fcfe05": {
+   "cell": 856,
+   "old": "歯",
+   "char": "歯",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ff01744f40b6c8265afb1153d27dbfaaf57ad1ce": {
+   "cell": 867,
+   "old": "際",
+   "char": "際",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "97db63d8dfc54934480cda2182815fcfb6522810": {
+   "cell": 868,
+   "old": "縁",
+   "char": "縁",
+   "confidence": "high",
+   "note": "縁の下/復縁"
+  },
+  "e64a0642a2c936a30e27511e25f9c9102b97856c": {
+   "cell": 872,
+   "old": "半",
+   "char": "半",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "914f739e669fe50672560cc37502033abf735e51": {
+   "cell": 873,
+   "old": "べ",
+   "char": "ぺ",
+   "confidence": "high",
+   "note": "ring handakuten; かんぺき/いっぺん"
+  },
+  "caccce187735e625f74520c7826e9c0ea83c9e69": {
+   "cell": 877,
+   "old": "門",
+   "char": "門",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0e5f546a7a3878a8453a18357c4c4bdebf3836ab": {
+   "cell": 883,
+   "old": "儀",
+   "char": "儀",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9c81cc10eda0e0497601b25c42a36d749acfff69": {
+   "cell": 889,
+   "old": "栖",
+   "char": "梅",
+   "confidence": "high",
+   "note": "梅雨; 木+毎"
+  },
+  "0f83e701240bbcb4c46f135d72a0b784bb935da5": {
+   "cell": 894,
+   "old": "季",
+   "char": "李",
+   "confidence": "high",
+   "note": "李紅蘭; 木 over 子"
+  },
+  "b29cffc0a565900f2cb02bffbca6e11b8cdcce0a": {
+   "cell": 898,
+   "old": "電",
+   "char": "電",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d5e20081039a5228bbf403dd32e6c041d747154e": {
+   "cell": 903,
+   "old": "複",
+   "char": "複",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f8423daae5bd31f0a014f753a0b640dde9cea83f": {
+   "cell": 910,
+   "old": "思",
+   "char": "忠",
+   "confidence": "high",
+   "note": "忠義/忠告"
+  },
+  "b7a4ac9ba04c1f166d34628ed657dd3f48385754": {
+   "cell": 912,
+   "old": "ピ",
+   "char": "ピ",
+   "confidence": "high",
+   "note": "ピンピン/ピアノ; ring handakuten"
+  },
+  "c38dc21914a3ffc967cda22f5bb357fd758fc9ab": {
+   "cell": 914,
+   "old": "録",
+   "char": "録",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a5caf2bc11d4323fb823e913a47d010838d9d010": {
+   "cell": 918,
+   "old": "袖",
+   "char": "袖",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "06eabf8d809e7fbe56fbba2c681f9b9264d4a54e": {
+   "cell": 924,
+   "old": "寒",
+   "char": "寒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "03ccd52935146346389ba1456bd4ac79bb04051b": {
+   "cell": 929,
+   "old": "勧",
+   "char": "勧",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c3f650cec5c90c969c7e25f77bbba8fbb7897a16": {
+   "cell": 931,
+   "old": "顔",
+   "char": "領",
+   "confidence": "high",
+   "note": "要領/本領"
+  },
+  "4b535acc7b9f76a82e049aa25be14bf7d595c841": {
+   "cell": 932,
+   "old": "隠",
+   "char": "隠",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0114a95a728d95bcb1470ab6233b7bb6eb5cd370": {
+   "cell": 937,
+   "old": "箱",
+   "char": "箱",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8c40cdcad26982a2caef7fe6f48ba184e08f5008": {
+   "cell": 938,
+   "old": "靴",
+   "char": "靴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0bc5e7a391b7f52d5d2f8ea516852766ff9babd2": {
+   "cell": 939,
+   "old": "妖",
+   "char": "妖",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "032d4f68f134614e416b250a6b6a244b9fd5e3fa": {
+   "cell": 946,
+   "old": "披",
+   "char": "披",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ed5c02ddcff12b030a4c9d60bc9ff66ed507b2f6": {
+   "cell": 948,
+   "old": "慮",
+   "char": "慮",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "db2b216731f6a865fd252cb96cf5e7840eaf2634": {
+   "cell": 951,
+   "old": "奏",
+   "char": "奏",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9022afdbd15c2dba2ea2e2a766cc6bbf89953e0a": {
+   "cell": 954,
+   "old": "控",
+   "char": "控",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3d4c9d6dca9d3b56e27b23f42ef3e6049d576fd0": {
+   "cell": 958,
+   "old": "騒",
+   "char": "騒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3861034f51b5c2c5bded86d0c7f95ecf9b8c864c": {
+   "cell": 968,
+   "old": "風",
+   "char": "風",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d581e03194fc5ff358a7248238c9958e1fb47f27": {
+   "cell": 970,
+   "old": "費",
+   "char": "養",
+   "confidence": "medium",
+   "note": "教養/休養 contexts; top 羊-like vs 費#1132 (浪費/交際費)"
+  },
+  "49d5f62ecd77ec151502c1e968efa023734e77f0": {
+   "cell": 976,
+   "old": "冊",
+   "char": "冊",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b9fb1d813399fb543505ce55b1ab12f5e645a03c": {
+   "cell": 983,
+   "old": "眺",
+   "char": "眺",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e499a7d2f5e90db7078488f3d365a16be4828bf4": {
+   "cell": 985,
+   "old": "美",
+   "char": "美",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5db259fa70d99b18a26c82c0ad8b1ed6c02d8885": {
+   "cell": 992,
+   "old": "窓",
+   "char": "窓",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "837ba8c065f48a216cd3794dd6858af770df807b": {
+   "cell": 996,
+   "old": "職",
+   "char": "職",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "748d817c98df79ffbc4a0124a60c4fe60335ca65": {
+   "cell": 997,
+   "old": "ぴ",
+   "char": "ぴ",
+   "confidence": "high",
+   "note": "ring handakuten; ぴったり/ちょっぴり"
+  },
+  "acd9facd0b1a738b3b300f389deb13bf98e5b6ac": {
+   "cell": 999,
+   "old": "典",
+   "char": "典",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7646ee9f5753faa83c4456b8125cdc77888fe213": {
+   "cell": 1001,
+   "old": "能",
+   "char": "能",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "583d475e91f142d658393b123f05b7bc1688864c": {
+   "cell": 1006,
+   "old": "怯",
+   "char": "怯",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "10c8ce2d84743f23eab85cd1d3cdb37995834a4c": {
+   "cell": 1008,
+   "old": "暴",
+   "char": "暴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6a7a80b052caf18848b05fef7fb02ac9b624d4f4": {
+   "cell": 1014,
+   "old": "試",
+   "char": "試",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c009b6120e038f98b9e1bfad659631fdaa6614bb": {
+   "cell": 1017,
+   "old": "胄",
+   "char": "胄",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "97a6c40a920d4c76b324c92ae6d00e0b37ff7f72": {
+   "cell": 1023,
+   "old": "還",
+   "char": "還",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "025e2202e1a0710326053b0c80ead8ebe5b6c053": {
+   "cell": 1024,
+   "old": "英",
+   "char": "葵",
+   "confidence": "high",
+   "note": "葵叉丹 (Sakura Wars villain)"
+  },
+  "25605ae9d5f793b32efc80577c10f1636d1e384c": {
+   "cell": 1025,
+   "old": "叉",
+   "char": "叉",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8ec602e05791b42edef5062afb8fbb5154f37bff": {
+   "cell": 1026,
+   "old": "月",
+   "char": "丹",
+   "confidence": "high",
+   "note": "葵叉丹"
+  },
+  "fd77b7895c5049144f5d563cf494946d671646ca": {
+   "cell": 1028,
+   "old": "〓",
+   "char": "憎",
+   "confidence": "high",
+   "note": "憎しみ"
+  },
+  "1201e5ed2e686d40acfd4118b4368f2c447d8f16": {
+   "cell": 1030,
+   "old": "〓",
+   "char": "嘆",
+   "confidence": "high",
+   "note": "嘆き"
+  },
+  "23887cef80b8a8df1495b1b97f733f85ea75371d": {
+   "cell": 1032,
+   "old": "蓄",
+   "char": "蓄",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b72dd763c1f0d3d674334fcd91e31e374045c4ea": {
+   "cell": 1034,
+   "old": "怨",
+   "char": "怨",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c81a13cbdd1b64c1ba379cb7d584392d63252763": {
+   "cell": 1036,
+   "old": "呪",
+   "char": "呪",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2799a52efc4baab2f510b559a93e6f4ce4dcf483": {
+   "cell": 1037,
+   "old": "匂",
+   "char": "匂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0dc31089f91b76f40d58605f4605f22b34e1a14d": {
+   "cell": 1043,
+   "old": "陸",
+   "char": "陸",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "32dad07092572183101441ea2b206012faa71a72": {
+   "cell": 1047,
+   "old": "写",
+   "char": "写",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c6650960ae15d78fefabad75b63e0e325013bea9": {
+   "cell": 1053,
+   "old": "半",
+   "char": "辛",
+   "confidence": "high",
+   "note": "辛亥革命/辛気くさい"
+  },
+  "f254e8bac43c01306c7ff507dc06b196ad18eedb": {
+   "cell": 1054,
+   "old": "〓",
+   "char": "狼",
+   "confidence": "high",
+   "note": "天狼転化/狼虎滅却; 狼狽"
+  },
+  "0a959819fd6eac8296bdc35a5eee0b89470ad2ca": {
+   "cell": 1055,
+   "old": "〓",
+   "char": "狽",
+   "confidence": "high",
+   "note": "狼狽ぶり"
+  },
+  "cd67e5894b8cc1107594bb71983cc39c1a32d92c": {
+   "cell": 1060,
+   "old": "折",
+   "char": "折",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "10702d32cef8460bcd51807548fb2b3175313389": {
+   "cell": 1061,
+   "old": "供",
+   "char": "僚",
+   "confidence": "high",
+   "note": "同僚"
+  },
+  "d5bc95e9228f366c98e7b33748453aa9dd6653f8": {
+   "cell": 1062,
+   "old": "繊",
+   "char": "繊",
+   "confidence": "high",
+   "note": "繊細"
+  },
+  "3bc00ed85b8dcf54232d3063152d087aa3c3a92d": {
+   "cell": 1064,
+   "old": "齢",
+   "char": "齢",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6cceac3d5016c7d865ab568d7bc0b1ac859b46e2": {
+   "cell": 1070,
+   "old": "誌",
+   "char": "誌",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f1a0c060cd2e54f2e8bf91acc2fbe514cfd25110": {
+   "cell": 1072,
+   "old": "敏",
+   "char": "敏",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "add24cff006cede7368da2e75c4e70e750b62eec": {
+   "cell": 1074,
+   "old": "作",
+   "char": "俳",
+   "confidence": "high",
+   "note": "俳優"
+  },
+  "40b24d014b739ff6c3f39c5ea39812528a1e2389": {
+   "cell": 1079,
+   "old": "目",
+   "char": "耳",
+   "confidence": "high",
+   "note": "耳を傾ける; 聞く耳"
+  },
+  "c9320faeca7f8b2e0a26b19775adb1a2776251b8": {
+   "cell": 1080,
+   "old": "粧",
+   "char": "粧",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d1b62ad18422dcf44e6da05718e1b916f05d6e60": {
+   "cell": 1081,
+   "old": "描",
+   "char": "描",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "804ee09d0650ea1230d9dd0f65efd91facfd613b": {
+   "cell": 1087,
+   "old": "ヌ",
+   "char": "ヌ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0661db52891d8f0cd72359e6ca951ac7a065baf2": {
+   "cell": 1092,
+   "old": "教",
+   "char": "寂",
+   "confidence": "high",
+   "note": "寂しい"
+  },
+  "57ee1d9a59adf5d91346cadabb095270a9e7476d": {
+   "cell": 1096,
+   "old": "災",
+   "char": "災",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7994ad602f49f6225869486ae09ff7620b069bab": {
+   "cell": 1097,
+   "old": "叩",
+   "char": "叩",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b3f56fda225e794ac6e5ac6e3a9a396e1dacafb7": {
+   "cell": 1100,
+   "old": "灰",
+   "char": "灰",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8ec84965e22011d8d4e3a6ea4ed72bd32d2baabb": {
+   "cell": 1102,
+   "old": "路",
+   "char": "略",
+   "confidence": "high",
+   "note": "戦略"
+  },
+  "5d85fcd78c31b6758678ef991939ca84b94d4cad": {
+   "cell": 1103,
+   "old": "治",
+   "char": "治",
+   "confidence": "high",
+   "note": "true duplicate of 治#1628 in a different weight (集中治療室/政治)"
+  },
+  "cec96c568c73f732df53f364d101b00737a58761": {
+   "cell": 1106,
+   "old": "伸",
+   "char": "伸",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "89c96876b298e04775a8e32ad01e71a3bb250d11": {
+   "cell": 1109,
+   "old": "電",
+   "char": "雷",
+   "confidence": "high",
+   "note": "機雷/雷にうたれた"
+  },
+  "4497b86ad35b71d3a0258c738f517c3b2403ef52": {
+   "cell": 1110,
+   "old": "垂",
+   "char": "垂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4501024b24104bbee4ad5eb88e03ee89a9ac9481": {
+   "cell": 1111,
+   "old": "竜",
+   "char": "竜",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "428182a51ae75671ce7c52978a0ce9f07b6d329c": {
+   "cell": 1113,
+   "old": "鍵",
+   "char": "鍵",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "14882471caa8b0cb57905da1452a6558055fae74": {
+   "cell": 1116,
+   "old": "挑",
+   "char": "桃",
+   "confidence": "high",
+   "note": "桃色"
+  },
+  "27e1e71ae0ba85266bd57dcb4de90642f36e8978": {
+   "cell": 1118,
+   "old": "選",
+   "char": "選",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "366047ccc3bf662416ee0ba821d6bed2cf0ef573": {
+   "cell": 1122,
+   "old": "壁",
+   "char": "壁",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3eba088c2b9ac974923d10c810b98ccb2a5a6998": {
+   "cell": 1124,
+   "old": "数",
+   "char": "救",
+   "confidence": "high",
+   "note": "救いの手/救出"
+  },
+  "4ae09123115fc8f7f53d02c4bb9c2a246ba913a1": {
+   "cell": 1125,
+   "old": "緑",
+   "char": "緑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f891f8df59752718003cdfced9e13197c6f016b0": {
+   "cell": 1129,
+   "old": "熱",
+   "char": "熱",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "597b4691a60bd1b4a677cb24e86f511df84c12db": {
+   "cell": 1132,
+   "old": "費",
+   "char": "費",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "385a35d4b665d0e184b09b584126f3c62c2086ab": {
+   "cell": 1135,
+   "old": "賛",
+   "char": "賛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b4299127457dd142cec4009d62dcdb1e41c20a82": {
+   "cell": 1136,
+   "old": "挑",
+   "char": "挑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "828bfe80b3ebc726710e98b54954e09e1b6c6d3b": {
+   "cell": 1138,
+   "old": "臨",
+   "char": "臨",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1dd6fff0418dfe8df04b557c365d9aad92466a23": {
+   "cell": 1140,
+   "old": "幅",
+   "char": "幅",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c18a27e9dac667c45ca473562bad7f2ef522e76a": {
+   "cell": 1144,
+   "old": "誠",
+   "char": "誠",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "85fec43274d11405cbc56f3fe09cbfe50497547a": {
+   "cell": 1145,
+   "old": "尽",
+   "char": "尽",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "00f167fc47a2a1f2e3405b4705fbe41b3e204e4a": {
+   "cell": 1147,
+   "old": "貯",
+   "char": "貯",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0c28d2a4e84b383dfdae524da3665b77050568d2": {
+   "cell": 1148,
+   "old": "愚",
+   "char": "懸",
+   "confidence": "high",
+   "note": "一生懸命"
+  },
+  "acca6d77ddeed411c8f1342847b2663bf219af35": {
+   "cell": 1149,
+   "old": "〓",
+   "char": "喪",
+   "confidence": "high",
+   "note": "自信喪失"
+  },
+  "9383f0e6902da17b28cc2c14f4f46c5b46b34994": {
+   "cell": 1150,
+   "old": "焦",
+   "char": "焦",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "16b742ec807cebcc74aa33dbf2a9a900a179553e": {
+   "cell": 1151,
+   "old": "巡",
+   "char": "巡",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b6e72a9b9cd36be7c8c412163a99c5b265446c2e": {
+   "cell": 1156,
+   "old": "謙",
+   "char": "謙",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "02978d923290e9a636aca0d5bf4620675d519d25": {
+   "cell": 1157,
+   "old": "虚",
+   "char": "虚",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f6ccda5a2dccbbf5c002b4317624613a95235a10": {
+   "cell": 1158,
+   "old": "範",
+   "char": "範",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "73e7321874e21b783a5e8d2d9d329e432c514df1": {
+   "cell": 1160,
+   "old": "傾",
+   "char": "傾",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8bcadd55c24aa9a685d6b55080017ed0b322009b": {
+   "cell": 1162,
+   "old": "振",
+   "char": "振",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ca07bbf314076c127e7ab51c4168339f821e9f61": {
+   "cell": 1166,
+   "old": "舌",
+   "char": "舌",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6676c45e1e60e8f70a573dfb96798b2fb151b080": {
+   "cell": 1167,
+   "old": "薦",
+   "char": "薦",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0ae5f1a04cea82d378f0358af4accf03121fbf6e": {
+   "cell": 1168,
+   "old": "整",
+   "char": "警",
+   "confidence": "high",
+   "note": "警報/警視庁"
+  },
+  "8e197f78da472d630b0768db6984f94fdc8631be": {
+   "cell": 1169,
+   "old": "鴬",
+   "char": "鶯",
+   "confidence": "medium",
+   "note": "鶯谷 (Uguisudani) in context; bird radical bottom"
+  },
+  "6be598f2ab200f0669f73918a769a32be05f786f": {
+   "cell": 1174,
+   "old": "課",
+   "char": "課",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "959504f6eb7cf5c910a5bac13395b18c3eddca0e": {
+   "cell": 1180,
+   "old": "援",
+   "char": "援",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "10f17c34493feddd93c4cff80c7695971a51485e": {
+   "cell": 1185,
+   "old": "例",
+   "char": "例",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fc9a660bfe9ab514172fe07ef0c66f04a9d2a6ca": {
+   "cell": 1186,
+   "old": "閉",
+   "char": "閉",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "965f98f2df8686aacd34143af986528cd631aa95": {
+   "cell": 1192,
+   "old": "午",
+   "char": "午",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "264d92e56332ee4631dbe32f2cc2fc2b7debe179": {
+   "cell": 1194,
+   "old": "阪",
+   "char": "阪",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "67224cdd0c280b8ab6c25c188818dac5c528bb2f": {
+   "cell": 1196,
+   "old": "岡",
+   "char": "岡",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5c3cfb269d12f38cbfada3b517d63f45a7e8b0ec": {
+   "cell": 1197,
+   "old": "郵",
+   "char": "郵",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1931f155dff8d80a78c0978a62bba3de2925a862": {
+   "cell": 1198,
+   "old": "就",
+   "char": "就",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c8e3e851a6a1df53a314137c1979dac9993bcb07": {
+   "cell": 1202,
+   "old": "開",
+   "char": "閥",
+   "confidence": "high",
+   "note": "財閥"
+  },
+  "fce8ea2a37d478ba7187a303bd085353c5a96140": {
+   "cell": 1205,
+   "old": "圧",
+   "char": "圧",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3b0e22773cf56abd8bd882356f0fac0447bc4622": {
+   "cell": 1206,
+   "old": "提",
+   "char": "提",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8dd0a266fc123e3d31400bf22fd124d6b407f2db": {
+   "cell": 1208,
+   "old": "漢",
+   "char": "漢",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7c20a069a4cfc8f58e3da970b13f4707e63bd2e6": {
+   "cell": 1209,
+   "old": "取",
+   "char": "敢",
+   "confidence": "high",
+   "note": "敢然と"
+  },
+  "dbfc33be1f4a24228c8616dc7b9c018f620fab24": {
+   "cell": 1210,
+   "old": "児",
+   "char": "児",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "aa70248ad7608e0fc7167d4cd965095fb692d4e8": {
+   "cell": 1215,
+   "old": "尺",
+   "char": "尺",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fc517baf7aab8f48dcc8cf83a8c36154b47668d0": {
+   "cell": 1216,
+   "old": "包",
+   "char": "包",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "40d4072ec63528a1065341c83ea5c77d094de016": {
+   "cell": 1217,
+   "old": "帯",
+   "char": "帯",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fa9d65a9075292eea7f48e41e4bce5ddb88d07cb": {
+   "cell": 1221,
+   "old": "疑",
+   "char": "疑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e93de5abd0655f5e1a36447c2a97623382b574d7": {
+   "cell": 1225,
+   "old": "普",
+   "char": "普",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d93cd38ea50e2b8e9e3334c3fcbb93bb5c1cb516": {
+   "cell": 1226,
+   "old": "ゾ",
+   "char": "ゾ",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "db048c02d17678c180817a0940ea1366ac228b69": {
+   "cell": 1227,
+   "old": "瞬",
+   "char": "瞬",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "85dccde05fdff358af2485987b046d0270324383": {
+   "cell": 1231,
+   "old": "雑",
+   "char": "雄",
+   "confidence": "high",
+   "note": "加山雄一"
+  },
+  "757ac9bce571701f7552b8c83be4bd8685802646": {
+   "cell": 1232,
+   "old": "適",
+   "char": "遭",
+   "confidence": "high",
+   "note": "痛い目に遭う"
+  },
+  "dd47d69b41412eefd92f17fc7f069923d863b3cc": {
+   "cell": 1233,
+   "old": "城",
+   "char": "城",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1daf2139057709bff961094844b637721caf3f92": {
+   "cell": 1234,
+   "old": "励",
+   "char": "励",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6a5dc7f7f6ed5fe1065853e1b466eaa292682a6d": {
+   "cell": 1237,
+   "old": "蟲",
+   "char": "轟",
+   "confidence": "high",
+   "note": "轟雷号 (Sakura Wars 2 vehicle); 車x3"
+  },
+  "393000cd2dbecc4dbb88d3992f9f2d61df28b29d": {
+   "cell": 1238,
+   "old": "列",
+   "char": "列",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "529bb1fbd495316c739769a4ac92739b685500c6": {
+   "cell": 1240,
+   "old": "避",
+   "char": "避",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a51b1326de1c759af801ad7a090e48aa6cc641c6": {
+   "cell": 1241,
+   "old": "諜",
+   "char": "諜",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9ec98c7ac7aa0e97e518d0897283aafce71d791f": {
+   "cell": 1242,
+   "old": "営",
+   "char": "営",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c2001205000005c119715c9a5d24d9859aebafd7": {
+   "cell": 1246,
+   "old": "康",
+   "char": "康",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b5136e03671ce4e66f20b94087efb2c0190c6b37": {
+   "cell": 1250,
+   "old": "催",
+   "char": "催",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "445e9c1df4b0eb74f57e5482be4315431b8b2de4": {
+   "char": "這",
+   "confidence": "high",
+   "note": "parent: rendered cell is 這 (crawl); OCR read 違. SK0302:97 まるで這って"
+  },
+  "ff742b6377068ead342f04839defd7ed76fe11b6": {
+   "cell": 1254,
+   "old": "熱",
+   "char": "熟",
+   "confidence": "high",
+   "note": "熟練/未熟"
+  },
+  "e13756c233307966658720c288e650f89e3c4d25": {
+   "cell": 1255,
+   "old": "徴",
+   "char": "徴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8a35a1b98c71f2ba0145da682ca5639b94d84ee1": {
+   "cell": 1256,
+   "old": "捜",
+   "char": "捜",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6625e78a3e44b5b393f57c5536fc7fc3790e36ad": {
+   "cell": 1258,
+   "old": "未",
+   "char": "未",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8638da6aba0dfe4f3f7baa55d2eb6677030d0bf9": {
+   "cell": 1260,
+   "old": "銃",
+   "char": "銃",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b647dbf70eb742bdea78a73393e55e64caa69f20": {
+   "cell": 1264,
+   "old": "称",
+   "char": "称",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1e612e79f510bc9a8f385e9b48a63360c97c9cf9": {
+   "cell": 1265,
+   "old": "美",
+   "char": "策",
+   "confidence": "high",
+   "note": "対策本部/策"
+  },
+  "426f074de94089fcb7c70cd2ad521f06fa56ab4d": {
+   "cell": 1266,
+   "old": "滞",
+   "char": "滞",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "290a284da7c21ab836691aad81f527a34b1498f2": {
+   "cell": 1267,
+   "old": "間",
+   "char": "闇",
+   "confidence": "high",
+   "note": "闇の中; 門+音"
+  },
+  "203a2dcd2859d01ecdc8c6aa25419575a71d2c2d": {
+   "cell": 1271,
+   "old": "林",
+   "char": "林",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "36d1023773701f236f08e6dae2927fdae177f157": {
+   "cell": 1274,
+   "old": "句",
+   "char": "句",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7e4ae1a35b4dadfe8a0e3a9309aed2768e689576": {
+   "cell": 1278,
+   "old": "臓",
+   "char": "臓",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "aa2be5bdc82584a72cca90d4778f22d4ba0a8d12": {
+   "cell": 1279,
+   "old": "底",
+   "char": "底",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4e5f9ec02a500512e558f19d0e80bb3a2f2abcd4": {
+   "cell": 1282,
+   "old": "液",
+   "char": "液",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0ccdff9d0d2e1524b4d4aea8a1bcc1b99fccfa7d": {
+   "cell": 1283,
+   "old": "循",
+   "char": "循",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "af157db4d4af0e71272e227556661121d3570249": {
+   "cell": 1285,
+   "old": "鼻",
+   "char": "鼻",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "78f631790c75b24348dedb508a6f49e3327c1b9c": {
+   "cell": 1286,
+   "old": "番",
+   "char": "斉",
+   "confidence": "high",
+   "note": "一斉に/百花斉放"
+  },
+  "b16a657c896ad9bc82e61976db470dd69d05e898": {
+   "cell": 1289,
+   "old": "給",
+   "char": "給",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "20667695e463c3b1e27c6186a3282cdd9d29327b": {
+   "cell": 1290,
+   "old": "卵",
+   "char": "卵",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "200362dc2f4333aca29ef027a0d45df0eeb6b10a": {
+   "cell": 1291,
+   "old": "胎",
+   "char": "胎",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c720d33f8dcf753c5005321ba092681420245fd6": {
+   "cell": 1292,
+   "old": "種",
+   "char": "種",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a432868427450a51c61c35ac86cfd987831bfe28": {
+   "cell": 1294,
+   "old": "釈",
+   "char": "釈",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3c68da7a20ffb7962e54fde30c4279a3678df0eb": {
+   "cell": 1295,
+   "old": "惨",
+   "char": "惨",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ab6bbfe4e9de3191dc7ad486ed792b07e42f50d1": {
+   "cell": 1296,
+   "old": "借",
+   "char": "惜",
+   "confidence": "high",
+   "note": "命が惜しい; 忄+昔"
+  },
+  "5eba9d2c65333f410572ec8efa3125aa89129f14": {
+   "cell": 1297,
+   "old": "胴",
+   "char": "胴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1e71de2790cfbce81220cad141495b1a59a8efe1": {
+   "cell": 1303,
+   "old": "味",
+   "char": "蛛",
+   "confidence": "high",
+   "note": "土蜘蛛"
+  },
+  "5b795e6a402f9e4fd74cd89b42ddfb1f39327b60": {
+   "cell": 1304,
+   "old": "運",
+   "char": "糧",
+   "confidence": "high",
+   "note": "兵糧攻め"
+  },
+  "3b15d3cbfac471e1998151c9c615844acb7e2185": {
+   "cell": 1305,
+   "old": "獲",
+   "char": "獲",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fe0fe4491fc8a471513f2c7d9ccbe905e8d4a248": {
+   "cell": 1306,
+   "old": "飽",
+   "char": "飽",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "34107c3e3852f0015e8e1ec72c7fd59784eed0a0": {
+   "cell": 1307,
+   "old": "菱",
+   "char": "菱",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e4f80f5e7e316e04f1f546f32df74b7339caa111": {
+   "cell": 1308,
+   "old": "曹",
+   "char": "曹",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "aa64bbe23b406de73cf02d7e1545902854b5ca6d": {
+   "cell": 1309,
+   "old": "治",
+   "char": "沿",
+   "confidence": "high",
+   "note": "意に沿わぬ"
+  },
+  "42b91ec9d4939cdec156e24324492bae849b0fe3": {
+   "cell": 1310,
+   "old": "慢",
+   "char": "慢",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "60eec5d47607292f8dd1023e9f3640292482ad0f": {
+   "cell": 1311,
+   "old": "樹",
+   "char": "樹",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "289fd15a134508d34131d59745940be399bf67ed": {
+   "cell": 1312,
+   "old": "雛",
+   "char": "雛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b7e68f837218f39cc0d9e64933e3533b35c8ae45": {
+   "cell": 1313,
+   "old": "執",
+   "char": "執",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8cff7e1b730718dfe4864e061a110d5eafc98622": {
+   "cell": 1314,
+   "old": "恭",
+   "char": "恭",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "63637b85e4a5144985f347fb3837adabfcc79210": {
+   "cell": 1316,
+   "old": "額",
+   "char": "額",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ecfab291b5893b29747818cd8091dffefb3c5cd5": {
+   "cell": 1317,
+   "old": "請",
+   "char": "請",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b9c4a272435b99491ff79450dd3faa8b11d88f7e": {
+   "cell": 1319,
+   "old": "爺",
+   "char": "爺",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a3458c030640380cdc9b0bd6b1157b53259e5bfa": {
+   "cell": 1320,
+   "old": "総",
+   "char": "総",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b51cc76d2beae104f843448a7c92261d408ca4cf": {
+   "cell": 1323,
+   "old": "排",
+   "char": "排",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b6e6b3e08a6b3649bc517b5e8b0e3f839f1328f3": {
+   "cell": 1324,
+   "old": "ハ",
+   "char": "八",
+   "confidence": "high",
+   "note": "kanji 八 in 四苦八苦/八葉; thin strokes"
+  },
+  "93a75e2df2764ca1f561009feae648cb867a3aa9": {
+   "cell": 1326,
+   "old": "輪",
+   "char": "輪",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1fd51faea0740b0aeaa212b0799fc0ce3cb34bb6": {
+   "cell": 1329,
+   "old": "消",
+   "char": "済",
+   "confidence": "high",
+   "note": "済まさんぞ"
+  },
+  "c64eab3203a91d6fc2b2daa42cabc3137a07a811": {
+   "cell": 1330,
+   "old": "章",
+   "char": "章",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ecfc03704616f7faae69ef61152dff26a05e017f": {
+   "cell": 1331,
+   "old": "腐",
+   "char": "腐",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "12407929e660faf55a3467148b395745f1f882b6": {
+   "cell": 1332,
+   "old": "挙",
+   "char": "拳",
+   "confidence": "high",
+   "note": "鉄拳制裁/仮面拳闘士"
+  },
+  "ad681f13bcd9aac73a7283dd651fc2f693d58ad3": {
+   "cell": 1333,
+   "old": "裁",
+   "char": "裁",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e031956f51d4ae65b6441cdd16cbb433862b1472": {
+   "cell": 1338,
+   "old": "間",
+   "char": "閣",
+   "confidence": "high",
+   "note": "閣下"
+  },
+  "15d2e75e1d56ee7f4e61d5537fa44aac3f274737": {
+   "cell": 1339,
+   "old": "敬",
+   "char": "敬",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2805d690e0e47ef23acb70e6d62e3f23828b910d": {
+   "cell": 1341,
+   "old": "安",
+   "char": "哀",
+   "confidence": "high",
+   "note": "哀れ"
+  },
+  "7ebe65a8b31f2f827cb22edc8f7be71003e3e624": {
+   "cell": 1342,
+   "old": "鹿",
+   "char": "鹿",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "648740631ab4f8faa73b228e42c7c4c03d9a5c12": {
+   "cell": 1343,
+   "old": "〓",
+   "char": "賢",
+   "confidence": "high",
+   "note": "賢い生き方"
+  },
+  "2634c98864a9227ae8f608745b10550b3faadd45": {
+   "cell": 1344,
+   "old": "愚",
+   "char": "愚",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b0932bdfdae625acb340d4ff044ea5683e126353": {
+   "cell": 1345,
+   "old": "弄",
+   "char": "弄",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c992ff087911c7026d02fb46fd86b6facad8cac6": {
+   "cell": 1347,
+   "old": "毒",
+   "char": "毒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "15bf749098c62e5e2c585bb03c5d78fa7703fa2a": {
+   "cell": 1348,
+   "old": "〓",
+   "char": "殴",
+   "confidence": "high",
+   "note": "殴られて"
+  },
+  "bc7ccd4bc7127fa84400da416c250369202b19cf": {
+   "cell": 1350,
+   "old": "叫",
+   "char": "叫",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8ba45affac378b39de735873641706713612af10": {
+   "cell": 1352,
+   "old": "唱",
+   "char": "唱",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "203b7b74e9240d913d47b842cda7da9f14f24d87": {
+   "cell": 1353,
+   "old": "偉",
+   "char": "偉",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c3c19f937cdf81fb6dbbb68414b63004a4e21f30": {
+   "cell": 1354,
+   "old": "診",
+   "char": "診",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f557c5d3fe8af433ade257c9049557ed444e1b29": {
+   "cell": 1355,
+   "old": "袋",
+   "char": "袋",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1fdbe6ca531d166b94a68d60622e309f575603ef": {
+   "cell": 1357,
+   "old": "堂",
+   "char": "掌",
+   "confidence": "high",
+   "note": "車掌"
+  },
+  "8874c086c2cf056dacec02470d9364d4e81a1663": {
+   "cell": 1359,
+   "old": "勇",
+   "char": "勇",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "bbaf69726638ecbc85c921649c621386d823b816": {
+   "cell": 1360,
+   "old": "能",
+   "char": "龍",
+   "confidence": "high",
+   "note": "龍のように; 「龍」"
+  },
+  "a294398f9654d770340282c1eb89bb5d865881d5": {
+   "cell": 1361,
+   "old": "彦",
+   "char": "彦",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5a7e897c3431940f2bb7523fce28b301cf0446d5": {
+   "cell": 1362,
+   "old": "類",
+   "char": "類",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f40c83e89f0096db7038a5787bbdafdf425942f7": {
+   "cell": 1363,
+   "old": "〓",
+   "char": "謹",
+   "confidence": "high",
+   "note": "不謹慎"
+  },
+  "3ecfe24d16ae5d4b27a38a0ee745c43619a17f72": {
+   "cell": 1364,
+   "old": "〓",
+   "char": "臆",
+   "confidence": "high",
+   "note": "臆病"
+  },
+  "765647938b15bf9d8b6fb1bfffc0a6a2fafad6f7": {
+   "cell": 1366,
+   "old": "宴",
+   "char": "宴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6d2169afd4d4ba2d0f8961bad10133434376f00c": {
+   "cell": 1368,
+   "old": "六",
+   "char": "六",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d825bf178100afddcd44d08c8fbeaabd339a73e5": {
+   "cell": 1369,
+   "old": "〓",
+   "char": "胃",
+   "confidence": "high",
+   "note": "胃袋"
+  },
+  "e8194c3178cfbcfe26a13ad32dec9a85099d1d56": {
+   "cell": 1373,
+   "old": "協",
+   "char": "協",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "eae669d7d96ac0793f2ff74595a34fffa1ef4960": {
+   "cell": 1374,
+   "old": "畑",
+   "char": "畑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2a20eb52094eae8f25ca737744ee4f0fa4b35da1": {
+   "cell": 1376,
+   "old": "塩",
+   "char": "塩",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ec69848c1c0c1f76fc93c25ab288f290147cb00a": {
+   "cell": 1378,
+   "old": "壁",
+   "char": "璧",
+   "confidence": "high",
+   "note": "完璧"
+  },
+  "c20831a38ed5bc997adb42f61d2525c9608a6387": {
+   "cell": 1379,
+   "old": "妹",
+   "char": "妹",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c1cdd25a83356ee6e293100776ddde28fc78aa9b": {
+   "cell": 1380,
+   "old": "析",
+   "char": "析",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d3b9e35fb174d03e5042e9d1505251b180865af0": {
+   "cell": 1382,
+   "old": "裸",
+   "char": "裸",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "500b141deb9f6851bb1b7a32054531bf4a226417": {
+   "cell": 1383,
+   "old": "布",
+   "char": "布",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6a0c4bf3ebec1dad044fbcd827d5562246eba1bc": {
+   "cell": 1385,
+   "old": "懐",
+   "char": "懐",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4ce7ffded0c8ce994fb86d14beb7f9d991f4a0cb": {
+   "cell": 1386,
+   "old": "亥",
+   "char": "亥",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4615990576e2806c170b912ebdac5b01b8e57891": {
+   "cell": 1388,
+   "old": "系",
+   "char": "系",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7ad17f31abf273bb683ec4bfb27b9ed7d2e42fe9": {
+   "cell": 1390,
+   "old": "匹",
+   "char": "匹",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7af28554addc34926ce5d4ac6bc3cfd9a3a85293": {
+   "cell": 1391,
+   "old": "捨",
+   "char": "捨",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5b15ec1a91618d11c966dbd42df53e9add01e58c": {
+   "cell": 1393,
+   "old": "政",
+   "char": "政",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "cb28d177d5d74808fe10817ae7d16ab05b470f3b": {
+   "cell": 1394,
+   "old": "府",
+   "char": "府",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c7413eaa129e3c0d908dd9fd6b0a67b06980b737": {
+   "cell": 1395,
+   "old": "晶",
+   "char": "晶",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fa1c6db3a01b10a69a7e6f5694d0809cf37c2705": {
+   "cell": 1396,
+   "old": "含",
+   "char": "含",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a3362256b35696fd60b65607d53b29bbb4a96249": {
+   "cell": 1397,
+   "old": "秀",
+   "char": "秀",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8bf332ac0df6c332ed54fa23437a244a6ef527e9": {
+   "cell": 1399,
+   "old": "〓",
+   "char": "裂",
+   "confidence": "high",
+   "note": "引き裂く/裂ける"
+  },
+  "ebfe5689059d81cec6acb470468762bb46f94f43": {
+   "cell": 1401,
+   "old": "刃",
+   "char": "刃",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6d4a94d3dd7bf1d8fcb2509b84c4f44ee83d75a1": {
+   "cell": 1402,
+   "old": "炎",
+   "char": "炎",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1f027dc0550beedfcc3d9f48a21dce37e8bed6db": {
+   "cell": 1404,
+   "old": "借",
+   "char": "借",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f7606cb9673e0e2cb55af60bd5f171429e5498f7": {
+   "cell": 1405,
+   "old": "隣",
+   "char": "隣",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e61a362f1238e8e6961ec31bec555975e0a16c83": {
+   "cell": 1407,
+   "old": "酷",
+   "char": "酷",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2a6686898cede7b447d0fa90255e3de9a4431213": {
+   "cell": 1408,
+   "old": "廊",
+   "char": "廊",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "06a7be2d5159501ef9e2e87baeef6f472ab03bf0": {
+   "cell": 1409,
+   "old": "頬",
+   "char": "頬",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b1926d203b29e362d4638f7a23e0e702b3b06a08": {
+   "cell": 1410,
+   "old": "尋",
+   "char": "尋",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "764dc5fef537144e1d59d95fa8ee0db47fd2ed11": {
+   "cell": 1411,
+   "old": "徴",
+   "char": "獄",
+   "confidence": "high",
+   "note": "地獄"
+  },
+  "a15b7bf8b9c5314db57c60e7ff58713bb8205b4a": {
+   "cell": 1412,
+   "old": "穏",
+   "char": "穏",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4f539169125ae319f86a751a6cfb8cfe18118342": {
+   "cell": 1413,
+   "old": "添",
+   "char": "添",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9b736c253d991f8332d8046442e60b7fe7390162": {
+   "cell": 1414,
+   "old": "項",
+   "char": "項",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e23f92999a9c74182d7877cc65dc6a306204ed33": {
+   "cell": 1415,
+   "old": "網",
+   "char": "網",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4a004282e0229709112a2ec259a2133b0e824043": {
+   "cell": 1419,
+   "old": "菜",
+   "char": "菜",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a783fde8ac8fa17ba256cb8ce30849ff30796855": {
+   "cell": 1420,
+   "old": "栽",
+   "char": "栽",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d833563ef376a3c187554d7840c86dc9852191b7": {
+   "cell": 1421,
+   "old": "増",
+   "char": "培",
+   "confidence": "high",
+   "note": "栽培"
+  },
+  "78396b7af6cdd7bb38bfa0ad33dea665297b271e": {
+   "cell": 1425,
+   "old": "支",
+   "char": "麦",
+   "confidence": "high",
+   "note": "麦茶"
+  },
+  "b13037c5a8c75b74211bd11b93d7204b6dc3ab7b": {
+   "cell": 1426,
+   "old": "迫",
+   "char": "迫",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "93348d00a33197ecc581119a4d68c6bdb9266701": {
+   "cell": 1428,
+   "old": "倉",
+   "char": "倉",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "88c6cc1bc6e8d3fff8bca0941d2b59ede43fa011": {
+   "cell": 1429,
+   "old": "毫",
+   "char": "奉",
+   "confidence": "high",
+   "note": "奉仕"
+  },
+  "89607805b6bafc172f3926b29d3d6ce218f8fd1b": {
+   "cell": 1430,
+   "old": "買",
+   "char": "貫",
+   "confidence": "high",
+   "note": "尺貫法/貫け"
+  },
+  "491ff10c5691de36eeb068467b17ab2c859912b6": {
+   "cell": 1431,
+   "old": "〓",
+   "char": "＝",
+   "confidence": "high",
+   "note": "two horizontal bars; ヤード＝ポンド法 (fullwidth equals)"
+  },
+  "25c65dd80fd85ad5bf686ad1849e6cfabf647087": {
+   "cell": 1432,
+   "old": "則",
+   "char": "則",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "af42f42f61c1c2cc230a4cc17031ad4f7c4c4b83": {
+   "cell": 1433,
+   "old": "削",
+   "char": "削",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "20832dbcc74332a1261b379a73c611fe209986ae": {
+   "cell": 1438,
+   "old": "適",
+   "char": "適",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a1aa205b3a0ded94fc4518c1b2060b36a62cb5f6": {
+   "cell": 1439,
+   "old": "講",
+   "char": "講",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c273566468ae6193784f9f1617d8fc9798811b73": {
+   "cell": 1441,
+   "old": "歴",
+   "char": "歴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2b673db84d56437de13595303da35d783fb9e929": {
+   "cell": 1442,
+   "old": "史",
+   "char": "史",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2d861cb2dbbee2e77c1bfee735ff142e1f9e8209": {
+   "cell": 1443,
+   "old": "O",
+   "char": "O",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "cf237bda80f67c49e87678c9b13eb13403a80d9c": {
+   "cell": 1444,
+   "old": "K",
+   "char": "K",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "71d273129672c5059e2a0d0985d0d16e3259c3d7": {
+   "cell": 1446,
+   "old": "x",
+   "char": "×",
+   "confidence": "high",
+   "note": "multiplication sign; 3×7=21 (OCR gave latin x)"
+  },
+  "4ff892fbc221695eefe133e91568fc725aeb2a2e": {
+   "cell": 1448,
+   "old": "鉛",
+   "char": "鉛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4f18d1aba332e70290cb212eddef848be7540b83": {
+   "cell": 1449,
+   "old": "鋼",
+   "char": "鋼",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f8dd3d1c8339b5081d687447e791cfc65d30153a": {
+   "cell": 1451,
+   "old": "施",
+   "char": "施",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "316d5a2d84122c790823c79e78d0eb986eb5ad00": {
+   "cell": 1456,
+   "old": "丘",
+   "char": "丘",
+   "confidence": "medium",
+   "note": "glyph reads 丘; surname before 菊之丞, no cross-check"
+  },
+  "28406a2e71582ff2ef1f4fb48e4d4a5b58c710ff": {
+   "cell": 1458,
+   "old": "〓",
+   "char": "惚",
+   "confidence": "high",
+   "note": "惚れる"
+  },
+  "f125cbb051f37a4f69b910c2a6e8fc7365c7e8bd": {
+   "cell": 1459,
+   "old": "江",
+   "char": "江",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f113c2a12c9a797887b5764d22c3edab13b9e93b": {
+   "cell": 1463,
+   "old": "鑑",
+   "char": "鑑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f9ad8aafe98fff56ea99aba644f9df02c2e510d9": {
+   "cell": 1466,
+   "old": "摂",
+   "char": "摂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "79a58532e125ff20dc1e260bc84e1759dfa032d8": {
+   "cell": 1467,
+   "old": "色",
+   "char": "盾",
+   "confidence": "high",
+   "note": "君の盾になって"
+  },
+  "8e6e3461cf595c51c9dbb58d99c13d36e4f2cfd4": {
+   "cell": 1468,
+   "old": "被",
+   "char": "被",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "259b7a22aa2b9860e78ad13fe1554e3e3868facd": {
+   "cell": 1471,
+   "old": "恰",
+   "char": "恰",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3c2dc96a119285263581a032c5d5a9e0867b3d16": {
+   "cell": 1472,
+   "old": "易",
+   "char": "易",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0fad9c5e0407e18041e01c4c033eac44bd0f1410": {
+   "cell": 1473,
+   "old": "愛",
+   "char": "爽",
+   "confidence": "high",
+   "note": "爽快"
+  },
+  "35b002d95ea94fc06ccea6a2590a36d95ebf72f3": {
+   "cell": 1474,
+   "old": "肌",
+   "char": "肌",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "aad023179e3c116b89d341ea38bf133b5eea7f95": {
+   "cell": 1475,
+   "old": "慌",
+   "char": "慌",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9172e600141f4dc6fca233c5deb0e38140e4f654": {
+   "cell": 1476,
+   "old": "港",
+   "char": "潜",
+   "confidence": "high",
+   "note": "潜水/潜る"
+  },
+  "4b29d3a9d36a445e193dbb3a3e8e784888ff8b7d": {
+   "cell": 1477,
+   "old": "癒",
+   "char": "癒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "87068c1960c0202cc7276098d42cab2bbe120201": {
+   "cell": 1478,
+   "old": "憧",
+   "char": "憧",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "14358f66ce938b981ea8bb0751670e843bdbdca0": {
+   "cell": 1479,
+   "old": "卒",
+   "char": "卒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9d27ffb434fe1a6e0b5f59aec352f8f8b5e7bfc7": {
+   "cell": 1480,
+   "old": "隙",
+   "char": "瞭",
+   "confidence": "high",
+   "note": "一目瞭然"
+  },
+  "ae41a2407ab95bf5d418bcd555a575cbc2b04c63": {
+   "cell": 1481,
+   "old": "〓",
+   "char": "紛",
+   "confidence": "high",
+   "note": "紛失"
+  },
+  "c4cd80b9c888369badfded07945c01679cd653f5": {
+   "cell": 1482,
+   "old": "障",
+   "char": "障",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4f7dd997e3a4731984e790cdd11472103e583195": {
+   "cell": 1483,
+   "old": "鋭",
+   "char": "鋭",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3ad351d66934d24113915b0024e3d7024ec19332": {
+   "cell": 1486,
+   "old": "岩",
+   "char": "岩",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f2f7d05130b54d4e37be8b0e3ca632ce15be9395": {
+   "cell": 1487,
+   "old": "泥",
+   "char": "泥",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "534cb515c9919cc660dae0683857a7561b21a1bd": {
+   "cell": 1488,
+   "old": "棒",
+   "char": "棒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c17887d36bbffa9ccb5f4272f4780b711ca4abfd": {
+   "cell": 1489,
+   "old": "妨",
+   "char": "妨",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c1c7a36105e77e0137b3bd3e06cd1ca3fa337693": {
+   "cell": 1490,
+   "old": "域",
+   "char": "域",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3b6cf1b93a0d53600415402e8882b542405d9d3f": {
+   "cell": 1492,
+   "old": "産",
+   "char": "窟",
+   "confidence": "medium",
+   "note": "洞窟 in context; 穴 radical top"
+  },
+  "1476481cd9b4f030196ed7d88a6c7b05fef6d263": {
+   "cell": 1493,
+   "old": "選",
+   "char": "濁",
+   "confidence": "high",
+   "note": "濁ってない"
+  },
+  "e7f9a60ce424c0dccbf8a9fb456ce2692cc31679": {
+   "cell": 1494,
+   "old": "滑",
+   "char": "滑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "08682978600b37408bee9ae241e738d750d72d19": {
+   "cell": 1495,
+   "old": "冒",
+   "char": "冒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "dbfb71165c24ff9a0bf4a1452e1485c968166726": {
+   "cell": 1496,
+   "old": "C",
+   "char": "C",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fb2baf50ad581b9870d707a4f23093631c35683a": {
+   "cell": 1497,
+   "old": "D",
+   "char": "D",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1778a726148300419812674705880bd2e4ab0425": {
+   "cell": 1498,
+   "old": "依",
+   "char": "依",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "eb1afc0ad9ef5136acc9686b6cceaf62f0454c1d": {
+   "cell": 1499,
+   "old": "旧",
+   "char": "旧",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a0822b7d9ad5257735d2850fdfc0ce3b970e6ad3": {
+   "cell": 1500,
+   "old": "迅",
+   "char": "迅",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1c3475ae8cac216be7a0820d1061ac3591a6f89b": {
+   "cell": 1501,
+   "old": "詳",
+   "char": "詳",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "832d258264261e94749a2a0a2a0aaf86f4f2ab41": {
+   "cell": 1502,
+   "old": "暦",
+   "char": "暦",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1f70ba90f505ceaf058f80e77aeca05e10f0ba77": {
+   "cell": 1503,
+   "old": "漏",
+   "char": "漏",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "71fee8a173b06ed56659695c0acba71a0daf99bd": {
+   "cell": 1504,
+   "old": "老",
+   "char": "老",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a4781d83e0d31294e5360910eb89e5540668baa8": {
+   "cell": 1505,
+   "old": "〓",
+   "char": "署",
+   "confidence": "high",
+   "note": "深川署"
+  },
+  "2be7634795d704b73df50bc612d428e1e5fa7f97": {
+   "cell": 1507,
+   "old": "伊",
+   "char": "伊",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "bf0aeba6e91aeb93e69623c4a3c65892f3af8e78": {
+   "cell": 1509,
+   "old": "隅",
+   "char": "隅",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f6119977f9fdec31313e1a2c5c51200b400066f9": {
+   "cell": 1510,
+   "old": "河",
+   "char": "河",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "79dadab9c9dcc51495d588f5d4ceea84bf06cb29": {
+   "cell": 1511,
+   "old": "試",
+   "char": "獣",
+   "confidence": "high",
+   "note": "獣の叫び/珍獣"
+  },
+  "237abff8c8116bf07a2e135ee161f3f9258e649f": {
+   "cell": 1512,
+   "old": "蛇",
+   "char": "蛇",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "011451300bdfa5097657f66109f98d235cf69e57": {
+   "cell": 1513,
+   "old": "年",
+   "char": "牢",
+   "confidence": "high",
+   "note": "地下牢"
+  },
+  "88e2b4defcbd1653182e9e9f801626c43259eb85": {
+   "cell": 1514,
+   "old": "炉",
+   "char": "炉",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c6d2647ed18a8e872cf1051a7c6f2e230efd1a4b": {
+   "cell": 1515,
+   "old": "援",
+   "char": "緩",
+   "confidence": "high",
+   "note": "緩慢"
+  },
+  "724c9717be93b067f94171e386cdd2f2e8345a4e": {
+   "cell": 1516,
+   "old": "森",
+   "char": "森",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4228f8fbc2ccf32331c0c3d44accfb00a4ff3d2d": {
+   "cell": 1518,
+   "old": "券",
+   "char": "券",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "998cd83ce70069f75359790989d201440649982c": {
+   "cell": 1519,
+   "old": "★",
+   "char": "★",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "73aa0c8509b4e37a0d2b33d69315f61bab5c1984": {
+   "cell": 1522,
+   "old": "◆",
+   "char": "◆",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b7890bd40c3ed161713037d41bef092a94849b08": {
+   "cell": 1523,
+   "old": "乙",
+   "char": "乙",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "81da530b810a9e051384593312591d34d009aa40": {
+   "cell": 1524,
+   "old": "軒",
+   "char": "軒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "58a74ee1359f0897f8114bc7a4549770f2185f04": {
+   "cell": 1526,
+   "old": "意",
+   "char": "煮",
+   "confidence": "high",
+   "note": "角煮/煮えきらん"
+  },
+  "4b669711a6681547e4f994f1137a475909642e2d": {
+   "cell": 1527,
+   "old": "織",
+   "char": "縦",
+   "confidence": "high",
+   "note": "操縦者/縦に音符"
+  },
+  "ca3a53f2f3641b121342f9bef1a9a3f68a6bfdfa": {
+   "cell": 1528,
+   "old": "献",
+   "char": "献",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "71cdbfebdb17e6f650d710fc3932759f88a15eee": {
+   "cell": 1529,
+   "old": "症",
+   "char": "症",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "811b17e8fa18e04c1bd9481e708181a2b1bfee81": {
+   "cell": 1530,
+   "old": "板",
+   "char": "板",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "466a53ef3f445cb2efb379926a22878e8553d8d9": {
+   "cell": 1531,
+   "old": "釘",
+   "char": "釘",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "de67db08ed9d9ec8dba65cd9aca16199870ddda8": {
+   "cell": 1532,
+   "old": "壮",
+   "char": "壮",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2b069f75d4dcfa3c64bd2d623d88642221c25c55": {
+   "cell": 1533,
+   "old": "授",
+   "char": "授",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fde5b112095793799550a07723f695152f1a74c1": {
+   "cell": 1535,
+   "old": "英",
+   "char": "英",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f8e11f0fc783e9b57ad74f56a103213cd4f1b46b": {
+   "cell": 1536,
+   "old": "律",
+   "char": "律",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a4671e007d7eea003d99d1bae51d7a8ffd2da9f9": {
+   "cell": 1537,
+   "old": "〓",
+   "char": "塗",
+   "confidence": "high",
+   "note": "血塗られた/色を塗って"
+  },
+  "1b4f9d07f0e0d4efc16691ae1d3afcc482536ccb": {
+   "cell": 1538,
+   "old": "品",
+   "char": "吊",
+   "confidence": "high",
+   "note": "逆さ吊り"
+  },
+  "da5cff1c3220f29149b91f8915326bf1e7523adb": {
+   "cell": 1539,
+   "old": "詰",
+   "char": "詰",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d068f8fb1ca9e9f61519751bb5268a74526376f2": {
+   "cell": 1540,
+   "old": "孤",
+   "char": "孤",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "327f75d5295c741ca96ffff2beb362c23a373be2": {
+   "cell": 1541,
+   "old": "紀",
+   "char": "紀",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8b2475d0b50d21deb4d92321df9ab8285d1a8188": {
+   "cell": 1542,
+   "old": "批",
+   "char": "批",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9495bf2c8c34c48cd5045141d8ab2f2b8e2ac43a": {
+   "cell": 1544,
+   "old": "把",
+   "char": "把",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "bb5698d0befa37c8670e2a67025b808aa1699d6e": {
+   "cell": 1545,
+   "old": "欧",
+   "char": "欧",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "55761869947249f5acf4d9bf2c8a7f7604d14c49": {
+   "cell": 1546,
+   "old": "州",
+   "char": "州",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7a960e9be3f5bda372a2d33f83e307832f04564a": {
+   "cell": 1548,
+   "old": "氷",
+   "char": "氷",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c935b9540734561a3f7c9ba3d1d94062dc66179a": {
+   "cell": 1549,
+   "old": "産",
+   "char": "産",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "36da58228b53d68f1949cecb0989eeae4b941afc": {
+   "cell": 1550,
+   "old": "繁",
+   "char": "繁",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1cf5d1d6f811296a00611429993295c10b65e6a2": {
+   "cell": 1551,
+   "old": "〓",
+   "char": "愉",
+   "confidence": "high",
+   "note": "愉快"
+  },
+  "3b3fe898906067f284e6ee0112bee3cd97cb5b50": {
+   "cell": 1553,
+   "old": "童",
+   "char": "童",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6a81de3a41f7c0e7cac71bf2ad17ea5961632200": {
+   "cell": 1554,
+   "old": "紳",
+   "char": "紳",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d47f65315ce436d42d5e4e252d7e1eed4d9e5e97": {
+   "cell": 1555,
+   "old": "X",
+   "char": "X",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "123b91d8b80843863fe86706a25fede0b5dfe535": {
+   "cell": 1556,
+   "old": "奪",
+   "char": "奪",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b3f129544c18bc038b4bcb694adf66bff7682d2b": {
+   "cell": 1557,
+   "old": "糸",
+   "char": "糸",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "acd26b794e8f558dfacc5dc2179e2f08177912c4": {
+   "cell": 1558,
+   "old": "町",
+   "char": "町",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "13d7d81251b2622b37779dfefc6af132fd83a9c3": {
+   "cell": 1559,
+   "old": "遇",
+   "char": "遇",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "142d646891930386e89fcac3b1bb7a018ba88442": {
+   "cell": 1560,
+   "old": "幻",
+   "char": "幻",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f5c98b69f0233529c268d919c45d44e7ab5eb15c": {
+   "cell": 1561,
+   "old": "濃",
+   "char": "濃",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "81e9a88ca3e3fd7b7bcfcfb9e31cf23926772a9f": {
+   "cell": 1562,
+   "old": "衝",
+   "char": "衝",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7888b4ef2f71ec465e7bd5cfc9f6082e995a889d": {
+   "cell": 1563,
+   "old": "池",
+   "char": "池",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4394e9ce84474ce082018e32f82562f80e41b71b": {
+   "cell": 1564,
+   "old": "熊",
+   "char": "熊",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "226df2fe72e30d0721fed1354655d52cc1b10739": {
+   "cell": 1565,
+   "old": "詩",
+   "char": "詩",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "54ccdffe2a158428e95c4bcf1378f8f8613fd8a0": {
+   "cell": 1566,
+   "old": "践",
+   "char": "践",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "b6974eb970b5ec2ee941728d27dc40bc7dce6701": {
+   "cell": 1567,
+   "old": "〓",
+   "char": "宇",
+   "confidence": "medium",
+   "note": "宇部 name in context; 宀+干 shape"
+  },
+  "c1a8834979aefb4d7e6c0bbdd85366810326ae0f": {
+   "cell": 1568,
+   "old": "詰",
+   "char": "諸",
+   "confidence": "high",
+   "note": "諸君; 言+者; not 詰#1539"
+  },
+  "3738763b5da84de3ca9fe75cc985da234b104c92": {
+   "cell": 1569,
+   "old": "朗",
+   "char": "朗",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "67c70c8727d3bd84d1a0562746a867619d711160": {
+   "cell": 1570,
+   "old": "殉",
+   "char": "殉",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c80977e7e772ff71ce343e3073850ba2990c0d18": {
+   "cell": 1571,
+   "old": "笠",
+   "char": "笠",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d955df4ab14bb8ea968c7c450f9d12b4625de0dc": {
+   "cell": 1572,
+   "old": "〓",
+   "char": "賊",
+   "confidence": "high",
+   "note": "逆賊"
+  },
+  "c925bd09ccf69cb3632a2d7ebd2e4796a2853e0f": {
+   "cell": 1573,
+   "old": "商",
+   "char": "商",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5a4e35d63e7e02b7924fe3a48559016ea81e1250": {
+   "cell": 1574,
+   "old": "漂",
+   "char": "漂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "87e68b78e135ce3d35c74a990c88f64f550ff661": {
+   "cell": 1575,
+   "old": "汁",
+   "char": "斗",
+   "confidence": "high",
+   "note": "北斗七星"
+  },
+  "335e8043f4db10f4e2ee1c7a4bf7f04577a6e6ba": {
+   "cell": 1576,
+   "old": "召",
+   "char": "召",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8f0cad4cb95f2d431159009038ffd5519e5a5467": {
+   "cell": 1577,
+   "old": "〓",
+   "char": "憂",
+   "confidence": "high",
+   "note": "憂いの季節"
+  },
+  "ff657268ab211e31840901517ef3e4d38387e5d3": {
+   "cell": 1578,
+   "old": "態",
+   "char": "鶴",
+   "confidence": "high",
+   "note": "鶴亀堂 shop name; bird radical right; OCR 態 wrong"
+  },
+  "31f70dafbbcf57752a40fce164de195c9c46c689": {
+   "cell": 1579,
+   "old": "串",
+   "char": "亀",
+   "confidence": "high",
+   "note": "鶴亀堂; 亀 shape"
+  },
+  "f2a794612f5a424612fd628fec18f93334d98aa7": {
+   "cell": 1580,
+   "old": "兆",
+   "char": "兆",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "929f5352adc1fda01747191af9d4500afc2563f6": {
+   "cell": 1581,
+   "old": "償",
+   "char": "償",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "85a7c240a28b2b559030c1db76cd56e373f6c26c": {
+   "cell": 1582,
+   "old": "〓",
+   "char": "徹",
+   "confidence": "high",
+   "note": "徹底的"
+  },
+  "c55e4a4509ce54e2371753e0f3b90022de753374": {
+   "cell": 1584,
+   "old": "拘",
+   "char": "拘",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e55eeb6ef9c78fef22942c35349e0b43394a9aeb": {
+   "cell": 1586,
+   "old": "権",
+   "char": "権",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "419f50b1aa673f9ae36b8c0d166fc0b518f4c714": {
+   "cell": 1588,
+   "old": "伏",
+   "char": "伏",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "451a1fbcc85def79bce11671020b229a927a6892": {
+   "cell": 1589,
+   "old": "鎖",
+   "char": "鎖",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5c4b4b364daae2e6069f335a809eb31bbc83771d": {
+   "cell": 1591,
+   "old": "磨",
+   "char": "磨",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "706cefbbaa728083e47ec0a96cfffdcfa9c37be2": {
+   "cell": 1592,
+   "old": "鎮",
+   "char": "鎮",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "bbd25b68fe64902a4120f9258b102f2e7641e422": {
+   "cell": 1593,
+   "old": "〓",
+   "char": "掛",
+   "confidence": "high",
+   "note": "掛けられた封印"
+  },
+  "8978afdaf173ebcc88e971350c67982fa0ebc074": {
+   "cell": 1595,
+   "old": "浄",
+   "char": "浄",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "53c0ce28506ef95c370e62a2fe85837971a81a02": {
+   "cell": 1598,
+   "old": "戒",
+   "char": "戒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "cba835ba6edc1027d862adcfa67391a83627922f": {
+   "cell": 1599,
+   "old": "逮",
+   "char": "逮",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "045f61d476fde7477207d5ee53e41f9ee63dcf3f": {
+   "cell": 1601,
+   "old": "符",
+   "char": "符",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d5bd05c46309fd28a887cc2462fb205bf2101ce5": {
+   "cell": 1602,
+   "old": "〓",
+   "char": "澄",
+   "confidence": "high",
+   "note": "澄みわたって"
+  },
+  "b026bd7c142e5fd2f1b5a789ce3169075507ab72": {
+   "cell": 1603,
+   "old": "炭",
+   "char": "炭",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "cf7ef6b8fc3f7411a60c3c9da4a43d9f8349f22d": {
+   "cell": 1605,
+   "old": "〓",
+   "char": "候",
+   "confidence": "high",
+   "note": "候補"
+  },
+  "242634dccaa6a1a9d84f284dce0458fe7d870521": {
+   "cell": 1606,
+   "old": "穂",
+   "char": "穂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0ec6b7534c13ac9da280573ed891a5f2b32603f2": {
+   "cell": 1607,
+   "old": "採",
+   "char": "採",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7f651ea5a2e8d844b6e26dfb85c3d66a1b924fd7": {
+   "cell": 1608,
+   "old": "脇",
+   "char": "脇",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "557e0c3cb2437a7ba17d33be841a8ece07e2337c": {
+   "cell": 1610,
+   "old": "掘",
+   "char": "掘",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "91b0f96ce9c440d69e997c949227d89eeba4b5bf": {
+   "cell": 1611,
+   "old": "瀬",
+   "char": "瀬",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "bb467082999c981b417dafbaf0199253ff0fc2a6": {
+   "cell": 1612,
+   "old": "振",
+   "char": "叛",
+   "confidence": "medium",
+   "note": "叛乱軍; 半+反 shape"
+  },
+  "eb5c9bb89b8699204eb9122229876ecc95941427": {
+   "cell": 1613,
+   "old": "株",
+   "char": "株",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6f32a7abd01dbda5ccf6a01f7d792a2875dbc252": {
+   "cell": 1614,
+   "old": "〓",
+   "char": "架",
+   "confidence": "high",
+   "note": "高架線路"
+  },
+  "7e186b1b0af12993690d2dd39308a5636953881c": {
+   "cell": 1615,
+   "old": "〓",
+   "char": "緯",
+   "confidence": "high",
+   "note": "経緯"
+  },
+  "06ff2e53c37bb29b26a3bd1d11dc60f70546e4d1": {
+   "cell": 1616,
+   "old": "載",
+   "char": "載",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "79c9344eb8a9b7a98e70f1474cde1711530b4532": {
+   "cell": 1619,
+   "old": "孫",
+   "char": "孫",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7b1b648b12bcff441fd92d1fc3c30f8edb1b1691": {
+   "cell": 1620,
+   "old": "荘",
+   "char": "荘",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "133f9a5000e2d839b56432fc1030722a1b7c41dd": {
+   "cell": 1621,
+   "old": "粛",
+   "char": "粛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d564941e7275af77491d6377415014d65120b11e": {
+   "cell": 1622,
+   "old": "西",
+   "char": "西",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e9cc2eabdf6cb4573790bdafc208c5a7bc8a4600": {
+   "cell": 1623,
+   "old": "希",
+   "char": "希",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c045fa1d9e47194b87ab2767bb208aede034cf0b": {
+   "cell": 1624,
+   "old": "勘",
+   "char": "勘",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "afba477aaa73bcb6553428293bc2c0747276289c": {
+   "cell": 1626,
+   "old": "汽",
+   "char": "汽",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "63b38420b9baf921da9b7731a2fb2e943e074e78": {
+   "cell": 1627,
+   "old": "港",
+   "char": "港",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c0fa4274bc99bb0ec109771b3278d7b254a6bbf3": {
+   "cell": 1628,
+   "old": "治",
+   "char": "治",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ebfef97a0d9db5967eda58f880cc3b621d7a22c4": {
+   "cell": 1629,
+   "old": "〓",
+   "char": "販",
+   "confidence": "high",
+   "note": "販売"
+  },
+  "d2c6c765bad58d8c95d741e6f51728e03ee60518": {
+   "cell": 1630,
+   "old": "沢",
+   "char": "沢",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "635a154de6f5c223a183df1f3c54d1748a38d587": {
+   "cell": 1631,
+   "old": "狂",
+   "char": "狂",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ec7c76e03df14ed27a4ae0a9a78756780ca75b4d": {
+   "cell": 1632,
+   "old": "募",
+   "char": "募",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "355d2f81b9cb26c0d41aeb85b2ecb0d9b948d0d0": {
+   "cell": 1633,
+   "old": "刊",
+   "char": "刊",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "00f3ee35000efe9c0e1632f81565c3d4219720d4": {
+   "cell": 1634,
+   "old": "駆",
+   "char": "駆",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "cc86bcc93f41d79c026c959c2e6c6d1ef76515c0": {
+   "cell": 1635,
+   "old": "狭",
+   "char": "狭",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9bf01b3a8fa57d1fb82c3da3ad2e1575b6dc996e": {
+   "cell": 1637,
+   "old": "皮",
+   "char": "皮",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "69acec9159a62d4e2a3a1950f70a85afd2c4e0bd": {
+   "cell": 1638,
+   "old": "幼",
+   "char": "幼",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4eae76b1a33a67e3bbc82b0596138be3f077a55e": {
+   "cell": 1640,
+   "old": "輩",
+   "char": "輩",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "77ad003d1456cb04e6985e3087f613cfce4070b9": {
+   "cell": 1641,
+   "old": "〓",
+   "char": "薪",
+   "confidence": "high",
+   "note": "薪をくべて"
+  },
+  "2d5ea69e79fd9ed0599d5bd1684b0434350569ab": {
+   "cell": 1642,
+   "old": "沸",
+   "char": "沸",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8b93f9347bbc210b564b3fa901d92588eedc461a": {
+   "cell": 1643,
+   "old": "伴",
+   "char": "伴",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1e2cb424e4f09244af40cc603ae1d471db057014": {
+   "cell": 1644,
+   "old": "侶",
+   "char": "侶",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "51f362ffd472b28d73a118c67b0352a0591a2b10": {
+   "cell": 1645,
+   "old": "詫",
+   "char": "詫",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "82bd4c068be5a1f65f1b500e535293e4866eab53": {
+   "cell": 1646,
+   "old": "〓",
+   "char": "窮",
+   "confidence": "medium",
+   "note": "窮状 (穴 top, 躬 below) ; context わたくしの？状からご報告"
+  },
+  "b8b13542ac21b7957c24e7671910ee637a04498a": {
+   "cell": 1647,
+   "old": "罰",
+   "char": "罰",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "29b568b92331d73b40b5e88c6560500989d01b36": {
+   "cell": 1648,
+   "old": "泡",
+   "char": "泡",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "845b3965afd66a39630895b70c57959d4fcd9caf": {
+   "cell": 1650,
+   "old": "世",
+   "char": "也",
+   "confidence": "high",
+   "note": "星也 name; glyph 也 not 世#662"
+  },
+  "5434f00da9e5968ec43832e806ec65806f929b1a": {
+   "cell": 1651,
+   "old": "逢",
+   "char": "逢",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f56638458bbfd3539e32950d6edb376ea7051697": {
+   "cell": 1653,
+   "old": "〓",
+   "char": "覇",
+   "confidence": "high",
+   "note": "覇業"
+  },
+  "645c2b4394c5725e4cf82876feb8e54476d81915": {
+   "cell": 1654,
+   "old": "〓",
+   "char": "阻",
+   "confidence": "high",
+   "note": "阻む/阻止"
+  },
+  "3632aebfe41999b2c0719ce2c21a4b26e16e0ba6": {
+   "cell": 1655,
+   "old": "〓",
+   "char": "尖",
+   "confidence": "high",
+   "note": "尖兵"
+  },
+  "e9d2e3c3f8f7807f31d09789ef4dae637548853f": {
+   "cell": 1656,
+   "old": "〓",
+   "char": "邂",
+   "confidence": "medium",
+   "note": "邂逅する日; 辶 base stroke visible; pairs with #1657"
+  },
+  "4e0e864e5144410c2dd85b52cde3abaf52bd9c90": {
+   "cell": 1657,
+   "old": "〓",
+   "char": "逅",
+   "confidence": "medium",
+   "note": "邂逅する日 second char"
+  },
+  "e0d7b4096bb498cf5bbc1f1d4516d37f90449288": {
+   "cell": 1658,
+   "old": "葬",
+   "char": "葬",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3f56e6b77e3e5b553a17f25efa08f4de2a091c92": {
+   "cell": 1659,
+   "old": "遺",
+   "char": "遺",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "524ea90b2f085acfd3d36744952883e5293d8439": {
+   "cell": 1660,
+   "old": "覚",
+   "char": "莫",
+   "confidence": "high",
+   "note": "莫大"
+  },
+  "bfa8e94b9d2fc2c42b470d3b81606e3e9c5b817d": {
+   "cell": 1661,
+   "old": "撮",
+   "char": "撮",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1bfe3428fd496df2b18412ed93f715aa6983e9ed": {
+   "cell": 1662,
+   "old": "笛",
+   "char": "笛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7ece09caa0279c1e955adab98caee7b0c4531e2c": {
+   "cell": 1663,
+   "old": "蛟",
+   "char": "蛟",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a37acb6df6d363362bb3d3ed4458121d2f80f40d": {
+   "cell": 1664,
+   "old": "ツ",
+   "char": "ヅ",
+   "confidence": "high",
+   "note": "dakuten visible; 生キツヅケナ"
+  },
+  "8e27f799dcf0245326b1ce4ece96d6cf8bce0571": {
+   "cell": 1665,
+   "old": "苑",
+   "char": "苑",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ff89979b17f89900f1da6dcc8ed98b23640dcf86": {
+   "cell": 1666,
+   "old": "震",
+   "char": "震",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "576ae034e1e9795507940971f49378a90125b897": {
+   "cell": 1667,
+   "old": "慣",
+   "char": "憤",
+   "confidence": "high",
+   "note": "憤り; 忄+賁"
+  },
+  "63e31a0975d49272d39467f8cf2e8e73389a30f1": {
+   "cell": 1668,
+   "old": "南",
+   "char": "菌",
+   "confidence": "low",
+   "note": "context 大いなる?よ (SK1007.BIN); glyph 艹 over 囗 frame with inner marks; candidates 菌 蘭 薗 藺; unlike clear 南 #518"
+  },
+  "100d03f897d1b45eab2f7bf906fc83f2b5648127": {
+   "cell": 1669,
+   "old": "宴",
+   "char": "衰",
+   "confidence": "high",
+   "note": "減衰"
+  },
+  "3a0b3f47017e4a21151eb28470b25b98692b6a72": {
+   "cell": 1670,
+   "old": "挙",
+   "char": "挙",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a8f59805aaa509d26bc6c8692aefec8ad8e530ab": {
+   "cell": 1671,
+   "old": "盤",
+   "char": "盤",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "ca74a486bfb3528ce91f461420c297dfbd910f39": {
+   "cell": 1672,
+   "old": "条",
+   "char": "条",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "3c8d54fb07ae3a2b2d9e5a10470a29ed8766fc57": {
+   "cell": 1673,
+   "old": "恵",
+   "char": "恵",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "35f7dd35c243a9a025dea4d5841aacbee471f9c7": {
+   "cell": 1674,
+   "old": "縫",
+   "char": "縫",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5332cb047cac9d4208933d64005b4f4102067466": {
+   "cell": 1675,
+   "old": "#",
+   "char": "#",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "9def8562bfb820c0e1f934c77802fc01c684cbe6": {
+   "cell": 1676,
+   "old": "b",
+   "char": "b",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "37b394859653f2bf542aee68971f886876d39379": {
+   "cell": 1677,
+   "old": "恒",
+   "char": "恒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "af080611a47d0079cc48ef90688c666e3981e383": {
+   "cell": 1678,
+   "old": "絹",
+   "char": "絹",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0af5c4a47dd2c1d7e6adb0dc7f4cd1fb6606bff9": {
+   "cell": 1679,
+   "old": "猿",
+   "char": "猿",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "fffc55b14d480000131e02b338d731d2f64918a1": {
+   "cell": 1680,
+   "old": "〓",
+   "char": "津",
+   "confidence": "high",
+   "note": "草津"
+  },
+  "f77ea0032b7e1699ff49b809d357ff5dcdf77c61": {
+   "cell": 1681,
+   "old": "猫",
+   "char": "猫",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "e094759f97bcb4f15aee946f2bf2c875e76e5db4": {
+   "cell": 1682,
+   "old": "阿",
+   "char": "阿",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "4ca6a7ecc6087993d3904758e31662a38fd5cd9b": {
+   "cell": 1683,
+   "old": "弥",
+   "char": "弥",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1bd6e6294dafefe745d00b8c57f1398b4776a864": {
+   "cell": 1684,
+   "old": "陀",
+   "char": "陀",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "beb21487d403a7cfb072967efc37f6e8f5e24f03": {
+   "cell": 1685,
+   "old": "仏",
+   "char": "仏",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f5ac38e2d6000e2b21b860fd8605a83ec8e712c4": {
+   "cell": 1686,
+   "old": "鳳",
+   "char": "鳳",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "dc7d77e0240c3d4d1801476ec3649fba0e39ee03": {
+   "cell": 1687,
+   "old": "風",
+   "char": "凰",
+   "confidence": "high",
+   "note": "鳳凰の間"
+  },
+  "d42fc4dca53480993ef665af13265aca24b0d07b": {
+   "cell": 1688,
+   "old": "未",
+   "char": "朱",
+   "confidence": "high",
+   "note": "朱雀の間"
+  },
+  "5336cc4e8beb2bcc2d56180a551317417afef8ee": {
+   "cell": 1689,
+   "old": "雀",
+   "char": "雀",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "42c8b05c464df3536c608375c0242b84b048214f": {
+   "cell": 1690,
+   "old": "乳",
+   "char": "孔",
+   "confidence": "high",
+   "note": "孔雀の間"
+  },
+  "3bee2ec4e00322bf997c540e9887e5fe1f71aa9a": {
+   "cell": 1691,
+   "old": "塵",
+   "char": "塵",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "0614f6d21ae0e05e6aeec4457a72c379a4f0cab2": {
+   "cell": 1692,
+   "old": "〓",
+   "char": "鈷",
+   "confidence": "medium",
+   "note": "五鈷 (vajra) ; 金 left + 古 right; context just \"五?\""
+  },
+  "aa97fc10e98e95e02529c3ca159e82704f4c9bc0": {
+   "cell": 1693,
+   "old": "克",
+   "char": "克",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d94443267bc0741c5fcdf65006a1cf4318dc01c0": {
+   "cell": 1694,
+   "old": "紋",
+   "char": "紋",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "11cd39461f4627a5395695817d17ef030b044041": {
+   "cell": 1695,
+   "old": "軌",
+   "char": "軌",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "758a6fe0349b3aa8ab26562886e0bf48a9f17907": {
+   "cell": 1696,
+   "old": "征",
+   "char": "征",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "26dc9b76b9e671a4beb4e19e1cac94480999ebe7": {
+   "cell": 1697,
+   "old": "霶",
+   "char": "霶",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "346cc47bdefa9cd14efd9fb53351cccfb5a91a08": {
+   "cell": 1698,
+   "old": "嫋",
+   "char": "嫋",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d85cddaa6c313afe3273e7cb7c20fb1c62f6bd3f": {
+   "cell": 1699,
+   "old": "侍",
+   "char": "侍",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "1ebed4dc157fe4df0fc05f3260e2c71ff9559f52": {
+   "cell": 1700,
+   "old": "〓",
+   "char": "柱",
+   "confidence": "high",
+   "note": "電柱/御柱の間"
+  },
+  "32310415083ae9caf6f0eaba1bb57561eb473240": {
+   "cell": 1701,
+   "old": "辰",
+   "char": "辰",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "8f17fb84b02ab668718446473974c409c69eb0aa": {
+   "cell": 1702,
+   "old": "瀅",
+   "char": "鷲",
+   "confidence": "low",
+   "note": "「？牌五段」 bird/鳥 bottom with 艹/火 top; candidates 鷲 鶯 鷺 鶩; no usable context"
+  },
+  "7389d4331d4a1de7353aae141c1467c431349a84": {
+   "cell": 1703,
+   "old": "牌",
+   "char": "牌",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "aaa4131ef54ed68443159578744fea7129721a13": {
+   "cell": 1704,
+   "old": "室",
+   "char": "皇",
+   "confidence": "high",
+   "note": "新皇/皇神"
+  },
+  "fe48b7e3fd04b321e4898d7b670878009acf9135": {
+   "cell": 1705,
+   "old": "〓",
+   "char": "虎",
+   "confidence": "high",
+   "note": "狼虎滅却"
+  },
+  "b2b105acfc71f8037c871d1d22204e312bee6ea9": {
+   "cell": 1706,
+   "old": "〓",
+   "char": "焔",
+   "confidence": "medium",
+   "note": "火 radical left + 臽 right; context is bare single-char menu entry"
+  },
+  "7849f75e690f7a991ff52977ceb9e8c53880b12c": {
+   "cell": 1707,
+   "old": "〓",
+   "char": "稲",
+   "confidence": "high",
+   "note": "稲妻"
+  },
+  "fbfb4037f12f27e43e223c118bcbcc4a884bb91a": {
+   "cell": 1708,
+   "old": "〓",
+   "char": "妻",
+   "confidence": "high",
+   "note": "稲妻"
+  },
+  "387c21b0378be3a521c5d69438f46cf5859d353b": {
+   "cell": 1709,
+   "old": "〓",
+   "char": "銅",
+   "confidence": "high",
+   "note": "銅像"
+  },
+  "1be94f15ea34203d98060cae25bd3a3574efe31b": {
+   "cell": 1710,
+   "old": "〓",
+   "char": "噴",
+   "confidence": "high",
+   "note": "噴水"
+  },
+  "f2a17f7f313c43215fee679903deaf1ab29b64e3": {
+   "cell": 1711,
+   "old": "咲",
+   "char": "咲",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "6c6785fff9a16099dbe1304b80cc20db1982f225": {
+   "cell": 1712,
+   "old": "揺",
+   "char": "揺",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "7ebcc82786c7266146759f044e315bf3798979f9": {
+   "cell": 1713,
+   "old": "縛",
+   "char": "縛",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "a59b784bb4e40c37c1b12398f86cef6870b42a21": {
+   "cell": 1714,
+   "old": "俵",
+   "char": "俵",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "986bc3e43a690bee69612d6e475f02f8adcefc35": {
+   "cell": 1715,
+   "old": "舷",
+   "char": "舷",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "117d3398c35ebfad8ba485548be334eba72039de": {
+   "cell": 1716,
+   "old": "脈",
+   "char": "脈",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "5634242ec02680939248465d566bcc2bbfd0a366": {
+   "cell": 1717,
+   "old": "鈍",
+   "char": "鈍",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "d94ee18f09ccf9eb772dfd3471fb7c444e77a3e0": {
+   "cell": 1718,
+   "old": "群",
+   "char": "群",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "2516b6c05dc1f9eb19ccf63d716547d9e3df73be": {
+   "cell": 1719,
+   "old": "％",
+   "char": "％",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "c3f13e44b6b95d8fd7589e92540e4e390df4e324": {
+   "cell": 1720,
+   "old": "湘",
+   "char": "湘",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "74e8ef017d4e1ff0e59a8b819c1e2db95eaac980": {
+   "cell": 1721,
+   "old": "徒",
+   "char": "徒",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "f7ea9f0de0335c64ac46f4bd105eb5c3f8ed15cf": {
+   "cell": 1722,
+   "old": "績",
+   "char": "績",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "77a280664bbfb67368f1d2ff29fde315b0578592": {
+   "cell": 1723,
+   "old": "鼓",
+   "char": "鼓",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "717c94dbbe7abb990243c345aea33ce45e5018b1": {
+   "cell": 1724,
+   "old": "筆",
+   "char": "筆",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "39412128451333595f5ea8c3d46d267fbd3168fd": {
+   "cell": 1725,
+   "old": "唯",
+   "char": "唯",
+   "confidence": "high",
+   "note": "bitmap read and consistent with OCR char and context"
+  },
+  "718a196c40ba06e16ae3c6ecc3496e57aedf0e18": {
+   "cell": 1039,
+   "old": "裝",
+   "char": "襲",
+   "confidence": "high",
+   "note": "rendered by the parent 2026-11-09: 襲 (襲撃, 襲ってきた), not 裝"
+  }
+ }
+}

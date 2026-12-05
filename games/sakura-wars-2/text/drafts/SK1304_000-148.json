@@ -1,0 +1,899 @@
+{
+ "file": "SAKURA1/SK1304.BIN",
+ "rows": [
+  {
+   "id": "SK1304.BIN:0",
+   "text": "Sorry, Ogami-san. We can only sell one of each photo per customer.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred: shop clerk, name not identified."
+  },
+  {
+   "id": "SK1304.BIN:1",
+   "text": "...I see. That's too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:2",
+   "text": "Oh no, what a pity, Ogami-san. We can only sell one of each photo per customer.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred: shop clerk, name not identified."
+  },
+  {
+   "id": "SK1304.BIN:3",
+   "text": "Oh, right. That's too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:4",
+   "text": "One of the Majinki, the jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:5",
+   "text": "Spirit sword Arataka. A secret sword handed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:6",
+   "text": "Divine sword Shirahatori. Entrusted by Kaede. Secret sword of the Fujieda family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:7",
+   "text": "Koutou Mukei, once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: readings of 山崎真之介 (Yamazaki Shinnosuke) and 一馬 (Kazuma) assumed."
+  },
+  {
+   "id": "SK1304.BIN:8",
+   "text": "Shintou Mekkyaku. Entrusted by Yoneda. Secret blade.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:9",
+   "text": "Ogami's Imperial Theater uniform. Usable in summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:10",
+   "text": "A lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:11",
+   "text": "A flower decoration Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:12",
+   "text": "Plates for the welcome party. Asked by Sakura to bring them.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:13",
+   "text": "A photo of Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:14",
+   "text": "A photo of Sakura. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:15",
+   "text": "A photo of Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:16",
+   "text": "A photo of Sumire. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:17",
+   "text": "A photo of Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:18",
+   "text": "A photo of Maria. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:19",
+   "text": "A photo of Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:20",
+   "text": "A photo of Kanna. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:21",
+   "text": "A photo of Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:22",
+   "text": "A photo of Iris. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:23",
+   "text": "A photo of Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:24",
+   "text": "A photo of Kohran. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:25",
+   "text": "A photo of Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:26",
+   "text": "A photo of Orihime. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:27",
+   "text": "A photo of Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:28",
+   "text": "A photo of Reni. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:29",
+   "text": "A kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:30",
+   "text": "A vase used for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:31",
+   "text": "A hanging banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:32",
+   "text": "Kinematron. Kohran's invention: a device to talk face to face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:33",
+   "text": "One of the Majinki, the sword. Retrieved from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:34",
+   "text": "One of the Majinki, the mirror. Retrieved from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:35",
+   "text": "Kinematron fragment. An inn child reportedly found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:36",
+   "text": "A letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:37",
+   "text": "A letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:38",
+   "text": "A letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:39",
+   "text": "A letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:40",
+   "text": "A letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:41",
+   "text": "A letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:42",
+   "text": "A letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:43",
+   "text": "A letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:44",
+   "text": "A muffler Sakura knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:45",
+   "text": "A muffler Sakura knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:46",
+   "text": "A muffler Sakura knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:47",
+   "text": "...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation-only glyph row; kept as an ellipsis."
+  },
+  {
+   "id": "SK1304.BIN:48",
+   "text": "Hmm... Morning already...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:49",
+   "text": "It's my day off... I think I'll sleep a little longer.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:50",
+   "text": "Dream about Sakura.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:51",
+   "text": "Sa-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:52",
+   "text": "Sakura",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:53",
+   "text": "Dream about Sumire.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:54",
+   "text": "Su-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:55",
+   "text": "Sumire",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:56",
+   "text": "Dream about Maria.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:57",
+   "text": "Ma-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:58",
+   "text": "Maria",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:59",
+   "text": "Dream about Kanna.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:60",
+   "text": "Ka-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:61",
+   "text": "Kanna",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:62",
+   "text": "Dream about Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:63",
+   "text": "A-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:64",
+   "text": "Iris",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:65",
+   "text": "Dream about Kohran.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:66",
+   "text": "Ko-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:67",
+   "text": "Kohran",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:68",
+   "text": "Dream about Orihime.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:69",
+   "text": "O-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:70",
+   "text": "Orihime",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:71",
+   "text": "Dream about Reni.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:72",
+   "text": "Re-",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:73",
+   "text": "Reni",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:74",
+   "text": "Dream of the old days.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:75",
+   "text": "Sleep soundly.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:76",
+   "text": "Somehow... the old days... keep coming to mind...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:77",
+   "text": "Looks like I'm going to have a happy dream...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:78",
+   "text": "Aahh... Ah, I slept well.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:79",
+   "text": "Still... that was quite a nostalgic dream...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:80",
+   "text": "Somehow...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: prefix before the runtime name slot (the old days, from the menu choice)."
+  },
+  {
+   "id": "SK1304.BIN:81",
+   "text": "...came to mind...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: suffix after the runtime name slot (the old days, from the menu choice)."
+  },
+  {
+   "id": "SK1304.BIN:82",
+   "text": "Looks like I'm going to have a happy dream...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:83",
+   "text": "",
+   "speaker": "Sakura",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:84",
+   "text": "",
+   "speaker": "Sumire",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:85",
+   "text": "",
+   "speaker": "Maria",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:86",
+   "text": "",
+   "speaker": "Kanna",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:87",
+   "text": "",
+   "speaker": "Iris",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:88",
+   "text": "",
+   "speaker": "Kohran",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:89",
+   "text": "",
+   "speaker": "Orihime",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:90",
+   "text": "",
+   "speaker": "Girl",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:91",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:92",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:93",
+   "text": "Yo, Ogami. Dreams are great, huh.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:94",
+   "text": "Wh-what?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:95",
+   "text": "...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:96",
+   "text": "Ka... Kayama! Uh, what?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:97",
+   "text": "Huh...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:98",
+   "text": "Ogami... Dreams are always like that.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:99",
+   "text": "'Spring sleep, unaware of dawn.' Why not go back to your dream?",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:100",
+   "text": "But, Ogami. There's a way to enjoy your day off even more.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:101",
+   "text": "Swap the CD to Disc 2 and try choosing 'A Long Day at the Imperial Theater.'",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified). Disc 2 event title translated here; match it to the disc menu text."
+  },
+  {
+   "id": "SK1304.BIN:102",
+   "text": "Huh? Wh-what'd you say?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:103",
+   "text": "Swap to Disc 2 for 'A Long Day at the Imperial Theater.' Don't forget.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:104",
+   "text": "Well then, Ogami. Until we meet again.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:105",
+   "text": "Ahh, meeting you even in a dream... I'm so happy.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:106",
+   "text": "Ugh...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:107",
+   "text": "...Huh? It... it was a dream...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:108",
+   "text": "Hmm... Of all people, I had to dream about Kayama...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:109",
+   "text": "Right... This time, for sure,",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:110",
+   "text": "'s dream. Here I go...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:111",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:112",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:113",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:114",
+   "text": "Yo, Ogami!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:115",
+   "text": "Whoa! K-Kayama again?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:116",
+   "text": "What's with you, Ogami! I finally get to see you again and you're so cold.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:117",
+   "text": "...Well, never mind. I'll say what I said earlier again.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:118",
+   "text": "Swap to Disc 2 and choose 'A Long Day at the Imperial Theater.' Got it?",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified). Disc 2 event title translated here; match it to the disc menu text."
+  },
+  {
+   "id": "SK1304.BIN:119",
+   "text": "Well then, Ogami. See you later. Adios!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:120",
+   "text": "Ugh...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:121",
+   "text": "I dreamt about Kayama again...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:122",
+   "text": "Th-this time for sure,",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: stammer before the runtime name slot; speaker assumed Ogami."
+  },
+  {
+   "id": "SK1304.BIN:123",
+   "text": "'s dream. Here I go...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: dream-name line; speaker assumed Ogami, name supplied at runtime."
+  },
+  {
+   "id": "SK1304.BIN:124",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:125",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:126",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1304.BIN:127",
+   "text": "Yo, Ogami!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:128",
+   "text": "...It's you again.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:129",
+   "text": "What do you mean 'again,' Ogami! I finally get to see you, and you're so cold!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code 130 unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:130",
+   "text": "...Well, never mind. I'll say what I said earlier again.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:131",
+   "text": "Swap to Disc 2 and choose 'A Long Day at the Imperial Theater.' Got it?",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified). Disc 2 event title translated here; match it to the disc menu text."
+  },
+  {
+   "id": "SK1304.BIN:132",
+   "text": "Well then, Ogami. See you later. Adios!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:133",
+   "text": "Ugh...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:134",
+   "text": "I dreamt about Kayama again...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:135",
+   "text": "It's my day off, after all... I guess I'll sleep a little more...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:136",
+   "text": "Yo, Ogami. Dreams are great, huh.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:137",
+   "text": "K-Kayama!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:138",
+   "text": "'Spring sleep, unaware of dawn.' Since it's a day off, take it easy.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:139",
+   "text": "But there's a way to enjoy your day off more.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:140",
+   "text": "Swap the CD to Disc 2 and try choosing 'A Long Day at the Imperial Theater.'",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified). Disc 2 event title translated here; match it to the disc menu text."
+  },
+  {
+   "id": "SK1304.BIN:141",
+   "text": "Huh? Wh-what'd you say?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:142",
+   "text": "Ahh, meeting you even in a dream... I'm so happy.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:143",
+   "text": "Swap to Disc 2 for 'A Long Day at the Imperial Theater'... Don't forget.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:144",
+   "text": "Well then, Ogami. See you later. Adios!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from content (code unidentified)."
+  },
+  {
+   "id": "SK1304.BIN:145",
+   "text": "...Huh? It... it was a dream...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:146",
+   "text": "Hmm... Of all people, I had to dream about Kayama...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:147",
+   "text": "Well, whatever... This time, for sure... I will get some good sleep...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1304.BIN:148",
+   "text": "I hope I get to have a nice dream...",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

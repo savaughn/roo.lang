@@ -227,7 +227,7 @@ def combine_replacements(source: bytes, replacements: dict[int, bytes], disc) ->
     fads = sorted(existing)
     if entry_fad in existing:
         raise ValueError('replacement overlaps ENTR sector')
-    if any(fad < 150 or fad - 150 >= disc.sector_count for fad in fads):
+    if any(not _in_disc(disc, fad) for fad in fads):
         raise ValueError('replacement sector is outside the disc data track')
     runs = []
     start = previous = fads[0]
@@ -270,8 +270,20 @@ def validate_replacements(sections: dict[bytes, bytes], version: int, disc, entr
 def _validate_sector(disc, fad: int, entry_fad: int) -> None:
     if fad == entry_fad:
         raise ValueError('replacement overlaps ENTR sector')
-    if fad < 150 or fad - 150 >= disc.sector_count:
+    if not _in_disc(disc, fad):
         raise ValueError('replacement sector is outside the disc data track')
+    if hasattr(disc, 'is_form1') and not disc.is_form1(fad):
+        raise ValueError('replacement sector is not a 2048-byte Form 1/Mode 1 sector')
+
+
+def _in_disc(disc, fad: int) -> bool:
+    """FAD lies in a readable data track. Multi-track discs (Track 2 MODE2 FMV etc.) expose
+    contains(); simple/legacy discs only expose the first track's sector_count."""
+    if fad < 150:
+        return False
+    if hasattr(disc, 'contains'):
+        return bool(disc.contains(fad))
+    return fad - 150 < disc.sector_count
 
 
 def _make_run(group, existing, disc):
@@ -289,3 +301,117 @@ def _encode_runs_for_serialization(runs):
         payload += struct.pack('<II', fad, count) + original + fresh
     return bytes(payload)
 
+
+
+XTND_LIMIT = 0x40000
+
+
+class ExtendedDisc:
+    """A disc whose first (data) track is followed by `extra` appended sectors, as the
+    firmware presents it for a pack with an XTND section (SD images only). Appended
+    sectors read as zero-filled 2048-byte Mode 1 sectors until an FMAP run replaces
+    them; every other read goes to the wrapped disc unchanged."""
+
+    def __init__(self, disc, extra: int):
+        if not 0 < extra <= XTND_LIMIT:
+            raise ValueError('XTND sector count outside 1..%d' % XTND_LIMIT)
+        first = disc.tracks[0] if getattr(disc, 'tracks', None) else None
+        if first is not None and not first.is_data:
+            raise ValueError('XTND needs a data first track')
+        self._disc = disc
+        self.extra = extra
+        # Firmware: the FAD after the last stored sector of track 1.
+        self.extra_start = first.fad_end if first is not None else 150 + disc.sector_count
+
+    def __getattr__(self, name):
+        return getattr(self._disc, name)
+
+    def _appended(self, fad: int) -> bool:
+        return self.extra_start <= fad < self.extra_start + self.extra
+
+    def _source(self, fad: int) -> int:
+        # Later tracks move by `extra`, as the firmware shifts their FADs.
+        return fad - self.extra if fad >= self.extra_start + self.extra else fad
+
+    def contains(self, fad: int) -> bool:
+        if self._appended(fad):
+            return True
+        fad = self._source(fad)
+        return self._disc.contains(fad) if hasattr(self._disc, 'contains') else 150 <= fad < self.extra_start
+
+    def is_form1(self, fad: int) -> bool:
+        return True if self._appended(fad) else self._disc.is_form1(self._source(fad))
+
+    def read(self, fad: int) -> bytes:
+        return bytes(SECTOR_SIZE) if self._appended(fad) else self._disc.read(self._source(fad))
+
+    def file_bytes(self, fad: int, size: int) -> bytes:
+        out = bytearray()
+        while len(out) < size:
+            out += self.read(fad)
+            fad += 1
+        return bytes(out[:size])
+
+
+def xtnd_count(sections: dict[bytes, bytes], version: int) -> int:
+    """Appended sector count from an XTND section, or 0 without one."""
+    if b'XTND' not in sections:
+        return 0
+    payload = sections[b'XTND']
+    if version != 2 or len(payload) != 4:
+        raise ValueError('XTND needs a version 2 pack and a 4-byte count')
+    count = struct.unpack('<I', payload)[0]
+    if not 0 < count <= XTND_LIMIT:
+        raise ValueError('XTND sector count outside 1..%d' % XTND_LIMIT)
+    return count
+
+
+VARS_LIMIT = 16
+VARS_RECORD = 56
+NO_WORD = 0xffffffff
+
+
+def vars_payload(word_offset: int, records) -> bytes:
+    """VARS section: u32 variant word offset in BLOB data (0xffffffff none),
+    u32 count, then per variant a 32-byte MTCH and a 24-byte ENTR payload."""
+    records = list(records)
+    if not 1 <= len(records) <= VARS_LIMIT:
+        raise ValueError('VARS variant count outside 1..%d' % VARS_LIMIT)
+    out = struct.pack('<II', word_offset, len(records))
+    for mtch, entr in records:
+        if len(mtch) != 32 or len(entr) != 24:
+            raise ValueError('VARS record needs a 32-byte MTCH and a 24-byte ENTR')
+        out += mtch + entr
+    keys = [mtch[:20] for mtch, _ in records]
+    if len(set(keys)) != len(keys):
+        raise ValueError('VARS variants share a product, version and IP CRC')
+    return out
+
+
+def parse_vars(sections: dict[bytes, bytes]):
+    """(word offset, [(MTCH, ENTR), ...]) from a pack's VARS section, or None
+    without one. Checks the layout, that record 0 is the pack's own MTCH and
+    ENTR, and that the variant word is inside BLOB and still 0."""
+    if b'VARS' not in sections:
+        return None
+    payload = sections[b'VARS']
+    if len(payload) < 8:
+        raise ValueError('VARS layout mismatch')
+    word, count = struct.unpack_from('<II', payload)
+    if not 1 <= count <= VARS_LIMIT or len(payload) != 8 + count * VARS_RECORD:
+        raise ValueError('VARS layout mismatch')
+    records = [(payload[8 + i * VARS_RECORD:40 + i * VARS_RECORD],
+                payload[40 + i * VARS_RECORD:64 + i * VARS_RECORD]) for i in range(count)]
+    if records[0] != (sections.get(b'MTCH'), sections.get(b'ENTR')):
+        raise ValueError('VARS record 0 is not the pack\'s MTCH and ENTR')
+    if len({mtch[:20] for mtch, _ in records}) != count:
+        raise ValueError('VARS variants share a product, version and IP CRC')
+    if b'DISC' not in sections:
+        raise ValueError('VARS needs a DISC section (physical-disc packs only)')
+    if word != NO_WORD:
+        blob = sections.get(b'BLOB', b'')
+        if word + 4 > len(blob) - 8:
+            raise ValueError('VARS word offset outside BLOB')
+        if blob[8 + word:12 + word] != bytes(4):
+            raise ValueError('VARS variant word is not 0 in BLOB')
+    return word, records

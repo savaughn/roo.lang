@@ -1,0 +1,24 @@
+[
+  {
+    "member": 5,
+    "slot": 41,
+    "offset": 5248,
+    "source_sha256": "b34ab06a59baf2e53135ef55ec223e67abb1772228bab92018b75b620ad60b30",
+    "native_line_cells": [
+      13,
+      8
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Create save data.",
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "exact_record_traced_localized_replay_pending",
+    "evidence": "Original native initializer call at 0x06043f8e passed PARAMETA.DAT member 5 slot 41 at 0x2020d480.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  }
+]

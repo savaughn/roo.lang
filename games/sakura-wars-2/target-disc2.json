@@ -1,0 +1,13 @@
+{
+  "format": "roo-disc-target",
+  "version": 1,
+  "identity_hex": "47532d3931363920202056312e303034",
+  "ip_crc32": 1649161759,
+  "first_read": {
+    "name": "SAKURA.BIN",
+    "fad": 213,
+    "size": 549968,
+    "sha256": "d99677c92a7f757f7f07a8168ce18ca2e3512c7e5a633ddea52879fa81343b0f",
+    "load_address": 100683776
+  }
+}

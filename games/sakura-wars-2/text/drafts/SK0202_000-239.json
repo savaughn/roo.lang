@@ -1,0 +1,1445 @@
+{
+ "file": "SAKURA1/SK0202.BIN",
+ "rows": [
+  {
+   "id": "SK0202.BIN:0",
+   "text": "The new one... I wonder when they'll get here.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:1",
+   "text": "Iris, are you looking forward to it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:2",
+   "text": "Yeah! I'm happy to get more friends!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:3",
+   "text": "Hey, Big Brother, what kind of person do you think the new one will be?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:4",
+   "text": "I hope they're kind.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:5",
+   "text": "I hope they're strong.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:6",
+   "text": "...I hope they're a cute girl.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:7",
+   "text": "Yeah... I hope they're kind.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:8",
+   "text": "Yeah. I hope they get along with Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:9",
+   "text": "Don't worry. I'm sure you two will get along, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:10",
+   "text": "Posted to Flower Division to protect the capital. They must be strong.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:11",
+   "text": "Yeah, that's right!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:12",
+   "text": "Okay, Iris will work hard too, so she doesn't lose to the new one!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:13",
+   "text": "A new one, huh... I hope they're a cute girl.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:14",
+   "text": "Big Brother! You're not allowed to cheat on me!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:15",
+   "text": "Ugh... even you, Iris? Saying the same thing as Sakura.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:16",
+   "text": "Iris is Big Brother's sweetheart, so of course!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:17",
+   "text": "I don't know who's coming, but...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from the line sequence; no portrait match."
+  },
+  {
+   "id": "SK0202.BIN:18",
+   "text": "As fellow Flower Division members, I want us to share all kinds of joys.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:19",
+   "text": "Yeah! Just like you'd expect, Big Brother. So cool!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:20",
+   "text": "...Well, let's head back inside and keep preparing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:21",
+   "text": "Yeah. I hope the new one gets here soon!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:22",
+   "text": "...The new one still hasn't come, huh.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:23",
+   "text": "It's not even twelve yet. Come on, let's go back in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:24",
+   "text": "...Yeah.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:25",
+   "text": "Without a Flower Division show, nobody's here, huh.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:26",
+   "text": "Well, next month is the summer show. It'll be packed with customers again.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:27",
+   "text": "With nobody here, this place feels so empty and lonely.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:28",
+   "text": "Hey, Big Brother, let's go somewhere else!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:29",
+   "text": "Yeah, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:30",
+   "text": "Welcome, Ogami-san! What can I get for you?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:31",
+   "text": "Welcome, Ogami-san! ...Oh, Iris is with you too?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:32",
+   "text": "You see, Big Brother and I are getting ready for the welcome party!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:33",
+   "text": "Oh, I heard a new member is coming. Yuri told me.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:34",
+   "text": "Good luck with the preparations, Iris and Ogami-san!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:35",
+   "text": "Yeah. Iris will do her best!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:36",
+   "text": "...Oh, Iris. Let me tell you something good.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: speaker inferred as Tsubaki from the shop setting; the casual tone is unlike her other lines."
+  },
+  {
+   "id": "SK0202.BIN:37",
+   "text": "When Ogami-san came back to the Imperial Theater, his first photo was Iris's.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:38",
+   "text": "Huh! Big Brother, is that true?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:39",
+   "text": "Th-that's right, now that you mention it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:40",
+   "text": "...Thank you, Big Brother. Iris is... so happy!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:41",
+   "text": "If there were a photo of you, Iris would buy one too...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:42",
+   "text": "Hmm... I doubt my photo would sell, though?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:43",
+   "text": "Not at all. The Flower Division members would surely buy one.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:44",
+   "text": "That's right, Big Brother! Iris will save her allowance and buy a whole bunch!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:45",
+   "text": "Haha... thanks, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:46",
+   "text": "By the way, Ogami-san, did you need something?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:47",
+   "text": "Buy a photo.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:48",
+   "text": "Talk to Tsubaki.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:49",
+   "text": "Leave.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:50",
+   "text": "Then I suppose I'll take a photo?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:51",
+   "text": "Sorry, Ogami-san. We can only sell the photos one at a time.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:52",
+   "text": "There are other customers too, so please be patient.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:53",
+   "text": "A photo, then? Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:54",
+   "text": "That's Sakura's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:55",
+   "text": "Let's see... Sakura's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:56",
+   "text": "That'll be 50 sen. Thank you for your purchase!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:57",
+   "text": "That's Sumire's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:58",
+   "text": "Let's see... Sumire's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:59",
+   "text": "That'll be 50 sen. Thank you for your purchase!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:60",
+   "text": "That's Maria's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:61",
+   "text": "Let's see... Maria's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:62",
+   "text": "That'll be 50 sen. Thank you for your purchase!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:63",
+   "text": "That's Kanna's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:64",
+   "text": "Let's see... Kanna's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:65",
+   "text": "That'll be 50 sen. Thank you for your purchase!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:66",
+   "text": "That's Iris's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:67",
+   "text": "Big Brother... you'll buy Iris's photo?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:68",
+   "text": "Then I'll take Iris's photo.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:69",
+   "text": "Really? Yay, yay!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:70",
+   "text": "What a cute photo. I'll treasure it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:71",
+   "text": "Thanks, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:72",
+   "text": "If there were a photo of you, Iris would buy one too...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:73",
+   "text": "Hmm... I doubt my photo would sell, though?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:74",
+   "text": "Not at all. The Flower Division members would surely buy one.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:75",
+   "text": "That's right, Big Brother! Iris will save her allowance and buy a whole bunch!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:76",
+   "text": "Thanks, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:77",
+   "text": "...Tsubaki, here's the money for the photo. 50 sen is right, isn't it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:78",
+   "text": "Yes. Thank you for your purchase!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:79",
+   "text": "That's Kohran's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:80",
+   "text": "Let's see... Kohran's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:81",
+   "text": "That'll be 50 sen. Thank you for your purchase!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:82",
+   "text": "That's Orihime's photo.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:83",
+   "text": "Orihime's photo is finally on sale! Get yours soon!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:84",
+   "text": "Let's see... Orihime's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:85",
+   "text": "That'll be 50 sen. Thank you for your purchase!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:86",
+   "text": "Oh, you're not buying a photo after all?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:87",
+   "text": "Oh, Tsubaki. The new member's welcome party is at twelve, backstage.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:88",
+   "text": "You should come too, Tsubaki.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:89",
+   "text": "Yes, understood! The dressing room at twelve, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:90",
+   "text": "Once it's twelve, the kiosk will be on lunch break too, so I'll drop by!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:91",
+   "text": "When a new member arrives, I get busy too.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:92",
+   "text": "There are new photos and pamphlets to prepare, you see.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:93",
+   "text": "I see, new photos...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:94",
+   "text": "I think they'll be ready next month, so look forward to them!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:95",
+   "text": "I wonder what time the new member will be arriving?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:96",
+   "text": "Well, I'm off. Good luck with your work.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:97",
+   "text": "Thanks for stopping by! Good luck with the welcome party prep!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:98",
+   "text": "Thank you! Good luck with the welcome party prep!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:99",
+   "text": "Oh, Tsubaki. The new member's welcome party is at twelve, backstage.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:100",
+   "text": "You should come too, Tsubaki.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:101",
+   "text": "Yes, understood! The dressing room at twelve, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:102",
+   "text": "Once it's twelve, the kiosk will be on lunch break too, so I'll drop by!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:103",
+   "text": "Big Brother, are you hungry?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:104",
+   "text": "There'll be food at the welcome party, so I have to hold on.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:105",
+   "text": "Haha, that's right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:106",
+   "text": "Okay, let's get going. We're still in the middle of preparing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:107",
+   "text": "Nobody's here... shall we try somewhere else?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:108",
+   "text": "Still... I wonder who that customer was.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:109",
+   "text": "Honestly, Big Brother! You go all googly-eyed whenever you see a pretty lady.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:110",
+   "text": "I-I wasn't going googly-eyed, though...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:111",
+   "text": "If she was a customer, I can't be rude to her, can I?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:112",
+   "text": "That's true, but...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:113",
+   "text": "...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:114",
+   "text": "Big Brother... do you like older women?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:115",
+   "text": "I like older women.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:116",
+   "text": "I like younger girls, I suppose.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:117",
+   "text": "I like older women.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:118",
+   "text": "I like younger girls, I suppose.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:119",
+   "text": "I don't care about age.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:120",
+   "text": "I like older women. I kind of want to be spoiled.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:121",
+   "text": "So I was right. Big Brother likes older women, doesn't he?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:122",
+   "text": "N-no, Iris. I didn't mean anything by it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:123",
+   "text": "But in ten more years, Iris will be a grown-up too!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:124",
+   "text": "So, Big Brother... you can't cheat on me!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:125",
+   "text": "Haha... okay, Iris, I get it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:126",
+   "text": "Me? I prefer younger girls.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:127",
+   "text": "Really? I'm so glad!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:128",
+   "text": "Iris loves you too, Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:129",
+   "text": "Me? I don't care about age.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:130",
+   "text": "...Right, huh. As long as there's love, age gaps don't matter, right?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: the Japanese is アイ, which may be a short form of Iris's name; rendered as love."
+  },
+  {
+   "id": "SK0202.BIN:131",
+   "text": "You're right. But... where did you learn words like that?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:132",
+   "text": "Hehe, it's a secret.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:133",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:134",
+   "text": "...What's wrong? Did Iris ask something weird?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:135",
+   "text": "No, it's nothing. I was just lost in thought.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:136",
+   "text": "Oh, good. Iris was worried.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:137",
+   "text": "Come on, Big Brother. Let's find the plates and go back to the dressing room.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:138",
+   "text": "...Right. Plates, plates...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:139",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from the surrounding lines; no portrait match."
+  },
+  {
+   "id": "SK0202.BIN:140",
+   "text": "...Got it. Iris, I found them!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:141",
+   "text": "Yay! Okay, Big Brother, let's go back to the dressing room!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:142",
+   "text": "Right. Once we take these to the dressing room, we're done preparing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:143",
+   "text": "Big Brother. No sneaking bites, okay?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:144",
+   "text": "There'll be all kinds of good food at the welcome party, so let's hold off.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:145",
+   "text": "...Right. I'll hold off, then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:146",
+   "text": "Hey there, handsome... over here...",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:147",
+   "text": "Excuse me... do you have a moment?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:148",
+   "text": "Y-yes. What can I do for you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:149",
+   "text": "Is this the Grand Imperial Theater?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:150",
+   "text": "Yes, it is...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:151",
+   "text": "Thank you so much... this is a little token of my thanks.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:152",
+   "text": "...Mwah!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:153",
+   "text": "Whoa!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:154",
+   "text": "Hey!?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:155",
+   "text": "Oh my, you're blushing... what a cute man. I've taken a liking to you.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:156",
+   "text": "Hey, do you have some free time? Shall we go somewhere nicer than this?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:157",
+   "text": "I'm on duty!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:158",
+   "text": "I'd rather get to know you.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:159",
+   "text": "Yes, let's go!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:160",
+   "text": "I'm on duty!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:161",
+   "text": "I'd rather get to know you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:162",
+   "text": "I'm on duty! I can't leave without permission!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:163",
+   "text": "Besides, we only just met.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:164",
+   "text": "Big Brother, you're so cool!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:165",
+   "text": "Oh, so stiff... but I like you even more now.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:166",
+   "text": "Uh... what?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:167",
+   "text": "I'd rather get to know you...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:168",
+   "text": "Ugh! What are you saying, Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:169",
+   "text": "Me? Hehe... fine, I'll tell you all about me later.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:170",
+   "text": "So for now, let's go somewhere nice together.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:171",
+   "text": "W-well, but...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:172",
+   "text": "No way! Big Brother's staying with Iris!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:173",
+   "text": "Oh my, I'm sorry. I'd completely forgotten about you.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:174",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:175",
+   "text": "Ugh, Big Brother! Say something!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:176",
+   "text": "Sorry. It was so sudden, I... I don't know what to say...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:177",
+   "text": "Hehe... so innocent. How cute.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:178",
+   "text": "Yes, let's go! I'll follow a beautiful lady like you anywhere!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:179",
+   "text": "Hey, Big Brother! We're in the middle of getting ready for the welcome party!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:180",
+   "text": "Oh my... I've upset your cute girlfriend.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:181",
+   "text": "What a pity. Let's do this another time.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:182",
+   "text": "Big Sister, who are you? Don't bother Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:183",
+   "text": "Sorry, little girl. It was just a joke.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:184",
+   "text": "Well then, young man. We'll meet again.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: visitor speaker inferred as Orihime from her flirtatious speech; not confirmed."
+  },
+  {
+   "id": "SK0202.BIN:185",
+   "text": "What was that lady?! Big Brother is Iris's sweetheart!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:186",
+   "text": "Hmm... who on earth was she, really?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:187",
+   "text": "That woman from before... did she already leave?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred; this line could also be Iris's."
+  },
+  {
+   "id": "SK0202.BIN:188",
+   "text": "Honestly, Big Brother. What do you see in a woman like that?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:189",
+   "text": "N-no, Iris. Look, I figured she had some business with us.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:190",
+   "text": "Come to think of it... what was she doing around here?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:191",
+   "text": "Hey, that woman from before... what do you think she wanted?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:192",
+   "text": "Was she a new recruit?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:193",
+   "text": "Was she a customer?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:194",
+   "text": "Was she a thief?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:195",
+   "text": "Was she a new recruit?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:196",
+   "text": "Was she a customer?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:197",
+   "text": "Was she a thief?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:198",
+   "text": "Was she a new recruit?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:199",
+   "text": "Was she a customer?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:200",
+   "text": "She was quite the beauty, though.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:201",
+   "text": "Maybe... that woman was the new recruit?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:202",
+   "text": "Huh? Is that really true?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:203",
+   "text": "Well, it's only my guess. But it's not impossible, is it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:204",
+   "text": "Hmm... Iris is starting to think so too.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:205",
+   "text": "Maybe... she was a customer?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:206",
+   "text": "...Iris thinks so too.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:207",
+   "text": "There's no show right now, so she must have come to buy photos or something.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:208",
+   "text": "Maybe... she was a thief?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:209",
+   "text": "Huh?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:210",
+   "text": "B-Big Brother... what if she really was a thief?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:211",
+   "text": "Well, no thief would sneak in so boldly in broad daylight.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:212",
+   "text": "R-right! Phew, Iris was so nervous.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:213",
+   "text": "Still... she was a beauty.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:214",
+   "text": "...Big Brother. You're Iris's sweetheart, right?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:215",
+   "text": "You're not allowed to cheat!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:216",
+   "text": "Oh... sorry. Maybe I was joking around too much.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:217",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:218",
+   "text": "What's wrong, Big Brother? You suddenly went quiet.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:219",
+   "text": "Oh, sorry. I was wondering who that woman was.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:220",
+   "text": "Well, there's no point dwelling on it. Let's go somewhere else.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:221",
+   "text": "Yeah. Let's go, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:222",
+   "text": "That woman from before... she's not here, huh...",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred; this line could also be Ogami's."
+  },
+  {
+   "id": "SK0202.BIN:223",
+   "text": "Big Brother, why are you spacing out? Hurry up and let's go!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:224",
+   "text": "Oh, sorry, sorry. I got sidetracked, didn't I?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:225",
+   "text": "Hey there, Yuri and Kasumi.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:226",
+   "text": "Oh, Ogami-san! Have you heard yet?",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: speaker inferred as Yuri from the gossip tone; Kasumi is also possible."
+  },
+  {
+   "id": "SK0202.BIN:227",
+   "text": "Yeah, I've heard about it.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:228",
+   "text": "...Heard what?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0202.BIN:229",
+   "text": "Oh, the new recruit? I heard from the Manager a little while ago.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:230",
+   "text": "Huh? You already know?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:231",
+   "text": "Aww, and it was my big scoop... no fun at all.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:232",
+   "text": "Hehe! Big Brother wins!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:233",
+   "text": "...Heard what?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:234",
+   "text": "Hehe... well, here's the thing...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:235",
+   "text": "Guess what! A new member is joining Flower Division!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:236",
+   "text": "Oh, that. We're just getting ready for the welcome party now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:237",
+   "text": "Well, well. You knew before Yuri did, huh...",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede from the gentle, teasing tone; the portrait code does not confirm it."
+  },
+  {
+   "id": "SK0202.BIN:238",
+   "text": "Ogami-san, you already knew? I thought I was the only one who knew.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0202.BIN:239",
+   "text": "Heh, Big Brother wins.",
+   "speaker": "Iris",
+   "note": ""
+  }
+ ]
+}

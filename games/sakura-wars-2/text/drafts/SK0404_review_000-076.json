@@ -1,0 +1,61 @@
+{
+ "file": "SAKURA1/SK0404.BIN",
+ "rows": [
+  {
+   "id": "SK0404.BIN:4",
+   "text": "Indeed. That old geezer is me, Navy Minister Yamaguchi Kazutoyo.",
+   "speaker": "Yamaguchi",
+   "note": "UNCERTAIN: romanization of 山口和豊 (Kazutoyo) is from the kanji; reading unconfirmed.",
+   "reason": "meaning: 海軍大臣 is Navy Minister, not admiral; gruff voice"
+  },
+  {
+   "id": "SK0404.BIN:5",
+   "text": "Minister Yamaguchi... I didn't recognize you at the restaurant. Forgive me...!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: 大臣 title, 気づかず and 大変なご無礼 were muddled"
+  },
+  {
+   "id": "SK0404.BIN:8",
+   "text": "Bet you never guessed the restaurant drunk was the Navy Minister, eh?",
+   "speaker": "Yamaguchi",
+   "note": "",
+   "reason": "term: 海軍大臣 = Navy Minister; voice"
+  },
+  {
+   "id": "SK0404.BIN:13",
+   "text": "I'd rather the military not move openly...",
+   "speaker": "Yamaguchi",
+   "note": "",
+   "reason": "meaning: 軍部 is the military, not specifically the Army"
+  },
+  {
+   "id": "SK0404.BIN:15",
+   "text": "I'm a fan of the Troupe, you see. I'm dying to see the Flower Division's plays.",
+   "speaker": "Yamaguchi",
+   "note": "",
+   "reason": "voice/wording: 芝居 is plays; gruff tone"
+  },
+  {
+   "id": "SK0404.BIN:17",
+   "text": "Th-that means... could it be...?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker taken from portrait code 7 (Orihime); content is neutral and the code is not fully reliable.",
+   "reason": "speaker: generic label replaced"
+  },
+  {
+   "id": "SK0404.BIN:18",
+   "text": "So we can finally climb outta this poverty, huh?",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "voice: rougher Kanna tone, wording"
+  },
+  {
+   "id": "SK0404.BIN:21",
+   "text": "Hahaha! Hearing that pleases an old man like me, too. ...Keep at it, young man!",
+   "speaker": "Yamaguchi",
+   "note": "",
+   "reason": "voice: ワシ/のう old-man tone"
+  }
+ ]
+}

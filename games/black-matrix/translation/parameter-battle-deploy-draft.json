@@ -1,0 +1,123 @@
+[
+  {
+    "member": 5,
+    "offset": 2304,
+    "source_sha256": "19271275c59234597218963a911ec367fa29f3f3fabede09b0d3688a5d2a38fd",
+    "english_lines": [
+      "No item held."
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 2432,
+    "source_sha256": "fed9bda1769609e4e0bfa16a702953206df427d80105e06672b627f3811d2c5c",
+    "english_lines": [
+      "Cannot equip!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 2560,
+    "source_sha256": "569b614fd37206e46d0c39fed87c928c2cc0d659f703250ef07c35a3b143898a",
+    "english_lines": [
+      "Choose unit to deploy.",
+      null
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 2688,
+    "source_sha256": "eaaf1dd2427ae532bcdc76d058c3ffd42f6229011bba7e5be42ae311dd3d6de4",
+    "english_lines": [
+      "Press Start to deploy."
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 2816,
+    "source_sha256": "ebff6c7c295a719419edb853dfa8ca02c7d85441a594101a7214c99279362c74",
+    "english_lines": [
+      "Distribute BLOOD."
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 3072,
+    "source_sha256": "48c4bc6dfae1218b38f1be4d6e3a3cfb5d75bbb1e67f298e88a0baea597da835",
+    "english_lines": [
+      "BLOOD assigned to unit.",
+      ""
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 3200,
+    "source_sha256": "807d4eaa39f3d7a496f47b07748dbd107aa6554c0f3b46db76fdc78d1c3d2936",
+    "english_lines": [
+      "Assign EXP for level up.",
+      "Choose unit to level up.",
+      ""
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 3328,
+    "source_sha256": "174986f714499fcd21e5f65157e7d59a49596f031f91b4378876040ca81ee798",
+    "english_lines": [
+      "Level up this unit? ",
+      null,
+      "Level up?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 3712,
+    "source_sha256": "c15df0fc4410a32cd7c4994d498efc4c229afa7c34d3a76485ad403dbae8247c",
+    "english_lines": [
+      "Weapon can awaken.",
+      "Spend BLOOD on weapon.",
+      "Press to use."
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 3840,
+    "source_sha256": "9109e12ceb83f3205596bca4afa2e0680e286c92e40f51129dc51c51e120d791",
+    "english_lines": [
+      null,
+      null,
+      "Confirm?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  },
+  {
+    "member": 5,
+    "offset": 3968,
+    "source_sha256": "cee596b60c21a00c154b4c255b76000fd44128a4699c9839de717ea611194d07",
+    "english_lines": [
+      null,
+      "Confirm?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Provisional text draft; parameter and battle deployment context not runtime-verified."
+  }
+]

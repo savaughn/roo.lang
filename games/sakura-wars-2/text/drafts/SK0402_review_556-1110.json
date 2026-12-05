@@ -1,0 +1,173 @@
+{
+ "file": "SAKURA1/SK0402.BIN",
+ "rows": [
+  {
+   "id": "SK0402.BIN:570",
+   "text": "Hey, Kanna. As promised, I came for that meal.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:618",
+   "text": "Hang in there... Ogami... just... one more push...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: self-encouragement by Ogami (same portrait code 391 as his neighbouring rows); could conceivably be Kanna.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0402.BIN:635",
+   "text": "Heh heh... But I win this one.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:647",
+   "text": "Hmm... Eat good food and enjoy it. That's the secret, I guess?",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0402.BIN:648",
+   "text": "Ugh... That's no secret at all.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:658",
+   "text": "It's between runs, so there are no guests...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:668",
+   "text": "The summer run of King Lear was so packed, people had to stand.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:675",
+   "text": "Sorting costumes is hard work. They need airing or moths get in...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0402.BIN:702",
+   "text": "Leave her alone.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0402.BIN:730",
+   "text": "It's Japanese, but I got stuck, so I came to look it up in the dictionary.",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:774",
+   "text": "Kyahaha! They look like little monkeys!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0402.BIN:783",
+   "text": "Oh, I get it! Futari sankyaku means pull carrots with two people!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:832",
+   "text": "Hahaha, napping? That study session must have worn her out.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:955",
+   "text": "It's quite different from my sister Ayame's room, isn't it?",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:973",
+   "text": "Because I was assigned. Before I knew it, I'd suddenly been posted here.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:985",
+   "text": "...Just as Ayame said, I do have a few things left to teach you.",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0402.BIN:986",
+   "text": "And just as Ayame reported, you're a bit of a smooth talker, too.",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "consistency"
+  },
+  {
+   "id": "SK0402.BIN:1001",
+   "text": "Make a call.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0402.BIN:1002",
+   "text": "Maybe later.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0402.BIN:1006",
+   "text": "'s place, maybe? Hmm... I'll try somewhere else.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: row starts mid-sentence because a runtime-inserted name (probably the dog's) precedes it; English written as the text after the name; the referent is a guess.",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0402.BIN:1021",
+   "text": "...Doesn't look like Reni is in.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0402.BIN:1080",
+   "text": "Well, I have sword practice, so I'll be going now.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0402.BIN:1102",
+   "text": "'s rescue left my leg sore, but the pain has eased a little.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: row starts with a runtime-inserted name (probably the dog Ogami rescued in the rain); English is the text after the name.",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0402.BIN:1106",
+   "text": "...Before I knew it, fifteen minutes had passed.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  }
+ ]
+}

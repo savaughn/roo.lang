@@ -1,0 +1,61 @@
+{
+ "file": "SAKURA1/SK0401.BIN",
+ "rows": [
+  {
+   "id": "SK0401.BIN:28",
+   "text": "Dive out and save it!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0401.BIN:31",
+   "text": "W-what do we do, Sakura!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0401.BIN:58",
+   "text": "I won't give my name to the likes of you!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0401.BIN:120",
+   "text": "I'm sorry, Director. It's all because we fell short...",
+   "speaker": "Kayama",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0401.BIN:125",
+   "text": "Understood. I'll return to my duties. Excuse me.",
+   "speaker": "Kayama",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0401.BIN:126",
+   "text": "Damn it... and I was right there...",
+   "speaker": "Kayama",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0401.BIN:148",
+   "text": "Haha, you hopeless guy! You're shaming the name of a naval ensign, Ogami!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: glyph bitmap verified as 元 (former), but Ogami is still an active ensign, so what 元 means here is unclear; text omits \"former\". Audio or the running game would settle it",
+   "reason": "unresolvable: glyph verified, meaning of 元 unclear"
+  },
+  {
+   "id": "SK0401.BIN:237",
+   "text": "You've been waiting here all this time to see Ogami-san, haven't you?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (no Kansai drawl, third-person Ogami-san, dog scene)"
+  }
+ ]
+}

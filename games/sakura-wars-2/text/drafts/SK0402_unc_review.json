@@ -1,0 +1,159 @@
+{
+ "file": "SAKURA1/SK0402.BIN",
+ "rows": [
+  {
+   "id": "SK0402.BIN:231",
+   "text": "Why don't you play with Shiro?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:232",
+   "text": "Why don't you play with Hanamaru?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:233",
+   "text": "Why don't you play with Dai?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:234",
+   "text": "Why don't you play with Torte?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:235",
+   "text": "Why don't you play with Ron?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:236",
+   "text": "Why don't you play with Altair?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:237",
+   "text": "Why don't you play with Hund?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:287",
+   "text": "Right, let's do it!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:288",
+   "text": "Can't be bothered. I'll pass.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:310",
+   "text": "Can't be bothered. I'll pass.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:372",
+   "text": "Buy a photo.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:373",
+   "text": "Talk to Tsubaki.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:374",
+   "text": "Leave.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:618",
+   "text": "Hang in there... Ogami... just... one more push...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami self-encouragement; neighbours 619-621 same pose code 391 and he is eating"
+  },
+  {
+   "id": "SK0402.BIN:836",
+   "text": "Snore... snore...",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "speaker: same snore as row 831 behind the same nameplate door (Iris napping); text made identical to 831"
+  },
+  {
+   "id": "SK0402.BIN:1006",
+   "text": "'s place, maybe? Hmm... I'll try somewhere else.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: only runtime name slot in this bank is the dog (227, 241, 1102, 1116, 1480-85); wording works for any name"
+  },
+  {
+   "id": "SK0402.BIN:1102",
+   "text": "'s rescue left my leg sore, but the pain has eased a little.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: the name is the dog (SK0402:1315 and SK0401:111 give the rescue)"
+  },
+  {
+   "id": "SK0402.BIN:1116",
+   "text": "'s rescue left my leg sore, but the pain has eased a little.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: the name is the dog (SK0402:1315 and SK0401:111 give the rescue)"
+  },
+  {
+   "id": "SK0402.BIN:1272",
+   "text": "I see. Then I'll be glad about it.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "confirmed: Reni answers her own question in 1269-1270"
+  },
+  {
+   "id": "SK0402.BIN:1484",
+   "text": "Good to hear. You two, play with",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:1485",
+   "text": "sometimes too, okay?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK0402.BIN:1647",
+   "text": "But the Kouma War ten years ago completely tore the two of them apart...",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "confirmed: glyph 0033 is the れ cell (415 uses); game text itself reads だれど (source typo for だけど); meaning \"But\" unaffected"
+  }
+ ]
+}

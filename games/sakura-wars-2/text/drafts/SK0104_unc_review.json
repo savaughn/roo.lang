@@ -1,0 +1,26 @@
+{
+ "file": "SAKURA1/SK0104.BIN",
+ "rows": [
+  {
+   "id": "SK0104.BIN:46",
+   "text": "It's okay! Iris loves Big Brother so, so much!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0104.BIN:56",
+   "text": "Ahahahahahaha...",
+   "speaker": "Everyone",
+   "note": "",
+   "reason": "speaker: voice id 19 is a shared group laugh/cheer/toast clip, not Sakura alone"
+  },
+  {
+   "id": "SK0104.BIN:100",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation glyph table (identical in all banks), not dialogue; placeholder unified to ...!?"
+  }
+ ]
+}

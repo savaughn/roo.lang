@@ -1,0 +1,232 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Stock Japanese checkpoints. Continued the member 10 interrogation, then pressed B at the chapter save prompt.",
+  "timing": {
+    "town_exit": "member10-town-exit-trace.json",
+    "continue_interrogation": "A every 3 seconds from 1221 through 1377.",
+    "save_cancel": "1382:b:0.25",
+    "advance": "A every 3 seconds from 1385 through 1439."
+  },
+  "save_confirmation": {
+    "file": "PARAMETA.DAT",
+    "member": 5,
+    "slot": 41,
+    "offset": 5248,
+    "pointer": "0x2020d480",
+    "count": 22,
+    "source_sha256": "b34ab06a59baf2e53135ef55ec223e67abb1772228bab92018b75b620ad60b30",
+    "observed_caller_return": "0x06043f92"
+  },
+  "calls": [
+    {
+      "trace": 28,
+      "offset": 2660,
+      "style": 1,
+      "count": 42,
+      "members": [
+        10
+      ],
+      "source_sha256": "08f233ccc73be4716c5190e5f2dd56179998625add4e8de1c8bf0eded632217e"
+    },
+    {
+      "trace": 29,
+      "offset": 2760,
+      "style": 1,
+      "count": 52,
+      "members": [
+        10
+      ],
+      "source_sha256": "92c06c59748f6b09d814a0297e0cb8af7c9e99a6a57367b8603fa1ccf92eae8c"
+    },
+    {
+      "trace": 30,
+      "offset": 2880,
+      "style": 1,
+      "count": 49,
+      "members": [
+        10
+      ],
+      "source_sha256": "4f02864e311fde328550adc2efd1b8a9ee0d90337f95bc94c6e21b40eaad709a"
+    },
+    {
+      "trace": 31,
+      "offset": 2994,
+      "style": 1,
+      "count": 33,
+      "members": [
+        10
+      ],
+      "source_sha256": "0cda3f70cecae5d4e74975a0072d6b22190fa53a28374332e5eb46c8894bb094"
+    },
+    {
+      "trace": 32,
+      "offset": 3080,
+      "style": 1,
+      "count": 10,
+      "members": [
+        10
+      ],
+      "source_sha256": "78528be290a63c468b89c9cff3cd9c1d75b9b4ac38e882863f2833523cba9a52"
+    },
+    {
+      "trace": 33,
+      "offset": 3116,
+      "style": 1,
+      "count": 11,
+      "members": [
+        10
+      ],
+      "source_sha256": "3ff1c259633175e6da4c912c5a9dfb80d68dccbb209ba6c3440b24a2c0f78872"
+    },
+    {
+      "trace": 34,
+      "offset": 3154,
+      "style": 1,
+      "count": 8,
+      "members": [
+        10
+      ],
+      "source_sha256": "2eee1d630391e585f40b8c2d22d9529be135d804e0d3b7f8856273d360facd75"
+    },
+    {
+      "trace": 35,
+      "offset": 3186,
+      "style": 1,
+      "count": 18,
+      "members": [
+        10
+      ],
+      "source_sha256": "f8f99acc0ee4ff4871cb9fa95d02ac5359df5d1e1d7c5f7a90cd7f75f7f1d242"
+    },
+    {
+      "trace": 36,
+      "offset": 218,
+      "style": 0,
+      "count": 13,
+      "members": [
+        108
+      ],
+      "source_sha256": "2f3d7a527b81ff58a2b0019f8a0851633db1294424541d86975f22c3eb331a56"
+    },
+    {
+      "trace": 37,
+      "offset": 302,
+      "style": 0,
+      "count": 17,
+      "members": [
+        113
+      ],
+      "source_sha256": "643a8af65a18042499bedf3be19a6df00e1a0e4170782cc1401ded1144bc309b"
+    },
+    {
+      "trace": 38,
+      "offset": 352,
+      "style": 0,
+      "count": 22,
+      "members": [
+        113
+      ],
+      "source_sha256": "739d66941d9cf1d078e5f5a634052d261f9a87b90e9c55014267051afe3e91c8"
+    },
+    {
+      "trace": 39,
+      "offset": 412,
+      "style": 0,
+      "count": 16,
+      "members": [
+        113
+      ],
+      "source_sha256": "00f1b4ba74890bcdebe99c4d6f1bd612129b1ea5d0dd96eab969d4b67d42b072"
+    },
+    {
+      "trace": 40,
+      "offset": 460,
+      "style": 0,
+      "count": 32,
+      "members": [
+        113
+      ],
+      "source_sha256": "9ea9b092488fb339ec7e555a31fa7c623e8ab9c25525dc0cb0bc6ebf64de4074"
+    },
+    {
+      "trace": 41,
+      "offset": 540,
+      "style": 0,
+      "count": 8,
+      "members": [
+        113
+      ],
+      "source_sha256": "5b6c5bf036742441ac92c84c935d7a8efadc533d061ec1aeb4f90fc51c51b403"
+    },
+    {
+      "trace": 42,
+      "offset": 572,
+      "style": 0,
+      "count": 19,
+      "members": [
+        113
+      ],
+      "source_sha256": "380ac39baad558e520bd235ef278b3a4935caac4451407c735e98f3337c8b075"
+    },
+    {
+      "trace": 43,
+      "offset": 626,
+      "style": 0,
+      "count": 15,
+      "members": [
+        113
+      ],
+      "source_sha256": "33128a6d1c7243965fb26042a7363f6af2e00ae6ec846c5a6908222c7787b6ec"
+    },
+    {
+      "trace": 44,
+      "offset": 672,
+      "style": 0,
+      "count": 14,
+      "members": [
+        113
+      ],
+      "source_sha256": "cd521cb52cd48a9c208b9cfde78a1e4bfa9fb9d223677ca437b2460c9e7ccccc"
+    },
+    {
+      "trace": 45,
+      "offset": 716,
+      "style": 0,
+      "count": 26,
+      "members": [
+        113
+      ],
+      "source_sha256": "a9c3af55edc8a05ed5be5396a657ecdbed7d0c6c6a74e795aa15b4d37ae4280c"
+    },
+    {
+      "trace": 46,
+      "offset": 784,
+      "style": 0,
+      "count": 8,
+      "members": [
+        113
+      ],
+      "source_sha256": "3b7cf7e6288b8e58e0106ee194edcefe7967a59ed802c5ea535f8fb9d028d544"
+    },
+    {
+      "trace": 47,
+      "offset": 816,
+      "style": 0,
+      "count": 17,
+      "members": [
+        113
+      ],
+      "source_sha256": "b7dcca2c6db19532d0f6816d19dd83ed433385d7344dab85cf3f1848e7aea8cf"
+    },
+    {
+      "trace": 48,
+      "offset": 866,
+      "style": 0,
+      "count": 27,
+      "members": [
+        113
+      ],
+      "source_sha256": "a3c8e0ab3eaa185c2abf3928ceca32ac116e410f3303da65abc9fff67356371d"
+    }
+  ]
+}

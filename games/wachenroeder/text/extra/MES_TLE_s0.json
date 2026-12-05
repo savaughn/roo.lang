@@ -1,0 +1,4409 @@
+{
+ "file": "MES_TLE.PS",
+ "section": 0,
+ "format": "message",
+ "files": [
+  {
+   "file": "MES_TLE.PS",
+   "section": 0
+  }
+ ],
+ "original_length": 4418,
+ "header_len": 52,
+ "slots": [
+  {
+   "index": 0,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 1,
+   "jp": "",
+   "en": ""
+  }
+ ],
+ "en_ref_status": "aligned",
+ "en_ref_source": {
+  "file": "MES_TLE.PS",
+  "section": 0
+ },
+ "en_ref_variants": 1,
+ "en_ref_identical_to_jp": false,
+ "en_ref_slots": [
+  "Kane:",
+  "Master:"
+ ],
+ "records": [
+  {
+   "index": 0,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0020",
+    "0020",
+    "0131",
+    "0122",
+    "016f",
+    "0145",
+    "0020",
+    "0020",
+    "0020",
+    "015c",
+    "003b",
+    "014f",
+    "003b",
+    "031f",
+    "06d4",
+    "0020",
+    "0020",
+    "008f",
+    "0099",
+    "014c",
+    "0144",
+    "0167",
+    "0020",
+    "00ab",
+    "00a4",
+    "009e",
+    "0098",
+    "009a",
+    "031f",
+    "06d4",
+    "0002"
+   ],
+   "en_ref": "Sound Watch movie 3D Battle Watch VOICE",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 1,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0020",
+    "0020",
+    "0131",
+    "0122",
+    "016f",
+    "0145",
+    "0020",
+    "0020",
+    "0020",
+    "0020",
+    "0135",
+    "0142",
+    "0168",
+    "0126",
+    "0020",
+    "0020",
+    "0020",
+    "0020",
+    "015e",
+    "014a",
+    "0165",
+    "0167",
+    "0020",
+    "0020",
+    "0002"
+   ],
+   "en_ref": "Sound Stereo Monaural",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 2,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0020",
+    "008f",
+    "0099",
+    "014c",
+    "0144",
+    "0167",
+    "0020",
+    "0020",
+    "0020",
+    "00a4",
+    "009b",
+    "009b",
+    "0020",
+    "0020",
+    "0020",
+    "0020",
+    "0020",
+    "00a4",
+    "00a3",
+    "0020",
+    "0020",
+    "0020",
+    "0002"
+   ],
+   "en_ref": "3D Battle OFF ON",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 3,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": " | ",
+   "tokens": [
+    "0000",
+    "0000",
+    "0002"
+   ],
+   "en_ref": " | ",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 4,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "00a8",
+    "009a",
+    "06b9",
+    "0396",
+    "0002"
+   ],
+   "en_ref": "SE Erase",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 5,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0127",
+    "003b",
+    "0139",
+    "0167",
+    "01ae",
+    "0996",
+    "0002"
+   ],
+   "en_ref": "Cursor movement",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 6,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0127",
+    "003b",
+    "0139",
+    "0167",
+    "044c",
+    "0914",
+    "0002"
+   ],
+   "en_ref": "Decide Cursor",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 7,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0129",
+    "015f",
+    "016f",
+    "0137",
+    "0167",
+    "0002"
+   ],
+   "en_ref": "Cancel",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 8,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0124",
+    "0165",
+    "003b",
+    "0002"
+   ],
+   "en_ref": "Error",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 9,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0137",
+    "003b",
+    "0152",
+    "00a4",
+    "00a0",
+    "0002"
+   ],
+   "en_ref": "Save OK",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 10,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0122",
+    "0120",
+    "016f",
+    "0145",
+    "0122",
+    "0297",
+    "0002"
+   ],
+   "en_ref": "Window open",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 11,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0122",
+    "0120",
+    "016f",
+    "0145",
+    "0122",
+    "0b22",
+    "0002"
+   ],
+   "en_ref": "Window Closed",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 12,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06ee",
+    "034c",
+    "0249",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "VaporSound1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 13,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06ee",
+    "034c",
+    "0249",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Vapor sound 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 14,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0349",
+    "028f",
+    "0249",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Machine Sound1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 15,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0349",
+    "028f",
+    "0249",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Machine Sound 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 16,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0349",
+    "028f",
+    "0249",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "Machine Sound 3",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 17,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04fd",
+    "093c",
+    "00f7",
+    "0145",
+    "011e",
+    "0002"
+   ],
+   "en_ref": "Steel door",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 18,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "094d",
+    "05ae",
+    "0249",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Electronic Tone 1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 19,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "094d",
+    "05ae",
+    "0249",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Electronic Sound 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 20,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "014a",
+    "0120",
+    "0136",
+    "0002"
+   ],
+   "en_ref": "Noise",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 21,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0151",
+    "011f",
+    "0167",
+    "015c",
+    "00f7",
+    "0281",
+    "0946",
+    "0249",
+    "00a1",
+    "0002"
+   ],
+   "en_ref": "Film Rotation L",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 22,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "011e",
+    "0120",
+    "0145",
+    "0166",
+    "016f",
+    "012c",
+    "090d",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Low idling sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 23,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "011e",
+    "0120",
+    "0145",
+    "0166",
+    "016f",
+    "012c",
+    "08b2",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Mid idling sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 24,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "011e",
+    "0120",
+    "0145",
+    "0166",
+    "016f",
+    "012c",
+    "0502",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "High idling sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 25,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "065d",
+    "090d",
+    "0249",
+    "0020",
+    "00a1",
+    "00a4",
+    "00a4",
+    "00a5",
+    "0002"
+   ],
+   "en_ref": "Heavy Bass LOOP",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 26,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "015d",
+    "003b",
+    "013b",
+    "003b",
+    "00a5",
+    "00aa",
+    "0002"
+   ],
+   "en_ref": "Meter PU",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 27,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0133",
+    "015f",
+    "013f",
+    "013b",
+    "003b",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Shutter Sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 28,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0168",
+    "0155",
+    "0167",
+    "011e",
+    "013f",
+    "0153",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Level Up 1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 29,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0135",
+    "0120",
+    "013f",
+    "013d",
+    "0002"
+   ],
+   "en_ref": "Switch",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 30,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0168",
+    "014c",
+    "003b",
+    "0002"
+   ],
+   "en_ref": "Lever",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 31,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0158",
+    "013f",
+    "012b",
+    "0135",
+    "0002"
+   ],
+   "en_ref": "Box",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 32,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "011e",
+    "0120",
+    "0142",
+    "015c",
+    "012e",
+    "013f",
+    "0144",
+    "0002"
+   ],
+   "en_ref": "Item Getting",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 33,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0124",
+    "0168",
+    "0155",
+    "003b",
+    "013b",
+    "003b",
+    "0020",
+    "00a1",
+    "0002"
+   ],
+   "en_ref": "Elevator Loop",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 34,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "03bc",
+    "0020",
+    "0020",
+    "00a1",
+    "00a4",
+    "00a4",
+    "00a5",
+    "0002"
+   ],
+   "en_ref": "bridge Loop",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 35,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0739",
+    "0cdd",
+    "0020",
+    "00a1",
+    "00a4",
+    "00a4",
+    "00a5",
+    "0002"
+   ],
+   "en_ref": "Waterway Loop",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 36,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "043a",
+    "04b9",
+    "0313",
+    "014a",
+    "0120",
+    "0136",
+    "0002"
+   ],
+   "en_ref": "Florescent Tube Noise",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 37,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "089b",
+    "024a",
+    "0739",
+    "09a1",
+    "0002"
+   ],
+   "en_ref": "Underground Utilities",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 38,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04c9",
+    "05d2",
+    "00f7",
+    "056c",
+    "03ce",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Construction noise",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 39,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0155",
+    "0167",
+    "0144",
+    "012f",
+    "016f",
+    "0155",
+    "011e",
+    "00a1",
+    "0002"
+   ],
+   "en_ref": "Conveyor belt L",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 40,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0124",
+    "015a",
+    "003b",
+    "0134",
+    "0123",
+    "016f",
+    "0133",
+    "003b",
+    "0002"
+   ],
+   "en_ref": "Emergency",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 41,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "070d",
+    "00f7",
+    "00df",
+    "0118",
+    "010a",
+    "00d6",
+    "0020",
+    "00a1",
+    "0002"
+   ],
+   "en_ref": "Leaves rustling",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 42,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "044f",
+    "0292",
+    "014c",
+    "0166",
+    "011e",
+    "0020",
+    "0020",
+    "00a1",
+    "0002"
+   ],
+   "en_ref": "Warding barriers",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 43,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0c63",
+    "0002"
+   ],
+   "en_ref": "Thunder",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 44,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0800",
+    "0109",
+    "0112",
+    "0002"
+   ],
+   "en_ref": "Grassy knoll",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 45,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0416",
+    "0648",
+    "0020",
+    "00a1",
+    "00a4",
+    "00a4",
+    "00a5",
+    "0002"
+   ],
+   "en_ref": "Crowd LOOP",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 46,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04bf",
+    "0933",
+    "0002"
+   ],
+   "en_ref": "Whistling",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 47,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "081b",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Footsteps",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 48,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "015a",
+    "016f",
+    "0144",
+    "0b99",
+    "00e2",
+    "0002"
+   ],
+   "en_ref": "Cloak flipping",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 49,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "00e8",
+    "00d6",
+    "025e",
+    "0020",
+    "00a1",
+    "00a4",
+    "00a4",
+    "00a5",
+    "0002"
+   ],
+   "en_ref": "Bonfires LOOP",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 50,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06c1",
+    "021c",
+    "0020",
+    "00a1",
+    "00a4",
+    "00a4",
+    "00a5",
+    "0002"
+   ],
+   "en_ref": "Gunpowder",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 51,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "050c",
+    "0b60",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Roar",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 52,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0233",
+    "0835",
+    "008d",
+    "065d",
+    "0002"
+   ],
+   "en_ref": "One heavy blow",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 53,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0233",
+    "0835",
+    "008e",
+    "043e",
+    "0002"
+   ],
+   "en_ref": "Strike2Light",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 54,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "059e",
+    "0114",
+    "0002"
+   ],
+   "en_ref": "Slash",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 55,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "05a5",
+    "00e2",
+    "0002"
+   ],
+   "en_ref": "Stabbing",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 56,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "03fb",
+    "070a",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Vibrating",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 57,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "070a",
+    "0281",
+    "0249",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Swing1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 58,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "070a",
+    "0281",
+    "0249",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Swing2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 59,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0459",
+    "011b",
+    "04dd",
+    "00d1",
+    "0114",
+    "0002"
+   ],
+   "en_ref": "Sword at the ready",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 60,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0b3a",
+    "011b",
+    "070a",
+    "0114",
+    "00cf",
+    "0002"
+   ],
+   "en_ref": "Wielding a whip",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 61,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0972",
+    "00ef",
+    "00d6",
+    "0002"
+   ],
+   "en_ref": "Throwing",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 62,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "083c",
+    "097e",
+    "00e8",
+    "0113",
+    "0002"
+   ],
+   "en_ref": "Body hit",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 63,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0152",
+    "003b",
+    "015d",
+    "0165",
+    "016f",
+    "0002"
+   ],
+   "en_ref": "Boomerang",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 64,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0385",
+    "011b",
+    "0607",
+    "0114",
+    "0002"
+   ],
+   "en_ref": "Shooting a bow",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 65,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "08b1",
+    "089b",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Landing",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 66,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0128",
+    "003b",
+    "0145",
+    "0002"
+   ],
+   "en_ref": "Guard",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 67,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0650",
+    "04b9",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Gathering sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 68,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "034c",
+    "0c85",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Aeration",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 69,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04b9",
+    "0841",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Optical band sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 70,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04b9",
+    "04ff",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Light falling sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 71,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04b9",
+    "0892",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Bullet sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 72,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0c66",
+    "024a",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Falling sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 73,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0c8b",
+    "02f6",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Tornado sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 74,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "09f2",
+    "0a0c",
+    "0996",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Heat wave sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 75,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a51",
+    "025e",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fire sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 76,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "09f7",
+    "06bc",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Burning sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 77,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06bd",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Burning sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 78,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a0c",
+    "0c00",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Ripple",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 79,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0b0c",
+    "0739",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fountain",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 80,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "09ad",
+    "00f7",
+    "0b5e",
+    "0002"
+   ],
+   "en_ref": "Poisonous bubbles",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 81,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a51",
+    "0607",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fire sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 82,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0607",
+    "0446",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fire",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 83,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a3e",
+    "0a51",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Explosion",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 84,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0553",
+    "032e",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Rock crushing",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 85,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0835",
+    "00ea",
+    "0668",
+    "00e0",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Ejection",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 86,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "094d",
+    "0446",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Electric shock",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 87,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0c66",
+    "0c63",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Lightning",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 88,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0145",
+    "011e",
+    "0297",
+    "00d6",
+    "0049",
+    "0ae1",
+    "08f6",
+    "004a",
+    "0002"
+   ],
+   "en_ref": "Door opening (normal)",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 89,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0145",
+    "011e",
+    "0297",
+    "00d6",
+    "0049",
+    "0447",
+    "00e0",
+    "00cd",
+    "004a",
+    "0002"
+   ],
+   "en_ref": "Door opening (violent)",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 90,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0168",
+    "0155",
+    "0167",
+    "011e",
+    "013f",
+    "0153",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Level Up 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 91,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0800",
+    "0109",
+    "0112",
+    "0002"
+   ],
+   "en_ref": "Grassy knoll",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 92,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "00e4",
+    "00e4",
+    "0112",
+    "00d7",
+    "0002"
+   ],
+   "en_ref": "Babbling stream",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 93,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0233",
+    "0835",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Beating1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 94,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0233",
+    "0835",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Blow2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 95,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0233",
+    "0835",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "Blow 3",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 96,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0233",
+    "0835",
+    "0090",
+    "0002"
+   ],
+   "en_ref": "Beatdown4",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 97,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0233",
+    "0835",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "Strike 5",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 98,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "059e",
+    "0114",
+    "0020",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Slash 1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 99,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "059e",
+    "0114",
+    "0020",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Slash 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 100,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "059e",
+    "0114",
+    "0020",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "Slash 3",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 101,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "059e",
+    "0114",
+    "0020",
+    "0090",
+    "0002"
+   ],
+   "en_ref": "Slash 4",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 102,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "059e",
+    "0114",
+    "0020",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "Slash 5",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 103,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "05a5",
+    "00e2",
+    "0020",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Stab 1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 104,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "05a5",
+    "00e2",
+    "0020",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Stab 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 105,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "05a5",
+    "00e2",
+    "0020",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "Stab 3",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 106,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "05a5",
+    "00e2",
+    "0020",
+    "0090",
+    "0002"
+   ],
+   "en_ref": "Stab 4",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 107,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "05a5",
+    "00e2",
+    "0020",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "Stab 5",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 108,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a3e",
+    "0a51",
+    "0249",
+    "0020",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Explosion sound 1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 109,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a3e",
+    "0a51",
+    "0249",
+    "0020",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Explosion sound 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 110,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a3e",
+    "0a51",
+    "0249",
+    "0020",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "Explosion sound 3",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 111,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a3e",
+    "0a51",
+    "0249",
+    "0020",
+    "0090",
+    "0002"
+   ],
+   "en_ref": "Explosion 4",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 112,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a3e",
+    "0a51",
+    "0249",
+    "0020",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "Explosion 5",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 113,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "03fb",
+    "070a",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Vibration",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 114,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "070a",
+    "0281",
+    "0249",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "Vibration1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 115,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "070a",
+    "0281",
+    "0249",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Vibration2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 116,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0459",
+    "011b",
+    "04dd",
+    "00d1",
+    "0114",
+    "0002"
+   ],
+   "en_ref": "Sword in hand",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 117,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0b3a",
+    "011b",
+    "070a",
+    "0114",
+    "00cf",
+    "0002"
+   ],
+   "en_ref": "Wielding a whip",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 118,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0972",
+    "00ef",
+    "00d6",
+    "0002"
+   ],
+   "en_ref": "Throwing",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 119,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "083c",
+    "097e",
+    "00e8",
+    "0113",
+    "0002"
+   ],
+   "en_ref": "Body hit",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 120,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0152",
+    "003b",
+    "015d",
+    "0165",
+    "016f",
+    "0002"
+   ],
+   "en_ref": "Boomerang",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 121,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0385",
+    "011b",
+    "0607",
+    "0114",
+    "0002"
+   ],
+   "en_ref": "Shooting a bow",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 122,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0134",
+    "015f",
+    "016f",
+    "0153",
+    "0002"
+   ],
+   "en_ref": "Jumping",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 123,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "08b1",
+    "089b",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Landing",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 124,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0946",
+    "00d5",
+    "0114",
+    "0002"
+   ],
+   "en_ref": "Rolling",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 125,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "01d9",
+    "00f9",
+    "00e8",
+    "00d6",
+    "0002"
+   ],
+   "en_ref": "Flapping",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 126,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "00fc",
+    "011c",
+    "00e8",
+    "0002"
+   ],
+   "en_ref": "Rapping",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 127,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0806",
+    "0249",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "RunningSound1",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 128,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0806",
+    "0249",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "Running sound 2",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 129,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0965",
+    "0115",
+    "0114",
+    "0002"
+   ],
+   "en_ref": "Falling",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 130,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0650",
+    "04b9",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Gathering sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 131,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "034c",
+    "0c85",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Aeration",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 132,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04b9",
+    "0841",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Light Band",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 133,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04b9",
+    "04ff",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Light falling sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 134,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "04b9",
+    "0892",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Bullet sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 135,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0c66",
+    "024a",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Falling sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 136,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0c8b",
+    "02f6",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Tornado sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 137,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "09f2",
+    "0a0c",
+    "0996",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Heat wave sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 138,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a51",
+    "025e",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fire sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 139,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "09f7",
+    "06bc",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Burning sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 140,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06bd",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Burning sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 141,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a0c",
+    "0c00",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Ripple",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 142,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0b0c",
+    "0739",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fountain",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 143,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a51",
+    "0607",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fire sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 144,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0607",
+    "0446",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Fire sound",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 145,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a3e",
+    "0a51",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Explosion",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 146,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0553",
+    "032e",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Rock crushing",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 147,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0835",
+    "00ea",
+    "0668",
+    "00e0",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Ejection",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 148,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "094d",
+    "0446",
+    "0249",
+    "0002"
+   ],
+   "en_ref": "Blitz",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 149,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0126",
+    "003b",
+    "0153",
+    "0147",
+    "016f",
+    "012c",
+    "0002"
+   ],
+   "en_ref": "Opening",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 150,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06a4",
+    "09a1",
+    "0002"
+   ],
+   "en_ref": "Alley",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 151,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0c78",
+    "0cdd",
+    "089b",
+    "0002"
+   ],
+   "en_ref": "Alleyway",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 152,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0145",
+    "0165",
+    "0130",
+    "016f",
+    "011e",
+    "0133",
+    "0161",
+    "003b",
+    "0002"
+   ],
+   "en_ref": "Dragon Ashes",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 153,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0145",
+    "0165",
+    "0130",
+    "016f",
+    "011e",
+    "0133",
+    "0161",
+    "003b",
+    "0002"
+   ],
+   "en_ref": "Dragon Asheu",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 154,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0680",
+    "041e",
+    "06e2",
+    "0002"
+   ],
+   "en_ref": "Execution Site",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 155,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "089b",
+    "024a",
+    "0739",
+    "09a1",
+    "0002"
+   ],
+   "en_ref": "Subsidiary",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 156,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "015c",
+    "003b",
+    "016f",
+    "0151",
+    "0165",
+    "016b",
+    "003b",
+    "0136",
+    "0002"
+   ],
+   "en_ref": "Moonflowers",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 157,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0134",
+    "0161",
+    "011e",
+    "015c",
+    "082a",
+    "04cd",
+    "06e2",
+    "0002"
+   ],
+   "en_ref": "Juam Village Square",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 158,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "054c",
+    "0405",
+    "06e2",
+    "0002"
+   ],
+   "en_ref": "Mining ground",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 159,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "040f",
+    "0610",
+    "06e2",
+    "0002"
+   ],
+   "en_ref": "Carriage Yard",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 160,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0153",
+    "0165",
+    "013f",
+    "0144",
+    "0157",
+    "003b",
+    "015c",
+    "0002"
+   ],
+   "en_ref": "Platform",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 161,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0153",
+    "0165",
+    "013f",
+    "0144",
+    "0157",
+    "003b",
+    "015c",
+    "0002"
+   ],
+   "en_ref": "Platform",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 162,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0559",
+    "00d6",
+    "00f7",
+    "096b",
+    "0002"
+   ],
+   "en_ref": "Tower of Judgment",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 163,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06e1",
+    "0c01",
+    "0002"
+   ],
+   "en_ref": "Arm's Gate",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 164,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0956",
+    "0721",
+    "00f7",
+    "01d3",
+    "0115",
+    "0c7a",
+    "0002"
+   ],
+   "en_ref": "The Hidden Village of the Woodmen",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 165,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0165",
+    "0120",
+    "0165",
+    "0384",
+    "0002"
+   ],
+   "en_ref": "Lila's Palace",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 166,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "075b",
+    "04a8",
+    "05f6",
+    "0002"
+   ],
+   "en_ref": "Control Room",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 167,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "053b",
+    "0a3d",
+    "003e",
+    "009c",
+    "009c",
+    "09e4",
+    "04bf",
+    "0002"
+   ],
+   "en_ref": "Desert GG Entrance",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 168,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "009c",
+    "009c",
+    "003e",
+    "096b",
+    "09c8",
+    "0af4",
+    "0096",
+    "0002"
+   ],
+   "en_ref": "GG Inside the tower A",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 169,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "009c",
+    "009c",
+    "003e",
+    "096b",
+    "09c8",
+    "0af4",
+    "0097",
+    "0002"
+   ],
+   "en_ref": "GG Interior of Tower B",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 170,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "089b",
+    "024a",
+    "0739",
+    "09a1",
+    "0002"
+   ],
+   "en_ref": "Drainage System",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 171,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "065d",
+    "0739",
+    "0680",
+    "0c75",
+    "05b8",
+    "0791",
+    "0002"
+   ],
+   "en_ref": "Heavy Water Treatment Facility",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 172,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0165",
+    "0120",
+    "0165",
+    "0387",
+    "0668",
+    "0002"
+   ],
+   "en_ref": "Lila Rescue",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 173,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "075b",
+    "04a8",
+    "05f6",
+    "0002"
+   ],
+   "en_ref": "Control Room",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 174,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0a96",
+    "04f4",
+    "07b5",
+    "014b",
+    "016f",
+    "0128",
+    "003b",
+    "0002"
+   ],
+   "en_ref": "Airship Hangar",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 175,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0cc9",
+    "0610",
+    "0b60",
+    "09c8",
+    "0af4",
+    "0096",
+    "0002"
+   ],
+   "en_ref": "Train gun interior A",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 176,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0cc9",
+    "0610",
+    "0b60",
+    "09c8",
+    "0af4",
+    "0097",
+    "0002"
+   ],
+   "en_ref": "Interior of Train Cannon B",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 177,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "06e1",
+    "0c01",
+    "0002"
+   ],
+   "en_ref": "City gate",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 178,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0384",
+    "094a",
+    "09c8",
+    "0002"
+   ],
+   "en_ref": "Palace",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 179,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0165",
+    "0158",
+    "0002"
+   ],
+   "en_ref": "Lab",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 180,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0122",
+    "0165",
+    "0145",
+    "0002"
+   ],
+   "en_ref": "Ulad",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 181,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0124",
+    "016f",
+    "0143",
+    "011f",
+    "016f",
+    "012c",
+    "0002"
+   ],
+   "en_ref": "Ending",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 182,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "Ｄａｍｍｙ",
+   "tokens": [
+    "0000",
+    "0099",
+    "00b0",
+    "00bc",
+    "00bc",
+    "00c8",
+    "0002"
+   ],
+   "en_ref": "Dammy",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 183,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０１",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "BGM01",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 184,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０２",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "BGM02",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 185,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０３",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "BGM03",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 186,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０４",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "0090",
+    "0002"
+   ],
+   "en_ref": "BGM04",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 187,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０５",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "BGM05",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 188,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０６",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "0092",
+    "0002"
+   ],
+   "en_ref": "BGM06",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 189,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０７　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "0093",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM07 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 190,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０８　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "0094",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM08 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 191,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ０９　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008c",
+    "0095",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM09 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 192,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１０　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "008c",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM10 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 193,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１１　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "008d",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM11 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 194,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１２　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "008e",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM12 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 195,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１３",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "BGM13",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 196,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１４　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "0090",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM14 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 197,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１５　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "0091",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM15 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 198,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１６　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "0092",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM16 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 199,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１７",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "0093",
+    "0002"
+   ],
+   "en_ref": "BGM17",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 200,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１８　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "0094",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM18 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 201,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ１９　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008d",
+    "0095",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM19 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 202,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２０",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "008c",
+    "0002"
+   ],
+   "en_ref": "BGM20",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 203,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２１　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "008d",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM21 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 204,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２２",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "BGM22",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 205,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２３",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "BGM23",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 206,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２４",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "0090",
+    "0002"
+   ],
+   "en_ref": "BGM24",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 207,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２５　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "0091",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM25 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 208,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２６",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "0092",
+    "0002"
+   ],
+   "en_ref": "BGM26",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 209,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２７　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "0093",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM27 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 210,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２８",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "0094",
+    "0002"
+   ],
+   "en_ref": "BGM28",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 211,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ２９",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008e",
+    "0095",
+    "0002"
+   ],
+   "en_ref": "BGM29",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 212,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３０",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "008c",
+    "0002"
+   ],
+   "en_ref": "BGM30",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 213,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３１",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "BGM31",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 214,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３２　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "008e",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM32 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 215,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３３　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "008f",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM33 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 216,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３４　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "0090",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM34 N",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 217,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３５",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "BGM35",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 218,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３６",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "0092",
+    "0002"
+   ],
+   "en_ref": "BGM36",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 219,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ３９",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "008f",
+    "0095",
+    "0002"
+   ],
+   "en_ref": "BGM39",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 220,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４０",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "008c",
+    "0002"
+   ],
+   "en_ref": "BGM40",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 221,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４１",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "BGM41",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 222,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４２",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "BGM42",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 223,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４３",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "BGM43",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 224,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４４　Ｎ",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "0090",
+    "0020",
+    "00a3",
+    "0002"
+   ],
+   "en_ref": "BGM44",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 225,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４５",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "BGM45",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 226,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４６",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "0092",
+    "0002"
+   ],
+   "en_ref": "BGM46",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 227,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４７",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "0093",
+    "0002"
+   ],
+   "en_ref": "BGM47",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 228,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４８",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "0094",
+    "0002"
+   ],
+   "en_ref": "BGM48",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 229,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ４９",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0090",
+    "0095",
+    "0002"
+   ],
+   "en_ref": "BGM49",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 230,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＢＧＭ５０",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "0091",
+    "008c",
+    "0002"
+   ],
+   "en_ref": "BGM50",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 231,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0097",
+    "009c",
+    "00a2",
+    "06b9",
+    "0396",
+    "0002"
+   ],
+   "en_ref": "BGMEND",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 232,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ００",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "008c",
+    "0002"
+   ],
+   "en_ref": "MOVIE00",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 233,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０１",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "008d",
+    "0002"
+   ],
+   "en_ref": "MOVIE01",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 234,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０２",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "008e",
+    "0002"
+   ],
+   "en_ref": "MOVIE02",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 235,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０３",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "008f",
+    "0002"
+   ],
+   "en_ref": "MOVIE03",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 236,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０４",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "0090",
+    "0002"
+   ],
+   "en_ref": "MOVIE04",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 237,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０５",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "0091",
+    "0002"
+   ],
+   "en_ref": "MOVIE05",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 238,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０６",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "0092",
+    "0002"
+   ],
+   "en_ref": "MOVIE06",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 239,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０７",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "0093",
+    "0002"
+   ],
+   "en_ref": "MOVIE07",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 240,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０８",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "0094",
+    "0002"
+   ],
+   "en_ref": "MOVIE08",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 241,
+   "lead": "0000",
+   "terminator": "0002",
+   "jp": "ＭＯＶＩＥ０９",
+   "tokens": [
+    "0000",
+    "00a2",
+    "00a4",
+    "00ab",
+    "009e",
+    "009a",
+    "008c",
+    "0095",
+    "0002"
+   ],
+   "en_ref": "MOVIE09",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 242,
+   "lead": "0000",
+   "terminator": "0004",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0004"
+   ],
+   "en_ref": "",
+   "en_ref_status": "aligned",
+   "en": ""
+  }
+ ],
+ "patch_decoded_length": 6946
+}

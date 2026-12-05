@@ -1,0 +1,1481 @@
+{
+ "file": "SAKURA1/SK0103.BIN",
+ "rows": [
+  {
+   "id": "SK0103.BIN:246",
+   "text": "Just because we're bored doesn't mean we have to make rounds, I don't think~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:247",
+   "text": "It'll be a nice change of pace. Just right for killing time, don't you think?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 150 shared with the Sakura line at 249; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:248",
+   "text": "Hmm... I don't know~...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:249",
+   "text": "Um... I think it might be a nice change of pace...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 150; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:250",
+   "text": "A change of pace, huh...? I'm not sure~...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:251",
+   "text": "Though, I do want to see the music room, actually~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:252",
+   "text": "How late does this patrol go on, anyway~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:253",
+   "text": "Until 10 o'clock.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:254",
+   "text": "Until 11 o'clock.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:255",
+   "text": "Until 12 o'clock.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:256",
+   "text": "It's until 10 o'clock.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 1 (Sakura) but line is Ogami's choice echo"
+  },
+  {
+   "id": "SK0103.BIN:257",
+   "text": "Ten o'clock, huh... well, I guess that's fine~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:258",
+   "text": "It's until 11 o'clock.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 6 (Kohran in the brief) but content is Ogami repeating his choice"
+  },
+  {
+   "id": "SK0103.BIN:259",
+   "text": "No, Ogami-san! You said so earlier. It's 10, 10 o'clock.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:260",
+   "text": "...Which is it, then~? I want a straight answer!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:261",
+   "text": "It's until 12 o'clock.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 155 (Sakura variant) but line is Ogami's choice echo; menu-choice row"
+  },
+  {
+   "id": "SK0103.BIN:262",
+   "text": "No, Ogami-san! You said so earlier. It's 10, 10 o'clock.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:263",
+   "text": "...Which is it, then~? I want a straight answer!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:264",
+   "text": "Ogami-san, did you forget? It's until 10 o'clock.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:265",
+   "text": "Ten o'clock, huh... I guess that's fine~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:266",
+   "text": "...But why did you go out of your way to invite me, anyway~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:267",
+   "text": "I thought we could talk about various things.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:268",
+   "text": "I thought I'd show you around the theater.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:269",
+   "text": "Wanted to talk about various things. We couldn't talk much during the day.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 1 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:270",
+   "text": "...Is that all? That's the reason?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:271",
+   "text": "I don't really have anything to talk about, you know~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:272",
+   "text": "Thought I'd show you around. Something like tatami might be interesting.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: 'tatami' (tatami-like thing) meaning unclear; kept literal"
+  },
+  {
+   "id": "SK0103.BIN:273",
+   "text": "...Well, I suppose I could tag along, if you insist~...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:274",
+   "text": "Well... the reason is... how should I put it...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 6 but content is Ogami flustered"
+  },
+  {
+   "id": "SK0103.BIN:275",
+   "text": "...Is there something you can't say? Sounds suspicious~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:276",
+   "text": "Orihime-kun, let's go. Is there some problem?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 163 (Ogami variant)"
+  },
+  {
+   "id": "SK0103.BIN:277",
+   "text": "...To be frank, I hate being with you, Ensign~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:278",
+   "text": "Don't say that. Come on, let's go.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:279",
+   "text": "I'm not forcing you, though.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:280",
+   "text": "Orihime-kun, don't say that. Let's go together.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:281",
+   "text": "...No, I'm out~. Doing what some Japanese man says goes against my principles.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:282",
+   "text": "Well, I'm off~. You two, do your best on the patrol~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:283",
+   "text": "Ahh... so that didn't work.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:284",
+   "text": "...What a shame. It would have been a good chance to talk with Orihime-san.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:285",
+   "text": "There'll be plenty of chances to talk. Let's patrol just us two.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:286",
+   "text": "...Yes. Then, shall we go?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:287",
+   "text": "It's a troublesome job, so I won't force you, though.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:288",
+   "text": "...That's a rather irritating way of putting it, I must say.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:289",
+   "text": "...Fine. If you insist that much, I'll go along, as a special favor~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:290",
+   "text": "Really? I'm so glad!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:291",
+   "text": "Ogami-san, you're amazing. Talking reluctant Orihime-san into it...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:292",
+   "text": "...What are you two whispering about~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:293",
+   "text": "N-nothing! Don't worry about it.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:294",
+   "text": "L-let's head out on the night patrol!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:295",
+   "text": "Orihime-san... why do you hate Japanese men so much?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:296",
+   "text": "That's none of your business! I don't have to answer that!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:297",
+   "text": "Well, I'm off~. You two, do your best on the patrol~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:298",
+   "text": "Ahh... so that didn't work.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:299",
+   "text": "...Did I say something I shouldn't have?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:300",
+   "text": "No, that's not it. With Orihime-kun in that mood, it was hard to ask her along.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:301",
+   "text": "We'll have plenty of chances with Orihime-kun. Let's patrol just us two?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:302",
+   "text": "...Yes. Then, shall we go?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:303",
+   "text": "...Fine. If you insist that much, I'll go along, as a special favor~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:304",
+   "text": "I'll have you know, it's a special favor. A special one.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:305",
+   "text": "Really? I'm so glad!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:306",
+   "text": "Ogami-san, you're amazing. Getting Orihime-san of all people to come along...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:307",
+   "text": "...What are you two whispering about~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:308",
+   "text": "N-nothing! Don't worry about it.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:309",
+   "text": "L-let's head out on the night patrol!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:310",
+   "text": "...I've changed my mind~. Even after all this talk, I don't feel like it.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:311",
+   "text": "Well, I'm off~. You two, do your best on the patrol~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:312",
+   "text": "Ahh... so that didn't work. Maybe I should have gotten to the point more quickly.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:313",
+   "text": "...What a shame. It would have been a good chance to talk with Orihime-san.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:314",
+   "text": "There'll be plenty of chances to talk. Let's patrol just us two.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:315",
+   "text": "...Yes. Then, shall we go?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:316",
+   "text": "Ah! Onii-chan, and Sakura...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:317",
+   "text": "And Orihime is with them too...",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: code 7 but content is Iris"
+  },
+  {
+   "id": "SK0103.BIN:318",
+   "text": "Iris...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:319",
+   "text": "What are you doing up at this hour?",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:320",
+   "text": "Staying up late isn't allowed, you know.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:321",
+   "text": "Iris... what are you doing up at this hour?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 1 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:322",
+   "text": "I was looking for you, Onii-chan, because I wanted to go on patrol with you too!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:323",
+   "text": "Iris... staying up late isn't allowed, okay?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 202 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:324",
+   "text": "Onii-chan and the others, that's not fair! You're all going on patrol without me!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:325",
+   "text": "I was looking for you, Onii-chan, because I wanted to go on patrol with you too!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:326",
+   "text": "Besides, what were you doing up this late, anyway~?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: code 202; speaker inferred from ~ speech"
+  },
+  {
+   "id": "SK0103.BIN:327",
+   "text": "Besides... Iris, what were you doing up so late?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 208; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:328",
+   "text": "I was looking for you, Onii-chan, because I wanted to go on patrol too.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:329",
+   "text": "So that's it... Iris... I'm sorry.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 202 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:330",
+   "text": "But it's this late now. For today, go back to your room and get some rest.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 202 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:331",
+   "text": "I guess I could go back, but...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:332",
+   "text": "...I know! If you can find me in hide-and-seek, I'll go back to my room.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:333",
+   "text": "Now it's your turn, Onii-chan, to look for me.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:334",
+   "text": "I'll hide in the costume room, so come find me!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:335",
+   "text": "Hee hee... Ensign, Iris got one over on you, didn't she~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:336",
+   "text": "...Ogami-san. Iris got one over on you.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 210; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:337",
+   "text": "...Well, I can't help it. I'll play along with Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:338",
+   "text": "Now... where is Iris hiding, I wonder?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:339",
+   "text": "This shadow... that's Iris, isn't it?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:340",
+   "text": "Eh? You caught me already?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:341",
+   "text": "I was sure you'd never find me... How did you know?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:342",
+   "text": "Your shadow was visible on the floor. That's how I knew.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:343",
+   "text": "If the room were darker, you probably wouldn't have noticed.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:344",
+   "text": "Iris... you're not hiding in the costumes, are you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:345",
+   "text": "I can't see very well from here~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:346",
+   "text": "From here, I can't see very well...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 218; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:347",
+   "text": "Hmm... there are so many costumes that I can't quite tell...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 216; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:348",
+   "text": "Maybe... inside this box...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:349",
+   "text": "O-Ogami-san... even Iris couldn't fit in there.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:350",
+   "text": "Ogami-san. She's not in the box.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 221; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:351",
+   "text": "Maybe... inside this shoe...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:352",
+   "text": "...Ensign, are you feeling all right~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:353",
+   "text": "Ogami-san... are you being serious?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 226; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:354",
+   "text": "...Ensign, are you looking for a fairy or something~?",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: code 224; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:355",
+   "text": "...Even if Iris is small, there's no way she'd fit in a shoe.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 228; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:356",
+   "text": "The shadow of this chest of drawers looks suspicious...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:357",
+   "text": "...I checked, but she wasn't there.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 231; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:358",
+   "text": "If it's not here, then... where could she have hidden?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 231 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:359",
+   "text": "'Please return the costumes you have used to their proper places.'",
+   "speaker": "unknown",
+   "note": "sign text; speaker not applicable"
+  },
+  {
+   "id": "SK0103.BIN:360",
+   "text": "Everyone follows the rules, so the room is nice and tidy too.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 1 used on a sign-like line; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:361",
+   "text": "'Wash your hands thoroughly before handling the costumes.'",
+   "speaker": "unknown",
+   "note": "sign text; speaker not applicable"
+  },
+  {
+   "id": "SK0103.BIN:362",
+   "text": "Ensign, did you wash your hands properly~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:363",
+   "text": "We take care so the costumes don't get dirty, you know.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 235; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:364",
+   "text": "A big mirror... if I stand here, I can see my whole body.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:365",
+   "text": "A man staring at the mirror all the time... It's disgusting~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:366",
+   "text": "...Ogami-san. Stop looking in the mirror and let's find Iris.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 240; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:367",
+   "text": "Ogami-san. You promised, so let's find Iris.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 211 (sign code); speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:368",
+   "text": "Onii-chan, time's up!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: code 211 but content is Iris"
+  },
+  {
+   "id": "SK0103.BIN:369",
+   "text": "Ah, Ogami-san! There's a shadow on the floor by the costumes!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:370",
+   "text": "I see... she was hiding behind the costumes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:371",
+   "text": "Hehe! You're too late!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:372",
+   "text": "You didn't find me, so I win, Onii-chan!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:373",
+   "text": "Hmm... you've got me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:374",
+   "text": "Ahh, that was fun! Playing hide-and-seek at night is so exciting, isn't it?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:375",
+   "text": "Hee hee... good for you, Iris.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:376",
+   "text": "Well, it's late now. Go back to your room today.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:377",
+   "text": "Okay! Good night, then!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:378",
+   "text": "The Ensign must have a hard time with kids too~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:379",
+   "text": "...Iris is also one of the Flower Division's members, after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:380",
+   "text": "...Well, we've wasted quite a bit of time. Let's get back to the patrol.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:381",
+   "text": "That's good, Ogami-san. Iris is in a better mood now too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:382",
+   "text": "I didn't expect to be pulled into a game of hide-and-seek, though.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:383",
+   "text": "...Well, we've wasted quite a bit of time. Let's get back to the patrol.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:384",
+   "text": "Nothing unusual, it seems... Right, let's go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:385",
+   "text": "This is the music room. It's a newly built room, isn't it?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 7 but polite plain speech; inferred Sakura as tour guide"
+  },
+  {
+   "id": "SK0103.BIN:386",
+   "text": "A piano... is there someone who can play?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:387",
+   "text": "Iris is good at it. I've been practicing too, but I'm still not very good.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:388",
+   "text": "I think Orihime-san can play too.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:389",
+   "text": "If Orihime-kun were with us, she might have played a piece for us.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:390",
+   "text": "...Well, let's go. I'm curious about the other rooms too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:391",
+   "text": "This is the music room. It's a newly built room, isn't it?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 247; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:392",
+   "text": "Wow... there's a proper piano here!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:393",
+   "text": "Could I play the piano for a bit, perhaps~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:394",
+   "text": "Yes, go ahead.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:395",
+   "text": "Hee hee... then I won't hold back, I'll play~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:396",
+   "text": "..........",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:397",
+   "text": "(Orihime-kun... she looks so serious.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:398",
+   "text": "Then... here I go~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:399",
+   "text": "Wow, that's amazing! You're incredible, Orihime-san!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:400",
+   "text": "Hee hee... thank you~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:401",
+   "text": "You've got talent, Orihime-kun. Impressive.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:402",
+   "text": "Hmm... Ensign, do you really understand music?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:403",
+   "text": "I suppose you know what this piece is called, then?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:404",
+   "text": "Wasn't it the German March?",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:405",
+   "text": "Wasn't it the Italian March?",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:406",
+   "text": "Wasn't it the Turkish March?",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:407",
+   "text": "Um... wasn't it the German March?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 1 but content is Ogami's guess"
+  },
+  {
+   "id": "SK0103.BIN:408",
+   "text": "Wrong~. Well, I figured as much, to be honest~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:409",
+   "text": "This piece is 'Turkish March' by Mozart~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:410",
+   "text": "R-really? Was it...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:411",
+   "text": "Um... wasn't it the Italian March?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 248; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:412",
+   "text": "Wrong~. Well, I figured as much, to be honest~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:413",
+   "text": "This piece is 'Turkish March' by Mozart~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:414",
+   "text": "R-really? Was it...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:415",
+   "text": "Um... wasn't it the Turkish March?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 248; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:416",
+   "text": "Hmm... Ensign, you know more about music than I'd have expected~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:417",
+   "text": "I don't know the name, but I thought it was a very nice performance.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 248; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:418",
+   "text": "Hee hee... well, I figured you'd say that~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:419",
+   "text": "At least you didn't pretend to know. That's commendable~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:420",
+   "text": "This piece is 'Turkish March' by Mozart~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:421",
+   "text": "This much is common knowledge~. Ensign, remember it too, okay~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:422",
+   "text": "..........",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 248; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:423",
+   "text": "...But, Orihime-san. When you sit at the piano, your expression changes.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:424",
+   "text": "You look so serious... I had the feeling you really love music.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:425",
+   "text": "N-no, that's not it at all~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:426",
+   "text": "Ensign, let's continue the patrol quickly~!",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:427",
+   "text": "Ah, yes, you're right. Shall we move on to the other rooms?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:428",
+   "text": "Nothing unusual here. Let's check another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:429",
+   "text": "This is the costume room, where the Flower Division's costumes are kept.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 7 but polite plain speech; inferred Sakura as tour guide"
+  },
+  {
+   "id": "SK0103.BIN:430",
+   "text": "Earlier, we were dragged into Iris's hide-and-seek, weren't we.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 7; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:431",
+   "text": "With this many costumes, there are certainly plenty of places to hide.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:432",
+   "text": "...Well, nothing unusual here, so shall we get going?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:433",
+   "text": "This is the costume room, where the Flower Division's costumes are kept.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 257; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:434",
+   "text": "Earlier, we were pulled into Iris's hide-and-seek.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:435",
+   "text": "If only she'd hidden somewhere a bit more surprising, I'd say~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:436",
+   "text": "Nothing unusual, it seems. Let's go check the other rooms.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:437",
+   "text": "This is the dressing room. We held the welcome party here at noon.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 7 but polite plain speech; inferred Sakura as tour guide"
+  },
+  {
+   "id": "SK0103.BIN:438",
+   "text": "Thank you for going to all the trouble of preparing. I was happy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:439",
+   "text": "Only, Orihime-san didn't seem very happy about it, which was a pity...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:440",
+   "text": "...Well, it can't be helped. Orihime-kun will understand someday.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:441",
+   "text": "...Shall we head out? There are still many rooms we haven't seen.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:442",
+   "text": "This is the dressing room. We held the welcome party here at noon.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 261; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:443",
+   "text": "Orihime-kun... why did she suddenly get so upset a moment ago?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:444",
+   "text": "...I don't have to tell you anything, Ensign~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:445",
+   "text": "Nothing unusual, so let's go to the other rooms~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:446",
+   "text": "Nothing unusual here... Let's go to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:447",
+   "text": "This is the stage wings, where actors wait for their cue, isn't it?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 7 but polite plain speech; inferred Sakura as tour guide"
+  },
+  {
+   "id": "SK0103.BIN:448",
+   "text": "I wonder why they call this place 'sode' (sleeve).",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: 'sode' is the word for stage wings and sleeve; kept as sode"
+  },
+  {
+   "id": "SK0103.BIN:449",
+   "text": "...Well, thinking about it won't get us anywhere. Shall we move on?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:450",
+   "text": "This is the stage wings, where actors wait for their cue, isn't it?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 265; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:451",
+   "text": "'Sode'? What an odd way to put it~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:452",
+   "text": "Haha... yes, I wonder why they say 'sleeve' too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:453",
+   "text": "Well, nothing unusual here, so shall we move on?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:454",
+   "text": "There's no one behind the painted flats either... Nothing unusual, then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:455",
+   "text": "This is the prop room. It's where we store large and small props for the stage.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 7 but polite plain speech; inferred Sakura as tour guide"
+  },
+  {
+   "id": "SK0103.BIN:456",
+   "text": "I see... there seem to be lots of interesting things here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:457",
+   "text": "I'd like to look around slowly, but I'm on patrol. I'll let it go today.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:458",
+   "text": "This is just a prop room, from the look of it.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: code 269; speaker inferred from ~kanji speech"
+  },
+  {
+   "id": "SK0103.BIN:459",
+   "text": "Yes, that's right. It's where stage props are stored, as you know.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:460",
+   "text": "...Just rats, it seems. Nothing suspicious here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:461",
+   "text": "(Orihime-kun... I hope she doesn't cause trouble again at rehearsal.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:462",
+   "text": "...Ogami-san? You've gone quiet. What's wrong?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:463",
+   "text": "N-no, nothing. Well, let's go.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:464",
+   "text": "This is the stage. The Imperial Opera Troupe performs here.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 7 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:465",
+   "text": "It was newly rebuilt. The sets collapsed a few times before, though.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:466",
+   "text": "Oh! Tomorrow, we'll have stage rehearsal here.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:467",
+   "text": "I'll invite Orihime-san to that rehearsal.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:468",
+   "text": "I see, that's a good idea.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:469",
+   "text": "...I wonder if it'll work?",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:470",
+   "text": "I don't think you should, though.",
+   "speaker": "Ogami",
+   "note": "menu-choice row (player option)"
+  },
+  {
+   "id": "SK0103.BIN:471",
+   "text": "I see, that's a good idea. I'm sure Orihime-kun will join if it's a rehearsal.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 1 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:472",
+   "text": "Yes. This should be a good chance to get close to Orihime-san.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:473",
+   "text": "...I wonder if it'll work? I hope Orihime-kun agrees without fuss...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 274 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:474",
+   "text": "It'll be fine! Orihime-san is an actress, just like the rest of us.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:475",
+   "text": "If it's for rehearsal, I'm sure she'll go along with it.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:476",
+   "text": "I don't think you should. It'll just end up causing trouble, like today.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 274 but content is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:477",
+   "text": "Ogami-san, with an attitude like that, Orihime-san will never open up to you!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:478",
+   "text": "Y-yes.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:479",
+   "text": "It's a good chance to get close to Orihime-san, so I'll invite her tomorrow.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:480",
+   "text": "...Oh, sorry. I got carried away. We're on patrol, aren't we.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 274; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:481",
+   "text": "...Well then, shall we get back to the patrol?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: code 274; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:482",
+   "text": "This is the stage. The Imperial Opera Troupe performs here.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 273; speaker inferred from content"
+  },
+  {
+   "id": "SK0103.BIN:483",
+   "text": "It was newly rebuilt. The sets collapsed a few times before, though.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:484",
+   "text": "Oh, Orihime-san! Tomorrow we'll have stage rehearsal here.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:485",
+   "text": "Would you like to rehearse with us?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:486",
+   "text": "Rehearse? Hmm~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:487",
+   "text": "It's not really my kind of thing, but I'll go along with it~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:488",
+   "text": "I'm curious to see how Sakura-san's level compares, I suppose~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:489",
+   "text": "Y-yes. Thank you for having me.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:490",
+   "text": "Both of you, do your best!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0103.BIN:491",
+   "text": "Well then, shall we head back to the patrol?",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

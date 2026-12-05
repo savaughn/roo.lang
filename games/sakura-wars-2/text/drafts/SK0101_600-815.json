@@ -1,0 +1,1301 @@
+{
+ "file": "SAKURA1/SK0101.BIN",
+ "rows": [
+  {
+   "id": "SK0101.BIN:600",
+   "text": "...Captain, your feelings make me very happy.\nBut...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:601",
+   "text": "Please think more deeply about what General Yoneda meant.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:602",
+   "text": "Maria...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:603",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:604",
+   "text": "What's that face for, Captain?\nI'll be back in July, you know.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:605",
+   "text": "...Yeah. Just take good care of yourself, will you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:606",
+   "text": "...Yes. Thank you.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:607",
+   "text": "...The Imperial Railway train is here.\nWell then, I should be going.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: 帝鉄 rendered as \"Imperial Railway\" (guess)"
+  },
+  {
+   "id": "SK0101.BIN:608",
+   "text": "...Well then, Captain.\nPlease look after the Flower Division.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:609",
+   "text": "Take care...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:610",
+   "text": "Yes. Well then...\nI'm off.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:611",
+   "text": "Maria...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:612",
+   "text": "Hey... Captain.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:613",
+   "text": "What is it, Kanna?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:614",
+   "text": "Me... it's about time\nfor me to leave.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:615",
+   "text": "Oh, right... You're off to Okinawa,\naren't you...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:616",
+   "text": "Heh. For me, there's only\nkarate, after all.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:617",
+   "text": "I've been on stage all this year,\nso my fists have gone soft...",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:618",
+   "text": "I'll train hard in Okinawa and\ncome back even stronger.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:619",
+   "text": "I see...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:620",
+   "text": "Good luck out there!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:621",
+   "text": "Why... are you going to train?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:622",
+   "text": "When you're back, let's spar.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:623",
+   "text": "Why... are you going to train?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami; duplicate of 621"
+  },
+  {
+   "id": "SK0101.BIN:624",
+   "text": "...I see, I understand.\nIf you say so, Kanna, you must need the training.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:625",
+   "text": "Good luck, Kanna.\nI'll be waiting for you.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:626",
+   "text": "Heh! Thanks, Captain.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (reply to 625)"
+  },
+  {
+   "id": "SK0101.BIN:627",
+   "text": "Man, though, Captain.\nYou've become quite a man.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:628",
+   "text": "You get what I want to do\nwithout me spelling it out.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:629",
+   "text": "W-well... I'm not that good...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:630",
+   "text": "Kanna... why do you need\nto train?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:631",
+   "text": "Hmm... I guess you just\ndon't get it, huh.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:632",
+   "text": "In short, I'm not satisfied\nwith my own strength right now.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:633",
+   "text": "Kanna...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:634",
+   "text": "Then... when you get back,\nlet's spar!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:635",
+   "text": "Oh yeah? You sure, Captain?\nDon't blame me if you get hurt.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (reply to 634)"
+  },
+  {
+   "id": "SK0101.BIN:636",
+   "text": "Haha, don't forget I'm a soldier too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:637",
+   "text": "Even if you train and come back,\nI'm not going to lose that easily.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:638",
+   "text": "Ha! Looking forward to it.\nTrain hard while I'm gone, will you?",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:639",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:640",
+   "text": "Come on... if you make that face,\nCaptain, I can't leave cheerfully.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:641",
+   "text": "...S-sorry. The words won't come out...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:642",
+   "text": "I can't say anything very cool,\nbut... Kanna, I'll be waiting.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:643",
+   "text": "That's it! It's not a forever\nparting. Let's send each other off cheerfully!",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:644",
+   "text": "...The Imperial Railway's here.\nWell then, Captain. I'm heading out.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna); 帝鉄 rendered as \"Imperial Railway\" (guess)"
+  },
+  {
+   "id": "SK0101.BIN:645",
+   "text": "Take care, Captain.\nLook after the Flower Division for me.",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:646",
+   "text": "Yeah. You take care of yourself too!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:647",
+   "text": "I know! I'll come back even\nstronger than before!",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:648",
+   "text": "See ya, Captain!",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred from content (code 4 = Kanna)"
+  },
+  {
+   "id": "SK0101.BIN:649",
+   "text": "Kanna...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:650",
+   "text": "Hey, big brother.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:651",
+   "text": "...What is it, Iris?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:652",
+   "text": "Hehe, we're together again.\nWith you, big brother.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:653",
+   "text": "Haha, yeah, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:654",
+   "text": "Hey, big brother.\nIris... I've changed, haven't I?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:655",
+   "text": "...What do you mean?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:656",
+   "text": "You've gotten prettier.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:657",
+   "text": "...What do you mean?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami; duplicate of 655"
+  },
+  {
+   "id": "SK0101.BIN:658",
+   "text": "You've gotten prettier.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami; duplicate of 656"
+  },
+  {
+   "id": "SK0101.BIN:659",
+   "text": "You've grown up.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:660",
+   "text": "...What do you mean?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:661",
+   "text": "Gaah! Big brother!\nWe haven't seen each other in forever!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (Iris)"
+  },
+  {
+   "id": "SK0101.BIN:662",
+   "text": "You have to say 'you've gotten prettier' or 'you've grown up'!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:663",
+   "text": "...O-oh, I see. Sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:664",
+   "text": "Honestly, big brother! You still\ndon't understand a girl's heart!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:665",
+   "text": "...Y-yeah.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:666",
+   "text": "Yeah... compared to last time,\nyou've gotten prettier.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:667",
+   "text": "Hehe, really? Yay! I'm so happy!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (Iris)"
+  },
+  {
+   "id": "SK0101.BIN:668",
+   "text": "...Mm, but big brother,\ndon't you notice anything else?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:669",
+   "text": "...Huh? Something else is different?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:670",
+   "text": "Yeah, you know, I'm eleven now.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:671",
+   "text": "Don't you think I look more\ngrown-up than before?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:672",
+   "text": "Y-yeah.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:673",
+   "text": "Yeah... compared to last time,\nyou've grown up.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:674",
+   "text": "...Really? I knew you'd notice.\nYou're the best, big brother.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (Iris)"
+  },
+  {
+   "id": "SK0101.BIN:675",
+   "text": "I'm eleven now. I'm a proper\ngrown-up, right?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:676",
+   "text": "Haha... yeah, that's right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:677",
+   "text": "Hehe... thanks, big brother.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:678",
+   "text": "...Big brother! Why are you\nbeing quiet?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:679",
+   "text": "Ah... s-sorry. That question\ncame out of nowhere...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:680",
+   "text": "...Ugh! You're so dense,\nbig brother!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:681",
+   "text": "...Sorry, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:682",
+   "text": "Hey, big brother, let's go inside now!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:683",
+   "text": "Yeah. I wonder if everyone in the\nFlower Division is doing well?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:684",
+   "text": "You know, right now, only Iris and\nSakura are here.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:685",
+   "text": "...Eh? What about everyone else?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:686",
+   "text": "Sumire's grandfather collapsed, so\nshe's back home now.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:687",
+   "text": "Kanna went off to Okinawa to train...",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:688",
+   "text": "Maria's in New York for work...",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:689",
+   "text": "Kohran's at the Hanayashiki branch\nfor work too.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:690",
+   "text": "I see... so I can't see any of them?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:691",
+   "text": "But it's okay! They're all coming\nback by summer!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:692",
+   "text": "Besides, big brother's here, so\nI can put up with being lonely.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:693",
+   "text": "I see... you're a good girl, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:694",
+   "text": "Oh... right. I have to get ready soon.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:695",
+   "text": "Well, big brother. I'm going on ahead!\nBye-bye!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred from content (code 5 = Iris)"
+  },
+  {
+   "id": "SK0101.BIN:696",
+   "text": "Ah, Iris... she's gone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:697",
+   "text": "But... I wonder what she's getting\nready for... I'm curious.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:698",
+   "text": "...Ogami-han.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran); \"-han\" keeps the Kansai voice"
+  },
+  {
+   "id": "SK0101.BIN:699",
+   "text": "What is it, Kohran?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:700",
+   "text": "...Ogami-han, I need to head back to\nthe Hanayashiki branch soon.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:701",
+   "text": "Right... you're stationed at\nHanayashiki now, aren't you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:702",
+   "text": "That's right. I'm right in the middle\nof a secret job!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:703",
+   "text": "I'll be back by summer, so wait for me,\nOgami-han.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:704",
+   "text": "I'll be looking forward to it.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:705",
+   "text": "I can't wait.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:706",
+   "text": "I'll be looking forward to it.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami; duplicate of 704"
+  },
+  {
+   "id": "SK0101.BIN:707",
+   "text": "I can't wait.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami; duplicate of 705"
+  },
+  {
+   "id": "SK0101.BIN:708",
+   "text": "What's the secret?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:709",
+   "text": "I'm looking forward to you finishing your work and returning to the theater.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:710",
+   "text": "Thanks, Ogami-han. Hearing that makes\nmy work feel worth it!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:711",
+   "text": "...I see. But, honestly, I can't wait.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:712",
+   "text": "Just when I finally saw you, Kohran,\nand now we're parting again...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:713",
+   "text": "...O-Ogami-han. I'm glad to hear that,\nbut...",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:714",
+   "text": "My work and yours are both important\njobs, for protecting many people.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:715",
+   "text": "That's why I'm working hard at\nHanayashiki right now.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:716",
+   "text": "So... let's do our best, Ogami-han!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:717",
+   "text": "...Right, I understand. Even apart,\nlet's each do our best!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:718",
+   "text": "Got it! I'll be back at the Ginza\nheadquarters by summer, so wait for me!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:719",
+   "text": "Still... what's this secret, anyway?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:720",
+   "text": "Heh-heh! Even for you, Ogami-han,\nI can't tell you this one.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:721",
+   "text": "Well, at Hanayashiki, you can probably\nguess what kind of secret it is.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:722",
+   "text": "Just hold on till summer.\nLook forward to it.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:723",
+   "text": "...What is it, Ogami-han? Don't you\ncare about my work at all?",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:724",
+   "text": "N-no... I didn't mean it like that...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:725",
+   "text": "...",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:726",
+   "text": "Ahahaha! Just kidding, Ogami-han.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:727",
+   "text": "I'll do my job properly,\nso don't worry.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:728",
+   "text": "Heh, well, even so, I do want to get\nback to the Flower Division soon.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:729",
+   "text": "Like I told Yoneda-han, I'll come back\nonce I've finished what I have to do.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:730",
+   "text": "Oh no. Look at the time. I should\nhead back...",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:731",
+   "text": "Kohran, want me to walk you\nto the station?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:732",
+   "text": "Nah, don't worry about it. I came on my\nsteam bike, just in case.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:733",
+   "text": "...Well then, Ogami-han. I'm heading\nback to Hanayashiki.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:734",
+   "text": "Good luck, Kohran. Your secret work...\nI'll be looking forward to it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:735",
+   "text": "Thanks. Oh, right, I almost forgot.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:736",
+   "text": "I've got a present for you in your room,\nOgami-han, so go pick it up.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:737",
+   "text": "...A present?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:738",
+   "text": "Yep, one of my inventions. It's a practical\nmachine, so take good care of it!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:739",
+   "text": "Well, Ogami-han. See you in summer!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:740",
+   "text": "...Yeah, take care, Kohran.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:741",
+   "text": "See ya.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred from content (code 6 = Kohran)"
+  },
+  {
+   "id": "SK0101.BIN:742",
+   "text": "Kohran...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:743",
+   "text": "Ogami-san, this is the Grand Imperial Theater, the Flower Division's headquarters...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from 大神さん address (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:744",
+   "text": "Normally we stand on the stage as members\nof the Imperial Opera Troupe.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:745",
+   "text": "But when enemies appear, we sortie as the Imperial Assault Force combat unit.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:746",
+   "text": "From now on, too, please look after us.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:747",
+   "text": "Leave it to me.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:748",
+   "text": "I'll do my best for now.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:749",
+   "text": "Leave it to me.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami; duplicate of 747"
+  },
+  {
+   "id": "SK0101.BIN:750",
+   "text": "I'll do my best for now.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami; duplicate of 748"
+  },
+  {
+   "id": "SK0101.BIN:751",
+   "text": "Can I really do it...?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option), speaker assumed Ogami"
+  },
+  {
+   "id": "SK0101.BIN:752",
+   "text": "Leave it to me. As the Flower Division\ncaptain, I'll help everyone out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:753",
+   "text": "Thank you! You really are reliable,\nOgami-san, aren't you?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no hint; speaker inferred from content (Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:754",
+   "text": "I just got back to the capital, so I'm not used to it... but I'll do my best.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:755",
+   "text": "Yes, you'll get used to it little by little.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:756",
+   "text": "Can I really do it...?\nI'm a little anxious.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:757",
+   "text": "If it's you, Ogami-san, you'll be fine!\nHave some confidence.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:758",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:759",
+   "text": "Ogami-san... what's wrong?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:760",
+   "text": "N-no... I was just thinking about\nhow to answer.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:761",
+   "text": "Hehe, with you, Ogami-san, there's\nnothing to worry about. You'll be fine.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:762",
+   "text": "Well then, Ogami-san. Shall we head\ninside now?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:763",
+   "text": "Oh, and I have something to take care of,\nso I'll be going on ahead.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:764",
+   "text": "...What's the business?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:765",
+   "text": "Ufufu, that's a secret. Let's talk\nproperly later, okay?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from content (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:766",
+   "text": "I wonder what it is... now I'm curious.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:767",
+   "text": "...Right, let's go inside the theater.\nFrom today, this is my workplace.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0101.BIN:768",
+   "text": "Sorry, Ogami-san. I can only sell one\nphoto of each person.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred from shop-scene content and 大神さん address (code 1 = Sakura)"
+  },
+  {
+   "id": "SK0101.BIN:769",
+   "text": "...I see. What a shame...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (Ogami); op102 has no 57 code here"
+  },
+  {
+   "id": "SK0101.BIN:770",
+   "text": "What a shame, Ogami-san. I can only sell one\nphoto of each person, I'm sorry~.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: speaker unknown; same shop scene as 768 but the cutesy ending may be a different voice or a retry"
+  },
+  {
+   "id": "SK0101.BIN:771",
+   "text": "Oh, that's right. What a shame...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (Ogami); op102 has no 57 code here"
+  },
+  {
+   "id": "SK0101.BIN:772",
+   "text": "One of the Majinki, the Jewel.\nEntrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item description (system text); Majinki and Burai-gumi romanized by guess"
+  },
+  {
+   "id": "SK0101.BIN:773",
+   "text": "Spirit Sword Arataka.\nA secret blade of the Shinguji family.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item description (system text); Arataka romanized by guess"
+  },
+  {
+   "id": "SK0101.BIN:774",
+   "text": "Divine Sword Shirohatori.\nEntrusted by Kaede. A secret blade of\nthe Fujieda family.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item description (system text); Shirohatori romanized by guess"
+  },
+  {
+   "id": "SK0101.BIN:775",
+   "text": "Light Blade Mukei. Original owner: Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item description (system text); names romanized by guess"
+  },
+  {
+   "id": "SK0101.BIN:776",
+   "text": "Divine Blade Mekkyaku.\nA secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item description (system text); Mekkyaku romanized by guess"
+  },
+  {
+   "id": "SK0101.BIN:777",
+   "text": "Ogami's uniform for the Imperial Theater.\nUsable in summer and winter.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:778",
+   "text": "A lighter entrusted to me by the inn.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:779",
+   "text": "A flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:780",
+   "text": "Plates for the welcome party.\nSakura asked me to bring them.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:781",
+   "text": "Sakura's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:782",
+   "text": "Sakura's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:783",
+   "text": "Sumire's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:784",
+   "text": "Sumire's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:785",
+   "text": "Maria's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:786",
+   "text": "Maria's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:787",
+   "text": "Kanna's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:788",
+   "text": "Kanna's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:789",
+   "text": "Iris's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:790",
+   "text": "Iris's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:791",
+   "text": "Kohran's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:792",
+   "text": "Kohran's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:793",
+   "text": "Orihime's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:794",
+   "text": "Orihime's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:795",
+   "text": "Reni's photo.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:796",
+   "text": "Reni's photo. New Year's special\nlimited edition.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:797",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:798",
+   "text": "Vase for the welcome party.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:799",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:800",
+   "text": "Kinematron. Kohran's invention, a videophone-style communicator.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:801",
+   "text": "One of the Majinki, the sword.\nRecovered from the Oni King.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item description (system text); Majinki and Oni King romanized by guess"
+  },
+  {
+   "id": "SK0101.BIN:802",
+   "text": "One of the Majinki, the mirror.\nRecovered from the Oni King.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item description (system text); Majinki and Oni King romanized by guess"
+  },
+  {
+   "id": "SK0101.BIN:803",
+   "text": "A piece of the Kinematron. An inn child\napparently found it on the shore.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:804",
+   "text": "A letter from Sakura.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:805",
+   "text": "A letter from Sumire.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:806",
+   "text": "A letter from Maria.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:807",
+   "text": "A letter from Kanna.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:808",
+   "text": "A letter from Iris.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:809",
+   "text": "A letter from Kohran.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:810",
+   "text": "A letter from Orihime.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:811",
+   "text": "A letter from Reni.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:812",
+   "text": "A scarf from Sakura. She knitted it in\nred, your favorite color.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:813",
+   "text": "A scarf from Sakura. She knitted it in\nblue, your favorite color.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:814",
+   "text": "A scarf from Sakura. She knitted it in\nyellow, your favorite color.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: item/gallery description (system text, no speaker)"
+  },
+  {
+   "id": "SK0101.BIN:815",
+   "text": "...\"\" () .,!?!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: glyph/punctuation sample row, not dialogue; ASCII stand-ins for the Japanese brackets and marks"
+  }
+ ]
+}

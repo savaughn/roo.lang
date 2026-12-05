@@ -1,0 +1,7 @@
+id,japanese,english,note,cue,start,end
+mv48_01,,I am like a skate blade|gliding on a frozen river.,ASR-draft; no human listening; stronger-model text review; UNCERTAIN: reviewer inference (no listening) that ASR スケートの葉のような想像 is スケートの刃のような存在; timing hand-split,49,118,276
+mv48_02,,But I...,ASR-draft; no human listening; UNCERTAIN: hand-split from one ASR segment,49,276,430
+mv48_03,,Next time on Sakura Wars 2,ASR-draft; no human listening; stronger-model text review; Timing hand-split from one ASR segment,49,430,504
+mv48_04,,"Reni, take up your gun!",ASR-draft; no human listening; stronger-model text review; UNCERTAIN: reviewer inference (no listening) that ASR 連二王 is レニよ; episode title,49,504,558
+mv48_05,,Taisho cherry blossoms|in a storm of romance!,ASR-draft; no human listening; stronger-model text review; Reviewer inference (no listening): series tagline 太正桜に浪漫の嵐; ASR text was garbled,49,558,619
+mv48_06,,What am I... for?,ASR-draft; no human listening; stronger-model text review,49,648,739

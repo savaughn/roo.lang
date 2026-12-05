@@ -1,0 +1,611 @@
+{
+ "file": "SAKURA1/SK0104.BIN",
+ "rows": [
+  {
+   "id": "SK0104.BIN:0",
+   "text": "Well then, Ogami. It's about time we returned to the Grand Imperial Theater.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:1",
+   "text": "Wait... wait.",
+   "speaker": "Aoi Satan",
+   "note": "UNCERTAIN: code 41 speaker inferred as Aoi Satan from row 4; Yoneda calls him Yamazaki (rows 7, 11, 15), name kept as in-game"
+  },
+  {
+   "id": "SK0104.BIN:2",
+   "text": "...!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:3",
+   "text": "Heh... I can no longer live as a man, and I cannot even die...",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:4",
+   "text": "I once fought you as Aoi Satan... then I lost this body.",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:5",
+   "text": "Listen... the more you hate evil, the greater your own hatred grows...",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:6",
+   "text": "...the more your own evil will awaken.",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:7",
+   "text": "Yamazaki...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:8",
+   "text": "Yamazaki?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:9",
+   "text": "...Heh. It has been a long time, Yoneda.",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:10",
+   "text": "I did not want to see you like this...",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:11",
+   "text": "Yamazaki!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:12",
+   "text": "I told you... do not put so much faith in power alone!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:13",
+   "text": "Your justice is nothing but power, after all.",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:14",
+   "text": "Without absolute power in this world, you cannot protect justice!",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:15",
+   "text": "That's wrong, Yamazaki!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:16",
+   "text": "No! People are not worth protecting!",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:17",
+   "text": "You could never know the grief of this capital!",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:18",
+   "text": "The resentment that has built up in this capital since ancient times!",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:19",
+   "text": "I... will soon lose even my soul.",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:20",
+   "text": "But remember... the curse on this capital will go on...",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:21",
+   "text": "This capital is cursed! It is cursed! Hahahahaha!",
+   "speaker": "Aoi Satan",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:22",
+   "text": "Kioh...? Who is he... what is he...?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami; \u9b3c\u738b romanized 'Kioh' (not in glossary, guessed)"
+  },
+  {
+   "id": "SK0104.BIN:23",
+   "text": "Big brother... Iris is scared...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:24",
+   "text": "That masked man from the carnival... such killing intent...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:25",
+   "text": "That man... he smells of death and destruction.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:26",
+   "text": "Is he the 'new enemy,' I wonder?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:27",
+   "text": "...I don't know.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:28",
+   "text": "'The resentment of the capital,' he said... What could that mean?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:29",
+   "text": "No use fretting over what we don't know, I say~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:30",
+   "text": "When we win, we'll just be happy about it~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:31",
+   "text": "...Yes. Now let's go home. Back to our Theater!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:32",
+   "text": "Right, everyone. Back to the Theater!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:33",
+   "text": "Mission complete! Flower Division, all units return!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: cut 'Imperial Assault Force' to fit the box; UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:34",
+   "text": "Here! Drink up! Ogami, drink up!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:35",
+   "text": "Ahaha... what a sad drink this is... ahaha...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:36",
+   "text": "Manager Yoneda... let's drink to our hearts' content tonight!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:37",
+   "text": "Say, Orihime. Didn't you say you'd leave once the fighting ended?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:38",
+   "text": "That was the plan, but~ without my power, you'll all struggle, won't you~?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:39",
+   "text": "Well, I suppose I could stick around a little longer, hmm?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:40",
+   "text": "Th-thank you, Orihime!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:41",
+   "text": "I'm glad, Ogami. Orihime is staying with the Flower Division!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:42",
+   "text": "Then today, let's redo the welcome party, shall we?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:43",
+   "text": "Right. Orihime... let's start over. I look forward to working with you.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:44",
+   "text": "Just so you know, I still can't stand Japanese men. Got that?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:45",
+   "text": "Ah... ah...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:46",
+   "text": "It's okay! Iris loves big brother so, so much!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: op102 first code is 0 but content is Iris (voiced, self-named); speaker set to Iris"
+  },
+  {
+   "id": "SK0104.BIN:47",
+   "text": "Haha... thanks, Iris.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:48",
+   "text": "...By the way, Manager. Who exactly is our next enemy?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:49",
+   "text": "No idea, but one thing's for sure: whoever the bastard is...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:50",
+   "text": "We've gotta protect this capital's peace and people's lives, that's all.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:51",
+   "text": "...Yes!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:52",
+   "text": "Alright, drink up! Tonight we party, party all the way!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:53",
+   "text": "This is the new start of the Imperial Assault Force's Flower Division!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:54",
+   "text": "Welcome back to errand-boy duty, Ogami! Work even harder from tomorrow!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:55",
+   "text": "...Huh? Th-that can't be... no way...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: code 0 speaker inferred as Ogami"
+  },
+  {
+   "id": "SK0104.BIN:56",
+   "text": "Ahahahahahaha...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: laughter only; speaker from op102 code 1, voice 19 may belong to another speaker"
+  },
+  {
+   "id": "SK0104.BIN:57",
+   "text": "Magic God Artifact: the Orb. Entrusted to me by the Burai Gumi.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: \u9b54\u795e\u5668 rendered 'Magic God Artifact' (term not in glossary); Burai Gumi romanized"
+  },
+  {
+   "id": "SK0104.BIN:58",
+   "text": "Spirit Sword Arataka. A secret sword handed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: sword name \u970a\u5263\u8352\u9df9 romanized 'Arataka' (guess)"
+  },
+  {
+   "id": "SK0104.BIN:59",
+   "text": "Divine Sword Shirahatori. A secret sword of the Fujieda family, entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: sword name \u795e\u5263\u767d\u7fbd\u9ce5 romanized 'Shirahatori' (guess)"
+  },
+  {
+   "id": "SK0104.BIN:60",
+   "text": "Light Blade Mukei. Once owned by Yamazaki Shinnosuke. From Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: \u5149\u5200\u7121\u5f62 romanized 'Mukei' (guess); \u4e00\u99ac romanized 'Kazuma' (guess)"
+  },
+  {
+   "id": "SK0104.BIN:61",
+   "text": "Divine Blade Metsukyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: \u795e\u5200\u6ec5\u5374 romanized 'Metsukyaku' (guess)"
+  },
+  {
+   "id": "SK0104.BIN:62",
+   "text": "Ogami's uniform for the Imperial Theater. Usable in summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:63",
+   "text": "Lighter left in my care by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:64",
+   "text": "Flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:65",
+   "text": "Plates for the welcome party. Sakura asked me to bring them.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:66",
+   "text": "Sakura photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:67",
+   "text": "Sakura photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:68",
+   "text": "Sumire photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:69",
+   "text": "Sumire photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:70",
+   "text": "Maria photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:71",
+   "text": "Maria photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:72",
+   "text": "Kanna photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:73",
+   "text": "Kanna photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:74",
+   "text": "Iris photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:75",
+   "text": "Iris photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:76",
+   "text": "Kohran photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:77",
+   "text": "Kohran photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:78",
+   "text": "Orihime photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:79",
+   "text": "Orihime photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:80",
+   "text": "Reni photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:81",
+   "text": "Reni photo card. New Year's only special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:82",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:83",
+   "text": "Flower vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:84",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:85",
+   "text": "Kinematron. Kohran's radio that shows the other person's face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:86",
+   "text": "Magic God Artifact: the Sword. Recovered from Kioh.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: \u9b54\u795e\u5668 rendered 'Magic God Artifact'; Kioh romanization guessed"
+  },
+  {
+   "id": "SK0104.BIN:87",
+   "text": "Magic God Artifact: the Mirror. Recovered from Kioh.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: \u9b54\u795e\u5668 rendered 'Magic God Artifact'; Kioh romanization guessed"
+  },
+  {
+   "id": "SK0104.BIN:88",
+   "text": "Kinematron fragment. An inn child apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:89",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:90",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:91",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:92",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:93",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:94",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:95",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:96",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:97",
+   "text": "Scarf from Sakura. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:98",
+   "text": "Scarf from Sakura. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:99",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0104.BIN:100",
+   "text": "...!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: glyph test row of punctuation, not dialogue; text is a placeholder"
+  }
+ ]
+}

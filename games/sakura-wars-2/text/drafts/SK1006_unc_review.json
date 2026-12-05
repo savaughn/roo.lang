@@ -1,0 +1,61 @@
+{
+ "file": "SAKURA1/SK1006.BIN",
+ "rows": [
+  {
+   "id": "SK1006.BIN:8",
+   "text": "At last... the day has come when the capital kneels at my feet...",
+   "speaker": "Kiou",
+   "note": "",
+   "reason": "confirmed: Kiou (code 17, answered \"はい\" in 10), Kyogoku (16) caps it in 9"
+  },
+  {
+   "id": "SK1006.BIN:9",
+   "text": "At the feet of... this Kyogoku, mind you...",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "wording: この京極の足元に = \"at this Kyogoku's feet\", correcting Kiou"
+  },
+  {
+   "id": "SK1006.BIN:13",
+   "text": "During the Kouma War, the Army secretly recovered the bodies of the Kouma...",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "confirmed: Kyogoku (code 16)"
+  },
+  {
+   "id": "SK1006.BIN:14",
+   "text": "Drained of spirit power and rebuilt as machines: the Army's ultimate weapon...",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "confirmed: Kyogoku (code 16)"
+  },
+  {
+   "id": "SK1006.BIN:365",
+   "text": "Inago ikusanu sachiba...",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: Kanna's chant (いなごいくさぬさちば) looks Okinawan-dialect; kept as sound. Meaning needs the audio or a dialect source.",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1006.BIN:446",
+   "text": "Any time is fine. Please come visit us again.",
+   "speaker": "Marguerite",
+   "note": "",
+   "reason": "confirmed: Marguerite (445 she spoke; 446-447 share one code run; Robert answers separately in 448)"
+  },
+  {
+   "id": "SK1006.BIN:657",
+   "text": "Oh, you two, I'm sorry. You left us some room, didn't you?",
+   "speaker": "Carino",
+   "note": "",
+   "reason": "confirmed: Carino (code 36 holds for her throughout SK1005/SK1006)"
+  },
+  {
+   "id": "SK1006.BIN:924",
+   "text": "I've already had them head out to Oji aboard the Gourai-go.",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "confirmed: 轟雷号 = Gourai-go, used the same in SK0207/0802/1104"
+  }
+ ]
+}

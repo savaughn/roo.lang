@@ -1,0 +1,41 @@
+{
+ "file": "SAKURA1/SK1007.BIN",
+ "rows": [
+  {
+   "id": "SK1007.BIN:40",
+   "text": "Musashi... Return the cursed capital to its true form, O great fungus!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: 大いなる菌 read as 'great fungus'; the address to the Musashi is unclear."
+  },
+  {
+   "id": "SK1007.BIN:41",
+   "text": "The wild power unleashed from the capital... drink it all up!",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:42",
+   "text": "And, for this Kyogoku, awaken the great will that sleeps in its womb!",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:43",
+   "text": "Musashi... {FFFB:30}Return the cursed capital to its true form, {FFFB:24}O great fungus!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: 大いなる菌 read as 'great fungus'; the address to the Musashi is unclear."
+  },
+  {
+   "id": "SK1007.BIN:44",
+   "text": "The wild power unleashed from the capital{FFFC:3}, {FFFB:24}{FFFC:14}drink it all up...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:45",
+   "text": "And, {FFFB:20}for this Kyogoku, {FFFB:24}awaken the great will {FFFB:20}that sleeps in its womb{FFFB:24}!",
+   "speaker": "Kyogoku",
+   "note": ""
+  }
+ ]
+}

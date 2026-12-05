@@ -1,0 +1,32 @@
+{
+  "approvedNames": [
+    "Rafaga",
+    "Lairy",
+    "Caldina",
+    "Ceres",
+    "Windam",
+    "Shidou",
+    "Jimny"
+  ],
+  "approvedEntityTerm": "Mashin",
+  "retainVocabulary": [
+    "elevator"
+  ],
+  "retainSpelling": "US spelling forms",
+  "source": "User instruction in this chat, 6 November 2026",
+  "capitalization": "Jimny uses normal proper-name capitalization.",
+  "otherTranslationRewritesApproved": false,
+  "approvedReviewWording": {
+    "R010": {
+      "replace": "leaves",
+      "with": "fruit"
+    },
+    "R011": "This is the Master Smith's workshop",
+    "R019": "To return to the beginning is important."
+  },
+  "reviewItemsNeedingContext": [
+    "R018"
+  ],
+  "preseaPlaceLabel": "Master Smith's workshop",
+  "workingProject": "build/rayearth-approved-terminology/Rayearth-master-smith-workshop.roo.json"
+}

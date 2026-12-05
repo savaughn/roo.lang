@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK0701.BIN",
+ "rows": [
+  {
+   "id": "SK0701.BIN:1",
+   "text": "Soon, that lord will make his move in person.",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "confirmed: Kyogoku, code 17 as in rows 0/13/14"
+  },
+  {
+   "id": "SK0701.BIN:2",
+   "text": "Hohoho... That lord is truly a dark moon floating in the night.",
+   "speaker": "Kiou",
+   "note": "",
+   "reason": "speaker (neighbour, not on list): code 21 = Kiou (SK0403:1 code 21 is Kiou addressed by name); fuo-ho laugh, old-man voice"
+  },
+  {
+   "id": "SK0701.BIN:3",
+   "text": "Only when filled with evil power does the capital thrive.",
+   "speaker": "Kiou",
+   "note": "",
+   "reason": "speaker (neighbour): same code 21 as row 2"
+  },
+  {
+   "id": "SK0701.BIN:6",
+   "text": "Hohoho... Hot-blooded, aren't you, Kongou? Then you'll be the next to die.",
+   "speaker": "Kiou",
+   "note": "",
+   "reason": "speaker (neighbour): same code 21"
+  },
+  {
+   "id": "SK0701.BIN:7",
+   "text": "Disregarding the plan is stupid. Rushing to your death is folly.",
+   "speaker": "Kiou",
+   "note": "",
+   "reason": "speaker: code 21 = Kiou; same voice as 2/3/6"
+  },
+  {
+   "id": "SK0701.BIN:17",
+   "text": "Don't play around too much.",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "confirmed: Kyogoku, code 17"
+  },
+  {
+   "id": "SK0701.BIN:27",
+   "text": "Honestly... You're all so full of energy.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: Orihime, code 7 holds in this scene"
+  },
+  {
+   "id": "SK0701.BIN:117",
+   "text": "Sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Clerk",
+   "note": "",
+   "reason": "speaker/wording: photo-shop clerk label as used in most banks; removed stray line break in text"
+  },
+  {
+   "id": "SK0701.BIN:119",
+   "text": "I'm sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Clerk",
+   "note": "",
+   "reason": "speaker: photo-shop clerk label"
+  },
+  {
+   "id": "SK0701.BIN:164",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation sample row"
+  }
+ ]
+}

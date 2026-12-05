@@ -1,0 +1,411 @@
+{
+ "file": "SAKURA1/SK0103.BIN",
+ "rows": [
+  {
+   "id": "SK0103.BIN:14",
+   "text": "So this is the present you mentioned, Kohran.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:47",
+   "text": "Of course, I'll call you again at 13700.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:75",
+   "text": "The Imperial Theater's top star, Kanzaki Sumire, at your service.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:95",
+   "text": "Ahahaha...",
+   "speaker": "Everyone",
+   "note": "",
+   "reason": "speaker: voice id 19 is a shared group laugh/cheer/toast clip (also SK0104:56, SK0905:88, SK0907 toast), not Maria"
+  },
+  {
+   "id": "SK0103.BIN:100",
+   "text": "Ensign, listen. I rushed home because Grandfather Tadayoshi collapsed...",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "confirmed: Tadayoshi is used in SK0304/SK1005/SK1303 reviewed rows"
+  },
+  {
+   "id": "SK0103.BIN:150",
+   "text": "Alright, let's go. It's my first job as captain. I'll do my best.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:151",
+   "text": "Besides, I was worried about Orihime anyway.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:194",
+   "text": "......",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker: silent stare-down; Orihime next says \"you did not look away\", so the silence is Ogami"
+  },
+  {
+   "id": "SK0103.BIN:208",
+   "text": "Sakura in a negligee... that'd be sexy, huh!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:245",
+   "text": "You're free anyway, right? All that's left is sleep...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:256",
+   "text": "It's until 10 o'clock.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:258",
+   "text": "It's until 11 o'clock.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:272",
+   "text": "I'd like to show you around. There might be fun things, like tatami.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: glyphs verified as written (たたみのような = like tatami), but why Ogami offers tatami as the fun thing is unclear; only the running game or the choice list context in the script can settle it",
+   "reason": "unresolvable: glyphs verified, meaning of the joke unclear"
+  },
+  {
+   "id": "SK0103.BIN:274",
+   "text": "Well... the reason is... how should I put it...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:317",
+   "text": "And Orihime is with them too...",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:321",
+   "text": "Iris... what are you doing up at this hour?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:323",
+   "text": "Iris... staying up late isn't allowed, okay?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:329",
+   "text": "So that's it... Iris... I'm sorry.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:330",
+   "text": "But it's this late now. For today, go back to your room and get some rest.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:358",
+   "text": "If it's not here, then... where could she have hidden?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:385",
+   "text": "This is the music room. It's a newly built room, isn't it?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:407",
+   "text": "Um... wasn't it the German March?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:429",
+   "text": "This is the costume room, where the Flower Division's costumes are kept.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:437",
+   "text": "This is the dressing room. We held the welcome party here at noon.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:447",
+   "text": "This is the stage wings, where actors wait for their cue, isn't it?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:448",
+   "text": "I wonder why they call this place 'sode' (sleeve).",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:455",
+   "text": "This is the prop room. It's where we store large and small props for the stage.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:464",
+   "text": "This is the stage. The Imperial Opera Troupe performs here.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:476",
+   "text": "I don't think you should. It'll just end up causing trouble, like today.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:555",
+   "text": "This year, the Flower Division's shows became seasonal, four times a year.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:556",
+   "text": "The summer show in June is 'King Lear.'",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:559",
+   "text": "This year, the Flower Division's shows became seasonal, four times a year.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:560",
+   "text": "The summer show in June is 'King Lear.'",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:633",
+   "text": "The pool, the infirmary and so on. The showers will be Japanese baths, I hear.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: restored ですって (hearsay) and 和風のおフロ (Japanese baths); no longer cut"
+  },
+  {
+   "id": "SK0103.BIN:680",
+   "text": "Ogami-san, you're still in the middle of patrol.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:681",
+   "text": "Until ten o'clock, don't take detours. Please do your patrol properly.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:683",
+   "text": "Ogami-san, you're still in the middle of patrol.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:684",
+   "text": "Until ten o'clock, don't take detours. Please do your patrol properly.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:688",
+   "text": "This is the game room. It's a newly added room, right?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:692",
+   "text": "This is the game room. It's a newly added room, right?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:713",
+   "text": "Two years ago, just after I came to the capital, I couldn't get used to it...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: restored なじめなかった as the whole thought, now fits"
+  },
+  {
+   "id": "SK0103.BIN:717",
+   "text": "Like strong, warm lights guiding passersby, I want to guard the capital's peace...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: restored 道行く人の足元を照らす (lighting passersby's steps)"
+  },
+  {
+   "id": "SK0103.BIN:722",
+   "text": "But I believe the day will come when Orihime and I see these lights together...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: restored 並んで (side by side) and the 日がくる clause"
+  },
+  {
+   "id": "SK0103.BIN:727",
+   "text": "This is the hall. Go down the stairs and you're in the first-floor lobby.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:728",
+   "text": "Iris uses these stair railings as a slide, so it's dangerous...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:744",
+   "text": "This is my room. We're in the middle of the rounds, so let's try another room.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:749",
+   "text": "I only came to check the rounds. It's not like I had any ulterior motive.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:752",
+   "text": "H-how did you know?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:767",
+   "text": "Then there's no point standing here. Let's go to another room.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:839",
+   "text": "This is the attic room, isn't it? ...Nobody's here.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:842",
+   "text": "This is the attic room. ...Nobody's here.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:855",
+   "text": "I'll walk you to your room.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:884",
+   "text": "Let me walk you both to your rooms.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:1062",
+   "text": "No, I won't move!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:1066",
+   "text": "...Whoa!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:1069",
+   "text": "Now that's a handsome man, dripping wet and all~.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "speaker: Orihime (drawl, sarcastic ~です, sandwiched between Sakura 1068 and Orihime 1070); wording sharpened"
+  },
+  {
+   "id": "SK0103.BIN:1076",
+   "text": "Ogami-san...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "SK0103.BIN:1230",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation glyph table (identical in all banks), not dialogue; placeholder unified to ...!?"
+  }
+ ]
+}

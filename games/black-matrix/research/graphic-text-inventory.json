@@ -1,0 +1,2004 @@
+{
+ "disc": "Black-Matrix (Japan) (Rerelease) T-20115G V1.001",
+ "formats": {
+  "CMP archive": "'CMP ' BE16 count@8, BE16 header sectors@10, (sector,count) BE16 pairs@16; members are sector padded",
+  "SEGA SATURN SCR": "member = 16-byte-header sections at 0x20+16*i (BE32 offset,size): sec0 pattern-name map (0x2010 = 64x64 BE16 words, 0x4010 = 64x64 BE32 words, char number = word&0xfff, /2 = 64-byte cell index), sec1 8bpp 8x8 cells (no flips used so far), sec2 256-entry BE16 palette (0x8000|BGR555), sec3 misc. Visible area 40x30 tiles (320x240); cells are deduplicated",
+  "SCL4": "decoded: 0x40-byte-class header; BE16 palette-block count @0x18, BE16 colours per block @0x1c (16, or 32 = two banks); palette(s) from 0x20 (extra blocks have a 4-byte tag); BE16 part count N; N+1 entries {BE16 0, BE32 data offset, BE16 VDP1 size word (w/8<<8|h)}, last = terminator; pixel data 2 bytes after the table; each part is w x h linear 4bpp rows, high nibble first, colour 0 transparent. Placement/animation of parts is in ANP/ANI (not decoded) so position and part-to-frame mapping stay untouched when only nibbles change",
+  "ANP": "BE32 magic, BE32 version, BE32 chunk count, BE32 chunk offsets. EVENT.DAT / MINIGAME.DAT members are ANP archives whose chunks 0,3,6,.. are embedded SCL4 and the following chunks ANP/ANI animation data. CHAR.DAT/SYSTEM.DAT ANP members hold ANI chunks only and pair with the preceding standalone SCL4 member.",
+  "SCM/SCS/AND": "GRAPHIC.DAT 4-member groups (SCM, SEGA SATURN SCR, SCS, AND): AND is byte-RLE sprite data, SCS index table; undecoded",
+  "PAC": "FACE.DAT: BE32 'PAC ', BE32 2, BE32 count, then (offset, id) pairs from 0x10; each element is an SCL4 (flags 0x118000c8) with one 48x56 4bpp portrait. 210 packs, 1352 portraits, no text",
+  "FMV": "RIFF AVI, Duck TrueMotion 1 (DUCK), rgb555, 15 fps, PCM u8 22050 stereo; OPENING 192x160, CHAP 288x192, STAFF 192x160, ENDING_A 288x160. Files live in Track 2 (MODE2/2352, FAD>=149100), not readable through Disc on track 1 only",
+  "MAP.DAT": "groups of MHD/CLA/CSP/SCL4 (isometric occlusion silhouettes, one colour, no text) + 196 SCR members (backgrounds; members 674-731 are UI/text screens)"
+ },
+ "images": [
+  {
+   "file": "SYSTEM.DAT",
+   "member": 0,
+   "size": 38912,
+   "format": "SCR 8bpp 320x240 (visible)",
+   "says": "Warning: main-unit backup RAM not ready/uninitialised; hold L or R at reset to open save manager",
+   "english": "Yes: replace in place",
+   "difficulty": "medium (6 text lines)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 1,
+   "size": 38912,
+   "format": "SCR 8bpp",
+   "says": "Warning: backup RAM cartridge not ready, same instructions",
+   "english": "Yes: replace in place"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 2,
+   "size": 45056,
+   "format": "SCR 8bpp",
+   "says": "Warning: records cannot be saved if you continue; 60 blocks free required; L/R at reset for save manager; Start to begin without saving",
+   "english": "Yes: replace in place"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 27,
+   "size": 18432,
+   "format": "SCR 8bpp, 116 cells, grey ramp palette",
+   "says": "Please choose your master",
+   "english": "Choose your master (PROTOTYPED)"
+  }
+ ],
+ "english_already": [
+  "SYSTEM.DAT 10,12 title logo + (c)1998 FLIGHT-PLAN / NEC INTERCHANNEL (32-bit name words)",
+  "SYSTEM.DAT 3 (InterChannel logo), 4 (TrueMotion logo), 21 (SOUND MODE), 26 (SCL4 options labels EXIT/OFF/MIN/MID/MAX/MESSAGE...)",
+  "GRAPHIC.DAT 150-154 GAME OVER (runic filler text, no Japanese)",
+  "STAFF.AVI, OPDEMO.AVI credits (English)",
+  "GRAPHIC.DAT 207 title BLACK MATRIX (rest of that card is Japanese, see battle_cards)"
+ ],
+ "no_text": [
+  "GRAPHIC.DAT 120-146 backgrounds",
+  "SYSTEM.DAT 16,19,25 frames",
+  "SYSTEM.DAT 28-33 master portraits",
+  "GRAPHIC.DAT group SCR members 1,5,9,..."
+ ],
+ "not_decoded_or_not_found": [
+  "ANP/ANI animation tables (part placement/timing) still undecoded; sprite text boxes above are from part sizes only",
+  "which in-game screen draws CHAR 0 popups (GUARD/MISS/status) and mode banners: identified by sprite content, not traced at runtime",
+  "SCM/SCS/AND GRAPHIC.DAT 4-member groups and CHAR.DAT SCS/AND (character art packs, byte-RLE) not decoded; 4 groups in CHAR.DAT (members 6-7,10-11,14-15,18-19) and 3 SCR members in CHAR.DAT not rendered",
+  "SYSTEM.DAT members 5, 9, 18, 22-24 (headerless raw 4bpp/data) not interpreted",
+  "MAP.DAT 694 world map labels, ENDING_B-F / CHAP03-09 / PROLOGUE FMV text",
+  "name-entry kana grid and typed-name plate: font text, not graphics (see survey_results)"
+ ],
+ "fmv": {
+  "japanese": [
+   "",
+   "OPENING.AVI credit cards (scenario, supervision, production, development)",
+   "EPILOGUE.AVI 4 narration subtitle cards"
+  ],
+  "english": [
+   "STAFF.AVI",
+   "OPDEMO.AVI"
+  ],
+  "unchecked": [
+   "ENDING_A-F (ffmpeg emits only first frame in sampling; needs a seek-based pass)",
+   "PROLOGUE (24 samples showed no text)"
+  ]
+ },
+ "prototype": {
+  "target": "SYSTEM.DAT member 27",
+  "script": "python3 games/black-matrix/research/graphics_text.py proto",
+  "outputs": "build/black-matrix/graphics/proto/{SYSTEM_member27.bin,SYSTEM_member27_english.png,SYSTEM.DAT}",
+  "member_sha256": "0359464a0f171c6cb6eecd2232ea743311d50680659791c56fce6b0bbb4a1a63",
+  "note": "decode-verified round trip and visual render only; no pack built, not run in emulator or hardware"
+ },
+ "sprite_text": [
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    28,
+    28
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x1794"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0308",
+   "size_px": {
+    "w": [
+     24
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "ガード",
+   "english": "GUARD",
+   "note": "damage popup; 24x8 box = 6 chars at 4 px pitch (3x5 font)",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 28..28 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    29,
+    29
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x17f4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0208",
+   "size_px": {
+    "w": [
+     16
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "ミス!",
+   "english": "MISS",
+   "note": "damage popup; 16x8 box = 4 chars only (drop the !)",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 29..29 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    30,
+    30
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x1834"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0208",
+   "size_px": {
+    "w": [
+     16
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "石化",
+   "english": "STON",
+   "note": "status popup; 16x8 box = 4 chars; STONE does not fit, alternatives PETR/ROCK",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 30..30 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    31,
+    31
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x1874"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0308",
+   "size_px": {
+    "w": [
+     24
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "トウケツ",
+   "english": "FREEZE",
+   "note": "status popup (freeze)",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 31..31 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    32,
+    32
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x18d4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0208",
+   "size_px": {
+    "w": [
+     16
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "マヒ",
+   "english": "PARA",
+   "note": "status popup (paralysis); 16x8 box = 4 chars",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 32..32 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    33,
+    33
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x1914"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0208",
+   "size_px": {
+    "w": [
+     16
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "どく",
+   "english": "PSN",
+   "note": "status popup; 16x8 box = 4 chars; POISON does not fit",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 33..33 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    34,
+    34
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x1954"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0408",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "ステータス",
+   "english": "STATUS",
+   "note": "status popup",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 34..34 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    37,
+    37
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x1a94"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0408",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     8
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "ねむり",
+   "english": "SLEEP",
+   "note": "status popup",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 37..37 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    56,
+    56
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x2194"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0410",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "通常",
+   "english": "NORMAL",
+   "note": "mode label (normal / latent pair)",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 56..56 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    57,
+    57
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x2294"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0410",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "潜在",
+   "english": "LATENT",
+   "note": "mode label",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 57..57 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    87,
+    89
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x2db4",
+    "0x30f4",
+    "0x3434"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0d10,0d10,0d10",
+   "size_px": {
+    "w": [
+     104
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "待機型変更モード",
+   "english": "STANDBY TYPE MODE",
+   "note": "three states (bright/bright/grey) of the banner shown while editing standby type; screenshot chapter-advance-5 t=1708 shows the placement-change variant",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 87..89 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    90,
+    92
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x3774",
+    "0x3af4",
+    "0x3e74"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0e10,0e10,0e10",
+   "size_px": {
+    "w": [
+     112
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "初期位置変更モード",
+   "english": "START POSITION MODE",
+   "note": "three states of the initial-position edit banner",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 90..92 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 0,
+   "anp_chunk": null,
+   "parts": [
+    103,
+    105
+   ],
+   "archive_member_offset": "0x1000",
+   "scl4_offset_in_archive": "0x1000",
+   "part_data_offset_in_archive": [
+    "0x5274",
+    "0x53b4",
+    "0x54f4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0510,0510,0510",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "思考中",
+   "english": "THINKING",
+   "note": "enemy AI thinking indicator, three states; 40x16 box = 8 chars only with a 3x5 font (4 px pitch)",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 103..105 changes)"
+  },
+  {
+   "file": "CHAR.DAT",
+   "member": 8,
+   "anp_chunk": null,
+   "parts": [
+    14,
+    21
+   ],
+   "archive_member_offset": "0x2f000",
+   "scl4_offset_in_archive": "0x2f000",
+   "part_data_offset_in_archive": [
+    "0x308a4",
+    "0x30a84",
+    "0x30c64",
+    "..."
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518,0518,0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 fffe 877f 8a5c 9174 fb14 fa2a f940 88b4 884d 8027 8044 d6f7 b1ce 88aa 8842",
+   "says": "思考中",
+   "english": "THINKING",
+   "note": "red 8-frame glow animation of the same indicator",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 14..21 changes)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 8,
+   "anp_chunk": null,
+   "parts": [
+    0,
+    0
+   ],
+   "archive_member_offset": "0x3c800",
+   "scl4_offset_in_archive": "0x3c800",
+   "part_data_offset_in_archive": [
+    "0x3c854"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0638",
+   "size_px": {
+    "w": [
+     48
+    ],
+    "h": [
+     56
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 ffff fc00 83e0 ffe0 801f fc1f 83ff 8000 fbde f800 83c0 fbc0 801e f81e 83de",
+   "says": "死して屍拾うものなし (vertical)",
+   "english": "None shall gather the corpses of the dead (tentative)",
+   "note": "white card with blue vertical script; purpose unknown, not located on screen",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 0..0 changes)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 11,
+   "anp_chunk": null,
+   "parts": [
+    7,
+    7
+   ],
+   "archive_member_offset": "0x4f000",
+   "scl4_offset_in_archive": "0x4f000",
+   "part_data_offset_in_archive": [
+    "0x50540"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 1618",
+   "size_px": {
+    "w": [
+     176
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 4 x16 colours: 8000 ce73 b9ce ffff ef7b def7 ce73 bdef ad6b 8421 8a7e 89d8 8933 88ae 8448 8421",
+   "says": "じっくりと遊びたい人",
+   "english": "For a leisurely play-through",
+   "note": "difficulty description plaque (NORMAL)",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 7..7 changes)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 11,
+   "anp_chunk": null,
+   "parts": [
+    8,
+    8
+   ],
+   "archive_member_offset": "0x4f000",
+   "scl4_offset_in_archive": "0x4f000",
+   "part_data_offset_in_archive": [
+    "0x50d80"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 1618",
+   "size_px": {
+    "w": [
+     176
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 4 x16 colours: 8000 ce73 b9ce ffff ef7b def7 ce73 bdef ad6b 8421 8a7e 89d8 8933 88ae 8448 8421",
+   "says": "とにかく先に進みたい人",
+   "english": "For pushing straight ahead",
+   "note": "difficulty description plaque (ADVANCED)",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 8..8 changes)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 17,
+   "anp_chunk": null,
+   "parts": [
+    0,
+    0
+   ],
+   "archive_member_offset": "0x7f000",
+   "scl4_offset_in_archive": "0x7f000",
+   "part_data_offset_in_archive": [
+    "0x7f094"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0618",
+   "size_px": {
+    "w": [
+     48
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 2 x16 colours: 8000 8448 88ae 8933 89d8 8a7e 886b ef7b ce73 c631 bdef b5ad ad6b a529 8421 9084",
+   "says": "ロード",
+   "english": "LOAD",
+   "note": "save-manager button",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 0..0 changes)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 17,
+   "anp_chunk": null,
+   "parts": [
+    1,
+    1
+   ],
+   "archive_member_offset": "0x7f000",
+   "scl4_offset_in_archive": "0x7f000",
+   "part_data_offset_in_archive": [
+    "0x7f2d4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0618",
+   "size_px": {
+    "w": [
+     48
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 2 x16 colours: 8000 8448 88ae 8933 89d8 8a7e 886b ef7b ce73 c631 bdef b5ad ad6b a529 8421 9084",
+   "says": "セーブ",
+   "english": "SAVE",
+   "note": "save-manager button",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 1..1 changes)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 17,
+   "anp_chunk": null,
+   "parts": [
+    2,
+    2
+   ],
+   "archive_member_offset": "0x7f000",
+   "scl4_offset_in_archive": "0x7f000",
+   "part_data_offset_in_archive": [
+    "0x7f514"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0d10",
+   "size_px": {
+    "w": [
+     104
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 2 x16 colours: 8000 8448 88ae 8933 89d8 8a7e 886b ef7b ce73 c631 bdef b5ad ad6b a529 8421 9084",
+   "says": "本体RAM",
+   "english": "SYSTEM RAM",
+   "note": "internal backup RAM label",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 2..2 changes)"
+  },
+  {
+   "file": "SYSTEM.DAT",
+   "member": 17,
+   "anp_chunk": null,
+   "parts": [
+    3,
+    3
+   ],
+   "archive_member_offset": "0x7f000",
+   "scl4_offset_in_archive": "0x7f000",
+   "part_data_offset_in_archive": [
+    "0x7f854"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0d10",
+   "size_px": {
+    "w": [
+     104
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 2 x16 colours: 8000 8448 88ae 8933 89d8 8a7e 886b ef7b ce73 c631 bdef b5ad ad6b a529 8421 9084",
+   "says": "カートリッジRAM",
+   "english": "CARTRIDGE RAM",
+   "note": "cartridge RAM label; 104x16 box = 13 chars at 8 px pitch, fits",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 3..3 changes)"
+  },
+  {
+   "file": "MINIGAME.DAT",
+   "member": 0,
+   "anp_chunk": 0,
+   "parts": [
+    3,
+    4
+   ],
+   "archive_member_offset": "0x800",
+   "scl4_offset_in_archive": "0x864",
+   "part_data_offset_in_archive": [
+    "0xad8",
+    "0xbd8"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0410,0410",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8093 8049 8c64 fea0 fde0 e980 d920 c8c0 b880",
+   "says": "開始 / 説明",
+   "english": "BEGIN / HELP",
+   "note": "START: begin / explanation prompt; also in member 3 chunk 0, member 9 chunk 0",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 3..4 changes)"
+  },
+  {
+   "file": "MINIGAME.DAT",
+   "member": 3,
+   "anp_chunk": 0,
+   "parts": [
+    3,
+    4
+   ],
+   "archive_member_offset": "0x2a800",
+   "scl4_offset_in_archive": "0x2a86c",
+   "part_data_offset_in_archive": [
+    "0x2ab60",
+    "0x2abe0"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0210,0410",
+   "size_px": {
+    "w": [
+     16,
+     32
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8093 8049 8c64 a255 95b0 8d0b 8486 8000 8000",
+   "says": "開始 / 説明",
+   "english": "BEGIN / HELP",
+   "note": "duplicate of member 0 chunk 0 text",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 3..4 changes)"
+  },
+  {
+   "file": "MINIGAME.DAT",
+   "member": 9,
+   "anp_chunk": 0,
+   "parts": [
+    3,
+    4
+   ],
+   "archive_member_offset": "0x74800",
+   "scl4_offset_in_archive": "0x74834",
+   "part_data_offset_in_archive": [
+    "0x74b40",
+    "0x74c40"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0410,0410",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8001 f39c dad6 c631 b18c a108 8093 8049 8c64 a255 95b0 8d0b 8486 fde0 bce0",
+   "says": "開始 / 説明",
+   "english": "BEGIN / HELP",
+   "note": "duplicate",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 3..4 changes)"
+  },
+  {
+   "file": "MINIGAME.DAT",
+   "member": 6,
+   "anp_chunk": 8,
+   "parts": [
+    0,
+    0
+   ],
+   "archive_member_offset": "0x55000",
+   "scl4_offset_in_archive": "0x598e8",
+   "part_data_offset_in_archive": [
+    "0x59964"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0810",
+   "size_px": {
+    "w": [
+     64
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8842 f7bd eb5a def7 d294 ca52 bdef b18c a94a e5a4 a94a a108 98c6 9084 8842",
+   "says": ":数値選択",
+   "english": ":SELECT NO.",
+   "note": "rat-count minigame prompt; 64x16 box",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 0..0 changes)"
+  },
+  {
+   "file": "MINIGAME.DAT",
+   "member": 6,
+   "anp_chunk": 8,
+   "parts": [
+    1,
+    1
+   ],
+   "archive_member_offset": "0x55000",
+   "scl4_offset_in_archive": "0x598e8",
+   "part_data_offset_in_archive": [
+    "0x59b64"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0510",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     16
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8842 f7bd eb5a def7 d294 ca52 bdef b18c a94a e5a4 a94a a108 98c6 9084 8842",
+   "says": ":決定",
+   "english": ":ENTER",
+   "note": "rat-count minigame prompt",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 1..1 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    0,
+    0
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x547d4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0418",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "釣り",
+   "english": "FISH",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 0..0 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    1,
+    1
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x54954"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "睡眠",
+   "english": "SLEEP",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 1..1 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    2,
+    2
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x54b34"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0718",
+   "size_px": {
+    "w": [
+     56
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "畑仕事",
+   "english": "FARMING",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 2..2 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    3,
+    3
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x54dd4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "料理",
+   "english": "COOK",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 3..3 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    4,
+    4
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x54fb4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "散歩",
+   "english": "WALK",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 4..4 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    5,
+    5
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x55194"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "地図",
+   "english": "MAP",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 5..5 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    6,
+    6
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x55374"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0818",
+   "size_px": {
+    "w": [
+     64
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "まき割り",
+   "english": "CHOP WOOD",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 6..6 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    7,
+    7
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x55674"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "掃除",
+   "english": "CLEAN",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 7..7 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    8,
+    8
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x55854"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "読書",
+   "english": "READ",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 8..8 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    9,
+    9
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x55a34"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0818",
+   "size_px": {
+    "w": [
+     64
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "街に行く",
+   "english": "TO TOWN",
+   "note": "home daily-activity menu label, state 0 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 9..9 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    10,
+    10
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x55d34"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0418",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "釣り",
+   "english": "FISH",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 10..10 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    11,
+    11
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x55eb4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "睡眠",
+   "english": "SLEEP",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 11..11 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    12,
+    12
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x56094"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0718",
+   "size_px": {
+    "w": [
+     56
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "畑仕事",
+   "english": "FARMING",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 12..12 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    13,
+    13
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x56334"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "料理",
+   "english": "COOK",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 13..13 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    14,
+    14
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x56514"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "散歩",
+   "english": "WALK",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 14..14 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    15,
+    15
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x566f4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "地図",
+   "english": "MAP",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 15..15 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    16,
+    16
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x568d4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0818",
+   "size_px": {
+    "w": [
+     64
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "まき割り",
+   "english": "CHOP WOOD",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 16..16 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    17,
+    17
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x56bd4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "掃除",
+   "english": "CLEAN",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 17..17 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    18,
+    18
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x56db4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "読書",
+   "english": "READ",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 18..18 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    19,
+    19
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x56f94"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0818",
+   "size_px": {
+    "w": [
+     64
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "街に行く",
+   "english": "TO TOWN",
+   "note": "home daily-activity menu label, state 1 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 19..19 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    20,
+    20
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x57294"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0418",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "釣り",
+   "english": "FISH",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 20..20 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    21,
+    21
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x57414"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "睡眠",
+   "english": "SLEEP",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 21..21 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    22,
+    22
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x575f4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0718",
+   "size_px": {
+    "w": [
+     56
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "畑仕事",
+   "english": "FARMING",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 22..22 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    23,
+    23
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x57894"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "料理",
+   "english": "COOK",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 23..23 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    24,
+    24
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x57a74"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "散歩",
+   "english": "WALK",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 24..24 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    25,
+    25
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x57c54"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "地図",
+   "english": "MAP",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 25..25 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    26,
+    26
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x57e34"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0818",
+   "size_px": {
+    "w": [
+     64
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "まき割り",
+   "english": "CHOP WOOD",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 26..26 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    27,
+    27
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x58134"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "掃除",
+   "english": "CLEAN",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 27..27 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    28,
+    28
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x58314"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0518",
+   "size_px": {
+    "w": [
+     40
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "読書",
+   "english": "READ",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 28..28 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    29,
+    29
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x584f4"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0818",
+   "size_px": {
+    "w": [
+     64
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "街に行く",
+   "english": "TO TOWN",
+   "note": "home daily-activity menu label, state 2 of 3 (parts 0-9, 10-19, 20-29); chunk also in EVENT members 7,12,17,22,27",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 29..29 changes)"
+  },
+  {
+   "file": "EVENT.DAT",
+   "member": 2,
+   "anp_chunk": 12,
+   "parts": [
+    31,
+    33
+   ],
+   "archive_member_offset": "0x49000",
+   "scl4_offset_in_archive": "0x54648",
+   "part_data_offset_in_archive": [
+    "0x58814",
+    "0x58994",
+    "0x58b14"
+   ],
+   "format": "SCL4 4bpp linear part, VDP1 size word 0418,0418,0418",
+   "size_px": {
+    "w": [
+     32
+    ],
+    "h": [
+     24
+    ]
+   },
+   "palette": "bank0 of 1 x16 colours: 8000 8400 f39c dad6 c631 b18c a108 8095 802d 8006 98c6 9084 8000 8000 8000 8400",
+   "says": "日記 (3 states)",
+   "english": "DIARY",
+   "note": "home menu label, 32 px box",
+   "in_place": "yes: same part box w x h, same 15-colour palette, same part table (only the nibble data of part 31..33 changes)"
+  }
+ ],
+ "survey_results": {
+  "CHAR.DAT SCL4 (273 members, rendered)": "only members 0 and 8 contain Japanese sprites (see sprite_text). PLAYER TURN banner = member 0 parts 93-102 (letters P L A Y E R U N T, ENGLISH already), LEADER letters parts 106-120 English, Lv/Hp/Bp/digits/UP/DOWN English, member 80 summon names romanised, runic glyphs in spell circles (members 580-604) are decorative, remaining members are character/enemy/effect sprites",
+  "battle command menu (idou/dougu/joutai/taiki...) and placement-end prompt": "NOT sprites: drawn with the message font (screenshots chapter-advance-5 t=1708,1718,1723); translation belongs to the executable/font-string work, not this survey",
+  "SYSTEM.DAT": "SCL4 26 (options), 13/14 (MONEY/PRICE/TOTAL BP, stat labels, digits) English; 34 = master name plates Dominna/Pulicca/Courreges/Michette/Plagh/Zero in yellow script, already Latin; members 6,7,15,20,35 no text. The name-entry typed-name plate seen in full-v5-name6 is font text. The kana grid is also drawn with the message font, not a SCR/SCL4 image (no kana art found in SYSTEM/CHAR/EVENT/MAP SCL4 or SCR)",
+  "EVENT.DAT": "149 ANP members, 1962 SCL4 chunks (299 unique, all rendered): only chunk 12 of members 2,7,12,17,22,27 has text (home activity menu)",
+  "MINIGAME.DAT": "10 ANP members, 48 SCL4 chunks (41 unique, rendered): START/keyboard prompts Japanese, READY / TIME UP / GO / Nice / Miss / MAX / HiT are English",
+  "FACE.DAT": "1352 portraits, no text",
+  "MAP.DAT": "see map_images",
+  "runtime mapping": "2 restores of chapter-advance-4 (to 1713 s and 1714 s) dumped VDP1 (build/black-matrix/checkpoint-runner/gfx-dump1,2/vdp1.bin). The captured command table held only 19 normal sprites (8x8..32x32 font-like glyphs at 0x10a00..0x13520, none byte-identical to any SCL4 part) so on-screen to source mapping by data match FAILED; PLAYER TURN banner is not in that command list (timing mismatch with the original shot). Text-sprite identification above is by rendering, not by runtime trace"
+ },
+ "map_images": [
+  {
+   "file": "MAP.DAT",
+   "member": 690,
+   "archive_member_offset": "0x2055800",
+   "size": 12288,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 35 cells",
+   "says": "次の日",
+   "english": "Next Day",
+   "kind": "card",
+   "cell_capacity": 35,
+   "member_slack_bytes": 938,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 32 / capacity 35 (font 20, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 691,
+   "archive_member_offset": "0x2058800",
+   "size": 12288,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 36 cells",
+   "says": "三日後",
+   "english": "3 Days Later",
+   "kind": "card",
+   "cell_capacity": 36,
+   "member_slack_bytes": 872,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 32 / capacity 36 (font 16, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 692,
+   "archive_member_offset": "0x205b800",
+   "size": 14336,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 78 cells",
+   "says": "それから三日後",
+   "english": "Three Days Later",
+   "kind": "card",
+   "cell_capacity": 78,
+   "member_slack_bytes": 148,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 61 / capacity 78 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 693,
+   "archive_member_offset": "0x205f000",
+   "size": 12288,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 44 cells",
+   "says": "一週間後",
+   "english": "1 Week Later",
+   "kind": "card",
+   "cell_capacity": 44,
+   "member_slack_bytes": 344,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 40 / capacity 44 (font 18, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 719,
+   "archive_member_offset": "0x222b000",
+   "size": 12288,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 44 cells",
+   "says": "第1章 / 完",
+   "english": "Ch. 1 / End",
+   "kind": "card",
+   "cell_capacity": 44,
+   "member_slack_bytes": 344,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 34 / capacity 44 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 720,
+   "archive_member_offset": "0x222e000",
+   "size": 16384,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 110 cells",
+   "says": "第2章「ゴルゴダの牢獄」 / 完",
+   "english": "Ch. 2 Golgotha Prison / End",
+   "kind": "card",
+   "cell_capacity": 110,
+   "member_slack_bytes": 84,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 94 / capacity 110 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 721,
+   "archive_member_offset": "0x2232000",
+   "size": 16384,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 104 cells",
+   "says": "第3章「太陽の神殿」 / 完",
+   "english": "Ch. 3 Temple of the Sun / End",
+   "kind": "card",
+   "cell_capacity": 104,
+   "member_slack_bytes": 480,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 103 / capacity 104 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 722,
+   "archive_member_offset": "0x2236000",
+   "size": 16384,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 89 cells",
+   "says": "第4章「強欲の街」 / 完",
+   "english": "Ch. 4 City of Greed / End",
+   "kind": "card",
+   "cell_capacity": 89,
+   "member_slack_bytes": 1470,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 84 / capacity 89 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 723,
+   "archive_member_offset": "0x223a000",
+   "size": 18432,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 113 cells",
+   "says": "第5章「暴食の街カナン」 / 完",
+   "english": "Ch. 5 Canaan, City of Gluttony / End",
+   "kind": "card",
+   "cell_capacity": 113,
+   "member_slack_bytes": 1934,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 112 / capacity 113 (font 20, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 724,
+   "archive_member_offset": "0x223e800",
+   "size": 22528,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 193 cells",
+   "says": "第6章「ナルシス・テーゼッタの丘を越えて・・・」 / 完",
+   "english": "Ch. 6 Beyond the Hills of Narcis Tezzeta... / End (name romanisation tentative)",
+   "kind": "card",
+   "cell_capacity": 193,
+   "member_slack_bytes": 750,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 161 / capacity 193 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 725,
+   "archive_member_offset": "0x2244000",
+   "size": 16384,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 107 cells",
+   "says": "第7章「二つの平等の街」 / 完",
+   "english": "Ch. 7 City of Two Equals / End",
+   "kind": "card",
+   "cell_capacity": 107,
+   "member_slack_bytes": 282,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 105 / capacity 107 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 726,
+   "archive_member_offset": "0x2248000",
+   "size": 16384,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 110 cells",
+   "says": "第8章「奴隷の地・ノア」 / 完",
+   "english": "Ch. 8 Noah, Land of Slaves / End",
+   "kind": "card",
+   "cell_capacity": 110,
+   "member_slack_bytes": 84,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 106 / capacity 110 (font 20, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 727,
+   "archive_member_offset": "0x224c000",
+   "size": 16384,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 89 cells",
+   "says": "第9章「復活の魂」 / 完",
+   "english": "Ch. 9 Soul of Revival / End",
+   "kind": "card",
+   "cell_capacity": 89,
+   "member_slack_bytes": 1470,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 83 / capacity 89 (font 20, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 728,
+   "archive_member_offset": "0x2250000",
+   "size": 16384,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 108 cells",
+   "says": "終章「終末への導き・・・」 / 完",
+   "english": "Final Chapter: Road to the End... / End",
+   "kind": "card",
+   "cell_capacity": 108,
+   "member_slack_bytes": 216,
+   "in_place": "yes, prototype retiled into same-size member: unique tiles 94 / capacity 108 (font 22, Georgia Bold, preview in build/black-matrix/graphics/map-cards/)"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 689,
+   "archive_member_offset": "0x2047800",
+   "size": 57344,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 709 cells",
+   "says": "ゲームショーバージョンはこれで終了です。/ 本作はパワーアップして近日発売予定！！ ご期待下さい！！",
+   "english": "The Game Show version ends here. / This title will be powered up and released soon!! Please look forward to it!!",
+   "kind": "illustration",
+   "cell_capacity": 709,
+   "member_slack_bytes": 1510,
+   "in_place": "not prototyped: text overlays art; in-place needs tiles <= capacity (retile_scr) with 1510 spare bytes in the sector-padded member"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 695,
+   "archive_member_offset": "0x2070000",
+   "size": 40960,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 469 cells",
+   "says": "まき割り　操作説明 (+ 5 callouts, 2 numbered rules)",
+   "english": "Wood Chopping: Controls",
+   "kind": "help page",
+   "cell_capacity": 469,
+   "member_slack_bytes": 966,
+   "in_place": "not prototyped: text overlays art; in-place needs tiles <= capacity (retile_scr) with 966 spare bytes in the sector-padded member"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 701,
+   "archive_member_offset": "0x20dd800",
+   "size": 40960,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 470 cells",
+   "says": "釣りゲーム操作説明 (+ callouts, 2 rules)",
+   "english": "Fishing Game: Controls",
+   "kind": "help page",
+   "cell_capacity": 470,
+   "member_slack_bytes": 900,
+   "in_place": "not prototyped: text overlays art; in-place needs tiles <= capacity (retile_scr) with 900 spare bytes in the sector-padded member"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 707,
+   "archive_member_offset": "0x2151000",
+   "size": 30720,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 324 cells",
+   "says": "ネズミ数当てゲーム操作説明 (+ callouts, caption)",
+   "english": "Rat Counting Game: Controls",
+   "kind": "help page",
+   "cell_capacity": 324,
+   "member_slack_bytes": 296,
+   "in_place": "not prototyped: text overlays art; in-place needs tiles <= capacity (retile_scr) with 296 spare bytes in the sector-padded member"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 713,
+   "archive_member_offset": "0x21be000",
+   "size": 36864,
+   "format": "SCR 8bpp, 40x30 visible, 64x64 BE16 name map, 412 cells",
+   "says": "モグラ叩き　操作説明 (+ callouts, 2 paragraphs)",
+   "english": "Whack-a-Mole: Controls",
+   "kind": "help page",
+   "cell_capacity": 412,
+   "member_slack_bytes": 632,
+   "in_place": "not prototyped: text overlays art; in-place needs tiles <= capacity (retile_scr) with 632 spare bytes in the sector-padded member"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": [
+    675,
+    676,
+    677,
+    678
+   ],
+   "says": "season icons already English (spring/summer/autumn/winter)",
+   "in_place": "n/a"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": [
+    688,
+    729
+   ],
+   "says": "Limit over / thanks playing, GAME OVER: already English",
+   "in_place": "n/a"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": 694,
+   "says": "parchment world map with tiny location pictograms; labels not legible at 320x240, needs zoom check",
+   "in_place": "unknown"
+  },
+  {
+   "file": "MAP.DAT",
+   "member": "many (e.g. 260,265,330,335,490,660,665,674,679,680-687,698-700,704-706,709-712,714-718)",
+   "says": "placeholder 'dummy 2D' (ダミー 2D) cards, development leftovers, not expected to be shown",
+   "in_place": "ignore"
+  }
+ ],
+ "battle_cards": {
+  "file": "GRAPHIC.DAT",
+  "members": "175-224 (50 SCR, 8bpp 320x240, 16-bit name table, one cell per visible position)",
+  "mechanism": "card text is baked into the picture with palette indices 192-207 (chapter line + rule), 208-223 (title), 224-239 (condition text and 利/条), 240-255 (勝/件); disc colours are dark parchment shades so the text is hidden until the game rewrites CRAM bank 1 entries to white (192-239) and red (240-255) and fades the groups in one after another",
+  "runtime_evidence": "stock emulator, sd-full-v12 cp3620 + presses c/start/up/c: CD reads GRAPHIC.DAT 175 at ~3642.5 s into VDP2 VRAM 0x62000 (NBG3, the only enabled layer, BGON=0x0008); VDP1 draws nothing on the card; cp3660 state CRAM 256+192..255 = 0xffff/0x843f",
+  "old_inventory_note": "175-224 were listed as English parchment name scrolls; the Latin names are only the background texture",
+  "cards": "42 distinct cards: chapter 2-10 story battles (175-207), free battles 209-216; 208 and 217-224 are byte-identical placeholders (第8章 戦闘其の2)",
+  "translation": "translation/graphics/battle-cards.json + battle_cards.py (built by build_full.py add_battle_cards)"
+ }
+}

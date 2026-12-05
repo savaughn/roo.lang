@@ -1,0 +1,21 @@
+[
+  {
+    "offset": 468884,
+    "source_sha256": "bca64726104a35c2c6b3270c21261487c3c2d730912609d388f8049f1f6c1613",
+    "japanese": [
+      "",
+      ""
+    ],
+    "layout": "Two consecutive four-cell labels in one counted texture input (8 cells); each label is encoded in its own 4 cells so proportional tiles never run across the label boundary.",
+    "evidence": "Rerelease 1ST.BIN table at 0x0607ab94. In the map menu replay 0x0608c184 advanced past this record to 0x0607aba6.",
+    "english_labels": [
+      "Save",
+      "Load"
+    ],
+    "label_cells": [
+      4,
+      4
+    ],
+    "text_layout": "proportional"
+  }
+]

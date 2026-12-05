@@ -1,0 +1,131 @@
+{
+ "file": "SAKURA1/SK0605.BIN",
+ "rows": [
+  {
+   "id": "SK0605.BIN:4",
+   "text": "...True. Where could she have gone at this hour?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:9",
+   "text": "I see... You're right, Reni does worry me.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:30",
+   "text": "She burst into the hangar and left before we could stop her.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning: dropped 'suddenly'"
+  },
+  {
+   "id": "SK0605.BIN:31",
+   "text": "And the look in her eyes... Something was really wrong.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0605.BIN:34",
+   "text": "Damn... emergency! Get everyone to the operations room, fast!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:61",
+   "text": "The Manager's asleep too, snoring like thunder to rival the typhoon.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:64",
+   "text": "If the piano played by itself, that'd be scary... I'd better go.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:73",
+   "text": "So quiet, as if there's no storm outside. Perfect soundproofing.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0605.BIN:82",
+   "text": "Kyaaah!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "note: blanket uncertainty cleared; scream clearly Sakura (text unchanged)"
+  },
+  {
+   "id": "SK0605.BIN:87",
+   "text": "Go in and hold her.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "note: blanket choice note cleared (text unchanged)"
+  },
+  {
+   "id": "SK0605.BIN:88",
+   "text": "Encourage her through the door.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "note: blanket choice note cleared (text unchanged)"
+  },
+  {
+   "id": "SK0605.BIN:137",
+   "text": "You haven't even changed... What's wrong, Iris?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: 'still in your clothes' misleading"
+  },
+  {
+   "id": "SK0605.BIN:187",
+   "text": "Mmm... mumble mumble... I can't eat another bite...",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording: dropped mumbling"
+  },
+  {
+   "id": "SK0605.BIN:208",
+   "text": "Haha... even a typhoon is no match for Orihime...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: idiom 形なし"
+  },
+  {
+   "id": "SK0605.BIN:233",
+   "text": "Let my body go in on its own...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no voice, sits right before choice row 234; treated as the first menu option, wording inferred from context (next row 235 repeats the phrase).",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0605.BIN:234",
+   "text": "Go outside.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: parallel with 233"
+  },
+  {
+   "id": "SK0605.BIN:235",
+   "text": "N-no... my body is moving into the bath on its own...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: tense"
+  },
+  {
+   "id": "SK0605.BIN:262",
+   "text": "Walking in knowing I'm here ain't what you call an accident!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning: dropped object"
+  }
+ ]
+}

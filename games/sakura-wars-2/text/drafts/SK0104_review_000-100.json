@@ -1,0 +1,96 @@
+{
+ "file": "SAKURA1/SK0104.BIN",
+ "rows": [
+  {
+   "id": "SK0104.BIN:0",
+   "text": "Well then, Ogami-san. It's about time we returned to the Grand Imperial Theater.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "term: Sakura says Ogami-san"
+  },
+  {
+   "id": "SK0104.BIN:4",
+   "text": "I once fought you under the name Aoi Satan... and lost this body.",
+   "speaker": "Aoi Satan",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0104.BIN:5",
+   "text": "Remember... the more you hate evil, the greater your hatred grows...",
+   "speaker": "Aoi Satan",
+   "note": "",
+   "reason": "meaning: hatred grows -> awakens own evil (next row)"
+  },
+  {
+   "id": "SK0104.BIN:6",
+   "text": "...and the more your own evil will awaken.",
+   "speaker": "Aoi Satan",
+   "note": "",
+   "reason": "meaning: continues row 5"
+  },
+  {
+   "id": "SK0104.BIN:12",
+   "text": "I told you plenty... Don't put your faith in power alone!",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice: Yoneda gruff"
+  },
+  {
+   "id": "SK0104.BIN:33",
+   "text": "Mission complete! Imperial Assault Force Flower Division, returning!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: restore Imperial Assault Force"
+  },
+  {
+   "id": "SK0104.BIN:38",
+   "text": "That was the plan, but~ it looks like you'd all be in trouble without me~.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning/voice"
+  },
+  {
+   "id": "SK0104.BIN:41",
+   "text": "I'm so glad, Ogami-san. Orihime is staying with the Flower Division!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "term: Ogami-san"
+  },
+  {
+   "id": "SK0104.BIN:44",
+   "text": "Just so you know~ I still can't stand Japanese men~. That hasn't changed~.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "voice/meaning: dropped 'hasn't changed', added 'Got that?'"
+  },
+  {
+   "id": "SK0104.BIN:54",
+   "text": "And a party for Ogami's return to errand duty! Keep working hard from tomorrow!",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning: \u5fa9\u5e30\u795d\u3044 is a celebration"
+  },
+  {
+   "id": "SK0104.BIN:63",
+   "text": "Lighter the inn asked Ogami to hold.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording: item text uses third person"
+  },
+  {
+   "id": "SK0104.BIN:65",
+   "text": "Plates for the welcome party. Sakura asked Ogami to bring them.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording: third person consistency"
+  },
+  {
+   "id": "SK0104.BIN:85",
+   "text": "Kinematron. A communicator Kohran invented for talking face to face.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: communicator showing face, not radio"
+  }
+ ]
+}

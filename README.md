@@ -1,19 +1,56 @@
 # roo.lang
 
-Translation pack sources and build tools for
+Example translation packs, and the tools that build them, for
 [Kangaroo](https://github.com/savaughn/kangaroo), the firmware for the SAROO
 Sega Saturn cartridge. Kangaroo loads `.lang` packs; this repository builds
-them. Game-specific code, scripts, timing, fonts, and tests belong here.
+them.
 
-Contributors can edit video translation tracks in an offline editor, modify
-compatible `.lang` packs, or build Rayearth packs using the command-line tools.
+The games here are worked examples of how packs are made, not finished
+translations. Each one needed a different technique: rebuilding the game's own
+message files, repainting compressed artwork, adding glyphs to a fixed-pitch
+font, captioning movies, swapping text in at a decompressor. The English was
+drafted by AI models with some review by a person, so it is incomplete and
+unpolished, and most packs have run only in an emulator. Each game's guide says
+what is done, what is guessed and what is missing.
 
-For translation work in a new session, read [AGENTS.md](AGENTS.md) and the
-[translation workflow](docs/TRANSLATION_WORKFLOW.md). Routine work defaults to
-lower-cost agents; translation and timing uncertainty must remain visible.
+## Try the packs
 
-The [executable translation SDK](sdk/README.md) lets contributors compile their
-own game-specific C/assembly and translated assets into a `.lang` program.
+Built packs are published as a release download: a `SAROO/TRANS` folder to copy
+to the SD card, a README with each pack's disc and test status, and
+`SHA256SUMS`. They work with the original Japanese disc in the Saturn's drive,
+or beside a matching image on the card. The list is
+[release/packs.json](release/packs.json); `python3 tools/make_dist.py --zip`
+gathers it from local builds, and [release/README.md](release/README.md) is
+the text that goes with it.
+
+Reports from a real Saturn are the most useful thing a tester can send: game,
+disc version, pack SHA-256, what you did and what you saw.
+
+## The examples
+
+| Game | Disc | What it shows | Guide |
+|---|---|---|---|
+| Magic Knight Rayearth | `GS-9018` V1.007, V1.006 | Message files rebuilt in the game's own glyph scheme, proportional spacing and word wrap, movie subtitles, diary pages repainted at the decompressor, a real-disc read hook, one pack for two pressings (`VARS`) | [README](games/rayearth/README.md) |
+| Sega Rally Championship | `GS-9047` V1.000 | Compressed menu artwork re-encoded in place; on a real disc, runtime pointer patches to English blocks in the pack | [README](games/sega-rally/README.md) |
+| Black/Matrix (rerelease) | `T-20115G` V1.001 | English glyph tiles behind a fixed-pitch font hook, captions painted into the movie decoder's frame buffer; the SD-image version also re-encodes the movies | [README](games/black-matrix/README.md) |
+| Neon Genesis Evangelion | `GS-9051` V1.005 | Movie captions only, painted into each frame and restored before the next | [README](games/evangelion/README.md) |
+| Wachenröder | `GS-9183` V1.005 | English sections handed to the game's archive decoder in place of the Japanese ones; raw screens and sprite labels found by VRAM dumps | [README](games/wachenroeder/README.md) |
+| Sakura Wars 2 | `GS-9169` V1.004, V1.002 | A bank-loader hook that survives program reloads, per-bank fonts, three discs under one product ID | [README](games/sakura-wars-2/README.md) |
+| Grandia | `T-4507G` V1.002, V1.004 | An existing fan patch ported file by file, with sectors appended to the image (`XTND`) or served from the pack on a real disc. No packs are distributed: the fan patch does not allow it | [README](games/grandia/README.md) |
+| Riglord Saga 2, OutRun, Hissatsu | | Research and early prototypes, no working pack | `games/` |
+
+The [translation playbook](docs/GAME_TRANSLATION_PLAYBOOK.md) compares the
+methods across games and is the place to start before adding a new one.
+
+Wachenröder's English is Glenn Rudy III's translation, as transcribed in
+Knight0fDragon's v0.49 fan patch, used at the repository owner's request.
+Grandia's English is the fan translation "Grandia English v1.0.1"; this
+repository holds only the tools that port it.
+
+## Make your own
+
+The [executable translation SDK](sdk/README.md) compiles your own
+game-specific C/assembly and translated assets into a `.lang` program.
 Firmware loads that program through the existing loader; it needs no new game
 registration or per-game update. The SDK offers optional startup/helpers and
 accepts fully linked executables from other build systems. No adapter,
@@ -25,12 +62,14 @@ your own executable with `tools/trans pack --elf PROGRAM.elf --image GAME.cue
 [custom-startup Sega Rally example](sdk/examples/sega-rally/README.md).
 [Building a pack](docs/BUILDING_PACKS.md) lists every build route, the
 `trans build` manifest, and how to check, name and install the result.
-
-For optional shared subtitle helpers and earlier design research, see
+[Physical-disc translation](docs/PHYSICAL_DISC_TRANSLATION.md) shows how a
+pack runs from a real disc and divides generic firmware from game-specific
+packs. Earlier design research on shared subtitle helpers is in
 [Subtitle engine and game adapters](docs/SUBTITLE_ADAPTER_DESIGN.md).
 
-For the running-state diagram and the division between generic firmware and
-game-specific packs, see [Physical-disc translation](docs/PHYSICAL_DISC_TRANSLATION.md).
+For translation work in an agent session, read [AGENTS.md](AGENTS.md) and the
+[translation workflow](docs/TRANSLATION_WORKFLOW.md). Routine work defaults to
+lower-cost agents; translation and timing uncertainty must remain visible.
 
 ## Translation editor
 
@@ -86,18 +125,15 @@ need a matching decoder or an imported `roo-text` dataset. See
 [the game text handoff](docs/TEXT_EDITOR.md) for data format and review status.
 
 When the project retains its matching game image and compatible runtime pack,
-**Export .lang** can rebuild authored message files and combine them with movie
-subtitles in one version 2 FMAP pack. The current reviewed artifact contains
-216 translated menu/system rows across `INITMES.BIN` and `WINMSG.BIN`, plus 11
-opening movie captions on cue 1; it replaces 34 sectors in two FMAP runs. It
-was checked against its matching cached disc image. This is a bounded test
-pack, not a full game translation: the other 37,082 extracted lines remain
-untranslated, and the runtime still supports only its existing opening movie
-cue. Older firmware that lacks v2 FMAP support will reject this pack and boot
-the original game. Source control bytes, untranslated Japanese bitmaps, bytes
+**Export .lang** rebuilds the authored message files and combines them with
+movie subtitles in one version 2 FMAP pack for the SD-card image. Most of the
+game's 37,298 message lines now have draft English; the
+[text README](games/rayearth/text/README.md) gives the coverage and review
+state. Firmware without v2 FMAP support rejects such a pack and boots the
+original game. Source control bytes, untranslated Japanese bitmaps, bytes
 after the glyph region, and file allocation are preserved. English is
-normalized to the available Latin font at pack export; multiline game text is
-rejected.
+normalized to the available Latin font at pack export. An exported pack is
+also the text source for Rayearth's real-disc pack (below).
 
 Start a **New project**, then **Import videos**. Each movie gets a media item
 and translation track. Select a movie, play or scrub its preview, then choose
@@ -179,7 +215,19 @@ still requires the SH-2 toolchain and a matching local disc image.
 ### Subtitle overlay to stock Magic Knight Rayearth jp rom
 <img width="330" height="240" alt="mkr-sub" src="https://github.com/user-attachments/assets/32db4c08-ef03-4125-9bb2-58856380823b" />
 
-## Build the tested Rayearth pack
+## Build the Rayearth packs
+
+Magic Knight Rayearth (Japan) has three kinds of pack:
+
+| Pack | Runs with | Builder | Tested on |
+|---|---|---|---|
+| Movie subtitles | SD-card image, `GS-9018 V1.007` | `games/rayearth/movie-runtime/build.py` | Physical Saturn |
+| Game text and movie subtitles | SD-card image, `GS-9018 V1.007` | The editor's **Export .lang** | Emulator; an [open console report](docs/RAYEARTH_CONTINUE_BLACK_SCREEN.md) of a black screen after Continue |
+| Real disc: text, captions, menu graphics and the illustrated diary | Original disc, `GS-9018 V1.007` and `V1.006` in one file | `games/rayearth/tools/build_disc.py` | Emulator only |
+
+The rest of this section builds the movie subtitle pack. The real-disc pack
+and the diary are described in [the Rayearth guide](games/rayearth/README.md)
+and [diary/README.md](games/rayearth/diary/README.md).
 
 Requires Python 3.11 or newer and the SH-2 toolchain. On macOS,
 `toolchain/build.sh` builds GCC 3.4.3, binutils 2.15, and newlib 1.12.0
@@ -204,9 +252,13 @@ replays and audio. Wording and subtitle timings remain draft.
 
 To install, copy the result beside the matching `.cue` or `.iso`, with
 exactly the same base name and the `.lang` extension. A pack for a physical
-disc goes to `/SAROO/TRANS/<product-id>_<version>.lang` instead. `.lang` is the
-extension for every language; packs named `.eng`, the extension used until
-2026-11-30, still load, and firmware older than that finds only `.eng`
+disc goes to `/SAROO/TRANS/<product-id>_<version>.lang` instead, or to
+`/SAROO/TRANS/<product-id>.lang` when it lists several pressings in a `VARS`
+section, like Rayearth's `GS-9018.lang`. A matching version-named file is
+tried first and wins ([one pack per game](docs/MULTI_REVISION_PACKS.md)). `.lang` is the
+extension for every language. Until 2026-11-30 it was `.eng`: current
+Kangaroo finds only `.lang`, and firmware older than that finds only `.eng`,
+so rename the file to match the firmware
 ([file name and location](docs/FORMAT.md#file-name-and-location)). See
 [the Rayearth guide](games/rayearth/README.md) for details.
 
@@ -215,22 +267,25 @@ extension for every language; packs named `.eng`, the extension used until
 | Path | Contents |
 |---|---|
 | `games/` | Game-specific source code, manifests, translation scripts, and research |
+| `sdk/` | Executable translation SDK: headers, start-up code, linker script, examples |
 | `runtime/` | Saturn entry stub, patch applier, bitmap renderer, and Latin font |
-| `tools/` | Pack builder, validator, and screenshot OCR helper |
+| `tools/` | `trans` pack builder and checker, the editor and its host, disc reader, OCR helper, release tools |
+| `release/` | The list of distributed packs and the README that ships with them |
+| `schemas/`, `templates/` | Schemas and a starter for the older game-adapter workflow |
 | `tests/` | Host regression tests |
 | `toolchain/` | macOS SH-2 compiler build script and compatibility patches |
-| `docs/` | Pack format, original design notes, and research history |
+| `docs/` | Pack format, build guide, translation playbook and workflow, design notes, research history |
 
-The bitmap renderer currently assumes Rayearth's movie graphics layout.
+The bitmap renderer in `runtime/` assumes Rayearth's movie graphics layout.
 Its font and timing machinery can be reused, but each new game needs its
-own verified hooks and graphics setup. OutRun and Hissatsu are research
-prototypes, not finished translations.
+own verified hooks and graphics setup.
 
 ## Contributing
 
-Translation contributors edit the CSV script for their game. Rayearth's
-`games/rayearth/script.csv` includes subtitle start/end frames and English
-text; `|` separates two displayed lines. Keep each line within 28 ASCII
+Translation contributors edit the CSV script for their game. Rayearth's movie
+captions are in `games/rayearth/subtitles/GAME_NN.csv`, one file per movie,
+and in `games/rayearth/script.csv`; each row has start/end frames and English
+text, and `|` separates two displayed lines. Keep each line within 28 ASCII
 characters and each caption within 63 bytes, as enforced by the builder.
 Build against your matching local disc image and check the resulting pack.
 
@@ -243,9 +298,13 @@ Commit source and translation data. Disc images, extracted game data,
 compiler output, and generated `.lang` files are excluded from Git; built
 packs can be distributed as release assets.
 
-Rayearth's text batches under `games/rayearth/text/` keep each row's id,
-English and notes. Their `original` field, the Japanese source line, is left
-empty in this repository; import your own disc in the editor to see it.
+Translation rows keep each row's id, English and notes. Their Japanese source
+line (`original`, `japanese`, `ja` or `jp`) is left empty in this repository:
+the games' scripts are not ours to publish, and the tools read the Japanese
+from your own disc. Working copies may hold it; stage with
+`python3 tools/release_scrub.py stage PATH...` so commits do not, and run
+`python3 tools/release_scrub.py check` before pushing. The check also refuses
+home and scratch paths and game files.
 
 ## Relationship to Kangaroo
 

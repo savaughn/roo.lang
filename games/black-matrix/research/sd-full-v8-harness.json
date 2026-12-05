@@ -1,0 +1,63 @@
+{
+ "task": "sd-full-v8: graphics replacement path (SYSTEM.DAT SCR 27/0/1/2, CHAR.DAT member 0 placement-mode textures) and spell-strip consumer trace",
+ "pack": "build/black-matrix/sd-full-v8/Black-Matrix (Japan) (Rerelease).eng",
+ "pack_sha256": "6560bb790f5c69b56871a375d7c5758e00c4b9b09211f6e5a040fbdf212816c7",
+ "build": {
+  "command": "CROSS_COMPILE=.../sh-elf- python3 games/black-matrix/translation/build_full.py --out build/black-matrix/sd-full-v8 --no-assemble",
+  "failures": 0,
+  "option": "--graphics (build_full passes it); specs in translation/graphics/{system-scr,char-label}.json, renderer translation/graphics/graphics_replace.py",
+  "guards": "SYSTEM.DAT may change only members 18, 27, 0, 1, 2 (font member 5 hash unchanged); CHAR.DAT only member 3 and the three 896-byte textures at 0x3774/0x3af4/0x3e74; every source member/texture sha256-checked; retile fails when unique tiles exceed cell capacity; variants must be a pure index permutation of the base texture; sector diff vs v7: SYSTEM.DAT 59, CHAR.DAT 3",
+  "member_sha256_built": {
+   "27": "6134cb90ce592dfc8867738479cba68dca2a75a762c2e6f499ffe32e83c4e285",
+   "0": "317b3e70b6016155682a1d34b8f94fcc78f58a08020865663111e2917d2dc33d",
+   "1": "cd2c263523fcdd40b26da89604c23bb9229bf21a5e0cfb3000a118e21ad55d6b",
+   "2": "51abe9331ce13d32523ce97386ace8fc0c0c00e95ac6555569bf026a18669ba0"
+  },
+  "render": "build/black-matrix/sd-full-v8/graphics-render-27-0-1-2.png"
+ },
+ "english": {
+  "27": "Choose your master",
+  "0": "<Warning> The Saturn's built-in backup RAM is not ready yet. (It has not been initialized.) Hold the L or R button and press the Reset button to open the Saturn's data management screen.",
+  "1": "same with 'The backup RAM cartridge is not ready yet.'",
+  "2": "<Warning> If you start the game now, your progress cannot be saved. Required free space: 60. L/R+Reset instructions. Press Start to begin the game without saving.",
+  "char_label": "Placement Mode"
+ },
+ "spell_strip_consumer": {
+  "verdict": "fixed 6-cell slots, no count word read; the strip writer is safe as is (no change made)",
+  "evidence": [
+   "1ST.BIN V1.001 (load 0x06008400) literal 0x06079a04 (=strip 0x71604) at file 0x2dc88 (fn 0x06035f80) and 0x2ec88 (fn 0x06036fb0 stores it in 0x060868fc); 0x060868fc is read at literal 0x2ee98 by fn at 0x06037144",
+   "fn 0x06035f80 loop: for slot r7 (<32) whose bit is set in the r14 mask, copies 6 BE16 words from strip+12*slot into a window buffer at 0x06086518 (cell k at +2+2*k) and writes its own count word 6*n (n<=8 entries) at 0x06086518; the strip cells are copied raw",
+   "fn 0x06037144 loop: for slot r5 <32 (r8=32) copies 6 words from [*0x060868fc + 12*slot] into a per-entry window, advancing 12 bytes per entry; again raw cells, no count read",
+   "no other literal pool entry points at 0x71604+0x0..0x180 except 0x71784 (end); the 'count-word windows' of exec-labels over the strip (0x71608, 0x7165a, 0x716b8, 0x716fa, 0x71742) are a record-discovery artifact of the builder, not a game reader",
+   "so slot 0 cell 2 (0x71608) and slot 26 cell 3 (0x71742) are ordinary blank cells; overwriting them with tile cells is read as cells"
+  ],
+  "not_proven": "static trace of two consumers only; not exercised on screen (no spell menu reached; Magic greyed for the chapter-1 unit). Pointer-plus-offset reads through base 0x71598 were not exhaustively excluded."
+ },
+ "tests": [
+  "tests/test_black_matrix_text.py: 82 ok (6 new GraphicsReplaceTests, synthetic data only)",
+  "games/black-matrix/research/test_scenario_vm.py: all checks passed"
+ ],
+ "emulator": {
+  "runs": 4,
+  "dirs": [
+   "build/black-matrix/checkpoint-runner/full-v8-master (name entry, no master shot)",
+   "full-v8-master2 (coarse scan)",
+   "full-v8-master3 (master select, 0.5 s shots 106-128 s)",
+   "battle-text-v8 (placement mode, shots 1664-1704 s)"
+  ],
+  "image": "build/black-matrix/sd-full-v8/stock-test/stock-test.cue (stock backend, paired probe, same presses as v5-name6/battle-text-v7)"
+ },
+ "verified_on_screen": [
+  "member 27: 'Choose your master' on the master-select screen (master3 shots 106.5-109 s, fade into the Dominna portrait)",
+  "placement mode: 'Placement Mode' label in the battle, all fade variants shown as English (battle-text-v8 shot_1664..1704); End-placement window English as in v7"
+ ],
+ "built_only": [
+  "SYSTEM.DAT members 0, 1, 2 (backup-RAM warnings: decoder render only; not reachable without a backup-RAM error)",
+  "spell strip consumer (static disassembly)"
+ ],
+ "does_not_prove": [
+  "hardware behaviour",
+  "that the placement label brightness variants look right on every fade step (only seen steps in shots)",
+  "wording is a visual reading of the Japanese; 60 has no unit in the Japanese"
+ ]
+}

@@ -1,0 +1,277 @@
+[
+  {
+    "member": 7,
+    "offset": 2610,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "Is it good?",
+      "Oh, good!\n",
+      "I'm so happy."
+    ],
+    "notes": "Source glyphs visually checked against sheet-1.png. Dynamic-name line retained byte for byte.",
+    "source_sha256": "b158df874c1599c269e4f01cf18e25a5aa88cca9964cc309d7e49a80ec4a4a11",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 2674,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "I can't believe\n",
+      "we can do this together again."
+    ],
+    "notes": "Source glyphs visually checked against sheet-1.png.",
+    "source_sha256": "23c4ea13b4de2621ccbc02da3fbd0ab022a744fc5dc6112832343922af08960c",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 2736,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Even simple things like this",
+      "make me so happy now."
+    ],
+    "notes": "Source glyphs visually checked against sheet-1.png; OCR gap resolves to 幸. Wording is compressed while retaining the contrast with her present circumstances.",
+    "source_sha256": "3e9c6b810dba0092d417c976c9c766a8c0cdcf7ac457d3154c04661d63426945",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 2806,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Eat lots,",
+      "and get well soon."
+    ],
+    "notes": "Source glyphs visually checked against sheet-1.png; OCR gaps resolve to 食 and 元.",
+    "source_sha256": "3d36e34f101c474a2be6546f587466cad81a4ff30533972fd3fefbf398e66629",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 2868,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Huh, me?",
+      "I'm fine."
+    ],
+    "notes": "Japanese read from native sheet-2 raster; second line is her modest reply. Compact English fits the short source spans.",
+    "source_sha256": "9a2d9dcafe0d2dfbac4d457dabe4f002d62ca38b24dbecfcbfe596f0f58435a3",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 2912,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Just watching you,",
+      "my heart's already full!"
+    ],
+    "notes": "Japanese read from native sheet-2 raster. Rendered compactly; the second line conveys that her heart is full.",
+    "source_sha256": "95d1a3f2d5d6adc1af661f5b3c9773296b4787001a0d64a18296852f4ecdb10c",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 2990,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Once you're better,",
+      "let's cook together again."
+    ],
+    "notes": "Japanese read from native sheet-2 raster. English is shortened to fit the narrow spans.",
+    "source_sha256": "1e0f47a183802437b98ac979c0288f36463b4fc6109c83555a22282e21dcbd66",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 3536,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "I want to stay",
+      "with you forever."
+    ],
+    "notes": "F101/control line is retained as null. Remaining text is clear in the native sheet-2 raster; compact romantic phrasing.",
+    "source_sha256": "333309e2bbc4da1e9f0f5ebb8b13fbb5cf4e821f7cba8133e901daf57e9c4a50",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 3632,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "Seeing you so badly hurt,",
+      "I thought my heart would break."
+    ],
+    "notes": "F101/control line is retained as null. Japanese read from native sheet-2 raster; 'my heart nearly broke' is compressed to fit.",
+    "source_sha256": "dbe94892b74c32cc9682f101583ec8008b07a3366c45360353188f42a484f2b9",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 3716,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "If you died,\n",
+      "I don't know what I'd do."
+    ],
+    "notes": "Japanese read from native sheet-2 raster; compact English preserves the speaker's fear of losing the player.",
+    "source_sha256": "022390ecc5e08ba3f2dfa5c738abfd5bd3124752399e888b2408fbea4c682088",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 3874,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "As long as you're by my side,",
+      "I don't need anything else."
+    ],
+    "notes": "F101/control line is retained as null. Japanese read from native sheet-2 raster; final line is compressed to fit its short span.",
+    "source_sha256": "bb9e9d579b379b8fbcef2dd00201a2517496d203e8b3690ce171f5022a54ff7b",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending."
+  },
+  {
+    "member": 7,
+    "offset": 3956,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "For you,",
+      "I could do",
+      "anything at all."
+    ],
+    "notes": "Native glyph reading reviewed. English condensed to fit original cells.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "19ad9d91e87652080803cce70256b736bd49e610d8b8065e061a5c3330de5d53"
+  },
+  {
+    "member": 7,
+    "offset": 4024,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "No matter",
+      "how sinful it might be."
+    ],
+    "notes": "Native glyph reading reviewed. English condensed to fit original cells.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "ce454f4158cbcd9e6c8433bb15a5d987f6afaddbaec68f14668517f6f89a74f3"
+  },
+  {
+    "member": 7,
+    "offset": 4264,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "A-are you okay?!",
+      "You've only been awake a week,",
+      "and you're up already?"
+    ],
+    "notes": "Native glyph reading reviewed. English condensed to fit original cells.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "493dd478332cc5fc421b57b826a287d544ec8540ee8e390a599b4cbc7f3f353c"
+  },
+  {
+    "member": 7,
+    "offset": 4370,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "But don't push yourself.",
+      "You still don't seem",
+      "quite back to normal."
+    ],
+    "notes": "Native glyph reading reviewed. English condensed to fit original cells.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "f89196ba2fb0165ee14eb7bee69f8d61dbf30b761f7f18016ef21e24e6b37f53"
+  },
+  {
+    "member": 7,
+    "offset": 4492,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "Also, there's one important",
+      "favor I have to ask."
+    ],
+    "notes": "Native glyph reading reviewed. English condensed to fit original cells.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "437c3f064d8ee34a5d6819d5777a9ce52df034fe197fb5f861ac1c2600393c38"
+  },
+  {
+    "member": 7,
+    "offset": 4564,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "This is important,",
+      "so don't ever forget it."
+    ],
+    "notes": "Native glyph reading reviewed. English condensed to fit original cells.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "1abcfeac6cffcfcb30ad59ed5c5b6685c843d0d63796431190c137f5f7d2f404"
+  }
+]

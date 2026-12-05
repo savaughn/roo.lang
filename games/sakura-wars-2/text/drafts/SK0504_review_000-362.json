@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK0504.BIN",
+ "rows": [
+  {
+   "id": "SK0504.BIN:15",
+   "text": "Hmph! I don't care!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: 知りません is 'I don't care', not 'I don't want to know'"
+  },
+  {
+   "id": "SK0504.BIN:172",
+   "text": "And Maria's here too! What's wrong?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: OCR/line start seems cut (previous row likely dropped); Iris greeting Maria after Ogami.",
+   "reason": "meaning: それに = 'and also', not 'Oh'"
+  },
+  {
+   "id": "SK0504.BIN:185",
+   "text": "Have you already forgotten getting scolded yesterday for sneaking into the bath?",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: もぐっていて could mean diving under the water or sneaking in; follows the bath-peeking gag.",
+   "reason": "meaning: dropped 'yesterday' (きのう)"
+  },
+  {
+   "id": "SK0504.BIN:254",
+   "text": "Honestly... we're going to leave you two behind, you know.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice: Sumire more haughty"
+  },
+  {
+   "id": "SK0504.BIN:265",
+   "text": "If a Flower Division member took it, they'd surely report to you, Captain...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "meaning: dropped 'surely' and 'report'"
+  },
+  {
+   "id": "SK0504.BIN:278",
+   "text": "No matter how we search, the Kinematron doesn't seem to be in this room...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: Kinematron dropped"
+  },
+  {
+   "id": "SK0504.BIN:290",
+   "text": "Don't tell me... you two even take baths together, too...",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "meaning: ひょっとして is speculation, not a past event"
+  },
+  {
+   "id": "SK0504.BIN:310",
+   "text": "I see... Well, if it's nothing, that's fine.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0504.BIN:340",
+   "text": "I did it after the fireworks too, but it's dark at night, so I can't get it all.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording: Kansai register / さかい clause"
+  },
+  {
+   "id": "SK0504.BIN:343",
+   "text": "You brought it all the way on the trip, so use it to contact the Theater.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning: dropped 'all the way'"
+  }
+ ]
+}

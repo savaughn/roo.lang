@@ -1,0 +1,174 @@
+{
+ "notes": "CHAR.DAT SCR member 54 (post-battle results screen, 320x240). Label text hides in palette groups 160-175 (戦 and the RANK box), 176-191 (闘勝利結果 and RANK), 192-207 (EXP), 208-223 (MONEY), 224-239 (BLOOD, sub-labels, rule, TOTAL), 240-255 (ターン数 / コマンド時間); the game reveals them by rewriting colour RAM. Reveal colours are from the hardware-photo description (戦 red, the rest white, コマンド時間 cyan), not from a CRAM capture. Specs only; pixels rendered at build time by results_screen.py.",
+ "source": {
+  "file": "CHAR.DAT",
+  "member": 54,
+  "sha256": "65ec05ebae90b53c46507911cd82261f85369e8dccfede136adf8edcdc3cfc3d"
+ },
+ "base_limit": 160,
+ "reveal": {
+  "160": [
+   248,
+   8,
+   8
+  ],
+  "176": [
+   248,
+   248,
+   248
+  ],
+  "192": [
+   248,
+   248,
+   248
+  ],
+  "208": [
+   248,
+   248,
+   248
+  ],
+  "224": [
+   248,
+   248,
+   248
+  ],
+  "240": [
+   8,
+   216,
+   232
+  ]
+ },
+ "font": "Times New Roman Bold.ttf",
+ "title": {
+  "box": [
+   18,
+   19,
+   79,
+   111
+  ],
+  "bands": [
+   [
+    19,
+    47
+   ],
+   [
+    50,
+    79
+   ],
+   [
+    82,
+    111
+   ]
+  ],
+  "lines": [
+   {
+    "text": "BATTLE",
+    "group": 160
+   },
+   {
+    "text": "VICTORY",
+    "group": 176
+   },
+   {
+    "text": "RESULTS",
+    "group": 176
+   }
+  ],
+  "sizes": [
+   30,
+   28,
+   26,
+   24,
+   22,
+   21,
+   20,
+   19,
+   18,
+   17,
+   16,
+   15,
+   14
+  ],
+  "squeeze": [
+   1.0,
+   0.9,
+   0.8,
+   0.7
+  ]
+ },
+ "labels": [
+  {
+   "name": "sub",
+   "group": 224,
+   "x0": 150,
+   "bands": [
+    [
+     99,
+     112
+    ],
+    [
+     118,
+     131
+    ],
+    [
+     137,
+     150
+    ]
+   ],
+   "text": [
+    "Earned",
+    "Bonus",
+    "Carried"
+   ],
+   "sizes": [
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12
+   ],
+   "squeeze": [
+    1.0,
+    0.9
+   ]
+  },
+  {
+   "name": "turn",
+   "group": 240,
+   "x0": 130,
+   "bands": [
+    [
+     189,
+     203
+    ],
+    [
+     209,
+     222
+    ]
+   ],
+   "text": [
+    "Turns",
+    "Cmd Time"
+   ],
+   "sizes": [
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12
+   ],
+   "squeeze": [
+    1.0,
+    0.9
+   ]
+  }
+ ]
+}

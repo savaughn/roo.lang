@@ -1,0 +1,1181 @@
+{
+ "file": "SAKURA1/SK0503.BIN",
+ "rows": [
+  {
+   "id": "SK0503.BIN:197",
+   "text": "Eek! O-Ogami-san!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura from content (portrait code 61; uses 大神さん)."
+  },
+  {
+   "id": "SK0503.BIN:198",
+   "text": "C-Captain! Why are you in the bath water?",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: speaker inferred as Maria from content (portrait code 63; calls him 隊長)."
+  },
+  {
+   "id": "SK0503.BIN:199",
+   "text": "Oh, but it's a mixed bath. It's only natural for a man to be in there too.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 70; teasing ワ speech)."
+  },
+  {
+   "id": "SK0503.BIN:200",
+   "text": "Since we're here, let's all go in together!",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 70; teasing speech)."
+  },
+  {
+   "id": "SK0503.BIN:201",
+   "text": "I'm done for... My head's spinning...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:202",
+   "text": "O-Ogami-san? Please pull yourself together, Ogami-san!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura from content (portrait code 61; uses 大神さん)."
+  },
+  {
+   "id": "SK0503.BIN:203",
+   "text": "Captain... please pull yourself together.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:204",
+   "text": "Uhh... w-where am I...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:205",
+   "text": "You've come to, Captain...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:206",
+   "text": "Ogami-san... I'm so relieved.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:207",
+   "text": "Honestly, what a handful you are, Captain.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ネ speech)."
+  },
+  {
+   "id": "SK0503.BIN:208",
+   "text": "Right... I collapsed in the bath, didn't I...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:209",
+   "text": "Yes. Thankfully, it wasn't serious.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:210",
+   "text": "...Now then, setting that aside, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:211",
+   "text": "Even on a trip, I can't have you causing a commotion like this.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: speaker inferred as Maria from content (continues the previous line)."
+  },
+  {
+   "id": "SK0503.BIN:212",
+   "text": "That's right. The inn staff had to carry you, Ogami-san. It was quite a job!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:213",
+   "text": "Y-yes... I'm sorry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:214",
+   "text": "Ufufu... Ogami-san, you couldn't get out of the bath, could you?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ネ/ヨ speech)."
+  },
+  {
+   "id": "SK0503.BIN:215",
+   "text": "Next time we bathe together, don't hesitate to come on out, okay?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ネ speech)."
+  },
+  {
+   "id": "SK0503.BIN:216",
+   "text": "S-Saki?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:217",
+   "text": "Oh, come on. It's a mixed bath, so bathing together is only natural, right?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ワ/でしょ speech)."
+  },
+  {
+   "id": "SK0503.BIN:218",
+   "text": "A-anyway! If this happens again, we're leaving you behind, Captain!",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:219",
+   "text": "Y-yes! I'll be careful from now on!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:220",
+   "text": "Oh, Ogami-san, were you bathing too?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:221",
+   "text": "Ah... yeah. I just got out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:222",
+   "text": "Oh? But we only just got back ourselves, you know?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ネ speech)."
+  },
+  {
+   "id": "SK0503.BIN:223",
+   "text": "...I, uh, don't stay in the bath long. I'm in and out quick.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:224",
+   "text": "Captain... since it's a hot spring, please take your time.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:225",
+   "text": "...Ah, yes. I'll do that.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:226",
+   "text": "Hey, Ogami-san. Could you teach me how to wear a yukata later?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; flirtatious speech)."
+  },
+  {
+   "id": "SK0503.BIN:227",
+   "text": "My obi keeps coming undone. I'm in a real bind...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ヨ speech)."
+  },
+  {
+   "id": "SK0503.BIN:228",
+   "text": "Eh? Me, teaching Saki?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:229",
+   "text": "Yes, I'd love for you to teach me, hand in hand.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ワ speech)."
+  },
+  {
+   "id": "SK0503.BIN:230",
+   "text": "H-hands and feet?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:231",
+   "text": "...Ogami-san. Your face is bright red!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:232",
+   "text": "Ah... th-this is because I was diving under the hot spring until now...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:233",
+   "text": "...You were diving under the hot spring?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:234",
+   "text": "Ah... o-oh no! That's, um... what I mean is...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:235",
+   "text": "...Captain! Shall we hear that story properly?",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:236",
+   "text": "(Sigh... I was destined to get caught after all...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:237",
+   "text": "...So at the beach everyone was making quite a fuss, you know.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:238",
+   "text": "Hehe! It was fun, wasn't it, Reni?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:239",
+   "text": "Ah... well, yeah.",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content (portrait code 59; quiet speech)."
+  },
+  {
+   "id": "SK0503.BIN:240",
+   "text": "Ha ha, same as ever, eh? Reni going to the sea at all is a big step forward!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:241",
+   "text": "Tell me about it. Nothing like that someone who was wheezing up the mountain.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:242",
+   "text": "Hmph! Japanese mountains are just like Japanese men. Not kind to people~!",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker inferred as Orihime from content (portrait code 58; 〜で〜す speech)."
+  },
+  {
+   "id": "SK0503.BIN:243",
+   "text": "Ufufufu... Then you should have bathed in the hot spring with us.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki from content (portrait code 15; ネ speech)."
+  },
+  {
+   "id": "SK0503.BIN:244",
+   "text": "It was such a lovely bath. My skin even feels smooth, I think.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:245",
+   "text": "Fufu... Anyway, everyone looks refreshed now that the day's fatigue is gone.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:246",
+   "text": "Alright, then! Tonight, too, let's have a pillow fight and get things going!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:247",
+   "text": "Excuse me, Kanna! Won't you graduate from such low-level games by now?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:248",
+   "text": "That's right, Kanna! Didn't you get scolded for tearing the sliding door last night?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:249",
+   "text": "...Even so, it's still too early to sleep...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:250",
+   "text": "That's right! Then, shall we all do some fireworks?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:251",
+   "text": "Fireworks, huh... What a good idea, Sakura.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:252",
+   "text": "Hanabi? I don't know that word~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:253",
+   "text": "Um... what would you call it in Orihime's country...?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:254",
+   "text": "Anyone can tell just by looking. Okay, everyone, out to the garden!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:255",
+   "text": "So this is hanabi? It's a bit plain, but a little pretty~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:256",
+   "text": "This is senko hanabi, a traditional firework of ancient Japan.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:257",
+   "text": "It's tiny, and the light is so cute, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:258",
+   "text": "That's right.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami from content (unmarked line, reply to Iris)."
+  },
+  {
+   "id": "SK0503.BIN:259",
+   "text": "This isn't enough, though.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami from content (unmarked line)."
+  },
+  {
+   "id": "SK0503.BIN:260",
+   "text": "Yeah. It looks like it'll go out, but it holds on. Endearing, isn't it?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:261",
+   "text": "Yeah! Next, Iris wants to try too!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris from content (unmarked line; says アイリス)."
+  },
+  {
+   "id": "SK0503.BIN:262",
+   "text": "Hold on! Sparklers are fine, but you can't be satisfied with only those!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:263",
+   "text": "Hmm... but this isn't enough. Don't you have something flashier?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:264",
+   "text": "Ogami-san, you said it! I've been waiting for someone to say that!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:265",
+   "text": "Hehe! Too naive, Iris. Sparklers are fine, but not enough!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:266",
+   "text": "I had a feeling this might happen, so I made my own special launch fireworks!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:267",
+   "text": "...Oh? Sounds amazing. Show me right away!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:268",
+   "text": "Leave it to me, Ogami-san! If the launch goes off well, you call the cheer, okay?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:269",
+   "text": "Okay, everyone, ready? ...Here goes!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:270",
+   "text": "Tamaya!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unmarked group cheer; speaker not marked."
+  },
+  {
+   "id": "SK0503.BIN:271",
+   "text": "Sakanaya!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unmarked group cheer; speaker not marked."
+  },
+  {
+   "id": "SK0503.BIN:272",
+   "text": "Tamaya!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unmarked group cheer; speaker not marked."
+  },
+  {
+   "id": "SK0503.BIN:273",
+   "text": "Sakanaya!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: unmarked group cheer; speaker not marked."
+  },
+  {
+   "id": "SK0503.BIN:274",
+   "text": "...What was it called again?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami from content (unmarked line, forgets the cheer)."
+  },
+  {
+   "id": "SK0503.BIN:275",
+   "text": "Tamaya!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:276",
+   "text": "We did it, Ogami-san! That went off perfectly!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred as Kohran from content (unmarked line; Kansai speech)."
+  },
+  {
+   "id": "SK0503.BIN:277",
+   "text": "Okay, one more! This time, you all join in too, please!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:278",
+   "text": "Tamaya!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:279",
+   "text": "Sakanaya!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:280",
+   "text": "Wait, wait! Ogami-san, what are you going to do, selling fish?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:281",
+   "text": "Ensign, the fireworks cheers are 'Tamaya' and 'Kagiya'. That's the rule, you know.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:282",
+   "text": "Ahahaha! What's wrong with a fish shop? Don't sweat the small stuff!",
+   "speaker": "Kanna",
+   "note": "UNCERTAIN: speaker inferred as Kanna from content (unmarked line; rough Tokyo speech)."
+  },
+  {
+   "id": "SK0503.BIN:283",
+   "text": "Yeah! 'Sakanaya' is better. Let's do it! Let's do it!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris from content (unmarked line; eager speech)."
+  },
+  {
+   "id": "SK0503.BIN:284",
+   "text": "Sakanaya!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:285",
+   "text": "Kyahaha! How weird!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:286",
+   "text": "Tohoho... My special fireworks turn into a fish shop? Too much...",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:287",
+   "text": "...Huh? What was it called again?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:288",
+   "text": "W-what, Ogami-san? I've been waiting and waiting, and now? Bad timing!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:289",
+   "text": "Ensign, the fireworks cheers are 'Tamaya' and 'Kagiya'. That's the rule, you know.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:290",
+   "text": "Timing is everything with these cheers. Over to you, Ogami-san.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:291",
+   "text": "Okay, one more! This time, you all join in too, please!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:292",
+   "text": "Tamaya!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:293",
+   "text": "...Ogami-san. If the cheer doesn't land, things won't get going!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: speaker inferred as Kohran from content (portrait code 91; Kansai speech)."
+  },
+  {
+   "id": "SK0503.BIN:294",
+   "text": "S-sorry... I didn't know when to call out the cheer.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:295",
+   "text": "Don't overthink it. Just shout 'Tamaya!' the moment the fireworks burst open.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:296",
+   "text": "Okay, one more! This time, you all join in too, please!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:297",
+   "text": "Tamaya!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:298",
+   "text": "Whew... what a fun day that was.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:299",
+   "text": "...Yeah. A late-night soak in the outdoor bath, alone, isn't so bad.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:300",
+   "text": "Right... guess I'll go check it out.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:301",
+   "text": "Hey, it's Reni! Taking a bath alone?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:302",
+   "text": "Yeah...",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content (portrait code 68; quiet speech)."
+  },
+  {
+   "id": "SK0503.BIN:303",
+   "text": "Well, Reni's a boy too, so you can't bathe with everyone, can you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:304",
+   "text": "Then let's wash each other's backs, man to man. Huh? Wait...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:305",
+   "text": "Reni's chest... it's like a girl's... It seems...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:306",
+   "text": "...",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content (portrait code 68; silent beat)."
+  },
+  {
+   "id": "SK0503.BIN:307",
+   "text": "U-um... no way...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:308",
+   "text": "Reni... c-could it be... you're a girl?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:309",
+   "text": "That's right.",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content (portrait code 68; quiet speech)."
+  },
+  {
+   "id": "SK0503.BIN:310",
+   "text": "WHAAAT?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:311",
+   "text": "Haa, haa... Reni was a girl all this time...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:312",
+   "text": "...I got carried away and ran all the way out here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:313",
+   "text": "Achoo! Um... I'd better head back to my room...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:314",
+   "text": "...Hm? Who's that over there... could it be?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:315",
+   "text": "Whoaaa! R-Reni? You were already in here?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:316",
+   "text": "Yeah...",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content (portrait code 68; quiet speech)."
+  },
+  {
+   "id": "SK0503.BIN:317",
+   "text": "S-sorry! I'll get out right away! E-enjoy!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:318",
+   "text": "...",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred as Reni from content (portrait code 68; silent beat)."
+  },
+  {
+   "id": "SK0503.BIN:319",
+   "text": "Ahh... that startled me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:320",
+   "text": "...I got carried away and ran all the way out here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:321",
+   "text": "...Still, Reni wasn't flustered at all...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:322",
+   "text": "Reni's always like that, so sometimes I forget she's a girl...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:323",
+   "text": "Sorry, Ogami-san. We can only sell one of each person's photos.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred as a shop clerk from content (unnamed role; portrait code 25)."
+  },
+  {
+   "id": "SK0503.BIN:324",
+   "text": "...I see. Too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:325",
+   "text": "Sorry, Ogami-san. We can only sell one of each person's photos~.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred as a shop clerk from content (unnamed role; portrait code 142)."
+  },
+  {
+   "id": "SK0503.BIN:326",
+   "text": "Oh, right. Too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:327",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:328",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:329",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:330",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:331",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:332",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:333",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:334",
+   "text": "Shiro",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name option)."
+  },
+  {
+   "id": "SK0503.BIN:335",
+   "text": "Hanamaru",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name option)."
+  },
+  {
+   "id": "SK0503.BIN:336",
+   "text": "Dai",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name option)."
+  },
+  {
+   "id": "SK0503.BIN:337",
+   "text": "Torte",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name option)."
+  },
+  {
+   "id": "SK0503.BIN:338",
+   "text": "Ron",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name option)."
+  },
+  {
+   "id": "SK0503.BIN:339",
+   "text": "Altair",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name option)."
+  },
+  {
+   "id": "SK0503.BIN:340",
+   "text": "Hund",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (dog name option)."
+  },
+  {
+   "id": "SK0503.BIN:341",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:342",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:343",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:344",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:345",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:346",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:347",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:348",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0503.BIN:349",
+   "text": "One of the Majinki, a jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:350",
+   "text": "Spirit sword Arataka. A secret blade passed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:351",
+   "text": "Divine sword Shirahatori. Entrusted by Kaede. A secret blade of the Fujieda family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:352",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Secret blade from Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 真之介 read as Shinnosuke and 一馬 as Kazuma; names not in term list."
+  },
+  {
+   "id": "SK0503.BIN:353",
+   "text": "Shintou Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:354",
+   "text": "Ogami's Imperial Theater uniform, for both summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:355",
+   "text": "A lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:356",
+   "text": "A flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:357",
+   "text": "Plates for the welcome party. Sakura asked Ogami to bring them.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:358",
+   "text": "Sakura's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:359",
+   "text": "Sakura's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:360",
+   "text": "Sumire's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:361",
+   "text": "Sumire's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:362",
+   "text": "Maria's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:363",
+   "text": "Maria's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:364",
+   "text": "Kanna's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:365",
+   "text": "Kanna's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:366",
+   "text": "Iris's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:367",
+   "text": "Iris's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:368",
+   "text": "Kohran's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:369",
+   "text": "Kohran's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:370",
+   "text": "Orihime's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:371",
+   "text": "Orihime's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:372",
+   "text": "Reni's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:373",
+   "text": "Reni's photo. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:374",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:375",
+   "text": "Vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:376",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:377",
+   "text": "Kinematron. Kohran's invention for talking face to face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:378",
+   "text": "One of the Majinki, a sword. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:379",
+   "text": "One of the Majinki, a mirror. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:380",
+   "text": "Kinematron fragment. An inn child apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:381",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:382",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:383",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:384",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:385",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:386",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:387",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:388",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:389",
+   "text": "Scarf from Sakura, knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:390",
+   "text": "Scarf from Sakura, knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:391",
+   "text": "Scarf from Sakura, knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0503.BIN:392",
+   "text": "... \"\" '' () . , ! ? ?!",
+   "speaker": "unknown",
+   "note": ""
+  }
+ ]
+}

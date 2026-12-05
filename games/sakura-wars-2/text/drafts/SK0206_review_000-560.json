@@ -1,0 +1,271 @@
+{
+ "file": "SAKURA1/SK0206.BIN",
+ "rows": [
+  {
+   "id": "SK0206.BIN:6",
+   "text": "Orihime did go too far, I think, but...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: 言い過ぎ = went too far"
+  },
+  {
+   "id": "SK0206.BIN:8",
+   "text": "She was so cheerful earlier...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; treated as a player choice option (cf. record 17), not Kayama.",
+   "reason": "speaker: choice option, not Kayama"
+  },
+  {
+   "id": "SK0206.BIN:9",
+   "text": "She's just in a bad mood.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; treated as a player choice option (cf. record 17), not Kayama.",
+   "reason": "speaker/choice: short option"
+  },
+  {
+   "id": "SK0206.BIN:10",
+   "text": "She was so cheerful earlier...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; treated as a player choice option (cf. record 17), not Kayama.",
+   "reason": "speaker: choice option, not Kayama"
+  },
+  {
+   "id": "SK0206.BIN:11",
+   "text": "She's just in a bad mood.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; treated as a player choice option (cf. record 17), not Kayama.",
+   "reason": "speaker/choice: short option"
+  },
+  {
+   "id": "SK0206.BIN:12",
+   "text": "Come to think of it, after the battle...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: no script hint; treated as a player choice option (matches record 21).",
+   "reason": "speaker: choice option"
+  },
+  {
+   "id": "SK0206.BIN:17",
+   "text": "Oh, Iris was just in a bad mood, that's all.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker: Ogami, not Kayama (code 2 sits on Ogami lines)"
+  },
+  {
+   "id": "SK0206.BIN:18",
+   "text": "Do you think so?... It seems to me there's some reason.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: そうでしょうか is doubt, not 'I don't know'"
+  },
+  {
+   "id": "SK0206.BIN:121",
+   "text": "N-no, I wasn't~.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning: 違います = denial of the question"
+  },
+  {
+   "id": "SK0206.BIN:250",
+   "text": "But, see, I...",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording: ウチは = 'I', stilted"
+  },
+  {
+   "id": "SK0206.BIN:256",
+   "text": "But, see, I...",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording: ウチは = 'I', stilted"
+  },
+  {
+   "id": "SK0206.BIN:263",
+   "text": "So, Ensign. Is there still something you need?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "meaning: ご用 = business/errand, まだ = still"
+  },
+  {
+   "id": "SK0206.BIN:268",
+   "text": "So, Ensign. Is there still something you need?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "meaning: ご用 = business/errand, まだ = still"
+  },
+  {
+   "id": "SK0206.BIN:310",
+   "text": "But... if even Ogami-san says that much, then...",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "term: 大神はん = Ogami-san"
+  },
+  {
+   "id": "SK0206.BIN:379",
+   "text": "Actually... Iris got all worked up and trashed the salon...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "OCR/wording: 興蛮 = 興奮, 'worked up'"
+  },
+  {
+   "id": "SK0206.BIN:419",
+   "text": "Good evening. It's time for Capital News.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:420",
+   "text": "Around noon today, a Masou Kihei appeared at crowded Uguisudani...",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:421",
+   "text": "The dispatched Imperial Assault Force ended up in combat with them.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:422",
+   "text": "Sightseers who came to see the wisteria were there at the time.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:423",
+   "text": "Now, please listen to comments from witnesses to the Masou Kihei.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:424",
+   "text": "I was enjoying flowers and sake when those guys popped up.",
+   "speaker": "Witness",
+   "note": "",
+   "reason": "speaker: broadcast interviewee"
+  },
+  {
+   "id": "SK0206.BIN:425",
+   "text": "Totally sobered me right up! What're you gonna do about it?!",
+   "speaker": "Witness",
+   "note": "",
+   "reason": "speaker: broadcast interviewee"
+  },
+  {
+   "id": "SK0206.BIN:426",
+   "text": "...That was the voice of the citizens' anger.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:427",
+   "text": "The Imperial Assault Force, sent out aboard the Shougei-maru, ...",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "term: Shougei-maru"
+  },
+  {
+   "id": "SK0206.BIN:428",
+   "text": "quelled the incident without a single casualty.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "wording: continues 427"
+  },
+  {
+   "id": "SK0206.BIN:429",
+   "text": "In last month's battle in Ginza, one special spirit armor was seen, but...",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:430",
+   "text": "Another spirit armor like this one was reported at Uguisudani.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:431",
+   "text": "The Communications Ministry has begun scheduled airmail to Osaka and Fukuoka.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "meaning: 定期 scheduled, 帝都 capital dropped"
+  },
+  {
+   "id": "SK0206.BIN:432",
+   "text": "Faster letters to far places raise hopes for airmail, but...",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "wording: stilted"
+  },
+  {
+   "id": "SK0206.BIN:433",
+   "text": "Fares are very high, so mostly ministries and zaibatsu use it.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:434",
+   "text": "Air travel, the transport of the next era, will take time before it is in common use.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:435",
+   "text": "Finally, here is this week's weather forecast.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:436",
+   "text": "High pressure over the Sea of Japan will bring clear early-summer skies.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:437",
+   "text": "However, due to the impact of today's Masou Kihei attack...",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:438",
+   "text": "Tourist traffic to sightseeing spots may slow down somewhat.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:439",
+   "text": "That was Capital News, presented by Capital Daily.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:440",
+   "text": "Today's broadcast has now ended. Please look forward to tomorrow's broadcast.",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio announcer, not unknown"
+  },
+  {
+   "id": "SK0206.BIN:456",
+   "text": "Go, our Shonen Red! Fight on, our Shonen Red! Look forward to next time!",
+   "speaker": "Announcer",
+   "note": "",
+   "reason": "speaker: radio drama narrator"
+  }
+ ]
+}

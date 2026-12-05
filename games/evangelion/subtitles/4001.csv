@@ -1,0 +1,10 @@
+id,japanese,english,note,cue,start,end
+4001_001,,Like a cruel angel.,ASR-assisted; draft translation from supplied audio; no human listening.,4001,0,4068
+4001_002,,"Rise, young boy,|and become a myth.",ASR-assisted; ‘神話’ rendered as ‘myth’; no human listening.,4001,4512,9096
+4001_003,,Even if a blue breeze|knocks at my heart's door.,ASR-assisted; draft translation; no human listening.,4001,13968,17760
+4001_004,,"You gaze only at me,|smiling softly.",ASR-assisted; draft translation; no human listening.,4001,17760,22440
+4001_005,,Lost in seeking something|to touch gently.,ASR-assisted; ‘そっと’ modifies touching; draft translation; no human listening.,4001,22440,26748
+4001_006,,"Innocent eyes, still|unaware of their fate.",Uncertain Japanese: ASR rendered ‘いたいけな’ phonetically as 痛いけない; focused crop confirmed the sound but not spelling/word break. ‘Innocent’ is tentative inference; no human listening.,4001,26748,30984
+4001_007,,"But someday, you'll realize|on your back...",ASR-assisted; phrase intentionally trails into the next caption; draft translation; no human listening.,4001,30984,35148
+4001_008,,you have wings to reach|toward a distant future.,ASR-assisted; sentence continues from prior caption; draft translation; no human listening.,4001,35640,39612
+4001_009,,"Embrace the sky and shine,|young boy, become a legend.",ASR-assisted; late segment has elevated no-speech probability and is less certain; omitted unclear ASR between 67–82s. No human listening.,4001,49188,53580

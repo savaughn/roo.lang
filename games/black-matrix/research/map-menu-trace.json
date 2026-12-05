@@ -1,0 +1,23 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Stock emulator on the unchanged rerelease with an initializer-call probe. The map Save/Load menu consumes a counted glyph record through the bulk renderer directly.",
+  "seconds": 957.01,
+  "inputs": [
+    "940:start:0.25",
+    "945:down:0.25",
+    "950:a:0.25"
+  ],
+  "guarded_initializer_literals": 16,
+  "observed_initializer_calls": 0,
+  "menu_modes": [
+    2,
+    2
+  ],
+  "menu_text_cursor": "0x0607aba6",
+  "record_address": "0x0607ab94",
+  "source_file": "1ST.BIN",
+  "source_offset": 468884,
+  "count": 8,
+  "bulk_renderer": "0x0604f38c",
+  "texture_address": "0x05c10360"
+}

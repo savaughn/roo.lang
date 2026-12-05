@@ -1,0 +1,19 @@
+{
+ "file": "SAKURA1/MGFONT.BIN",
+ "rows": [
+  {
+   "id": "MGFONT.BIN:84",
+   "text": "Shall we begin?",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "confirmed: speaker/term clear from content and neighbours"
+  },
+  {
+   "id": "MGFONT.BIN:226",
+   "text": "Let's go with Metro~.",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: glyphs verified as メ~トロ (Metro); no local source says what a Metro call means in this card game; the mini-game rules or the audio would settle it",
+   "reason": "unresolvable: glyphs verified, meaning unknown"
+  }
+ ]
+}

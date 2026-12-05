@@ -1,0 +1,90 @@
+[
+  {
+    "member": 6,
+    "offset": 2096,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "This is our home.",
+      "No one else lives here."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets. Dynamic name line retained exactly.",
+    "source_sha256": "39e4fae30d055b7033d3e9336052b8849c21725aceade223c603614c8cb86136",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 6,
+    "offset": 2174,
+    "japanese": "",
+    "english_lines": [
+      "An accident left you badly hurt!",
+      "Lightning struck in the rain..."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets. Some wording is compressed for width.",
+    "source_sha256": "bc7b481af9b397a43314651b2532248e4ba307a9ea16c475ea0f11aae4d8cb04",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 6,
+    "offset": 2258,
+    "japanese": "",
+    "english_lines": [
+      "I treated your wounds, but you",
+      "never woke up.\n",
+      "I was so worried!"
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets. Some wording is compressed for width.",
+    "source_sha256": "46405662bd221291bc0ed646c562db78cb6db630a9aa6e5f72acf151bf55f5ed",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 6,
+    "offset": 2386,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "Wings on your back?"
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets. Dynamic name line retained exactly.",
+    "source_sha256": "ce3090c6953f5eeeb5d683b63735f626d40c2403d87741f985d22fec26c0f7aa",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 6,
+    "offset": 2432,
+    "japanese": "",
+    "english_lines": [
+      "Really...",
+      "you've forgotten it all."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets.",
+    "source_sha256": "63fd8234d38d9e4973da8b81a692112f9c26871ffb38485796c8921b4a0fa0d6",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 6,
+    "offset": 2488,
+    "japanese": "",
+    "english_lines": [
+      "Everyone grows them...",
+      "you do, and so do I..."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets.",
+    "source_sha256": "70234827c29fcbc2d5cd14db0d4346747433dd9a07dbdee671a62ce19feb0148",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  },
+  {
+    "member": 6,
+    "offset": 2598,
+    "japanese": "",
+    "english_lines": [
+      null,
+      "Let's remember one thing at a time.",
+      "About this world...",
+      "and about... us."
+    ],
+    "notes": "Read against native glyphs. English fitted to the source cell budgets. Dynamic name line retained exactly. Some wording is compressed for width.",
+    "source_sha256": "c113b787a25bb150f55eef474dc39dad060be61c88f43a136a793f5e56599c30",
+    "trace_note": "Stock emulator RAM probe captured this exact archived record at the native initializer."
+  }
+]

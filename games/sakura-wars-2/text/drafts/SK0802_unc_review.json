@@ -1,0 +1,40 @@
+{
+ "file": "SAKURA1/SK0802.BIN",
+ "rows": [
+  {
+   "id": "SK0802.BIN:25",
+   "text": "There should be people on the second floor too. Search thoroughly!",
+   "speaker": "Officer",
+   "note": "",
+   "reason": "confirmed: enemy officer, role label (search party closing in, 27)"
+  },
+  {
+   "id": "SK0802.BIN:68",
+   "text": "What on earth is going on...?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami (follow-up to his menu option)"
+  },
+  {
+   "id": "SK0802.BIN:108",
+   "text": "...The Majinki?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami (follow-up to his menu option)"
+  },
+  {
+   "id": "SK0802.BIN:143",
+   "text": "Understood! Manager, please be safe!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami (follow-up to his menu option)"
+  },
+  {
+   "id": "SK0802.BIN:271",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: Japanese is a punctuation-only glyph-sample row, nothing to translate (recommend leaving untranslated at merge)"
+  }
+ ]
+}

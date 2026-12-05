@@ -1,0 +1,687 @@
+{
+ "task": "sd-full-v9: hash-checked SCL4 sprite-text replacements (CHAR/SYSTEM/EVENT/MINIGAME.DAT) and MAP.DAT SCR cards on top of the v8 graphics path",
+ "pack": "build/black-matrix/sd-full-v9/Black-Matrix (Japan) (Rerelease).eng",
+ "pack_sha256": "bd51dc2d0e989e907b3e8061bf20f53cef4413640d6a4bdf89130f354961816c",
+ "build": {
+  "command": "CROSS_COMPILE=.../sh-elf- python3 games/black-matrix/translation/build_full.py --out build/black-matrix/sd-full-v9 --no-assemble",
+  "failures": [],
+  "specs": "translation/graphics/{sprite-text.json,bitmap-fonts.json,map-cards.json,system-scr.json}; renderers sprite_text.py, graphics_replace.py; char-label.json folded into sprite-text.json (char-mode-banners)",
+  "review_sheet": "build/black-matrix/sd-full-v9/graphics-review.png",
+  "report": "build/black-matrix/sd-full-v9/graphics-report.json",
+  "guards": [
+   "every replaced SCL4 part and every SCR member sha256-checked against the spec before use (per member: EVENT chunk 12 is six separate records)",
+   "SCL4: only the nibble data of the named parts changes (same part box, palette, part table, ANP/ANI); replaced ranges disjoint and not shared with any other part of the same SCL4",
+   "state/brightness variants derived from the originals as a pixelwise index function (ValueError otherwise); new base may only use indices the function knows",
+   "SCR: only the name table and cell data ranges change (retile, same cell capacity; ValueError on overflow); header, palette, misc stay",
+   "build_sd.py changed_outside() per file with exactly the replaced byte ranges (CHAR: member 3 + parts; SYSTEM: member 18 + SCR name/cell ranges + parts; EVENT, MINIGAME: parts; MAP: SCR name/cell ranges); SYSTEM font member hash re-checked",
+   "duplicate scan: every replaced part payload searched across its whole archive; no unreplaced copy remains"
+  ]
+ },
+ "sprite_targets": {
+  "char-popups": {
+   "file": "CHAR.DAT",
+   "members": [
+    0
+   ],
+   "parts": 8,
+   "candidates": [
+    "3x5"
+   ],
+   "texts": [
+    "GUARD",
+    "MISS",
+    "STON",
+    "FREEZE",
+    "PARA",
+    "PSN",
+    "STATUS",
+    "SLEEP"
+   ]
+  },
+  "char-normal-latent": {
+   "file": "CHAR.DAT",
+   "members": [
+    0
+   ],
+   "parts": 2,
+   "candidates": [
+    "4x7"
+   ],
+   "texts": [
+    "NORMAL",
+    "LATENT"
+   ]
+  },
+  "char-mode-banners": {
+   "file": "CHAR.DAT",
+   "members": [
+    0
+   ],
+   "parts": 6,
+   "candidates": [
+    "Arial Bold 13"
+   ],
+   "texts": [
+    "Standby Mode",
+    "Placement Mode"
+   ]
+  },
+  "char-thinking": {
+   "file": "CHAR.DAT",
+   "members": [
+    0
+   ],
+   "parts": 3,
+   "candidates": [
+    "4x7"
+   ],
+   "texts": [
+    "THINKING"
+   ]
+  },
+  "char8-thinking-glow": {
+   "file": "CHAR.DAT",
+   "members": [
+    8
+   ],
+   "parts": 8,
+   "candidates": [
+    "4x7"
+   ],
+   "texts": [
+    "THINKING"
+   ]
+  },
+  "system8-card": {
+   "file": "SYSTEM.DAT",
+   "members": [
+    8
+   ],
+   "parts": 1,
+   "candidates": [
+    "4x7"
+   ],
+   "texts": [
+    "NONE\nSHALL\nGATHER\nTHE\nDEAD"
+   ]
+  },
+  "system11-plaques": {
+   "file": "SYSTEM.DAT",
+   "members": [
+    11
+   ],
+   "parts": 2,
+   "candidates": [
+    "Arial Bold 11"
+   ],
+   "texts": [
+    "For a leisurely play-through",
+    "For pushing straight ahead"
+   ]
+  },
+  "system17-buttons": {
+   "file": "SYSTEM.DAT",
+   "members": [
+    17
+   ],
+   "parts": 2,
+   "candidates": [
+    "Arial Bold 13"
+   ],
+   "texts": [
+    "LOAD",
+    "SAVE"
+   ]
+  },
+  "system17-ram": {
+   "file": "SYSTEM.DAT",
+   "members": [
+    17
+   ],
+   "parts": 2,
+   "candidates": [
+    "Arial Bold 10"
+   ],
+   "texts": [
+    "SYSTEM RAM",
+    "CARTRIDGE RAM"
+   ]
+  },
+  "minigame-start": {
+   "file": "MINIGAME.DAT",
+   "members": [
+    0,
+    9
+   ],
+   "parts": 4,
+   "candidates": [
+    "4x7"
+   ],
+   "texts": [
+    "BEGIN",
+    "HELP"
+   ]
+  },
+  "minigame-start-b": {
+   "file": "MINIGAME.DAT",
+   "members": [
+    3,
+    6
+   ],
+   "parts": 4,
+   "candidates": [
+    "4x7"
+   ],
+   "texts": [
+    "BEGIN",
+    "HELP"
+   ]
+  },
+  "minigame-select": {
+   "file": "MINIGAME.DAT",
+   "members": [
+    6
+   ],
+   "parts": 2,
+   "candidates": [
+    "4x7"
+   ],
+   "texts": [
+    ":SELECT NO.",
+    ":ENTER"
+   ]
+  },
+  "event-home-menu": {
+   "file": "EVENT.DAT",
+   "members": [
+    2,
+    7,
+    12,
+    17,
+    22,
+    27
+   ],
+   "parts": 198,
+   "candidates": [
+    "Arial Bold 11"
+   ],
+   "texts": [
+    "Fish",
+    "Sleep",
+    "Farming",
+    "Cook",
+    "Walk",
+    "Map",
+    "Chop Wood",
+    "Clean",
+    "Read",
+    "To Town",
+    "Diary"
+   ]
+  }
+ },
+ "cards": [
+  {
+   "member": 689,
+   "variant": "full",
+   "sizes": [
+    14,
+    14,
+    10,
+    10,
+    10
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 684,
+   "capacity": 709,
+   "text": [
+    "The Game Show",
+    "version ends here.",
+    "This title will be powered up",
+    "and released soon!!",
+    "Please look forward to it!!"
+   ]
+  },
+  {
+   "member": 690,
+   "variant": "full",
+   "sizes": [
+    22
+   ],
+   "offset": [
+    3,
+    2
+   ],
+   "tiles": 34,
+   "capacity": 35,
+   "text": [
+    "Next Day"
+   ]
+  },
+  {
+   "member": 691,
+   "variant": "full",
+   "sizes": [
+    18
+   ],
+   "offset": [
+    0,
+    1
+   ],
+   "tiles": 33,
+   "capacity": 36,
+   "text": [
+    "3 Days Later"
+   ]
+  },
+  {
+   "member": 692,
+   "variant": "full",
+   "sizes": [
+    22
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 60,
+   "capacity": 78,
+   "text": [
+    "Three Days Later"
+   ]
+  },
+  {
+   "member": 693,
+   "variant": "full",
+   "sizes": [
+    20
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 43,
+   "capacity": 44,
+   "text": [
+    "1 Week Later"
+   ]
+  },
+  {
+   "member": 695,
+   "variant": "full",
+   "sizes": [
+    20,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 393,
+   "capacity": 469,
+   "text": [
+    "Wood Chopping Controls",
+    "Raise axe",
+    "Swing axe down",
+    "Raise axe",
+    ": Begin game",
+    "Alternate A and C rapidly to raise",
+    "the axe-swing SPEED.",
+    "Press B to bring the axe down."
+   ]
+  },
+  {
+   "member": 701,
+   "variant": "full",
+   "sizes": [
+    20,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "offset": [
+    0,
+    1
+   ],
+   "tiles": 455,
+   "capacity": 470,
+   "text": [
+    "Fishing Game Controls",
+    "Confirm",
+    "Mash",
+    "Confirm",
+    "Mash",
+    ": Begin game",
+    "The moment this mark appears above",
+    "the hero's head, press A or C on time!!",
+    "Mash A or C as fast as you can within",
+    "the time limit to fill the gauge!!"
+   ]
+  },
+  {
+   "member": 707,
+   "variant": "full",
+   "sizes": [
+    20,
+    11,
+    10,
+    12,
+    12,
+    12,
+    12
+   ],
+   "offset": [
+    0,
+    1
+   ],
+   "tiles": 320,
+   "capacity": 324,
+   "text": [
+    "Rat Counting Game Controls",
+    "Up / Down",
+    "Select number",
+    "Confirm",
+    "Confirm",
+    ": Begin game",
+    "Count the rats running around the screen!!"
+   ]
+  },
+  {
+   "member": 713,
+   "variant": "full",
+   "sizes": [
+    20,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 350,
+   "capacity": 412,
+   "text": [
+    "Whack-a-Mole Controls",
+    "to hit",
+    "to hit",
+    "to hit",
+    "to hit",
+    "to hit",
+    "to hit",
+    ": Begin game",
+    "As in the diagram above, the button to hit with",
+    "is set by where each mole appears.",
+    "Hit as many moles as you can within the time limit."
+   ]
+  },
+  {
+   "member": 719,
+   "variant": "full",
+   "sizes": [
+    20,
+    20
+   ],
+   "offset": [
+    0,
+    1
+   ],
+   "tiles": 43,
+   "capacity": 44,
+   "text": [
+    "Chapter 1",
+    "End"
+   ]
+  },
+  {
+   "member": 720,
+   "variant": "full",
+   "sizes": [
+    22,
+    22,
+    22
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 104,
+   "capacity": 110,
+   "text": [
+    "Chapter 2",
+    "Golgotha Prison",
+    "End"
+   ]
+  },
+  {
+   "member": 721,
+   "variant": "full",
+   "sizes": [
+    20,
+    20,
+    20
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 98,
+   "capacity": 104,
+   "text": [
+    "Chapter 3",
+    "Temple of the Sun",
+    "End"
+   ]
+  },
+  {
+   "member": 722,
+   "variant": "full",
+   "sizes": [
+    22,
+    22,
+    22
+   ],
+   "offset": [
+    0,
+    2
+   ],
+   "tiles": 88,
+   "capacity": 89,
+   "text": [
+    "Chapter 4",
+    "City of Greed",
+    "End"
+   ]
+  },
+  {
+   "member": 723,
+   "variant": "full",
+   "sizes": [
+    20,
+    20,
+    20
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 111,
+   "capacity": 113,
+   "text": [
+    "Chapter 5",
+    "Canaan, City of Gluttony",
+    "End"
+   ]
+  },
+  {
+   "member": 724,
+   "variant": "full",
+   "sizes": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 169,
+   "capacity": 193,
+   "text": [
+    "Chapter 6",
+    "Beyond the Hills of",
+    "Narcis Tezzeta...",
+    "End"
+   ]
+  },
+  {
+   "member": 725,
+   "variant": "full",
+   "sizes": [
+    22,
+    22,
+    22
+   ],
+   "offset": [
+    0,
+    2
+   ],
+   "tiles": 106,
+   "capacity": 107,
+   "text": [
+    "Chapter 7",
+    "City of Two Equals",
+    "End"
+   ]
+  },
+  {
+   "member": 726,
+   "variant": "full",
+   "sizes": [
+    20,
+    20,
+    20
+   ],
+   "offset": [
+    0,
+    0
+   ],
+   "tiles": 104,
+   "capacity": 110,
+   "text": [
+    "Chapter 8",
+    "Noah, Land of Slaves",
+    "End"
+   ]
+  },
+  {
+   "member": 727,
+   "variant": "full",
+   "sizes": [
+    20,
+    20,
+    20
+   ],
+   "offset": [
+    0,
+    1
+   ],
+   "tiles": 84,
+   "capacity": 89,
+   "text": [
+    "Chapter 9",
+    "Soul of Revival",
+    "End"
+   ]
+  },
+  {
+   "member": 728,
+   "variant": "full",
+   "sizes": [
+    20,
+    20,
+    20
+   ],
+   "offset": [
+    0,
+    1
+   ],
+   "tiles": 99,
+   "capacity": 108,
+   "text": [
+    "Final Chapter",
+    "Road to the End...",
+    "End"
+   ]
+  }
+ ],
+ "verification": {
+  "on_screen_stock_emulator": [
+   {
+    "item": "CHAR.DAT Placement Mode banner (unified into sprite-text.json char-mode-banners)",
+    "run": "build/black-matrix/checkpoint-runner/full-v9-battle/",
+    "evidence": "shot_1664..1704 mosaic.png; native-size crop reads Placement Mode"
+   },
+   {
+    "item": "MAP.DAT 719 chapter-end card: Chapter 1 / End",
+    "run": "build/black-matrix/checkpoint-runner/full-v9-cards/",
+    "evidence": "shot_1266.5, 1268.5, 1269.5 (cold run, same presses as battle-text-v8)"
+   },
+   {
+    "item": "SYSTEM.DAT 17 save-manager labels SYSTEM RAM / SAVE (during the save screen after the card)",
+    "run": "build/black-matrix/checkpoint-runner/full-v9-cards/",
+    "evidence": "shot_1379.0, 1380.5, 1381.5"
+   }
+  ],
+  "built_only": [
+   "CHAR.DAT popups GUARD/MISS/STON/FREEZE/PARA/PSN/STATUS/SLEEP, NORMAL/LATENT, Standby Mode banner, THINKING (CHAR 0 and CHAR 8 glow): enemy-turn screens not reached (full-v9-battle-turn reached the player move cursor at 1900 s, no enemy turn, no popups)",
+   "SYSTEM.DAT 11 difficulty plaques, SYSTEM 8 vertical card, MINIGAME BEGIN/HELP/:SELECT NO./:ENTER, EVENT home menu and DIARY",
+   "MAP.DAT cards other than 719: time skips 690-693, 689 game-show end card, chapter ends 720-728, help pages 695/701/707/713"
+  ],
+  "runs": {
+   "count": 4,
+   "cap": 8,
+   "notes": "full-v9-battle (cold, 1800 s), full-v9-chapter-end (restore of v16 at 1575 s; showed only the Japanese-state continuation, no card, not used as evidence), full-v9-battle-turn (cold, 1900 s), full-v9-cards (cold, 1386 s with explicit shots)"
+  },
+  "emulator_build_note": "Runs used a build identical to the final sd-full-v9 except MINIGAME.DAT (members 3 and 6 chunk 0 BEGIN part 2 and member 6 chunk 0 added afterwards); CHAR/SYSTEM/EVENT/MAP.DAT sha256 unchanged between the tested and the final build.",
+  "tests": {
+   "black_matrix_text": "python3 -m unittest test_black_matrix_text (cd tests): 91 tests OK",
+   "scenario_vm": "python3 games/black-matrix/research/test_scenario_vm.py: All scenario VM checks passed"
+  }
+ },
+ "wording": {
+  "popups": "STON instead of STONE (16 px box holds 4 chars at the 3x5 font pitch); no \"!\" on MISS",
+  "system8": "NONE / SHALL / GATHER / THE / DEAD (tentative; purpose unknown, not located on screen)",
+  "plaques": "For a leisurely play-through / For pushing straight ahead",
+  "chapter_titles": "Golgotha Prison; Temple of the Sun; City of Greed; Canaan, City of Gluttony; Beyond the Hills of Narcis Tezzeta... (romanisation tentative); City of Two Equals; Noah, Land of Slaves; Soul of Revival; Road to the End... (Final Chapter)",
+  "time_skips": "Next Day; 3 Days Later; Three Days Later; 1 Week Later"
+ },
+ "unfinished": [
+  "no on-screen check of enemy-turn sprites; the MINIGAME and EVENT labels need a minigame / home-screen checkpoint",
+  "help pages and 689 card were judged on the decoded images only",
+  "SYSTEM 17 / event labels use Arial Bold from /System/Library/Fonts (build host dependent, as in v8)"
+ ]
+}

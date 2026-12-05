@@ -1,0 +1,75 @@
+[
+  {
+    "member": 9,
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "offset": 1042,
+    "trace_call": 98,
+    "style": 1,
+    "source_sha256": "0fa3f41a0bf8141ada556b48460215d507c05e6e92fae98be15797468edec2fd",
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact source records and route copies. Stock replay matched the encoded payload and continuation in six exchanges.",
+    "uncertainty": "The Japanese says not to talk to him because he may be thought to be slacking. Wording is provisional pending further language review.",
+    "text_layout": "proportional",
+    "speaker": "White-wing man",
+    "english": "What? Don't talk to me! They'll think I'm slacking!",
+    "notes": "FIT: converted from paired english_lines to proportional english (wording unchanged)."
+  },
+  {
+    "member": 9,
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "offset": 1124,
+    "trace_call": 99,
+    "style": 1,
+    "source_sha256": "0b975fafd9d63b712a2df7ad1d42b727f9e2815a4b5598a538c440a24cab0544",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "That guy's",
+      "lucky!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact source records and route copies. Stock replay matched the encoded payload and continuation in six exchanges.",
+    "uncertainty": "The object of envy is not stated in this record; the short reaction preserves that ambiguity."
+  },
+  {
+    "member": 9,
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "offset": 1154,
+    "trace_call": 100,
+    "style": 1,
+    "source_sha256": "41e6e4957dba9dd665200cca05adca9d8a2fc2e4074e685df06d2f6940cd9ce0",
+    "japanese": [
+      "",
+      ""
+    ],
+    "review_status": "stock_replay_verified_english_wording_provisional",
+    "evidence": "Exact source records and route copies. Stock replay matched the encoded payload and continuation in six exchanges.",
+    "uncertainty": "立って歩いても means walking while standing upright; this translation does not imply walking proudly. Wording may need further scene-context review.",
+    "text_layout": "proportional",
+    "english": "Walking upright, and no scolding?!",
+    "notes": "FIT: reworded from 'I can walk upright? / No one scolds me?!' to fit proportional layout."
+  }
+]

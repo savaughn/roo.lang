@@ -1,0 +1,96 @@
+{
+ "file": "SAKURA1/SK0702.BIN",
+ "rows": [
+  {
+   "id": "SK0702.BIN:236",
+   "text": "I see... we still have to do our best for Reni's sake.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (Sakura/Sumire/Ogami are the scene; Sakura speaks in 240); そうか rendered \"I see\", valid for either reading"
+  },
+  {
+   "id": "SK0702.BIN:279",
+   "text": "Dog value changed. Changed, changed... Needs assigning, needs assigning...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: looks like a developer variable placeholder (犬値変/要代入); literal English kept; whether the game ever displays it needs the running game.",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK0702.BIN:353",
+   "text": "We were just talking about the smoke signal from before.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "confirmed: Kanna (parallel to 350, same frame)"
+  },
+  {
+   "id": "SK0702.BIN:374",
+   "text": "It really is!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (code 1; order Sakura, Kohran, Kanna in 374-376)"
+  },
+  {
+   "id": "SK0702.BIN:748",
+   "text": "(Hmm... her klutz level is different from Tsubaki's, though...)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: the Japanese itself leaves the direction open and the English keeps that"
+  },
+  {
+   "id": "SK0702.BIN:839",
+   "text": "Poetry collection \"Masked Boxer\"",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: 拳闘士 = boxer (glyph counts 3/6/8 consistent)"
+  },
+  {
+   "id": "SK0702.BIN:842",
+   "text": "\"Masked Boxer,\" huh... Sounds like an interesting poetry collection.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: 拳闘士 = boxer (glyph counts 3/6/8 consistent)"
+  },
+  {
+   "id": "SK0702.BIN:846",
+   "text": "Ah, this? It's a book called Masked Boxer, but...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: 拳闘士 = boxer (glyph counts 3/6/8 consistent)"
+  },
+  {
+   "id": "SK0702.BIN:945",
+   "text": "Destroy the capital?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: player-choice row, Ogami"
+  },
+  {
+   "id": "SK0702.BIN:946",
+   "text": "Defeat the Imperial Assault Force?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: player-choice row, Ogami"
+  },
+  {
+   "id": "SK0702.BIN:954",
+   "text": "Shooting the Manager as a third party, the funding cutoff, the spy...",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "meaning: 第三者を装った = disguised as a third party applies to the sniping; spelled out"
+  },
+  {
+   "id": "SK0702.BIN:1351",
+   "text": "But the Kouma War ten years ago completely tore the two of them apart...",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "confirmed: the glyph is the れ tile: game typo for だけど; \"But\" stands"
+  },
+  {
+   "id": "SK0702.BIN:1419",
+   "text": "Saving is wise. By month's end you'll surely find something you want.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: 懸 is the same tile as in 一生懸命 (00ca); game prints 懸命; sense wise"
+  }
+ ]
+}

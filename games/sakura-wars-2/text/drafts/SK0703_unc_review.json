@@ -1,0 +1,40 @@
+{
+ "file": "SAKURA1/SK0703.BIN",
+ "rows": [
+  {
+   "id": "SK0703.BIN:29",
+   "text": "Nobody's here...",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: code 35 is a camera cue, 7 = Orihime; her -desu speech continues in rows 30-31"
+  },
+  {
+   "id": "SK0703.BIN:30",
+   "text": "The man who stood in front of the theater... I thought it might be him, but...",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: Orihime; \"the man\" is left as ambiguous as the Japanese"
+  },
+  {
+   "id": "SK0703.BIN:31",
+   "text": "Oh well... time to go back to my room.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: Orihime; 部屋 = her room"
+  },
+  {
+   "id": "SK0703.BIN:32",
+   "text": "...",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: Orihime, silent beat (code 7)"
+  },
+  {
+   "id": "SK0703.BIN:161",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation/glyph sample row with no dialogue; nothing to translate"
+  }
+ ]
+}

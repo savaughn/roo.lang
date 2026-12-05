@@ -1,0 +1,92 @@
+{
+ "task": "sd-full-v11 emulator verification of never-seen parts (SAROO backend boot, OPENING movie, stock movie, battle menu, item menus, name entry)",
+ "scope": "Emulator only (ssrun SAROO backend and stock backend). No hardware testing.",
+ "inputs": {
+  "pack": "build/black-matrix/sd-full-v11/Black-Matrix (Japan) (Rerelease).eng",
+  "original_cue": "build/black-matrix/rerelease/Black-Matrix (Japan) (Rerelease).cue",
+  "stock_test_image": "build/black-matrix/sd-full-v11/stock-test/stock-test.cue (materialize_stock_test.py: 14082 sectors, Track 1 cooked, Track 2 patched 13270 sectors)",
+  "stock_probe": "build/black-matrix/sd-full-v10/stock-probe (v11 paired-font.c, 1ST.BIN and SCENARIO.DAT are md5-identical to v10)",
+  "emulator": "/path/to/saroo-macos/emu/mednafen/ssrun (SAROO runs); build/black-matrix/checkpoint-runner/ssrun (stock runs, checkpoint/restore)",
+  "bios": "/path/to/bios/sega_101.bin",
+  "output_dir": "build/black-matrix/sd-full-v11/emu/",
+  "run_count": "about 21 ssrun invocations (3 SAROO, 18 stock incl. 1 Japanese baseline); well over the 10-run cap because name entry and battle UI needed blind-input discovery"
+ },
+ "goals": {
+  "1_saroo_boot_and_movie": {
+   "result": "reached",
+   "details": "SAROO backend loaded the 14082-sector pack (323 runs, entry patched at FAD 174). Reached SEGA/InterChannel logos, title (PRESS START), NEW GAME/NORMAL, then OPENING movie: all four English credit cards (Original Scenario/Neko Production, Supervised by/B/M doubt, Produced by/NEC Interchannel, Developed by/Flight-Plan) appear, served from the pack's Track 2 FMAP (the Japanese originals could not produce these English strings). PROLOGUE (original, no text) then plays. First English dialogue reached at ~360 s (e.g. 'What happened?! My eyes feel heavy.', 'Darkwing?!', 'Yesterday... Wait...what?'). From ~396 s to the 520 s end the screen is black (no BIOS screen examined); README already records a SAROO-backend black/BIOS return at ~392 s for the unpatched pack, so this is not attributed to v11.",
+   "screenshots": [
+    "build/black-matrix/sd-full-v11/emu/saroo1/shot_042.0.png (title)",
+    "build/black-matrix/sd-full-v11/emu/saroo1/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/saroo2/shot_156.0.png",
+    "build/black-matrix/sd-full-v11/emu/saroo2/shot_168.0.png",
+    "build/black-matrix/sd-full-v11/emu/saroo2/shot_180.0.png",
+    "build/black-matrix/sd-full-v11/emu/saroo2/shot_192.0.png",
+    "build/black-matrix/sd-full-v11/emu/saroo2/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/saroo3/shot_366.0.png",
+    "build/black-matrix/sd-full-v11/emu/saroo3/mosaic.png"
+   ],
+   "visible_japanese_or_garbled": "none in credits, title or dialogue; title menu art (NEW GAME/CONFIGS/SOUND MODE) is English; faint blank/dark ghost frames not examined"
+  },
+  "2_stock_second_movie": {
+   "result": "reached (OPENING, first credit card only on stock)",
+   "details": "Stock backend with v11 stock-test: OPENING plays after NORMAL is chosen; 'Original Scenario / Neko Production' English card captured (2 s sampling missed the other three, which SAROO run captured). Later checkpoint for CHAP03 not attempted.",
+   "screenshots": [
+    "build/black-matrix/sd-full-v11/emu/stock-open2/mosaic.png"
+   ],
+   "visible_japanese_or_garbled": "none seen"
+  },
+  "3_battle_enemy_turn": {
+   "result": "partly reached; THINKING/popups/Standby Mode banner NOT seen",
+   "details": "Cold v11 stock run to 1766 s (checkpoint E_cp1766) reached Placement Mode banner (English) then PLAYER TURN. Start opens the battle command menu in English: Act / Item / Stats / Wait (Armr dim). Act -> Move / Strike / Magic (Magic dim). Wait -> Retort / Guard / Avoid, then a facing choice. After confirming Wait with a direction (bat8), the scene alternates lit/dark with the player moving and the enemy (orange-haired angel figure) visible, 1804-1930 s, but no THINKING text, popup sprites or Standby Mode banner appeared. Strike mode shows the 4 adjacent red tiles; the enemy is not adjacent.",
+   "screenshots": [
+    "build/black-matrix/sd-full-v11/emu/bat1/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/bat3/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/bat4/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/bat6/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/bat8/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/bat8/sel.png"
+   ],
+   "visible_japanese_or_garbled": "none seen in battle HUD or menus"
+  },
+  "4_item_spell_descriptions": {
+   "result": "not reached",
+   "details": "Restored from a v11 cold-run checkpoint at 1045 s (town). Town menu shows Equip/Ritual/Shop dimmed (not selectable; A on Equip did nothing); Save/Setup/Exit active, Load dim. Item/spell windows probably need later story progress. Battle Item entry was not opened.",
+   "screenshots": [
+    "build/black-matrix/sd-full-v11/emu/town1/mosaic.png"
+   ],
+   "visible_japanese_or_garbled": "none in the town menu labels"
+  },
+  "5_name_entry": {
+   "result": "reached",
+   "details": "Name entry shows 'Abel_' by default. Right column cell cycles kana modes; moving to the third cell and pressing A switches to a Latin grid (0-9, A-J, K-T, U-Z, a-j rows). Delete cell removed the default one letter per press; typed 'JIij' via the grid. Field shows 'JIij_', 'Is this OK?' Yes accepted, and dialogue speaker label shows [JIij] and later JIij in the dialogue boxes. Master name Domina flow continued normally.",
+   "defect_found": "The right-hand mode column of the name-entry window is garbled in English: five Japanese labels (Japanese run shows kana, katakana, \u82f1\u6570, \u524a\u9664, \u7d42\u4e86) render as clipped Latin fragments 'Kar / a Di / el Er / id' at all times (hiragana and Latin modes too).",
+   "screenshots": [
+    "build/black-matrix/sd-full-v11/emu/stock-name6/typed-name-zoom.png",
+    "build/black-matrix/sd-full-v11/emu/stock-name6/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/stock-name4/mosaic.png",
+    "build/black-matrix/sd-full-v11/emu/stock-name2/zoom410.png",
+    "build/black-matrix/sd-full-v11/emu/ja-name3/mosaic.png (Japanese baseline of the same column)"
+   ]
+  }
+ },
+ "proves": [
+  "SAROO backend (emulator) boots v11, serves the English Track 2 OPENING clip frames, and reaches English dialogue at about 360 s",
+  "Stock v11 plays OPENING with an English credit card",
+  "Latin name-entry grid works and a typed name propagates to speaker labels",
+  "English battle command menus (Act/Item/Stats/Wait, Move/Strike/Magic, Retort/Guard/Avoid) render without Japanese"
+ ],
+ "does_not_prove": [
+  "Any hardware behaviour",
+  "SAROO behaviour beyond ~396 s (black screen, cause not investigated)",
+  "Movies other than OPENING on SAROO or stock; CHAP03-10, EPILOGUE and ENDING clips on SAROO",
+  "Enemy-turn sprites: THINKING, status popups, Standby Mode banner",
+  "Item and spell description windows",
+  "The name-entry mode column text (confirmed garbled)"
+ ],
+ "followups": [
+  "Fix name-entry mode column labels (kana / katakana / Alnum / Delete / End) in the SYSTEM/MAP graphic or font text that draws it",
+  "Reach a town where Equip/Ritual/Shop are enabled, then check description windows",
+  "Find the action that triggers the enemy turn and check THINKING/popups"
+ ]
+}

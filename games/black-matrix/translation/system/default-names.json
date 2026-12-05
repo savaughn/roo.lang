@@ -1,0 +1,58 @@
+[
+  {
+    "offset": 462532,
+    "source_sha256": "b694390f57f5e0b1f534d55909e0048b84d5260695d93c62d5bec43fff816ecf",
+    "japanese": "",
+    "original_count": 3,
+    "english": "Abel",
+    "notes": "Default character name, 18-byte stride table record (BE16 count + 8 cells) at 1ST.BIN 0x70ec4, copied whole into the player name buffer; written as NATIVE Latin glyph tokens, blank 0x0020 padded. Matches glossary/m8 (アベル)."
+  },
+  {
+    "offset": 462550,
+    "source_sha256": "057f265ffdb55aacd9b3a13761e0d97e2ca62f5643d5b9a926dbfb03e858770e",
+    "japanese": "",
+    "original_count": 3,
+    "english": "Dominna",
+    "notes": "Default character name, 18-byte stride table record (BE16 count + 8 cells) at 1ST.BIN 0x70ed6, copied whole into the player name buffer; written as NATIVE Latin glyph tokens, blank 0x0020 padded. Spelling from the game's own Latin master name plates (SYSTEM.DAT SCL4 34: Dominna/Pulicca/Courreges/Michette/Plagh/Zero)."
+  },
+  {
+    "offset": 462568,
+    "source_sha256": "d79214191f5198e4bb20ce7c4dc6381ba2b5f2a49b8b460248deb0dad5f5aafd",
+    "japanese": "",
+    "original_count": 3,
+    "english": "Pulicca",
+    "notes": "Default character name, 18-byte stride table record (BE16 count + 8 cells) at 1ST.BIN 0x70ee8, copied whole into the player name buffer; written as NATIVE Latin glyph tokens, blank 0x0020 padded. Spelling from the game's own Latin master name plates (SYSTEM.DAT SCL4 34: Dominna/Pulicca/Courreges/Michette/Plagh/Zero)."
+  },
+  {
+    "offset": 462586,
+    "source_sha256": "8821983f4c65b34015c0a705627d835b509f320ead05f545c35023948da1c7cb",
+    "japanese": "",
+    "original_count": 5,
+    "english": "Courrege",
+    "notes": "Default character name, 18-byte stride table record (BE16 count + 8 cells) at 1ST.BIN 0x70efa, copied whole into the player name buffer; written as NATIVE Latin glyph tokens, blank 0x0020 padded. Spelling from the game's own Latin master name plates (SYSTEM.DAT SCL4 34: Dominna/Pulicca/Courreges/Michette/Plagh/Zero). The plate reads Courreges (9 letters) but the record holds 8 cells, so the final s is dropped."
+  },
+  {
+    "offset": 462604,
+    "source_sha256": "6ec618e1d587c71d7c9fd5162aa9c731c84dc435e816a4350094876820400564",
+    "japanese": "",
+    "original_count": 5,
+    "english": "Michette",
+    "notes": "Default character name, 18-byte stride table record (BE16 count + 8 cells) at 1ST.BIN 0x70f0c, copied whole into the player name buffer; written as NATIVE Latin glyph tokens, blank 0x0020 padded. UNCERTAIN: ミシェット -> Michette; no glossary entry."
+  },
+  {
+    "offset": 462622,
+    "source_sha256": "54402ce5bec7677a10b15d542646da4c52beb595362ffefb8a2b8cfc03e0ae96",
+    "japanese": "",
+    "original_count": 3,
+    "english": "Plagh",
+    "notes": "Default character name, 18-byte stride table record (BE16 count + 8 cells) at 1ST.BIN 0x70f1e, copied whole into the player name buffer; written as NATIVE Latin glyph tokens, blank 0x0020 padded. Spelling from the game's own Latin master name plates (SYSTEM.DAT SCL4 34: Dominna/Pulicca/Courreges/Michette/Plagh/Zero)."
+  },
+  {
+    "offset": 462640,
+    "source_sha256": "1589b9ca6c176f838dd151c365514e708fc1c9ac50a281e52ecf01555eee4e01",
+    "japanese": "",
+    "original_count": 2,
+    "english": "Zero",
+    "notes": "Default character name, 18-byte stride table record (BE16 count + 8 cells) at 1ST.BIN 0x70f30, copied whole into the player name buffer; written as NATIVE Latin glyph tokens, blank 0x0020 padded. ゼロ -> Zero. Glossary/m8 name is also Zero."
+  }
+]

@@ -1,0 +1,995 @@
+{
+ "file": "SAKURA1/SK0901.BIN",
+ "rows": [
+  {
+   "id": "SK0901.BIN:0",
+   "text": "Well... the year's almost over already.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker code 37 unidentified; Ogami by content"
+  },
+  {
+   "id": "SK0901.BIN:1",
+   "text": "Yes... it's December now, and the cold has gotten harsher, hasn't it?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:2",
+   "text": "Getting up early is hard for me, so this season is rough...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:3",
+   "text": "True. When it gets colder, people's physical ability drops, too...",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:4",
+   "text": "But when it snows, we make snowmen and have snowball fights...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:5",
+   "text": "It's sooo fun!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:6",
+   "text": "People are different, huh? Whether they like winter or not, there's quite a gap.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:7",
+   "text": "Ogami-san, do you like winter? Or do you hate it?",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:8",
+   "text": "I like winter.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:9",
+   "text": "I... hate winter.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:10",
+   "text": "I like it. And I'm not especially bad with the cold...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:11",
+   "text": "Eh... what's so good about winter, anyway?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:12",
+   "text": "Well...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:13",
+   "text": "There are games you can only play in winter, after all.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:14",
+   "text": "Hot pot is good, you know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:15",
+   "text": "Mandarins under the kotatsu, maybe?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:16",
+   "text": "Winter has all sorts of games, you know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:17",
+   "text": "Yeah, yeah! Snowball fights are the most fun, right?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:18",
+   "text": "Skiing and skating are only enjoyable in winter, after all.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:19",
+   "text": "Hmm... I guess that's how it is...",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:20",
+   "text": "Hot pot is good, you know. Just gathering around one pot with everyone is fun.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:21",
+   "text": "Hot pot?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:22",
+   "text": "Put lots of different things in one pot, then everyone cooks and eats.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:23",
+   "text": "Yeah! It warms you right up, and it's so tasty...",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:24",
+   "text": "Best of all, it's fun to eat together, all rowdy and loud, you know.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:25",
+   "text": "Hmm... is that right?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:26",
+   "text": "Nothing beats eating mandarins and lazing around under the kotatsu, I think.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:27",
+   "text": "Ufufu, Ogami-san, you're such a tease! But I suppose that's true.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:28",
+   "text": "Kotatsu? What's that?",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:29",
+   "text": "A kotatsu is, well, a kotatsu futon spread over the table, and...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:30",
+   "text": "Hmm... it's hard to explain.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:31",
+   "text": "A kotatsu is... a Japanese heating appliance.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:32",
+   "text": "A mat covers the table, and coal briquettes are burned underneath to warm you.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:33",
+   "text": "Well, once the kotatsu is out, you'll understand after just one try.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:34",
+   "text": "Hmm... now that I think about it, I'm not sure why, either.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:35",
+   "text": "Well, it's better than summer, I guess?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:36",
+   "text": "What's that supposed to mean? That's a boring answer.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:37",
+   "text": "I was a fool for taking your answer seriously.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:38",
+   "text": "I... hate winter. I don't like the cold...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:39",
+   "text": "Hehe! Big Brother, you're such a cold-weather wimp!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:40",
+   "text": "But winter is also a season when lots of food is delicious.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:41",
+   "text": "Yeah! Gathering around one pot with everyone is the best!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:42",
+   "text": "Winter, huh... I don't especially like it or hate it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:43",
+   "text": "Also, after the training voyage around the world, I've come to think...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:44",
+   "text": "Japan's four seasons are each so beautiful, it's hard to pick one.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:45",
+   "text": "Yeah, you're right. I love all of Japan's 'four seasons,' too.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:46",
+   "text": "As for me, I like winter. It's a season when you can enjoy all sorts of kimono.",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:47",
+   "text": "Heh, even bagworms wear kimono in winter, you know.",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:48",
+   "text": "Says the one wolfing down food lately. Not preparing for hibernation?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:49",
+   "text": "...Talking big, aren't you? Sumire, you up for a round with me, like old times?",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:50",
+   "text": "Honestly... you two never change.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:51",
+   "text": "Aren't you supposed to be rehearsing for the Christmas show? That won't do.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:52",
+   "text": "The Christmas show?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:53",
+   "text": "...Yes. It's a play called 'The Miracle Bell.'",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:54",
+   "text": "Based on a miracle that happened at Christmas...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:55",
+   "text": "It's a special one-night-only Christmas Eve show, starring the Holy Mother.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:56",
+   "text": "I'm looking forward to it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:57",
+   "text": "Who's playing the lead?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:58",
+   "text": "A one-night-only special show... I'm looking forward to it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:59",
+   "text": "It's the Flower Division's last show of the year, from the Imperial Opera Troupe.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:60",
+   "text": "Everyone's excited to make it a wonderful stage. Please look forward to it.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:61",
+   "text": "By the way... who's playing the lead?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:62",
+   "text": "That is...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:63",
+   "text": "...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:64",
+   "text": "The candidates for the lead have already been chosen, but...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:65",
+   "text": "Who will finally play the Holy Mother hasn't been decided yet.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:66",
+   "text": "I see...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:67",
+   "text": "Big Brother, Iris and the others are going to try really hard, so...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:68",
+   "text": "Big Brother, you'll try hard too, okay?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:69",
+   "text": "Me too?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:70",
+   "text": "I-Iris!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:71",
+   "text": "Ah...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:72",
+   "text": "I-It means she wants the Ensign to try ticket-taking too, right, Iris?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:73",
+   "text": "Y-yeah! Big Brother, do your best, okay!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:74",
+   "text": "Well, everyone. Let's head to rehearsal now.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:75",
+   "text": "All right! Let's get fired up!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:76",
+   "text": "Now then, Captain. We'll take our leave now.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:77",
+   "text": "Ogami-san, please come watch if you'd like.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:78",
+   "text": "The Christmas show, huh... I wonder what kind of stage it'll be.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:79",
+   "text": "Ogami.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:80",
+   "text": "Kaede... is there something you need?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:81",
+   "text": "I'd like to talk with you alone for a little while.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:82",
+   "text": "Could you come to my room in about thirty minutes?",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:83",
+   "text": "Thirty minutes... so about 4:45, then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:84",
+   "text": "Yes. Then I'll be waiting for you.",
+   "speaker": "Kaede",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:85",
+   "text": "Kaede... I wonder what this is about.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:86",
+   "text": "For now, I'll kill time strolling around the theater until then.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:87",
+   "text": "Sorry, Ogami-san. We can only sell one of each person's photo.",
+   "speaker": "Clerk",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:88",
+   "text": "...I see. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:89",
+   "text": "What a shame, Ogami-san. We can only sell one photo of each person.",
+   "speaker": "Clerk",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:90",
+   "text": "Oh, that's right. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:91",
+   "text": "One of the Majinki, the Jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:92",
+   "text": "Spirit sword Arataka. A secret sword handed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:93",
+   "text": "Divine sword Shirahatori. A secret sword of the Fujieda family, entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:94",
+   "text": "Light sword Koutou Mukei. Owner: Yamazaki Shinnosuke. From Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: romanisation of 一馬 as Kazuma unverified"
+  },
+  {
+   "id": "SK0901.BIN:95",
+   "text": "Divine blade Shintou Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:96",
+   "text": "Ogami's Imperial Theater uniform. Works for both summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:97",
+   "text": "A lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:98",
+   "text": "A flower headpiece Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:99",
+   "text": "Plates for the welcome party. Sakura asked that they be brought.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:100",
+   "text": "A Sakura photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:101",
+   "text": "A Sakura photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:102",
+   "text": "A Sumire photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:103",
+   "text": "A Sumire photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:104",
+   "text": "A Maria photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:105",
+   "text": "A Maria photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:106",
+   "text": "A Kanna photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:107",
+   "text": "A Kanna photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:108",
+   "text": "A Iris photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:109",
+   "text": "A Iris photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:110",
+   "text": "A Kohran photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:111",
+   "text": "A Kohran photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:112",
+   "text": "A Orihime photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:113",
+   "text": "A Orihime photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:114",
+   "text": "A Reni photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:115",
+   "text": "A Reni photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:116",
+   "text": "A kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:117",
+   "text": "A vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:118",
+   "text": "A banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:119",
+   "text": "Kinematron, Kohran's invention. Lets you see the other person's face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:120",
+   "text": "One of the Majinki, the sword. Taken back from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:121",
+   "text": "One of the Majinki, the mirror. Taken back from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:122",
+   "text": "A Kinematron fragment. An inn child reportedly found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:123",
+   "text": "A letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:124",
+   "text": "A letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:125",
+   "text": "A letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:126",
+   "text": "A letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:127",
+   "text": "A letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:128",
+   "text": "A letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:129",
+   "text": "A letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:130",
+   "text": "A letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:131",
+   "text": "A scarf from Sakura, knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:132",
+   "text": "A scarf from Sakura, knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:133",
+   "text": "A scarf from Sakura, knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:134",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:135",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:136",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:137",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:138",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:139",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:140",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:141",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:142",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:143",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:144",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:145",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:146",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:147",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:148",
+   "text": "",
+   "speaker": "Ogami",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK0901.BIN:149",
+   "text": "Shiro",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:150",
+   "text": "Hanamaru",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:151",
+   "text": "Dai",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:152",
+   "text": "Torte",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:153",
+   "text": "Ron",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:154",
+   "text": "Altair",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:155",
+   "text": "Hund",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:156",
+   "text": "Sakura",
+   "speaker": "Ogami",
+   "note": "honorific -kun dropped (no honorifics rule)"
+  },
+  {
+   "id": "SK0901.BIN:157",
+   "text": "Sumire",
+   "speaker": "Ogami",
+   "note": "honorific -kun dropped (no honorifics rule)"
+  },
+  {
+   "id": "SK0901.BIN:158",
+   "text": "Maria",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:159",
+   "text": "Kanna",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:160",
+   "text": "Iris",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:161",
+   "text": "Kohran",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:162",
+   "text": "Orihime",
+   "speaker": "Ogami",
+   "note": "honorific -kun dropped (no honorifics rule)"
+  },
+  {
+   "id": "SK0901.BIN:163",
+   "text": "Reni",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0901.BIN:164",
+   "text": "...!",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation/glyph table, not dialogue"
+  }
+ ]
+}

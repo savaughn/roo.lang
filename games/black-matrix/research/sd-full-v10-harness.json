@@ -1,0 +1,43 @@
+{
+  "task": "sd-full-v10 record harness spot check (stock emulator, record harness; no hardware, no SAROO)",
+  "status": "done: 56/56 and 12/12 end cursors match",
+  "inputs": {
+    "pack_dir": "build/black-matrix/sd-full-v10/",
+    "paired_font": "build/black-matrix/sd-full-v10/paired-font.c",
+    "scenario": "build/black-matrix/sd-full-v10/SCENARIO.DAT",
+    "probe_dir": "build/black-matrix/sd-full-v10/stock-probe/",
+    "font_base": "0x02400000",
+    "font_end": "0x02531100",
+    "renderer_bytes": 1287424,
+    "stock_test_cue": "build/black-matrix/sd-full-v10/stock-test/stock-test.cue",
+    "materialize": "OK: T-20115G V1.001, entry 06008400, FAD 174+0, BLOB 1287424 bytes; 812 sectors materialized",
+    "harness_variant": "en (v16 checkpoint harness-en1220, tile table and renderer replaced from probe)"
+  },
+  "results": {
+    "v16_preset": {
+      "dir": "build/black-matrix/record-harness/full-v10-v16/",
+      "passed": "56/56",
+      "font_region": "unchanged_after_run=true, tail_zero=true"
+    },
+    "random_12": {
+      "dir": "build/black-matrix/record-harness/full-v10-random/",
+      "passed": "12/12",
+      "records": "344:4822,62:2764,247:3590,275:1122,348:2134,45:1168,118:2246,269:1472,281:1238,168:706,375:5588,75:796",
+      "font_region": "unchanged_after_run=true, tail_zero=true"
+    }
+  },
+  "mosaics": [
+    "build/black-matrix/record-harness/full-v10-v16/mosaic-en-1..7.png",
+    "build/black-matrix/record-harness/full-v10-random/mosaic-en-1..2.png"
+  ],
+  "visual_findings": {
+    "clipped_overlapping_garbled": "none seen in any of the 68 windows (half-resolution screenshots)",
+    "blank_where_text_expected": "none; 75:796 shows only the tail line 'mountains and met with an accident...' (screenshot taken after the earlier line scrolled; not confirmed as defect)",
+    "punctuation_only_lines": "10:2176, 10:2312, 10:2620 show spaced-dot ellipsis lines (expected '......' rows, dots drawn with wide gaps); 344:4822 shows '.......' under a speaker line 'Astarte' (matches expected)",
+    "detached_punctuation": "275:1122 'us!!' renders as 'us!  !'-style gap before the second '!' (cosmetic); 10:1272 '!?' and 10:2100 '!?' show spaced",
+    "leftover_japanese_speaker_names": "10:730, 10:1272, 10:1520, 10:1910, 10:2100, 10:2312, 10:2620, 10:3080, 114:862 (katakana name field; harness does not run name substitution, same as v3)",
+    "expected_english_match_random": "all 12 visible text matches full-rows.json english (name line precedes text in 344:4822, 168:706 as Astarte/Reblobus)"
+  },
+  "proves": "Tile table (1,287,424 B) loads at 0x02400000; harness end cursors match Japanese record lengths for 68 full-v10 records; rendered text in mosaics is legible with no clipping/overlap.",
+  "does_not_prove": "Hardware or SAROO behaviour; route reachability; name-field contents; records beyond the 68 sampled; menu/exec rows (13 px pitch) not tested; half-resolution screenshots only; scenario VM not run."
+}

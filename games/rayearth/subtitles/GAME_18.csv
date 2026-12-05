@@ -1,4 +1,4 @@
 id,japanese,english,note,cue,start,end
-game18_001,何だお前たちは,Who are you?,ASR-assisted. English pass gave “What are you?”; “Who are you?” is a natural context-neutral rendering. No human listening.,1,149,246
-game18_002,私の名はラファーガ,My name is Lafarga.,"Tentative romanization: Japanese ASR returned ラファーが and the focused pass ラファー; English ASR spelled “Lafargue.” Lafarga is a phonetic normalization, pending matching US-game script comparison.",1,266,382
-game18_003,何か用か,What do you want?,ASR-assisted; independent English pass agrees. No human listening.,1,382,440
+game18_001,,Who are you?,ASR-assisted. English pass gave “What are you?”; “Who are you?” is a natural context-neutral rendering. No human listening.,1,149,246
+game18_002,,My name is Rafaga.,"Tentative romanization: Japanese ASR returned ラファーが and the focused pass ラファー; English ASR spelled “Lafargue.” Lafarga is a phonetic normalization, pending matching US-game script comparison.",1,266,382
+game18_003,,What do you want?,ASR-assisted; independent English pass agrees. No human listening.,1,382,440

@@ -1,0 +1,677 @@
+{
+ "file": "SAKURA1/SK1007.BIN",
+ "rows": [
+  {
+   "id": "SK1007.BIN:0",
+   "text": "Kyogoku... How are you still alive?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:1",
+   "text": "After the coup failed, didn't he kill himself?",
+   "speaker": "Sumire",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:2",
+   "text": "I heard he took responsibility for the failure~.",
+   "speaker": "Orihime",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:3",
+   "text": "The Restoration is a mere diversion. My true aim is... not so small.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:4",
+   "text": "Then, that man who killed himself...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:5",
+   "text": "...A decoy, then.",
+   "speaker": "Reni",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:6",
+   "text": "I see... A body double, it was!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:7",
+   "text": "This torii... Kyogoku! What are you scheming?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:8",
+   "text": "If this seal breaks, vengeful spirits under the capital are unleashed...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:9",
+   "text": "Yes, it returns this capital to its proper form... Call it purification.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:10",
+   "text": "What?!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:11",
+   "text": "I won't allow that!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:12",
+   "text": "The way it should be, you say?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:13",
+   "text": "I won't allow that! I'll stop you, without fail!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:14",
+   "text": "You'll stop me, you say...? Know your place. Ogami!",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:15",
+   "text": "The capital's proper form, you say?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:16",
+   "text": "Without knowing the capital's true form, you'd guard its peace... Fools.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:17",
+   "text": "I won't blame you for ignorance. But refusing the truth is a grave sin.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:18",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:19",
+   "text": "Speechless with fear? Seems you understand yourself a little, at least...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:20",
+   "text": "I acknowledge your strength, but this is where it ends.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:21",
+   "text": "Once the Hakkimon Fuma-jin activates, none can stop this capital's collapse.",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: 八鬼門封魔陣 rendered as Hakkimon Fuma-jin; not in the term list."
+  },
+  {
+   "id": "SK1007.BIN:22",
+   "text": "I won't let you have your way! Draw your sword, Kyogoku Keigo!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: given name 慶吾 romanized as Keigo from the kanji; check the name list."
+  },
+  {
+   "id": "SK1007.BIN:23",
+   "text": "I won't let you touch Lord Kyogoku! Your life is mine to take!",
+   "speaker": "Kongou",
+   "note": "UNCERTAIN: speaker guessed as Kongou from content; portrait code 17 unidentified."
+  },
+  {
+   "id": "SK1007.BIN:24",
+   "text": "...That stance?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:25",
+   "text": "Sakura, what's wrong?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:26",
+   "text": "No way... No way, it can't be...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:27",
+   "text": "But that stance... Father... It's Father!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:28",
+   "text": "What?! Kiou is... Sakura's father?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:29",
+   "text": "...",
+   "speaker": "Kiou",
+   "note": "UNCERTAIN: silent line; speaker guessed as Kiou from context."
+  },
+  {
+   "id": "SK1007.BIN:30",
+   "text": "...Kiou! Really...? Is that really so?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:31",
+   "text": "You... Are you really Sakura's father?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:32",
+   "text": "...",
+   "speaker": "Kiou",
+   "note": "UNCERTAIN: silent line; speaker guessed as Kiou from context."
+  },
+  {
+   "id": "SK1007.BIN:33",
+   "text": "No... That can't be!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:34",
+   "text": "The time has come... All that remains is to activate the Fuma-jin.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:35",
+   "text": "Capital, reveal your true form! Kyogoku will take on all your regret and rage!",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:36",
+   "text": "Rise, Musashi! Come forth and show me your power!",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:37",
+   "text": "Nooo!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: scream; speaker unclear, chain suggests Kyogoku."
+  },
+  {
+   "id": "SK1007.BIN:38",
+   "text": "Wh-what! Everyone, watch out! The ground's splitting open!",
+   "speaker": "Kanna",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:39",
+   "text": "Damn it... What... What's going to happen?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:40",
+   "text": "",
+   "speaker": "Kyogoku",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1007.BIN:41",
+   "text": "",
+   "speaker": "Kyogoku",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1007.BIN:42",
+   "text": "",
+   "speaker": "Kyogoku",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1007.BIN:43",
+   "text": "",
+   "speaker": "Kyogoku",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1007.BIN:44",
+   "text": "",
+   "speaker": "Kyogoku",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1007.BIN:45",
+   "text": "",
+   "speaker": "Kyogoku",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SK1007.BIN:46",
+   "text": "False capital... Your cursed mask shall be torn off now!",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:47",
+   "text": "All of time begins to move. The cursed capital will vanish from sight...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:48",
+   "text": "The true capital will finally rise again! Fuhahahaha!",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:49",
+   "text": "Sorry, Ogami-san. Only one photo of each person can be sold.",
+   "speaker": "Clerk",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:50",
+   "text": "...I see. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:51",
+   "text": "Too bad, Ogami-san. Only one photo of each person can be sold, I'm afraid.",
+   "speaker": "Clerk",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:52",
+   "text": "Oh, that's right. What a shame...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:53",
+   "text": "One of the Majinki: the jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:54",
+   "text": "Spirit sword Arataka. Secret sword passed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:55",
+   "text": "Divine sword Shirahatori. Entrusted by Kaede. Secret sword of the Fujieda family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:56",
+   "text": "Koutou Mukei. Originally Yamazaki Shinnosuke's. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 一馬 romanized as Kazuma from the kanji reading."
+  },
+  {
+   "id": "SK1007.BIN:57",
+   "text": "Shintou Mekkyaku. Secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:58",
+   "text": "Ogami's uniform from the Imperial Theater. Good for both summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:59",
+   "text": "Lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:60",
+   "text": "Flower ornament made by Iris for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:61",
+   "text": "Plate for the welcome party. Asked to bring it to Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:62",
+   "text": "Sakura's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:63",
+   "text": "Sakura's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:64",
+   "text": "Sumire's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:65",
+   "text": "Sumire's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:66",
+   "text": "Maria's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:67",
+   "text": "Maria's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:68",
+   "text": "Kanna's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:69",
+   "text": "Kanna's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:70",
+   "text": "Iris's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:71",
+   "text": "Iris's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:72",
+   "text": "Kohran's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:73",
+   "text": "Kohran's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:74",
+   "text": "Orihime's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:75",
+   "text": "Orihime's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:76",
+   "text": "Reni's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:77",
+   "text": "Reni's photo card. New Year's special, limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:78",
+   "text": "Kusudama for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:79",
+   "text": "Flower vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:80",
+   "text": "Hanging banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:81",
+   "text": "Kinematron. Invented by Kohran. Lets you talk while seeing the other's face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:82",
+   "text": "One of the Majinki: the sword. Taken back from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:83",
+   "text": "One of the Majinki: the mirror. Taken back from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:84",
+   "text": "Kinematron fragment. Apparently a child at the inn found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:85",
+   "text": "Letter received from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:86",
+   "text": "Letter received from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:87",
+   "text": "Letter received from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:88",
+   "text": "Letter received from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:89",
+   "text": "Letter received from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:90",
+   "text": "Letter received from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:91",
+   "text": "Letter received from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:92",
+   "text": "Letter received from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:93",
+   "text": "Scarf received from Sakura. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:94",
+   "text": "Scarf received from Sakura. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:95",
+   "text": "Scarf received from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:96",
+   "text": "Up and down, alternating.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:97",
+   "text": "OK?",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:98",
+   "text": "Left and right, with decay.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:99",
+   "text": "Up and down, growing more intense.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:100",
+   "text": "That's all!!",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:101",
+   "text": "The macro has finished.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:102",
+   "text": "Go to the next macro.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:103",
+   "text": "Repeat this macro.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:104",
+   "text": "Run a chosen macro.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:105",
+   "text": "1. New Year",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:106",
+   "text": "2. New Year at the Imperial Theater",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:107",
+   "text": "3. Invitation to Go Home",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:108",
+   "text": "4. Free Movement",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:109",
+   "text": "5. Going Home Event",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:110",
+   "text": "6. The Living Kyogoku",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK1007.BIN:111",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": ""
+  }
+ ]
+}

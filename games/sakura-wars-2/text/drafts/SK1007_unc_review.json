@@ -1,0 +1,33 @@
+{
+ "file": "SAKURA1/SK1007.BIN",
+ "rows": [
+  {
+   "id": "SK1007.BIN:23",
+   "text": "I won't let you touch Lord Kyogoku! Your life is mine to take!",
+   "speaker": "Kiou",
+   "note": "",
+   "reason": "confirmed: Kiou; 24-28 Sakura recognises his stance as her father's, code 17 = Kiou"
+  },
+  {
+   "id": "SK1007.BIN:37",
+   "text": "Yaaaah!",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "confirmed: Kyogoku summoning Musashi (same code 16 as 34-36, 38 reacts)"
+  },
+  {
+   "id": "SK1007.BIN:40",
+   "text": "Musashi... Return the cursed capital to its true form, O great spore!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: glyph 00bf (used only in rows 40 and 43) read as 菌 but is not the 器 cell; neighbours (womb, great will, drink the released power) fit \"vessel\" but the cell says otherwise; \"spore\" kept as a guess; needs the glyph bitmap viewed or the running game",
+   "reason": "unresolvable: untraced glyph"
+  },
+  {
+   "id": "SK1007.BIN:43",
+   "text": "Musashi... {FFFB:30}Return the cursed capital to its true form, {FFFB:24}O great spore!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: glyph 00bf (used only in rows 40 and 43) read as 菌 but is not the 器 cell; neighbours (womb, great will, drink the released power) fit \"vessel\" but the cell says otherwise; \"spore\" kept as a guess; needs the glyph bitmap viewed or the running game",
+   "reason": "unresolvable: untraced glyph"
+  }
+ ]
+}

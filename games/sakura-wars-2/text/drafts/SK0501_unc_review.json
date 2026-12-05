@@ -1,0 +1,117 @@
+{
+ "file": "SAKURA1/SK0501.BIN",
+ "rows": [
+  {
+   "id": "SK0501.BIN:47",
+   "text": "...Ogami-san. You're awfully smooth today, aren't you?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (Ogami-san; Maria is 43-46, Sumire answers in 48)"
+  },
+  {
+   "id": "SK0501.BIN:133",
+   "text": ", of course. You're not good with dogs, are you?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "runtime name: row begins with the particle に, so the dog name is inserted at the start; English is the suffix after the name"
+  },
+  {
+   "id": "SK0501.BIN:153",
+   "text": "Ah,",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami; prefix of a name row (\"Ah,\" + dog name)"
+  },
+  {
+   "id": "SK0501.BIN:154",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami; suffix after the dog name"
+  },
+  {
+   "id": "SK0501.BIN:462",
+   "text": "The main ones are the old shakkan system, metric, and the yard-pound system...",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "confirmed: 尺貫法 fits (shakkan-hou alongside metric and yard-pound; glyphs 01f8 01f9 + 法)"
+  },
+  {
+   "id": "SK0501.BIN:490",
+   "text": "...so... you see?... ...the sea... ...and... after that... I'll...",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "wording: the gaps are literal ellipses (tile 000d), an overheard muffled voice; が/よ are particles, not \"yes\""
+  },
+  {
+   "id": "SK0501.BIN:1043",
+   "text": "Oh, Ogami? It's open, so come on in.",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "confirmed: Kaede (code 14, calls him 大神くん)"
+  },
+  {
+   "id": "SK0501.BIN:1050",
+   "text": "You're right, it's the height of summer, after all.",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "confirmed: Kaede"
+  },
+  {
+   "id": "SK0501.BIN:1177",
+   "text": "Shirusu-su steel, so you 'sort of' knew it. Ahahaha!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "confirmed: pun adapted as well as English allows; no better rendering found"
+  },
+  {
+   "id": "SK0501.BIN:1360",
+   "text": "With the theater empty... will it really be all right?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami (echoes his menu option 1356; Kaede asks him in 1362)"
+  },
+  {
+   "id": "SK0501.BIN:1361",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami"
+  },
+  {
+   "id": "SK0501.BIN:1395",
+   "text": "...Same here... I look forward to working with you.",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "confirmed: Kikunosuke (code 26, shy reply)"
+  },
+  {
+   "id": "SK0501.BIN:1542",
+   "text": "But ten years ago, the Kouma War tore the two of them completely apart...",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "confirmed: the glyph is the れ tile (383 uses): game typo for だけど; \"But\" stands"
+  },
+  {
+   "id": "SK0501.BIN:1546",
+   "text": "What are \"demons\"... Why do they exist...?",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "term: 魔 = demons, as in SK0402/0602/0702"
+  },
+  {
+   "id": "SK0501.BIN:1547",
+   "text": "And why are \"demons\" so incredibly powerful?",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "term: 魔 = demons, as in SK0402/0602/0702"
+  },
+  {
+   "id": "SK0501.BIN:1553",
+   "text": "Justice through \"power\"... Rule through \"demons\"...",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "term: 魔 = demons, as in SK0402/0602/0702"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "file": "SAKURA1/SK0501.BIN",
+ "rows": [
+  {
+   "id": "SK0501.BIN:5",
+   "text": "I'll be free of the odd jobs for a while.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:8",
+   "text": "Another girl will run the shop while I'm gone, so please be nice to her.",
+   "speaker": "Tsubaki",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:12",
+   "text": "Yes, and even my information network can't find out. What could this mission be?",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0501.BIN:47",
+   "text": "...Ogami-san. You're awfully smooth today, aren't you?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker. Code 3 (Maria) but she would say Captain; Ogami-san fits Sakura best, could be Yuri.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0501.BIN:57",
+   "text": "Manager Yoneda... Isn't helping each other what the Assault Force is about?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:74",
+   "text": "...Oh, right, Saki seemed to want to go too. Take her along, will you?",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:81",
+   "text": "...Oh, right, Saki seemed to want to go too. Take her along, will you?",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:98",
+   "text": "A hot spring trip over summer break... That's not bad at all, I suppose.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0501.BIN:124",
+   "text": "And he seems to have taken to Reni more than before, doesn't he?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency"
+  },
+  {
+   "id": "SK0501.BIN:130",
+   "text": "Why don't you pat his head?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency"
+  },
+  {
+   "id": "SK0501.BIN:133",
+   "text": "To him. You're not good with dogs, are you?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: OCR/structure: row starts with the particle ni, so a name seems to be missing before it (dog name not listed for this row); 'To him' used.",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:139",
+   "text": "Look, Reni. He answered too.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency"
+  },
+  {
+   "id": "SK0501.BIN:142",
+   "text": "Why don't you pat his head? Look, like this...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency"
+  },
+  {
+   "id": "SK0501.BIN:144",
+   "text": "See? He's happy, isn't he?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency"
+  },
+  {
+   "id": "SK0501.BIN:155",
+   "text": "Ha ha... He ran off chasing after Reni.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency"
+  },
+  {
+   "id": "SK0501.BIN:254",
+   "text": "Alright... Now for the third and last serving... I'll do my best!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:276",
+   "text": "...Thanks for the meal. Phew, that was good.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:278",
+   "text": "You tried hard, Captain, but you've got a long way to go to beat me.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:285",
+   "text": "T-true... Kanna... You really are amazing.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:286",
+   "text": "You're the impressive one, Captain! Getting this close in just a month!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:318",
+   "text": "Yes, leave it to us. I'll escort the Flower Division responsibly.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:333",
+   "text": "...Hm? Where's your answer, Ogami?",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:336",
+   "text": "With Ogami like this... Maria, I'm counting on you.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:342",
+   "text": "Yes. I'm counting on you.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:434",
+   "text": "Right... Not even you and the others were told...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:462",
+   "text": "The main ones are the old shakkan system, metric, and the yard-pound system...",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: OCR reading of 尺貫法 assumed.",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0501.BIN:463",
+   "text": "Pipe-length units differ by place, so the government offices are in chaos!",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:494",
+   "text": "What about you, Saki? I thought I heard a voice, though...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:498",
+   "text": "I love hot springs, so I made a special request to be taken along this time, too.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0501.BIN:517",
+   "text": "Fufu... that's something to look forward to once we get to the inn.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "meaning"
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+  "target": {
+    "product": "T-20113G",
+    "version": "V1.000",
+    "ip_date": "19980629",
+    "executable": "1ST.BIN",
+    "fad": 174,
+    "bytes": 637960,
+    "load_address": "0x6008400",
+    "sha256": "038136d962e55b85751e64e8e61e348eaafc0b0443a15d6a6f29e74e877f1c37"
+  },
+  "evidence": "offline structural and instruction inspection; no hook validated",
+  "functions": [
+    {
+      "label": "archive_header_init",
+      "address": "0x603e1d0",
+      "span_bytes": 244,
+      "span_sha256": "625146e4b496f2a1f272d84baf2306e93bcef66741691b953680623ba5ba269f",
+      "aligned_literal_addresses": [
+        "0x6008928"
+      ],
+      "pc_relative_load_candidates": [
+        "0x6008898"
+      ]
+    },
+    {
+      "label": "archive_header_read",
+      "address": "0x603e330",
+      "span_bytes": 172,
+      "span_sha256": "8d3e03457d537ecd6d56ca3eccb252812962e72797863605ff5c4dfc8048e732",
+      "aligned_literal_addresses": [],
+      "pc_relative_load_candidates": []
+    },
+    {
+      "label": "polled_member_load",
+      "address": "0x603e3dc",
+      "span_bytes": 356,
+      "span_sha256": "55326543a8f006d5ccdcc7adb398ae82e812531d0f28024cf50acece5f458db5",
+      "aligned_literal_addresses": [
+        "0x600c8d4",
+        "0x600ce60",
+        "0x600d560",
+        "0x600d690",
+        "0x600d7cc",
+        "0x60129d0",
+        "0x6012b08",
+        "0x6012c44",
+        "0x601ee48",
+        "0x6022760",
+        "0x60228d4",
+        "0x6022c18",
+        "0x6022d4c",
+        "0x6033210",
+        "0x6035438",
+        "0x6035590",
+        "0x6035b88",
+        "0x603c9cc",
+        "0x603cf48",
+        "0x603d934",
+        "0x603dde8",
+        "0x6042444",
+        "0x604593c",
+        "0x6045ad8",
+        "0x6046e64",
+        "0x6047070",
+        "0x604fb8c",
+        "0x604fd94",
+        "0x6054a04",
+        "0x6054b54",
+        "0x6054e9c",
+        "0x6055d24",
+        "0x6055f04",
+        "0x6056570",
+        "0x605846c",
+        "0x60590e4",
+        "0x6059560",
+        "0x60607c4",
+        "0x60611d4",
+        "0x6061400",
+        "0x6063414"
+      ],
+      "pc_relative_load_candidates": [
+        "0x600c7f0",
+        "0x600c804",
+        "0x600cd38",
+        "0x600cd74",
+        "0x600d4d4",
+        "0x600d500",
+        "0x600d5c8",
+        "0x600d600",
+        "0x600d724",
+        "0x600d76c",
+        "0x60128ec",
+        "0x6012910",
+        "0x60129a4",
+        "0x6012a1c",
+        "0x6012b4c",
+        "0x6012b94",
+        "0x601edc8",
+        "0x6022650",
+        "0x60226a0",
+        "0x6022780",
+        "0x60227ac",
+        "0x6022848",
+        "0x60228a8",
+        "0x6022bb8",
+        "0x6022c24",
+        "0x6033128",
+        "0x6035370",
+        "0x6035394",
+        "0x60354ec",
+        "0x6035510",
+        "0x6035aec",
+        "0x6035b10",
+        "0x603c7cc",
+        "0x603cef6",
+        "0x603d8c4",
+        "0x603d8f0",
+        "0x603dd36",
+        "0x60423f0",
+        "0x604587a",
+        "0x60459b8",
+        "0x6046dae",
+        "0x6046fa8",
+        "0x604fae0",
+        "0x604fcfa",
+        "0x60549c4",
+        "0x6054a94",
+        "0x6054e08",
+        "0x6055cdc",
+        "0x6055e68",
+        "0x605654e",
+        "0x6058414",
+        "0x60590a2",
+        "0x60594d4",
+        "0x60606d0",
+        "0x6061128",
+        "0x606134c",
+        "0x60633b6"
+      ]
+    },
+    {
+      "label": "blocking_member_load",
+      "address": "0x603e574",
+      "span_bytes": 34,
+      "span_sha256": "4a77e13b44961b47a81272e8270659df5242f05022c96f3a5db0bbaae6f8aea8",
+      "aligned_literal_addresses": [
+        "0x6008744",
+        "0x600893c",
+        "0x6008c74",
+        "0x600a220",
+        "0x600c1dc",
+        "0x601ef38",
+        "0x602cce8",
+        "0x602ce00",
+        "0x603792c",
+        "0x603b760",
+        "0x60436a4",
+        "0x6043908",
+        "0x6043e84",
+        "0x604566c",
+        "0x60538b8",
+        "0x60559ac",
+        "0x6058644",
+        "0x6058f28",
+        "0x60598b4",
+        "0x60599dc",
+        "0x6062f24",
+        "0x60648bc",
+        "0x6065804"
+      ],
+      "pc_relative_load_candidates": [
+        "0x60085a4",
+        "0x60088bc",
+        "0x6008c38",
+        "0x6008c44",
+        "0x600a15c",
+        "0x600c0c4",
+        "0x601ee58",
+        "0x602cca0",
+        "0x602cd5c",
+        "0x60377d0",
+        "0x6037810",
+        "0x603b730",
+        "0x6043640",
+        "0x60437ec",
+        "0x6043854",
+        "0x6043d68",
+        "0x6043dd0",
+        "0x60455c8",
+        "0x604560c",
+        "0x605375c",
+        "0x605379c",
+        "0x60558f4",
+        "0x60584a4",
+        "0x6058e1c",
+        "0x6058e30",
+        "0x6058ebc",
+        "0x6058ed8",
+        "0x60597ec",
+        "0x605981c",
+        "0x6059854",
+        "0x6059908",
+        "0x6062e10",
+        "0x60646d8",
+        "0x6065760"
+      ]
+    },
+    {
+      "label": "member_selection",
+      "address": "0x603e75e",
+      "span_bytes": 230,
+      "span_sha256": "b6e273a6deea4685f43e96aa56ab0ce51d9cd8e911a49d4f9f1b19f953537dc7",
+      "aligned_literal_addresses": [
+        "0x6056900"
+      ],
+      "pc_relative_load_candidates": [
+        "0x605681e"
+      ]
+    },
+    {
+      "label": "glyph_expansion",
+      "address": "0x603eaee",
+      "span_bytes": 248,
+      "span_sha256": "b13dcefaeac5311c2c9d62436206ab597acef89f74ecc9b6a71b9d36d8060f2d",
+      "aligned_literal_addresses": [
+        "0x604f3e0"
+      ],
+      "pc_relative_load_candidates": [
+        "0x604f354"
+      ]
+    },
+    {
+      "label": "scenario_dispatch",
+      "address": "0x6062cf6",
+      "span_bytes": 116,
+      "span_sha256": "e5249ae81b9278089c7784076de9fed50478ff16545ba706fe20f3a057b5bda9",
+      "aligned_literal_addresses": [
+        "0x600875c"
+      ],
+      "pc_relative_load_candidates": [
+        "0x60085ce"
+      ]
+    },
+    {
+      "label": "scenario_load_opcode",
+      "address": "0x6063380",
+      "span_bytes": 84,
+      "span_sha256": "81c89b50b0a76b56aa1e170f0eca65da7177c49af6bcccbc1863b97980fce8a5",
+      "aligned_literal_addresses": [
+        "0x607b048"
+      ],
+      "pc_relative_load_candidates": []
+    },
+    {
+      "label": "message_opcode20",
+      "address": "0x6063424",
+      "span_bytes": 86,
+      "span_sha256": "c630e496d0c2d6f1c7111b3bbd713d2569042c84cad93cbaeb6668dc156c0b3b",
+      "aligned_literal_addresses": [
+        "0x607b058"
+      ],
+      "pc_relative_load_candidates": []
+    },
+    {
+      "label": "message_init",
+      "address": "0x604c9c8",
+      "span_bytes": 52,
+      "span_sha256": "a5ec0538fa027f0ef93ba7f382ca344cb08d51904bd0c29374ffd0a1ffa8b80e",
+      "aligned_literal_addresses": [
+        "0x60340b8",
+        "0x6037018",
+        "0x6040bf8",
+        "0x6043a78",
+        "0x6043c50",
+        "0x6043fe8",
+        "0x6044188",
+        "0x604608c",
+        "0x6046798",
+        "0x60536fc",
+        "0x6058a28",
+        "0x605cd10",
+        "0x605ecc8",
+        "0x605f8d0",
+        "0x6060cc4",
+        "0x6063600"
+      ],
+      "pc_relative_load_candidates": [
+        "0x603402c",
+        "0x6034064",
+        "0x6036f8a",
+        "0x6040ba0",
+        "0x60439f8",
+        "0x6043a24",
+        "0x6043ad4",
+        "0x6043f7a",
+        "0x6043fa0",
+        "0x6044050",
+        "0x6045ffa",
+        "0x60466e0",
+        "0x60536d6",
+        "0x6058a04",
+        "0x605cc08",
+        "0x605ec58",
+        "0x605ec94",
+        "0x605f888",
+        "0x6060c68",
+        "0x606344e",
+        "0x60634a4",
+        "0x60634fa"
+      ]
+    },
+    {
+      "label": "message_count_init",
+      "address": "0x604cf20",
+      "span_bytes": 56,
+      "span_sha256": "e77a818d758bf5d9d88ff401d2e980ca784587b7adfdda4799c3d874dce2a745",
+      "aligned_literal_addresses": [],
+      "pc_relative_load_candidates": []
+    },
+    {
+      "label": "message_token_loop_prefix",
+      "address": "0x604d098",
+      "span_bytes": 256,
+      "span_sha256": "b988488e93834d158ef20fb8d79add700a62013fa6351b42902e5ce8e0425092",
+      "aligned_literal_addresses": [],
+      "pc_relative_load_candidates": []
+    },
+    {
+      "label": "bulk_glyph_build",
+      "address": "0x604f2b0",
+      "span_bytes": 282,
+      "span_sha256": "a0d39d23194d84661cf7053a1360fde4c810045354f9022a43aef68612e08b95",
+      "aligned_literal_addresses": [
+        "0x604d034",
+        "0x604dbd8",
+        "0x604de44"
+      ],
+      "pc_relative_load_candidates": [
+        "0x604cf50",
+        "0x604daee",
+        "0x604dd8c"
+      ]
+    }
+  ],
+  "archive_categories": {
+    "0": "SYSTEM.DAT",
+    "1": "SCENARIO.DAT",
+    "2": "PARAMETA.DAT",
+    "3": "SOUND.DAT",
+    "4": "MAP.DAT",
+    "5": "FACE.DAT",
+    "6": "GRAPHIC.DAT",
+    "7": "CHAR.DAT",
+    "8": "EVENT.DAT",
+    "9": "MINIGAME.DAT",
+    "10": "PCM1.DAT",
+    "11": "PCM2.DAT"
+  },
+  "scenario_opcode_handlers_0_to_23": [
+    "0x6063160",
+    "0x60631aa",
+    "0x6063250",
+    "0x606327a",
+    "0x0",
+    "0x0",
+    "0x60632b8",
+    "0x60632c2",
+    "0x60632a4",
+    "0x60632ae",
+    "0x60632cc",
+    "0x6063354",
+    "0x6063368",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x6063380",
+    "0x0",
+    "0x60633d4",
+    "0x0",
+    "0x6063424",
+    "0x606347a",
+    "0x60634d0",
+    "0x6063528"
+  ],
+  "assertions": [
+    "matching executable SHA256",
+    "IP load address",
+    "scenario opcode20..22 table",
+    "glyph source base literal"
+  ],
+  "cautions": [
+    "linear disassembly literal loads can include data misdecoded as code",
+    "function labels and ABI inferred from instructions; no safe patch established",
+    "message text pointer doubles as VM continuation and requires original continuation preservation"
+  ],
+  "optional_emulator_dump_comparison": {
+    "dump_sha256": "55ad91d4d97807685c6d3a7b8b2378f24e27c1acb19d161038686c542d883298",
+    "font_source_bytes": 49152,
+    "font_source_sha256": "a45d4e630c36325ebba8aca14686b63c81ffe11136517f2b79a11c87bea294c4",
+    "raw_SYSTEM_member5_equals_RAM_0x00214000": true,
+    "raw_SCENARIO_members_equal_RAM_0x00204000": [
+      5
+    ],
+    "scope": "byte equivalence only; no message display or hook validation"
+  }
+}

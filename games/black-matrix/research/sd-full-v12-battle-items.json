@@ -1,0 +1,67 @@
+{
+ "scope": "Emulator only (checkpoint-runner ssrun, stock backend, v12 stock-test + stock-probe). No hardware testing.",
+ "runs": "22 ssrun invocations (1 cold run to 1766 s with checkpoint build/black-matrix/sd-full-v12/emu/cold/battle.mcs, 21 restores). Helper: build/black-matrix/sd-full-v12/emu/r.sh; press lists prefix/wait/strike/post2.txt there.",
+ "no_ram_pokes": true,
+ "controls": "c = confirm/open menu, b = cancel, START with free cursor opens Turn/Setup menu (Turn = end turn). Cursor dirs on map: right=down-right, up=up-right, left=up-left, down=down-left.",
+ "A_enemy_turn": {
+  "result": "reached (enemy turn, attack, damage popup, English banners); THINKING, GUARD/MISS/status popups, Standby Mode banner, NORMAL/LATENT NOT seen",
+  "details": "Previous 'flicker' was the free-cursor state after Wait, not an enemy turn. START > Turn gives red 'ENEMY TURN' banner then blue 'PLAYER TURN' banner. Enemy (Muscular man, Lv3 HP 48) stays idle while far. Move player adjacent (3 turns), Strike up-left: popup '2', then message window 'Muscular man: Can you even beat me in a head-on attack?!'. After Wait + Turn the enemy moved and attacked: popup '12' on player, message 'Muscular man: You're pretty good!'. No Japanese/garbled text seen in menus, banners, popups, windows.",
+  "shots": [
+   "build/black-matrix/sd-full-v12/emu/enemy-turn-key.png (g1 shots 2264-2274)",
+   "build/black-matrix/sd-full-v12/emu/g1/",
+   "build/black-matrix/sd-full-v12/emu/e1/ (banners)",
+   "build/black-matrix/sd-full-v12/emu/k2up/ (strike, dialogue)"
+  ]
+ },
+ "B_item_spell_descriptions": {
+  "result": "not reached",
+  "details": "Act > Item opens window 'No items held.' (no items). Magic is dim. Town Equip/Ritual/Shop not retried. No item/spell description window; would need an item RAM poke (not attempted, layout unknown)."
+ },
+ "C_battle_messages": {
+  "result": "partly reached",
+  "details": "English message windows with portrait: 'No items held.' (i1/shot_1858), 'Muscular man / Can you even beat me in a head-on attack?!', 'Muscular man / You're pretty good!'. 'No more Items can be used this turn' not seen."
+ },
+ "followup": {
+  "runs_added": "about 9 (guard, stats, setup, adv1-3, m1, q1 plus a failed adv1 typo run)",
+  "guard_run": "Wait > Guard (down in Retort/Guard/Avoid) then Turn: enemy attack popup '25'; no GUARD/MISS/THINKING sprite seen. The first 'battle' is a scripted intro: after the enemy turn it runs a long English cutscene (Reblobus, Gaius, Charon, Philip, Old man) with no further battle.",
+  "setup": "START > Setup is the system options screen (VOICE/SE/VOLUME/SOUND/MESSAGE/EXIT, English, NORMAL is the MESSAGE speed value, not the NORMAL/LATENT attack label). Not Standby Mode.",
+  "stats": "Act > Stats: window with name header, LV/HP/BP/STR/INT/VIT/DEX/MOV/NEXT, equipment 'Wooden Stick' / 'Prison Garb' and a description window 'STR + 0'. Speaker/name label reads 'Abel' followed by four glyphs that look like katakana 'ア' (default name padding, name entry was skipped in these cold runs).",
+  "story": "Cutscene advanced with c every 5 s to 3500 s. Town menu then shows Equip and Sortie enabled; Ritual, Shop, Load dim. Checkpoints: cp2330, cp2500, cp2920, cp3500 (s.mcs, v12, same chain).",
+  "B": "Equip reached (item slot description window shows 'STR + 0' for Wooden Stick; no flavor text). Shop/Ritual still dim; no spell description."
+ },
+ "chapter-progress": {
+  "scope": "Emulator only (ssrun stock backend, v12 stock-test image; pack v13 non-FMV content equal). No hardware testing. ~27 ssrun runs.",
+  "path": "cp3500 town -> b out of Stats -> town menu: cursor Up from Equip wraps to Sortie -> 'Deploy now?' (Yes is up from default No; c on No cancels) -> ENTRY 4/4 deploy screen 'Choose units to deploy. START: Finish' -> START, 'Is this OK?' Yes/No (up then c) -> 'Distribute BLOOD.' (TOTAL BP 0; c, START, up+c) -> chapter card -> battle placement ('Character placement can be changed...', 'Press START to end placement change.', 'Placement Mode', 'End placement changes. Are you sure? A/C: End B: Cancel') -> intro dialogue -> battle.",
+  "chapter_card": "Japanese, NOT translated: '第2章 戦闘其の弐' / '「脱出」' / '勝利条件 敵の全死滅' (shots build/black-matrix/sd-full-v12/emu/n9/ ~3662-3668 s).",
+  "standby_mode_banner": "Not seen: placement-mode c on a unit shows only a status panel, no menu; START gives only the end-placement prompt.",
+  "enemy_turn": "Seen: red ENEMY TURN / blue PLAYER TURN banners; THINKING sprite (sword icon + 'THINKING' bottom right, shots p6/shot_3859.5-3860 etc, zoom p6/think_zoom.png); damage popups 8, 3, 10, 5, 18; Reblobus message 'Doesn't work on me! Not on this strongest body!!'. Not seen after Guard/Avoid: GUARD/MISS/FREEZE/PARA/PSN/SLEEP/STON popups, NORMAL/LATENT labels (Wait>Guard and Wait>Avoid both tried; only numeric popups).",
+  "japanese_found": "Enemy Stats window header shows untranslated Japanese name '看守' (kanshu) with portrait, LV2 HP18/18 BP10/10 STR11 INT4 VIT8 DEX5 MOV3, equipment 'Short Sword' (q4/shot_4172.5.png, q4/enemystats.png). Abel's name still shows 'Abel7777' (katakana-like padding).",
+  "messages": [
+   "Reblobus: Hey, Philip! Hand that weapon over to me!",
+   "Gaius: Muscle-heads are trouble.",
+   "Gaius: What counts is the 'head'! Is yours just for show?",
+   "Reblobus: Heh, naive. Last one alive wins!",
+   "You got a weapon!",
+   "Reblobus: Watch closely! Get close enough to the enemy, then punch! That's how I kill!!"
+  ],
+  "battle_state": "Not won. Abel KO'd (lying) at ~3960 s, Reblobus (Lv3 HP 43/48) controlled; Act menu: Act/Item/Stats/Wait/Armr, Act submenu Move/Strike/Magic (Magic dim). Shop/Ritual not reached; no spell/item description; no chapter movie seen.",
+  "last_checkpoint": "build/black-matrix/sd-full-v12/emu/cp4230/s.mcs (t=4230 s, during Reblobus 'Watch closely' dialogue after his Strike, player turn)",
+  "checkpoints": [
+   "cp3545(3560s deploy)",
+   "cp3620",
+   "cp3660 chapter card",
+   "cp3700 placement",
+   "cp3740 intro",
+   "cp3800",
+   "cp3880 turn2",
+   "cp3915",
+   "cp3990",
+   "cp4040",
+   "cp4115",
+   "cp4160",
+   "cp4190",
+   "cp4230"
+  ],
+  "notes": "Press-list pitfall in zsh: use ${t}:c (not $t:c). Menu cursor on first c starts on Act; second c opens Move/Strike/Magic with cursor on Move (down for Strike). Free cursor c on an enemy opens its Stats."
+ }
+}

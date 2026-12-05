@@ -1,0 +1,483 @@
+{
+  "cue": "build/black-matrix/media/Black-Matrix (Japan).cue",
+  "product_revision": "T-20113G  V1.000",
+  "ip_sector_crc32": "0x9f1e292d",
+  "guarded_executable": {
+    "name": "1ST.BIN",
+    "sha256": "038136d962e55b85751e64e8e61e348eaafc0b0443a15d6a6f29e74e877f1c37"
+  },
+  "sector_count_track1": 148725,
+  "files": [
+    {
+      "name": "1ST.BIN",
+      "fad": 174,
+      "size": 637960,
+      "sha256": "038136d962e55b85751e64e8e61e348eaafc0b0443a15d6a6f29e74e877f1c37",
+      "head_entropy_bits_byte_4096": 6.807
+    },
+    {
+      "name": "BM_ABS.TXT",
+      "fad": 172,
+      "size": 108,
+      "sha256": "80ed2b40ad7c8f30df843a259a7db7041e483b16283ee0fb4d84275e13bfedfa",
+      "head_entropy_bits_byte_4096": 4.536
+    },
+    {
+      "name": "BM_BIB.TXT",
+      "fad": 173,
+      "size": 80,
+      "sha256": "64b41c8989492deff3a34591fdcf41f211dc8b0d7209f3dc253a91afeecd8f39",
+      "head_entropy_bits_byte_4096": 4.112
+    },
+    {
+      "name": "BM_CPY.TXT",
+      "fad": 171,
+      "size": 47,
+      "sha256": "decb664414092c5c8c50e91626f36d99d9dc2d7a6c2e21adce9bfd087ea813a0",
+      "head_entropy_bits_byte_4096": 4.461
+    },
+    {
+      "name": "CHAR.DAT",
+      "fad": 32917,
+      "size": 5443584,
+      "sha256": "fcc4ceccd0a505a7e0a1c8efb24830e24b9d77ea591ff1ed69db87031a3c7812",
+      "head_entropy_bits_byte_4096": 3.791,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 692,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 692,
+        "member_allocation_bytes_sum": 5439488,
+        "largest_member_allocation_bytes": 266240,
+        "first_5_pairs": [
+          [
+            2,
+            10
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            31,
+            1
+          ],
+          [
+            32,
+            1
+          ],
+          [
+            33,
+            2
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 2658,
+        "file_sector_capacity_floor": 2658,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "EVENT.DAT",
+      "fad": 35575,
+      "size": 23822336,
+      "sha256": "ceb5dd8915a1157a1bc8c1c71bf1a292a6528201ef888e31c0b46adc885c6470",
+      "head_entropy_bits_byte_4096": 2.732,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 149,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 149,
+        "member_allocation_bytes_sum": 23820288,
+        "largest_member_allocation_bytes": 337920,
+        "first_5_pairs": [
+          [
+            1,
+            55
+          ],
+          [
+            56,
+            90
+          ],
+          [
+            146,
+            78
+          ],
+          [
+            224,
+            64
+          ],
+          [
+            288,
+            66
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 11632,
+        "file_sector_capacity_floor": 11632,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "FACE.DAT",
+      "fad": 24841,
+      "size": 2220032,
+      "sha256": "daf09ea77d0781d26b8a60a93f7a1b098a918cef7f60fcc4a512563044d5c0aa",
+      "head_entropy_bits_byte_4096": 4.829,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 210,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 210,
+        "member_allocation_bytes_sum": 2217984,
+        "largest_member_allocation_bytes": 34816,
+        "first_5_pairs": [
+          [
+            1,
+            14
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            18,
+            1
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 1084,
+        "file_sector_capacity_floor": 1084,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "GRAPHIC.DAT",
+      "fad": 25925,
+      "size": 14319616,
+      "sha256": "0aa5e18e8bc419a38f8edeef777692057fc5202b3151341177d7378125b0da76",
+      "head_entropy_bits_byte_4096": 2.126,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 225,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 225,
+        "member_allocation_bytes_sum": 14317568,
+        "largest_member_allocation_bytes": 305152,
+        "first_5_pairs": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            18
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            126
+          ],
+          [
+            147,
+            1
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 6992,
+        "file_sector_capacity_floor": 6992,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "MAP.DAT",
+      "fad": 7173,
+      "size": 36184064,
+      "sha256": "3b1c469543531fe849c117651f233b0ce11e8bc731e4a5a61a1bbb3fbc1d849a",
+      "head_entropy_bits_byte_4096": 4.59,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 732,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 732,
+        "member_allocation_bytes_sum": 36179968,
+        "largest_member_allocation_bytes": 309248,
+        "first_5_pairs": [
+          [
+            2,
+            57
+          ],
+          [
+            59,
+            1
+          ],
+          [
+            60,
+            1
+          ],
+          [
+            61,
+            1
+          ],
+          [
+            62,
+            5
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 17668,
+        "file_sector_capacity_floor": 17668,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "MINIGAME.DAT",
+      "fad": 47207,
+      "size": 632832,
+      "sha256": "37698c9d4e090a112b29283488d03173b7d7b32384111a11796962ababe90fbe",
+      "head_entropy_bits_byte_4096": 2.191,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 18,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 18,
+        "member_allocation_bytes_sum": 630784,
+        "largest_member_allocation_bytes": 169984,
+        "first_5_pairs": [
+          [
+            1,
+            82
+          ],
+          [
+            83,
+            1
+          ],
+          [
+            84,
+            1
+          ],
+          [
+            85,
+            83
+          ],
+          [
+            168,
+            1
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 309,
+        "file_sector_capacity_floor": 309,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "PARAMETA.DAT",
+      "fad": 1593,
+      "size": 362496,
+      "sha256": "7db3b1c1a08dca99ae383a3ab3e0d883cbedc9ec4fc7b060139b5d54e2487f57",
+      "head_entropy_bits_byte_4096": 2.045,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 65,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 65,
+        "member_allocation_bytes_sum": 360448,
+        "largest_member_allocation_bytes": 69632,
+        "first_5_pairs": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            32
+          ],
+          [
+            38,
+            1
+          ],
+          [
+            39,
+            1
+          ],
+          [
+            40,
+            1
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 177,
+        "file_sector_capacity_floor": 177,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "PCM1.DAT",
+      "fad": 47516,
+      "size": 102010880,
+      "sha256": "522f15b3a11b31c549d8af0c0175a8e275bd530c494e3f9e8046f7b0d8a02f35",
+      "head_entropy_bits_byte_4096": 6.168
+    },
+    {
+      "name": "PCM2.DAT",
+      "fad": 97326,
+      "size": 105572352,
+      "sha256": "a745f2de8c2bb18939505cf12988fe3af2959a683c83ed92d5ad471a048197f1",
+      "head_entropy_bits_byte_4096": 6.221
+    },
+    {
+      "name": "SCENARIO.DAT",
+      "fad": 996,
+      "size": 1222656,
+      "sha256": "1c759061f0fcf54f323373f2e535861b88e55fc7fcd0e04af4a1b5471896e34d",
+      "head_entropy_bits_byte_4096": 2.152,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 400,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 400,
+        "member_allocation_bytes_sum": 1220608,
+        "largest_member_allocation_bytes": 16384,
+        "first_5_pairs": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            5,
+            1
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 597,
+        "file_sector_capacity_floor": 597,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "SOUND.DAT",
+      "fad": 1770,
+      "size": 11065344,
+      "sha256": "d1c5fe4145f0fe5707183dd2cbc82932cff42c690e7339553c45f5dc428a8ec6",
+      "head_entropy_bits_byte_4096": 2.133,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 145,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 145,
+        "member_allocation_bytes_sum": 11063296,
+        "largest_member_allocation_bytes": 307200,
+        "first_5_pairs": [
+          [
+            1,
+            13
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            34,
+            2
+          ],
+          [
+            36,
+            1
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 5403,
+        "file_sector_capacity_floor": 5403,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      }
+    },
+    {
+      "name": "SYSTEM.DAT",
+      "fad": 486,
+      "size": 1044480,
+      "sha256": "889f349bd100203fc42d6723fa053378e9c01a097eafe8f80940d34e329c97fc",
+      "head_entropy_bits_byte_4096": 1.552,
+      "candidate_archive_directory": {
+        "count_be16_at_8": 37,
+        "table_fits_first_4096_bytes": true,
+        "pair_format": "be16 start sector, be16 sector count at +16+4*i",
+        "entries_parsed": 37,
+        "member_allocation_bytes_sum": 1042432,
+        "largest_member_allocation_bytes": 88064,
+        "first_5_pairs": [
+          [
+            1,
+            19
+          ],
+          [
+            20,
+            19
+          ],
+          [
+            39,
+            22
+          ],
+          [
+            61,
+            11
+          ],
+          [
+            72,
+            20
+          ]
+        ],
+        "max_extent_end_sector_exclusive": 510,
+        "file_sector_capacity_floor": 510,
+        "all_extents_within_file_floor": true,
+        "overlapping_extents": false
+      },
+      "font_bank_static": {
+        "directory_member_index_zero_based": 5,
+        "start_sector_relative_to_file": 92,
+        "sector_count": 24,
+        "byte_count": 49152,
+        "sha256": "a45d4e630c36325ebba8aca14686b63c81ffe11136517f2b79a11c87bea294c4",
+        "source_bytes_per_glyph_from_executable": 24,
+        "source_glyph_count": 2048,
+        "source_remainder_bytes": 0,
+        "renderer_output_bytes_per_glyph_from_executable": 96,
+        "baseline_lowram_comparison": {
+          "baseline_artifact": "build/black-matrix/baseline-stock/lowram.bin",
+          "baseline_size": 262144,
+          "slice_offset_hex": "0x14000",
+          "slice_size": 49152,
+          "slice_sha256": "a45d4e630c36325ebba8aca14686b63c81ffe11136517f2b79a11c87bea294c4",
+          "byte_identical": true
+        }
+      }
+    }
+  ]
+}

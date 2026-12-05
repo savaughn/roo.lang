@@ -1,0 +1,180 @@
+{
+ "file": "SAKURA1/SK0802.BIN",
+ "rows": [
+  {
+   "id": "SK0802.BIN:25",
+   "text": "There should be people on the second floor too. Search thoroughly!",
+   "speaker": "Officer",
+   "note": "UNCERTAIN: offscreen enemy voice; speaker code 60 unclear",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0802.BIN:29",
+   "text": "Wait and see.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0802.BIN:47",
+   "text": "Major Amagasa! The lobby, dining room and auditorium are ours!",
+   "speaker": "Soldier",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0802.BIN:51",
+   "text": "Our one objective: seize the Assault Force's core, the command room!",
+   "speaker": "Amagasa",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0802.BIN:68",
+   "text": "What on earth is going on...?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from op102 pattern [1,N,0,4,x] used by Ogami choice follow-ups",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0802.BIN:88",
+   "text": "I can't do that!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0802.BIN:90",
+   "text": "Escaping on our own... We can't do that!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0802.BIN:93",
+   "text": "What about everyone who stayed? And you, Director?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0802.BIN:108",
+   "text": "...The Majinki?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from op102 pattern",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0802.BIN:114",
+   "text": "The Majinki we finally got back after that hard fight...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0802.BIN:115",
+   "text": "...are now kept in the basement of this theater.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0802.BIN:124",
+   "text": "The Shinguji family carries the Haja bloodline in its veins.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0802.BIN:125",
+   "text": "The Haja bloodline... a clan that holds the Haja power.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0802.BIN:126",
+   "text": "The Haja... power?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0802.BIN:127",
+   "text": "With Haja power, any demon, no matter how strong, can be sealed.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0802.BIN:128",
+   "text": "But... it costs the life of whoever uses it.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0802.BIN:133",
+   "text": "What? No... Father did that?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0802.BIN:143",
+   "text": "Understood! Manager, please be safe!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from op102 pattern",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0802.BIN:152",
+   "text": "I'm counting on you, Ogami!",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0802.BIN:156",
+   "text": "Worst of all, we're cut off from the Ensign and Sakura.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0802.BIN:158",
+   "text": "Oh well, the Ensign is stubborn as a weed, so no worries!",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0802.BIN:175",
+   "text": "Why are all of you here?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0802.BIN:185",
+   "text": "Japan's ultimate sacred treasures, kept under the Grand Imperial Theater...",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0802.BIN:190",
+   "text": "One of the Majinki, the Jewel! Take it and escape the theater!",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0802.BIN:269",
+   "text": "5. The Price",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "term"
+  }
+ ]
+}

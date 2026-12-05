@@ -1,7 +1,7 @@
 id,japanese,english,note,cue,start,end
-game17_001,うちが絶対あの三人をやっつけて来たる。,I'll definitely go|beat those three.,ASR-assisted. うち is low confidence and dialectal; rendered as “I” from context.,1,23,203
-game17_002,アスコットをどないするかは、それからでも遅ないやろ?,We can decide what to do|about Ascot after that?,ASR transcript/retry both yield 嘘ないやろ (uncertain recognition); independent translation agrees “it won’t be too late.” Corrected dialect phrase 遅ないやろ is tentative.,1,228,396
-game17_003,仲むつまじいことだな。,You two are|so close.,ASR-assisted; translation pass supports “You two are so close.”,1,443,575
-game17_004,よかろう、行け。,Very well. Go.,ASR-assisted; phrase timing follows word timestamps.,1,596,691
-game17_005,任しとき。,Leave it to me.,ASR-assisted; natural English rendering.,1,751,800
-game17_006,カルディナ!,Caldina!,ASR-assisted name normalization.,1,996,1039
+game17_001,,I'll definitely go|beat those three.,ASR-assisted. うち is low confidence and dialectal; rendered as “I” from context.,1,23,203
+game17_002,,We can decide what to do|about Ascot after that?,ASR transcript/retry both yield 嘘ないやろ (uncertain recognition); independent translation agrees “it won’t be too late.” Corrected dialect phrase 遅ないやろ is tentative.,1,228,396
+game17_003,,You two are|so close.,ASR-assisted; translation pass supports “You two are so close.”,1,443,575
+game17_004,,Very well. Go.,ASR-assisted; phrase timing follows word timestamps.,1,596,691
+game17_005,,Leave it to me.,ASR-assisted; natural English rendering.,1,751,800
+game17_006,,Caldina!,ASR-assisted name normalization.,1,996,1039

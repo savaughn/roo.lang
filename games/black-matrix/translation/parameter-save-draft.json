@@ -1,0 +1,335 @@
+[
+  {
+    "member": 5,
+    "slot": 32,
+    "offset": 4096,
+    "source_sha256": "4d7843491324bca705213714c24c65e6db75c001bfde042f495157f704393bb9",
+    "native_line_cells": [
+      15,
+      6
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Backup RAM has too little",
+      "free space."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Backup RAM is the save medium; “too little free space” renders 空き容量が足りません.",
+    "special_pending_excluded": {
+      "slot": 34,
+      "offset": 4352,
+      "source_sha256": "0269737e3d14c1bc19b3dc5cc37a8f70aeef212f793e592d0f9a8ed78d3133fc",
+      "native_line_cells": [
+        18
+      ],
+      "japanese": [
+        ""
+      ],
+      "reason": "Single native line contains two horizontally separated options (Internal RAM / Cartridge RAM); exact option boundaries and glyph-cell distribution are not confirmed. Omitted from pack-ready rows."
+    }
+  },
+  {
+    "member": 5,
+    "slot": 33,
+    "offset": 4224,
+    "source_sha256": "26ecfa002e34ffe4c6f7fced3e18c0cd3200123f4c2ec03d1fededfc7ac5dea0",
+    "native_line_cells": [
+      12
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Where should I save?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Save destination prompt."
+  },
+  {
+    "member": 5,
+    "slot": 35,
+    "offset": 4480,
+    "source_sha256": "d3c20fb19a067f0c5ce63a8c1010cd5080494a5bfc645da9d5e0bda6014c90e6",
+    "native_line_cells": [
+      6,
+      15,
+      8
+    ],
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Internal RAM",
+      "Overwrite battle save data?",
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "本体RAM rendered Internal RAM. “Battle save data” is a compact rendering of 戦闘中断データ; exact game-facing term remains provisional."
+  },
+  {
+    "member": 5,
+    "slot": 36,
+    "offset": 4608,
+    "source_sha256": "56590f0ebab5ffae3815b1a6cf023f44527d2ad16cf656f635bd0edad743785b",
+    "native_line_cells": [
+      10,
+      15,
+      8
+    ],
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Cartridge RAM",
+      "Overwrite battle save data?",
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "カートリッジRAM rendered Cartridge RAM. “Battle save data” is a compact rendering of 戦闘中断データ; exact game-facing term remains provisional."
+  },
+  {
+    "member": 5,
+    "slot": 37,
+    "offset": 4736,
+    "source_sha256": "da2dddc214f78489152532b135059665f685e083e79a6ea8c6bcd8b4d53ec1f2",
+    "native_line_cells": [
+      11,
+      14
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Save failed.",
+      "Please try again."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  },
+  {
+    "member": 5,
+    "slot": 38,
+    "offset": 4864,
+    "source_sha256": "9adad3ba57b16a32214dd8544d5ff1a3b32a8b0a70a4fca63ffcdd6569918295",
+    "native_line_cells": [
+      11,
+      15
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Load failed.",
+      "Please try again."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  },
+  {
+    "member": 5,
+    "slot": 39,
+    "offset": 4992,
+    "source_sha256": "a888eaeb4a38b2ef3022129509ab77a806d87309b18bb5fa83e65ba4efaf5788",
+    "native_line_cells": [
+      12
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "This data can't be used."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  },
+  {
+    "member": 5,
+    "slot": 40,
+    "offset": 5120,
+    "source_sha256": "d1f89c22d0269d2893bd112dd1467fce59d68bf313630639c0c478ac5db46e60",
+    "native_line_cells": [
+      12,
+      12,
+      16
+    ],
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Up/Down: Select data",
+      "Left: Internal RAM",
+      "Right: Cartridge RAM"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Button directions translated as Up/Down, Left, and Right. The middle native token appears to separate the button from its function; icon details are not represented in the ASCII wording."
+  },
+  {
+    "member": 5,
+    "slot": 41,
+    "offset": 5248,
+    "source_sha256": "b34ab06a59baf2e53135ef55ec223e67abb1772228bab92018b75b620ad60b30",
+    "native_line_cells": [
+      13,
+      8
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Create save data",
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  },
+  {
+    "member": 5,
+    "slot": 42,
+    "offset": 5376,
+    "source_sha256": "a0c47531a405d42832b33cd2bc665c6915980df16943118a6fe70edda6dc9772",
+    "native_line_cells": [
+      13,
+      8
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Update save data",
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  },
+  {
+    "member": 5,
+    "slot": 43,
+    "offset": 5504,
+    "source_sha256": "6b434f24ba55829f45dab94a8627a492d9cf758e77bc19882f0f19986883a7dd",
+    "native_line_cells": [
+      18
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Do not power off while saving."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Power-off warning during save."
+  },
+  {
+    "member": 5,
+    "slot": 44,
+    "offset": 5632,
+    "source_sha256": "fc8ad923147ec8d7ea0863b1c605b8aaf5013e83b8796b26cb30f365bb5e7ce9",
+    "native_line_cells": [
+      14
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Save completed successfully."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Save success message."
+  },
+  {
+    "member": 5,
+    "slot": 45,
+    "offset": 5760,
+    "source_sha256": "650a15ebff8f1c5b9bff1434bb68cc71ae018dad58542a5dd479df6ec39a8840",
+    "native_line_cells": [
+      13,
+      8
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Load this data?",
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  },
+  {
+    "member": 5,
+    "slot": 46,
+    "offset": 5888,
+    "source_sha256": "4da475544be24ed0c8fa946fff0569537b16469d7a8c7bdb70cd399bf4c93d06",
+    "native_line_cells": [
+      10
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Loading data..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Prompt wording is provisional; runtime behavior not verified."
+  },
+  {
+    "member": 5,
+    "slot": 47,
+    "offset": 6016,
+    "source_sha256": "9ec6654718d4d4c310c10db0bec1608ddbbf43334b289662200cf2b1dd6ad4d6",
+    "native_line_cells": [
+      14
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Load completed successfully."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Native parameter-messages.json source/hash; wording checked against supplied Japanese and local kanji hints. Runtime behavior not verified.",
+    "uncertainty": "Load success message."
+  }
+]

@@ -1,0 +1,220 @@
+{
+ "file": "MM30.PS",
+ "section": 5,
+ "format": "message",
+ "files": [
+  {
+   "file": "MM30.PS",
+   "section": 5
+  }
+ ],
+ "original_length": 450,
+ "header_len": 268,
+ "slots": [
+  {
+   "index": 0,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 1,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 2,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 3,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 4,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 5,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 6,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 7,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 8,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 9,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 10,
+   "jp": "",
+   "en": ""
+  }
+ ],
+ "en_ref_status": "aligned",
+ "en_ref_source": {
+  "file": "MM30.PS",
+  "section": 5
+ },
+ "en_ref_variants": 1,
+ "en_ref_identical_to_jp": false,
+ "en_ref_slots": [
+  "Lucian:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Vlad:",
+  "Blind Load:",
+  "Blind Load:"
+ ],
+ "records": [
+  {
+   "index": 0,
+   "lead": "0001",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0001",
+    "00e0",
+    "0107",
+    "00ec",
+    "00e8",
+    "0029",
+    "0091",
+    "008d",
+    "013b",
+    "003b",
+    "016f",
+    "00e9",
+    "0029",
+    "0029",
+    "0000",
+    "05da",
+    "0320",
+    "011b",
+    "00d4",
+    "00da",
+    "00e2",
+    "00d7",
+    "00e8",
+    "0043",
+    "0043",
+    "0002"
+   ],
+   "en_ref": "Oh no, turn 51!    / I took too long.......",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 1,
+   "lead": "0001",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0001",
+    "00d8",
+    "00ec",
+    "0029",
+    "0029",
+    "0000",
+    "00dc",
+    "011c",
+    "00f3",
+    "00f1",
+    "00dc",
+    "0116",
+    "00f0",
+    "0043",
+    "0043",
+    "0002"
+   ],
+   "en_ref": "Damn it!           / I can't do         | anything......",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 2,
+   "lead": "0009",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0009",
+    "0104",
+    "00cf",
+    "0021",
+    "05c0",
+    "00d5",
+    "0965",
+    "00de",
+    "0115",
+    "0114",
+    "00f1",
+    "00f8",
+    "0022",
+    "0001",
+    "00f0",
+    "00f8",
+    "0721",
+    "00f0",
+    "00cb",
+    "0114",
+    "00dc",
+    "00f1",
+    "011b",
+    "0000",
+    "010d",
+    "010a",
+    "0114",
+    "00f1",
+    "00e0",
+    "0111",
+    "00cf",
+    "00d4",
+    "0022",
+    "0002"
+   ],
+   "en_ref": "Hmm.               / This is quite a    | surprise that | your hands might / actually kill me.  / I guess I better   | stop being a | human being then.",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 3,
+   "lead": "0000",
+   "terminator": "0004",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0b16",
+    "06c5",
+    "0642",
+    "0118",
+    "0113",
+    "0004"
+   ],
+   "en_ref": "End of sentence.  ",
+   "en_ref_status": "aligned",
+   "en": ""
+  }
+ ],
+ "patch_decoded_length": 868
+}

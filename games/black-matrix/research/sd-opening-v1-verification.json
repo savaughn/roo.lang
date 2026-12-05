@@ -1,0 +1,166 @@
+{
+  "date": "2026-11-07",
+  "target": "T-20115G V1.001",
+  "pack_sha256": "7511dddad7338968692c210789d04ed20b8dac3e853d367461f3b6435cc8a5d7",
+  "messages": 9,
+  "identical_member_copies": [
+    6,
+    23,
+    40,
+    57,
+    74,
+    91
+  ],
+  "trace": [
+    {
+      "trace": 0,
+      "offset": 50,
+      "style": 1,
+      "count": 11,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "5eba881c937cb5f7ca350e3a24c3a4e2bc1ad1ac48cd8d6748146335ef75cdff"
+    },
+    {
+      "trace": 1,
+      "offset": 78,
+      "style": 1,
+      "count": 15,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "9fd2df7e80f060f995d99ca278d5823be0620bd66414fb7dcb3a9e75e8aac197"
+    },
+    {
+      "trace": 2,
+      "offset": 114,
+      "style": 1,
+      "count": 42,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "63d37ee458967f6044afe8996c1b9117f3007f62464bf944664c2431f2d0fa8a"
+    },
+    {
+      "trace": 3,
+      "offset": 204,
+      "style": 1,
+      "count": 40,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "0f37f2df7104525950a9cbdcbd49c8dee6b174ae74ae710d2a76078a23a73ea9"
+    },
+    {
+      "trace": 4,
+      "offset": 290,
+      "style": 1,
+      "count": 13,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "cd04fa58d3e25091571201a2d8421840c8d3e89005b6e5d012107c8ec5cef072"
+    },
+    {
+      "trace": 5,
+      "offset": 322,
+      "style": 1,
+      "count": 38,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "e3247be00609a5632445c3ecca73a43414bf6fdc0a093986f13d7a1b15305e01"
+    },
+    {
+      "trace": 6,
+      "offset": 404,
+      "style": 1,
+      "count": 25,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "80b2f750dd116f27987467d8f89477fb6af91587fe13809e000846335732eaeb"
+    },
+    {
+      "trace": 7,
+      "offset": 460,
+      "style": 1,
+      "count": 22,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "b27f7477c6d6394d1cc793e920c830dc9196c6965d8ced7db5702e042d02011b"
+    },
+    {
+      "trace": 8,
+      "offset": 510,
+      "style": 1,
+      "count": 27,
+      "members": [
+        6,
+        23,
+        40,
+        57,
+        74,
+        91
+      ],
+      "source_sha256": "b8019e2b9ae4d491b1e1f6ff086c8b446fa43f4928dd1ee8ac73cdbdb6196b78"
+    }
+  ],
+  "emulator": {
+    "backend": "saroo",
+    "seconds": 355.01,
+    "frames": 21239,
+    "fmap_runs": 6,
+    "fmap_sectors": 6,
+    "loaded_scenario_member": 6,
+    "exact_rebuilt_member_match": true,
+    "loaded_member_sha256": "f0b55167392ade03a29283470e8a546de7021f3c582159209c7abe19e0b422b0",
+    "cursors": {
+      "scenario": "0x20204237",
+      "message": "0x20204236"
+    },
+    "scope": "RAM and frame-hash evidence, no screenshot review or Saturn hardware run"
+  }
+}

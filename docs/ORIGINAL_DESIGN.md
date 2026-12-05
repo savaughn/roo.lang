@@ -264,7 +264,7 @@ run. That path needs hardware checks.
 A pack check run:
 
 ```
-./ssrun --cue x.cue --eng x.eng --out runs/x-eng --seconds 120 \
+./ssrun --cue x.cue --pack x.lang --out runs/x-pack --seconds 120 \
         --press 30:start --press 45:a --shot-every 2
 ```
 

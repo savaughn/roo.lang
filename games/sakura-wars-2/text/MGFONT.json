@@ -1,0 +1,5720 @@
+{
+ "format": "roo-translation-batch",
+ "version": 1,
+ "sourceId": "ecbdf870d4c859d965c8429e42f41700963b25007b29693d49cc3dc7b74ce885",
+ "file": "SAKURA1/MGFONT.BIN",
+ "rows": [
+  {
+   "id": "MGFONT.BIN:0",
+   "original": "",
+   "text": "Please go easy on me, all right?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 0,
+   "glyphs": "000b 000c 000d 000e 000f 0010 000b 0011 0012 0013 0014 0015 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:1",
+   "original": "",
+   "text": "Well, let's see first...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 1,
+   "glyphs": "0018 0019 001a 0015 0016 001b 0014 001c 001d 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:2",
+   "original": "",
+   "text": "Hee hee, I did it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 2,
+   "glyphs": "0019 001f 001f 0020 001b 0021 0020 0022 0023 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:3",
+   "original": "",
+   "text": "This... this is just too much...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 3,
+   "glyphs": "0025 001e 001e 0025 0026 001d 001b/0027 0028 0014 0029 001a 0015 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:4",
+   "original": "",
+   "text": "Please skip my turn.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 4,
+   "glyphs": "002a 002b 0013 002c 002d 002e 002f 0012 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:5",
+   "original": "",
+   "text": "This is impossible...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 5,
+   "glyphs": "0025 0026 001d 0030 0031 001a 0015 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:6",
+   "original": "",
+   "text": "It's no good...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 6,
+   "glyphs": "0032 0033 001a 0015 0016 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:7",
+   "original": "",
+   "text": "I'll skip this one.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 7,
+   "glyphs": "0021 0034 0035 0025 0020 0035 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:8",
+   "original": "",
+   "text": "Never mind! Hee hee.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 8,
+   "glyphs": "0021 0036 0034 0022 0024 0000 001f 001f 0020 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:9",
+   "original": "",
+   "text": "Then... this one!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 9,
+   "glyphs": "0037 0038 0027 001e 001e 0025 0026 0020 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:10",
+   "original": "",
+   "text": "I wonder if this will be all right...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 10,
+   "glyphs": "0039 003a 003b 000f 0013 000e 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:11",
+   "original": "",
+   "text": "Yah!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 11,
+   "glyphs": "003c 0012 0020 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:12",
+   "original": "",
+   "text": "How about this?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 12,
+   "glyphs": "0025 0026 001a 003d 0019 001a 0015 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:13",
+   "original": "",
+   "text": "Showdown time!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 13,
+   "glyphs": "003f 0040 001a 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:14",
+   "original": "",
+   "text": "Who's next?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 14,
+   "glyphs": "0041 001d 0042 001a 0015 000f 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:15",
+   "original": "",
+   "text": "I wonder when my turn will come.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 15,
+   "glyphs": "0043 002d 0027 0022 0013 0044 0045 0046/0047 0048 0012 000f 0013 000e 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:16",
+   "original": "",
+   "text": "Oh, so that's the move...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 16,
+   "glyphs": "0049 004a 001b 0018 0028 0048 000c 0046 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:17",
+   "original": "",
+   "text": "Play that... play this...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 17,
+   "glyphs": "0027 0026 004b 0013 002c 001e 001e 0025 0026 004b 0013 002c 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:18",
+   "original": "",
+   "text": "Oh no, what do I do...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 18,
+   "glyphs": "0021 002e 001b 003d 0019 0013 004c 0019 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:19",
+   "original": "",
+   "text": "Uh-oh... this is bad...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 19,
+   "glyphs": "0014 001b 0014 001c 0012 001a 0015 001e 001e 0016 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:20",
+   "original": "",
+   "text": "Things are looking good!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 20,
+   "glyphs": "0012 0012 004d 0037 001a 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:21",
+   "original": "",
+   "text": "I'm getting excited!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 21,
+   "glyphs": "004e 004f 004e 004f 0013 002c 0050 0014 0013 0022 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:22",
+   "original": "",
+   "text": "No way...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 22,
+   "glyphs": "0018 001b 0018 0028 0048 0051 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:23",
+   "original": "",
+   "text": "What a sudden turn!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 23,
+   "glyphs": "0052 0053 0054 0024 001a 0015 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:24",
+   "original": "",
+   "text": "I'll go for it... there!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 24,
+   "glyphs": "0055 0012 0056 0020 002c 001e 001e 001d 0012 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:25",
+   "original": "",
+   "text": "I'm surprised myself!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 25,
+   "glyphs": "0057 0058 001a 0059 005a 0012 002c 0014 0015 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:26",
+   "original": "",
+   "text": "I'm on a roll!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 26,
+   "glyphs": "0012 0012 005c 005d 001a 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:27",
+   "original": "",
+   "text": "Yay, I'm so happy!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 27,
+   "glyphs": "0023 0051 001b 005e 0013 0012 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:28",
+   "original": "",
+   "text": "I'll do my best next time!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 28,
+   "glyphs": "0041 001d 005f 0060 0029 0014 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:29",
+   "original": "",
+   "text": "I'm going all out!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 29,
+   "glyphs": "003d 0028 003d 0028 0061 0050 0014 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:30",
+   "original": "",
+   "text": "Hee hee, I did it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 30,
+   "glyphs": "001f 001f 0020 001b 0021 0020 0022 0051 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:31",
+   "original": "",
+   "text": "I can handle this much...!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 31,
+   "glyphs": "0025 001b 0025 0026 002d 000e 0012 001e 001e 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:32",
+   "original": "",
+   "text": "I'll make up for it right away!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 32,
+   "glyphs": "0015 0062 001b 0063 0064 0013 0014 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:33",
+   "original": "",
+   "text": "This isn't supposed to happen...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 33,
+   "glyphs": "0025 001b 0025 0028 0048 001d 001c 0037 0038 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:34",
+   "original": "",
+   "text": "The real showdown starts now!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 34,
+   "glyphs": "0025 0026 000f 000e 0046 003f 0040 001a 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:35",
+   "original": "",
+   "text": "I've got to do something...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 35,
+   "glyphs": "003d 001e 001e 003d 0019 0010 000f 0013 0048 002d 0065 0038 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:36",
+   "original": "",
+   "text": "Things like this happen, don't they.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 36,
+   "glyphs": "0025 0019 0012 0019 0025 0035 0059 0027 0029 0014 0015 004c 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:37",
+   "original": "",
+   "text": "Yay, first place!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 37,
+   "glyphs": "0021 0020 0022 0051 001b 0066 0067 0068 001a 0015 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:38",
+   "original": "",
+   "text": "I was so close, though...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 38,
+   "glyphs": "0059 0019 0069 0013 002e 0020 0022 0028 001a 0015 006a 003d 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:39",
+   "original": "",
+   "text": "I'm out of luck...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 39,
+   "glyphs": "006b 006c 002c 0014 006d 0028 0016 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:40",
+   "original": "",
+   "text": "I lost...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 40,
+   "glyphs": "0040 006a 0065 0038 0012 0014 0013 0022 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:41",
+   "original": "",
+   "text": "What's wrong, Ogami-san?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 41,
+   "glyphs": "003d 0019 0013 0022 0028 001a 0015 000f 003e 0039 006e 002f 0028 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:42",
+   "original": "",
+   "text": "I'll show you the difference in our skill.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 42,
+   "glyphs": "006f 0044 0070 0071 000b 0072 006d 0013 0014 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:43",
+   "original": "",
+   "text": "I'll go first.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 43,
+   "glyphs": "0023 0022 002d 0013 000f 000e 001b 0012 0050 0014 0015 0023 004c 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:44",
+   "original": "",
+   "text": "As expected, this is how a star should play.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 44,
+   "glyphs": "0021 001d 0029 001b/0073 0074 0075 001d 0025 0019 001a 0048 002d 002c 001d 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:45",
+   "original": "",
+   "text": "This too must be destiny.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 45,
+   "glyphs": "0025 0026 0059 0014 0022 001b 0076 0077 001a 0015 0023 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:46",
+   "original": "",
+   "text": "I pass.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 46,
+   "glyphs": "0078 0073 001a 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:47",
+   "original": "",
+   "text": "Ugh!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 47,
+   "glyphs": "002d 0079 0036 0020 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:48",
+   "original": "",
+   "text": "Why would you play that card?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 48,
+   "glyphs": "0048 007a 0018 0028 0048 007b 0071 007c",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:49",
+   "original": "",
+   "text": "I'll refrain.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 49,
+   "glyphs": "0021 0034 002c 000b 0050 0014 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:50",
+   "original": "",
+   "text": "I shall watch from here.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 50,
+   "glyphs": "0072 007d 002f 006d 002c 0012 0022 002e 0050 0014 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:51",
+   "original": "",
+   "text": "This is most unsatisfying.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 51,
+   "glyphs": "007e 007f 0080 001a 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:52",
+   "original": "",
+   "text": "Me, of all people...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 52,
+   "glyphs": "0025 0044 0023 0022 002d 0013 0046 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:53",
+   "original": "",
+   "text": "Gracefully.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 53,
+   "glyphs": "0081 0082 0010 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:54",
+   "original": "",
+   "text": "Splendidly.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 54,
+   "glyphs": "0083 0084 0010 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:55",
+   "original": "",
+   "text": "I'll finish this!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 55,
+   "glyphs": "0085 0034 0014 0015 0023 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:56",
+   "original": "",
+   "text": "Oh my...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 56,
+   "glyphs": "0027 000e 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:57",
+   "original": "",
+   "text": "What should I do...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 57,
+   "glyphs": "003d 0019 0013 0022 0059 0044 000f 0013 000e 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:58",
+   "original": "",
+   "text": "What an interesting move.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 58,
+   "glyphs": "0086 0087 0012 000c 001a 0015 0025 0035 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:59",
+   "original": "",
+   "text": "I'd like some tea now...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 59,
+   "glyphs": "000b 0088 0046 0089 0013 002d 0048 0029 0014 0015 0023 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:60",
+   "original": "",
+   "text": "This is an unpleasant atmosphere.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 60,
+   "glyphs": "006c 008a 0048 008b 0075 008c 001a 0015 0023 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:61",
+   "original": "",
+   "text": "Things are looking ominous.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 61,
+   "glyphs": "008d 0061 0050 0046 0027 0021 0013 0012 001a 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:62",
+   "original": "",
+   "text": "I can see victory coming.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 62,
+   "glyphs": "003f 0065 001d 0072 003c 002c 0050 0014 0013 0022 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:63",
+   "original": "",
+   "text": "Oh-ho-ho-ho...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 63,
+   "glyphs": "008e 008f 008f 008f 008f 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:64",
+   "original": "",
+   "text": "What do you think you're doing!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 64,
+   "glyphs": "0048 001b 0090 0071 0048 002f 0091 0044 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:65",
+   "original": "",
+   "text": "Lady Fortune has smiled upon me.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 65,
+   "glyphs": "0076 0077 0044 0092 006e 0046/0093 0094 0095 0014 0013 0022 0023 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:66",
+   "original": "",
+   "text": "This is the climax!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 66,
+   "glyphs": "004f 0096 006c 0097 0098 004f 0073 001a 0015 0023 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:67",
+   "original": "",
+   "text": "This is my solo stage.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 67,
+   "glyphs": "0023 0022 002d 0013 0044 0099 0029 009a 009b 001a 0015 0023 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:68",
+   "original": "",
+   "text": "Encores are welcome as many times as you like!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 68,
+   "glyphs": "009c 009d 009e 0075 009f 001d/0090 00a0 001a 0059 004c 00a1 0013 002d 002c 004c 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:69",
+   "original": "",
+   "text": "Of course!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 69,
+   "glyphs": "00a2 00a3 001a 0015 0023 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:70",
+   "original": "",
+   "text": "This is only the beginning.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 70,
+   "glyphs": "0014 002e 00a4 0044 00a5 001a 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:71",
+   "original": "",
+   "text": "One win is hardly cause for joy.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 71,
+   "glyphs": "0066 00a6 0062 000e 0012 001a 001d 00a7 00a8 0014 006d 0028 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:72",
+   "original": "",
+   "text": "A star must shine.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 72,
+   "glyphs": "00a9 0012 002c 0025 0018 0073 0074 0075 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:73",
+   "original": "",
+   "text": "I'll make up for it at once.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 73,
+   "glyphs": "0015 0062 0010 0063 0064 0012 0022 0013 0014 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:74",
+   "original": "",
+   "text": "That's simply too much~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 74,
+   "glyphs": "0027 001b 0027 0028 0014 0029 001a 0015 0023 0036 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:75",
+   "original": "",
+   "text": "How humiliating.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 75,
+   "glyphs": "002d 001b 00aa 00ab 001a 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:76",
+   "original": "",
+   "text": "I'll turn this around right away.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 76,
+   "glyphs": "0015 0062 0010 00ac 00ad 0013 002c 0072 006d 0014 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:77",
+   "original": "",
+   "text": "It's nice to taste the common folk's life once in a while.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 77,
+   "glyphs": "0022 0014 0010 001d 001b 00ae 00af 0044 00b0 00b1 0071/00b2 0023 0019 0044 0059 0012 0012 001a 0015 0023 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:78",
+   "original": "",
+   "text": "Gah... guh!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 78,
+   "glyphs": "0062 001e 001e 0062 00b3 0020 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:79",
+   "original": "",
+   "text": "It's the expected result.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 79,
+   "glyphs": "00a2 00a3 0044 00b4 00b5 001a 0015 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:80",
+   "original": "",
+   "text": "If it isn't first place, it means nothing.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 80,
+   "glyphs": "0001 00b6 001a 0048 002d 002c 001d/0080 00b2 0046 0027 0029 0014 006d 0028 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:81",
+   "original": "",
+   "text": "Next time I'm going all out.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 81,
+   "glyphs": "0041 001d 007f 00b7 001a 0012 0050 0014 0015 0023 004c 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:82",
+   "original": "",
+   "text": "This must be some kind of mistake!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 82,
+   "glyphs": "0025 0026 001d 0090 000f 0044 00b8 00b9 0012 001a 0015 0023 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:83",
+   "original": "",
+   "text": "...Ensign? Ensign, honestly!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 83,
+   "glyphs": "001e 001e 0069 00ba 003e/0069 00ba 0020 0022 000e 0024 0059 0019 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:84",
+   "original": "",
+   "text": "Shall we begin?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 84,
+   "glyphs": "00bb 0034 0014 0013 00bc 0019 000f 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:85",
+   "original": "",
+   "text": "Shall I go first?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 85,
+   "glyphs": "0023 0022 0013 000f 000e 001a 0015 000f 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:86",
+   "original": "",
+   "text": "Fufufu...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 86,
+   "glyphs": "001f 001f 001f 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:87",
+   "original": "",
+   "text": "Hmm...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 87,
+   "glyphs": "001e 001e 0019 0036 0028 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:88",
+   "original": "",
+   "text": "Pass.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 88,
+   "glyphs": "0078 0073 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:89",
+   "original": "",
+   "text": "I give up.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 89,
+   "glyphs": "000b 000c 00bd 00b3 002e 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:90",
+   "original": "",
+   "text": "I'll wait and see...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 90,
+   "glyphs": "00be 005d 0071 0072 0014 0015 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:91",
+   "original": "",
+   "text": "I'll hold back for now.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 91,
+   "glyphs": "00bf 00c0 0013 002c 000b 0050 0014 0015 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:92",
+   "original": "",
+   "text": "For now, let's not.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 92,
+   "glyphs": "00c1 001d 001b 0021 0034 0035 0050 0014 0013 00bc 0019 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:93",
+   "original": "",
+   "text": "Is this... the one?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 93,
+   "glyphs": "0025 0026 001e 001e 001a 0013 00bc 0019 000f 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:94",
+   "original": "",
+   "text": "This is difficult, isn't it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 94,
+   "glyphs": "00c2 0013 0012 001a 0015 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:95",
+   "original": "",
+   "text": "What do you think?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 95,
+   "glyphs": "0012 000f 0046 001a 0013 00bc 0019 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:96",
+   "original": "",
+   "text": "Fufu, can you counter that?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 96,
+   "glyphs": "001f 001f 001b 00c3 006d 0091 000f 0013 000e 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:97",
+   "original": "",
+   "text": "That settles it, then.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 97,
+   "glyphs": "0025 0026 001a 0085 0014 0029 0014 0013 0022 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:98",
+   "original": "",
+   "text": "I hadn't thought of that move.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 98,
+   "glyphs": "0018 0044 000c 0046 0027 0029 0014 0013 0022 000f 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:99",
+   "original": "",
+   "text": "I see.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 99,
+   "glyphs": "0048 0091 00c4 003d 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:100",
+   "original": "",
+   "text": "There's no end to thinking about it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 100,
+   "glyphs": "00c5 003c 002c 0091 0035 001b 0050 0029 0046 0048 0012 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:101",
+   "original": "",
+   "text": "Whew.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 101,
+   "glyphs": "001f 0079 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:102",
+   "original": "",
+   "text": "I'm beaten, it seems...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 102,
+   "glyphs": "00c6 0029 0014 0013 0022 0016 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:103",
+   "original": "",
+   "text": "I'm being cornered now.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 103,
+   "glyphs": "00c7 0012 00a6 0034 000e 0026 002c 0050 0022 0023 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:104",
+   "original": "",
+   "text": "Is it too early to celebrate?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 104,
+   "glyphs": "00a7 00c8 0010 001d 0043 0012 000f 0013 000e 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:105",
+   "original": "",
+   "text": "Everyone, is that all right?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 105,
+   "glyphs": "0095 0028 0048 001b 0012 0012 0044 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:106",
+   "original": "",
+   "text": "Ugh!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 106,
+   "glyphs": "0019 0020 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:107",
+   "original": "",
+   "text": "This is my chance.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 107,
+   "glyphs": "00c9 00ca 009d 0073 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:108",
+   "original": "",
+   "text": "Are you ready?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 108,
+   "glyphs": "00cb 00cc 001d 0012 0012 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:109",
+   "original": "",
+   "text": "Total victory, is it...?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 109,
+   "glyphs": "00cd 00ce 0048 0091 003f 00cf 001b 001a 0015 000f 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:110",
+   "original": "",
+   "text": "I feel rather bad about this.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 110,
+   "glyphs": "0048 0028 002e 000f 00d0 0013 00d1 0048 0012 001a 0015 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:111",
+   "original": "",
+   "text": "The plan worked.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 111,
+   "glyphs": "00d2 00d3 00d4 00d5 001a 0015 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:112",
+   "original": "",
+   "text": "Just one step short, am I...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 112,
+   "glyphs": "0066 00d6 00d7 002b 001c 001a 0015 000f 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:113",
+   "original": "",
+   "text": "One step forward.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 113,
+   "glyphs": "0066 00d6 00d8 00d9 001a 0015 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:114",
+   "original": "",
+   "text": "If I keep this up for the next one...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 114,
+   "glyphs": "0025 0044 005c 005d 001a 0041 0059 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:115",
+   "original": "",
+   "text": "Hmm, I was careless.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 115,
+   "glyphs": "0019 0036 0028 001b 007e 00cb 001a 0013 0022 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:116",
+   "original": "",
+   "text": "Grr...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 116,
+   "glyphs": "002d 0020 001e 001e 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:117",
+   "original": "",
+   "text": "It's a struggle, isn't it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 117,
+   "glyphs": "00da 00db 0013 0014 0015 0016 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:118",
+   "original": "",
+   "text": "A total defeat...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 118,
+   "glyphs": "00cd 00dc 001a 0015 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:119",
+   "original": "",
+   "text": "I lacked the strength.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 119,
+   "glyphs": "006f 007e 00dd 001a 0015 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:120",
+   "original": "",
+   "text": "I let my guard down!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 120,
+   "glyphs": "00de 00df 0013 002c 0012 0022 0023 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:121",
+   "original": "",
+   "text": "The key to victory is judgment.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 121,
+   "glyphs": "003f 00cf 0044 00e0 0075 001d 00e1 00df 006f 001a 0015 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:122",
+   "original": "",
+   "text": "I fought hard.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 122,
+   "glyphs": "00e2 00d3 0013 0014 0013 0022 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:123",
+   "original": "",
+   "text": "For today, at least...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 123,
+   "glyphs": "00c1 00e3 0044 0035 0025 00a1 001d 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:124",
+   "original": "",
+   "text": "Perhaps this just isn't for me...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 124,
+   "glyphs": "00e4 0010 001d 00e5 0012 002c 0012 0048 0012 0044 000f 0059/0013 0026 0014 006d 0028 0016 001e 001e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:125",
+   "original": "",
+   "text": "...Captain?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 125,
+   "glyphs": "001e 001e 00e6 00e7 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:126",
+   "original": "",
+   "text": "Don't expect me to hold back!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 126,
+   "glyphs": "000c 00e8 00e9 0013 0016 004a 00ea 0075 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:127",
+   "original": "",
+   "text": "I'm going first!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 127,
+   "glyphs": "0027 0022 0012 0046 00eb 000c 002e 0048 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:128",
+   "original": "",
+   "text": "Whoa-hoo!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 128,
+   "glyphs": "0019 00ec 00bc 0036 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:129",
+   "original": "",
+   "text": "Hey, no way!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 129,
+   "glyphs": "000b 0012 000b 0012 001b 008f 009d 00ed 000f 004c 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:130",
+   "original": "",
+   "text": "Skip me!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 130,
+   "glyphs": "002a 002b 0013 002c 002d 0026 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:131",
+   "original": "",
+   "text": "Damn it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 131,
+   "glyphs": "002d 0020 0018 0036 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:132",
+   "original": "",
+   "text": "How come I've got nothing!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 132,
+   "glyphs": "0090 001a 0016 003c 0028 002e 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:133",
+   "original": "",
+   "text": "Not yet...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 133,
+   "glyphs": "0014 002e 001e 001e 002e 0048 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:134",
+   "original": "",
+   "text": "I've gotta use my head a little.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 134,
+   "glyphs": "0065 0020 0022 0051 001b/009c 0074 0097 00ee 0023 0016 0075 0035 0048 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:135",
+   "original": "",
+   "text": "This one, huh?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 135,
+   "glyphs": "0025 0026 000f 0036 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:136",
+   "original": "",
+   "text": "How about this, then?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 136,
+   "glyphs": "0025 0026 001a 001e 001e 003d 0019 002e 003e",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:137",
+   "original": "",
+   "text": "Yaaah!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 137,
+   "glyphs": "002c 004a 0029 0038 0027 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:138",
+   "original": "",
+   "text": "Gotcha!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 138,
+   "glyphs": "0073 00e0 0027 0029 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:139",
+   "original": "",
+   "text": "One blow, a killing strike!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 139,
+   "glyphs": "0066 00ef 001b 00f0 00f1 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:140",
+   "original": "",
+   "text": "Heh, so that's how you play.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 140,
+   "glyphs": "001d 001d 0036 0028 001b 0018 0019 0050 0022 000f 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:141",
+   "original": "",
+   "text": "How're you doing, Captain?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 141,
+   "glyphs": "003d 0019 002e 0012 001b 00e6 00e7 001d 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:142",
+   "original": "",
+   "text": "Hey, teach me a trick, will you?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 142,
+   "glyphs": "0048 0051 001b 000c 00f2 00f3 003c 002c 002d 0026 004c 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:143",
+   "original": "",
+   "text": "Man, I'm starving.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 143,
+   "glyphs": "0027 0036 00f4 00e9 0020 0022 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:144",
+   "original": "",
+   "text": "I don't get it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 144,
+   "glyphs": "0023 0020 000f 0028 0016 003c 0048 0051 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:145",
+   "original": "",
+   "text": "Using my head isn't my strong suit.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 145,
+   "glyphs": "009c 0074 0097 00ee 0019 0044 001d/00da 000c 0048 0028 002e 004c 0048 0051 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:146",
+   "original": "",
+   "text": "Heh, look at you, all cool.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 146,
+   "glyphs": "0049 0049 0036 001b 00f5 00f6 002e 0048 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:147",
+   "original": "",
+   "text": "Heh, I don't feel like losing.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 147,
+   "glyphs": "0049 0020 001b 0040 006a 0091 00b7 0013 0016 003c 007a 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:148",
+   "original": "",
+   "text": "Hey, what are you doing?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 148,
+   "glyphs": "0048 001b 0048 0010 0015 0028 002e 004c 0036 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:149",
+   "original": "",
+   "text": "Thanks!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 149,
+   "glyphs": "00f7 009d 00e0 00f8 0075 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:150",
+   "original": "",
+   "text": "Chestoo!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 150,
+   "glyphs": "00c9 00f2 0073 00ed 0075 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:151",
+   "original": "",
+   "text": "You've got ten years to go before you can beat me!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 151,
+   "glyphs": "0027 0022 0012 0010 003f 00a6 0048 0028 00f9/00fa 00fb 0043 0012 0028 002e 004c 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:152",
+   "original": "",
+   "text": "What's this, everyone? You're all sloppy.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 152,
+   "glyphs": "0090 002e 0090 002e 001b/0095 0028 0048 002e 000e 0013 0016 003c 00ea 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:153",
+   "original": "",
+   "text": "Yes!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 153,
+   "glyphs": "004c 0020 0013 0038 0036 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:154",
+   "original": "",
+   "text": "Take this, take this!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 154,
+   "glyphs": "000b 000e 001b 000b 000e 000b 000e 0051 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:155",
+   "original": "",
+   "text": "Alright.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 155,
+   "glyphs": "0019 0013 0020 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:156",
+   "original": "",
+   "text": "Got it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 156,
+   "glyphs": "0085 0014 0020 0022 007a 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:157",
+   "original": "",
+   "text": "Tch!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 157,
+   "glyphs": "0065 003c 0020 0024",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:158",
+   "original": "",
+   "text": "Gahh.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 158,
+   "glyphs": "00b3 00b3 004a 0020 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:159",
+   "original": "",
+   "text": "This is nothing to me.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 159,
+   "glyphs": "0025 0028 0048 0044 0049 001a 0059 0016 003c 004c 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:160",
+   "original": "",
+   "text": "What did you say?!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 160,
+   "glyphs": "0048 001b 0048 0028 002e 0035 000b 0036 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:161",
+   "original": "",
+   "text": "Hey, go easy on me, everyone.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 161,
+   "glyphs": "0095 0028 0048 000c 00e8 00e9 0013 002c 002d 0026 004c 0048 0051 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:162",
+   "original": "",
+   "text": "Oh, what a disaster.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 162,
+   "glyphs": "0048 0028 002c 0025 0020 0022 0012 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:163",
+   "original": "",
+   "text": "I'm on top!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 163,
+   "glyphs": "00ed 0098 00fc 002e 007a 005b",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:164",
+   "original": "",
+   "text": "Not bad, I guess.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 164,
+   "glyphs": "0014 0027 0014 0027 000f 0048 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:165",
+   "original": "",
+   "text": "I guess I need more training.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 165,
+   "glyphs": "00fd 0061 0046 00dd 0029 0016 003c 000f 0048 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:166",
+   "original": "",
+   "text": "...Hopeless.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 166,
+   "glyphs": "001e 001e 0032 0033 002e 001b 0025 0029 0038 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:167",
+   "original": "",
+   "text": "Hey, Captain, hurry up, will you?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 167,
+   "glyphs": "00e6 00e7 0036 001b 0043 002d 0013 00a1 004c 0048 0017",
+   "scriptHint": {
+    "voice": 14,
+    "op102": null
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:168",
+   "original": "",
+   "text": "I won't lose!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 168,
+   "glyphs": "0040 0020 006a 0048 0012 004c 00fe 005b",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:169",
+   "original": "",
+   "text": "Iris goes first? Then this one!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 169,
+   "glyphs": "009c 006c 00ff 0073 000f 000e 003e 0037 0038 001b 0025 0026 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:170",
+   "original": "",
+   "text": "Hehe, Iris is strong, you know!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 170,
+   "glyphs": "0049 0049 0036 001b 009c 006c 00ff 0073 001b/0100 0012 0028 002e 000f 000e 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:171",
+   "original": "",
+   "text": "That's fine, I'll do my best.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 171,
+   "glyphs": "0012 0012 0059 0028 001b 0046 0028 002b 0091 000f 000e 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:172",
+   "original": "",
+   "text": "Pass!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 172,
+   "glyphs": "0078 0036 0073 0098 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:173",
+   "original": "",
+   "text": "I can't play one.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 173,
+   "glyphs": "004b 006d 0048 0012 0059 0028 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:174",
+   "original": "",
+   "text": "How come everyone can play?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 174,
+   "glyphs": "0090 001a 0095 0028 0048 004b 006d 0091 0044 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:175",
+   "original": "",
+   "text": "Hehe, I'll give this one a pass.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 175,
+   "glyphs": "003c 0049 0049 001b 0021 0034 0035 0025 0020 0035 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:176",
+   "original": "",
+   "text": "Never mind, I'm not doing it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 176,
+   "glyphs": "0021 0020 0101 0029 0021 0034 0022 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:177",
+   "original": "",
+   "text": "Is this one okay?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 177,
+   "glyphs": "0025 0026 001a 0012 0012 000f 0048 0075 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:178",
+   "original": "",
+   "text": "I'm getting confused.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 178,
+   "glyphs": "0023 000f 0028 0048 002d 0048 0020 002c 0050 0065 0038 0020 0022 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:179",
+   "original": "",
+   "text": "Look!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 179,
+   "glyphs": "00c4 000e 0072 002c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:180",
+   "original": "",
+   "text": "Ta-daa!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 180,
+   "glyphs": "0037 0038 0037 0038 0036 0028 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:181",
+   "original": "",
+   "text": "Oh well, I'll play it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 181,
+   "glyphs": "003c 003c 0012 001b 004b 0013 0065 0038 003c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:182",
+   "original": "",
+   "text": "What should I do?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 182,
+   "glyphs": "003d 0019 0013 004c 0020 000f 0048 0075 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:183",
+   "original": "",
+   "text": "Big Brother, how are you doing?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 183,
+   "glyphs": "000b 0102 0065 0038 0028 001b 0065 00bc 0019 0013 003d 0019 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:184",
+   "original": "",
+   "text": "Hmm-hmm-hmm...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 184,
+   "glyphs": "001f 0028 001f 0028 001f 0028 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:185",
+   "original": "",
+   "text": "What do you think, Jean-Paul?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 185,
+   "glyphs": "003d 0019 0055 0019 003e 0103 00ca 009d 0104 0075 009f 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:186",
+   "original": "",
+   "text": "I don't really get it...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 186,
+   "glyphs": "004c 002d 0023 000f 0028 0048 0012 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:187",
+   "original": "",
+   "text": "My heart's pounding...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 187,
+   "glyphs": "008c 00e0 008c 00e0 0013 002c 0050 0065 0038 0020 0022 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:188",
+   "original": "",
+   "text": "Almost there!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 188,
+   "glyphs": "0027 0035 0065 00bc 0020 0035 002e 004c 00fe 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:189",
+   "original": "",
+   "text": "Easy, easy!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 189,
+   "glyphs": "004c 0105 0075 001b 004c 0105 0075 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:190",
+   "original": "",
+   "text": "Eh? Why?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 190,
+   "glyphs": "003c 003c 0020 001b 0090 001a 004a 007c",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:191",
+   "original": "",
+   "text": "Yay, I did it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 191,
+   "glyphs": "0023 0036 0012 001b 0021 0020 0022 0020 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:192",
+   "original": "",
+   "text": "Here I go!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 192,
+   "glyphs": "0012 0020 002d 004c 00fe 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:193",
+   "original": "",
+   "text": "Win streak! Win streak! Biiig win streak!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 193,
+   "glyphs": "0106 003f 0024 0106 003f 0024/002e 0051 0075 0012 0026 0075 0028 0013 00bc 0075 005b",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:194",
+   "original": "",
+   "text": "I won again!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 194,
+   "glyphs": "0014 0022 003f 0020 0065 0038 0020 0022 0051 005b",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:195",
+   "original": "",
+   "text": "Kyahaha, I did it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 195,
+   "glyphs": "00e0 00ca 0107 0107 001b 0021 0020 0022 0051 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:196",
+   "original": "",
+   "text": "I'm strong, right?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 196,
+   "glyphs": "0100 0012 001a 0013 00bc 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:197",
+   "original": "",
+   "text": "I'm out!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 197,
+   "glyphs": "0027 0020 0046 0029 0075 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:198",
+   "original": "",
+   "text": "Yay, yay!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 198,
+   "glyphs": "0021 0020 0022 0021 0020 0022 0075 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:199",
+   "original": "",
+   "text": "I'm really much stronger, you know!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 199,
+   "glyphs": "008f 009d 00ed 001d 0059 0020 0035 0100 0012 0059 0028 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:200",
+   "original": "",
+   "text": "Aww, that's so frustrating!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 200,
+   "glyphs": "0027 0027 0028 001b 002d 0021 0013 0012 004c 00fe 005b",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:201",
+   "original": "",
+   "text": "Nothing but poor hands...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 201,
+   "glyphs": "00ec 0028 0095 0028 002b 0020 000f 0029 002e 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:202",
+   "original": "",
+   "text": "Iris doesn't want to be last!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 202,
+   "glyphs": "009c 006c 00ff 0073 001b 0108 00ff 001d 006c 008a 002e 004c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:203",
+   "original": "",
+   "text": "No way, no way, no way!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 203,
+   "glyphs": "0021 002e 0021 002e 0021 002e 0075 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:204",
+   "original": "",
+   "text": "Waaah!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 204,
+   "glyphs": "0019 004a 0036 0028 005b",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:205",
+   "original": "",
+   "text": "Yay, Iris is first!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 205,
+   "glyphs": "0023 0036 0012 001b 009c 006c 00ff 0073 0066 0045 002e 0016 005b",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:206",
+   "original": "",
+   "text": "Iris did her best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 206,
+   "glyphs": "009c 006c 00ff 0073 001b 005f 0060 0020 0022 004c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:207",
+   "original": "",
+   "text": "Hmm, that's a little annoying.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 207,
+   "glyphs": "0065 00bc 0020 0035 001b 002d 0021 0013 0012 000f 0059 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:208",
+   "original": "",
+   "text": "Eh? Is it over already?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 208,
+   "glyphs": "003c 0036 0020 001b 0059 0019 0109 0023 0029 010a 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:209",
+   "original": "",
+   "text": "Big Brother, are you done yet?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 209,
+   "glyphs": "000b 0102 0065 0038 0028 001b 0014 002e 0036 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:210",
+   "original": "",
+   "text": "Right, let's get started!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 210,
+   "glyphs": "00c4 0048 001b 00bb 0034 004c 000f 0036 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:211",
+   "original": "",
+   "text": "I'm the dealer, then!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 211,
+   "glyphs": "010b 00c9 0046 010c 0021 0048 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:212",
+   "original": "",
+   "text": "Oh, this is good!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 212,
+   "glyphs": "000b 000b 0020 001b 0025 0029 0038 003c 003c 001a 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:213",
+   "original": "",
+   "text": "What's with these cards...?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 213,
+   "glyphs": "0048 0028 0021 001b 0025 0044 007b 001d 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:214",
+   "original": "",
+   "text": "Skip it! Hurry up and move on!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 214,
+   "glyphs": "002a 002b 0013 0021 0024/002f 0020 002f 0035 0041 0061 0020 002c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:215",
+   "original": "",
+   "text": "What the heck...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 215,
+   "glyphs": "0048 0028 0021 0044 001b 0059 0019 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:216",
+   "original": "",
+   "text": "Oh no, this isn't good...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 216,
+   "glyphs": "0025 000e 001b 0027 000f 0028 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:217",
+   "original": "",
+   "text": "Okay, let's try the next one!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 217,
+   "glyphs": "002f 001b 0041 0012 0020 002c 0095 004c 0036 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:218",
+   "original": "",
+   "text": "Just watch.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 218,
+   "glyphs": "0014 0027 001b 0072 0035 0050 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:219",
+   "original": "",
+   "text": "This isn't good...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 219,
+   "glyphs": "0027 000f 0028 0048 0027 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:220",
+   "original": "",
+   "text": "Well, I think it'll be fine.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 220,
+   "glyphs": "0014 001b 0012 006a 0091 0021 00a1 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:221",
+   "original": "",
+   "text": "I expected something like this!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 221,
+   "glyphs": "0025 0028 0048 0025 0035 0059 0027 00a1 0019 000f 0035 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:222",
+   "original": "",
+   "text": "Got it!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 222,
+   "glyphs": "0059 00a1 0022 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:223",
+   "original": "",
+   "text": "Koi-koi!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 223,
+   "glyphs": "0025 0012 0025 0012 0021 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:224",
+   "original": "",
+   "text": "Hanafuda would be a cakewalk, though.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 224,
+   "glyphs": "010d 007b 0048 000e 010e 003f 0048 0028 0021 006a 003d 0048 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:225",
+   "original": "",
+   "text": "No cheating, okay?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 225,
+   "glyphs": "010f 009f 001d 0048 0013 0021 001a 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:226",
+   "original": "",
+   "text": "Let's go with Metro~.",
+   "note": "UNCERTAIN: glyphs verified as メ~トロ (Metro); no local source says what a Metro call means in this card game; the mini-game rules or the audio would settle it",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 226,
+   "glyphs": "0033 0036 00ed 0110 001a 0061 0025 0019 0036 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:227",
+   "original": "",
+   "text": "Think it'll work out?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 227,
+   "glyphs": "0019 0014 0012 0025 0035 0012 006a 0018 0019 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:228",
+   "original": "",
+   "text": "Oh no, I'm losing...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 228,
+   "glyphs": "0027 000f 0028 001b 0040 006a 0018 0019 0021 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:229",
+   "original": "",
+   "text": "I'd better fold this one.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 229,
+   "glyphs": "0025 000e 0111 0029 0022 0112 0046 003c 003c 0023 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:230",
+   "original": "",
+   "text": "Well, let's take it easy.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 230,
+   "glyphs": "0014 001b 0113 0065 0113 0065 0012 0025 000f 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:231",
+   "original": "",
+   "text": "I've got a feeling I won't lose.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 231,
+   "glyphs": "0040 006a 0091 00b7 0046 006d 0028 0023 0051 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:232",
+   "original": "",
+   "text": "No, that's no good!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 232,
+   "glyphs": "0018 000e 001b 0027 000f 0028 002c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:233",
+   "original": "",
+   "text": "Here it comes!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 233,
+   "glyphs": "0047 0022 0047 0022 0051 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:234",
+   "original": "",
+   "text": "All right, a total turnaround!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 234,
+   "glyphs": "004c 0020 0013 0038 001b 0066 0114 00ac 00ad 0021 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:235",
+   "original": "",
+   "text": "Whoa! If I say so myself, that was perfect!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 235,
+   "glyphs": "00ec 0038 0027 0036 0024/0115 0048 0046 000e 0116 009d 0117 00e0 0021 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:236",
+   "original": "",
+   "text": "I won't give up the Daifugo title!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 236,
+   "glyphs": "0039 0118 0119 0044 011a 001d 011b 000e 0028 001a 003c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:237",
+   "original": "",
+   "text": "I'm going to keep charging ahead!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 237,
+   "glyphs": "0025 0044 0014 0014 011c 0020 011d 0091 001a 003c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:238",
+   "original": "",
+   "text": "Next time I'll be Daifugo for sure!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 238,
+   "glyphs": "0041 0025 0018 0039 0118 0119 0021 001a 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:239",
+   "original": "",
+   "text": "Even a thousand-mile journey starts with one step.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 239,
+   "glyphs": "011e 011f 0044 0120 0059 0066 00d6 000f 000e 0021 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:240",
+   "original": "",
+   "text": "This feels good!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 240,
+   "glyphs": "003c 003c 004d 0037 0021 001a 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:241",
+   "original": "",
+   "text": "Heh, easy, easy!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 241,
+   "glyphs": "0048 0036 0010 001b 0121 0012 0121 0012 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:242",
+   "original": "",
+   "text": "I'm not going to end like this!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 242,
+   "glyphs": "0025 001b 0025 0044 0014 0014 001a 001d/0109 0023 000e 0049 0028 001a 003c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:243",
+   "original": "",
+   "text": "There's still a chance!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 243,
+   "glyphs": "0014 002e 00c9 00ca 009d 0073 001d 0027 0091 001a 003c 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:244",
+   "original": "",
+   "text": "Whoa! Don't tell me I'm the Daihinmin...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 244,
+   "glyphs": "003d 0023 0036 0024/002e 001b 0039 0122 00af 000f 0012 0048 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:245",
+   "original": "",
+   "text": "I've had it, living like this...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 245,
+   "glyphs": "0059 0019 0012 0021 0021 001b 0025 0028 0048 00b0 00b1 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:246",
+   "original": "",
+   "text": "This has to be some kind of mistake!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 246,
+   "glyphs": "0025 0028 0048 0028 001b 0090 000f 0044 0097 00c9 0123 006c 0021 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:247",
+   "original": "",
+   "text": "This is the power of China's 4,000 years!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 247,
+   "glyphs": "0025 0026 0046 0124 0125 0004 000a 000a 000a 00fb 0044 006f 0021 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:248",
+   "original": "",
+   "text": "Well, that's about what I expected.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 248,
+   "glyphs": "0014 001b 0025 0028 0048 0059 0028 0021 00a1 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:249",
+   "original": "",
+   "text": "That's odd, where did I go wrong?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 249,
+   "glyphs": "000b 000f 0013 0012 0048 0027 001b/003d 0025 001a 0014 0065 0126 0019 0022 0028 0021 00a1 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:250",
+   "original": "",
+   "text": "N-next time I won't lose!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 250,
+   "glyphs": "00a6 001b 0041 001d 0040 006a 0049 0028 001a 003c 001e 001e 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:251",
+   "original": "",
+   "text": "Ogami-san, you're not dozing off, are you?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 251,
+   "glyphs": "0039 006e 001d 0028 001b 0127 002c 0049 0028 0021 00a1 0048 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:252",
+   "original": "",
+   "text": "I'll crush you easily~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 252,
+   "glyphs": "0121 0036 002d 00ec 0016 0020 002c 0027 00b3 0014 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:253",
+   "original": "",
+   "text": "I'll go first~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 253,
+   "glyphs": "0023 0022 0013 000f 000e 0073 0074 0075 00ed 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:254",
+   "original": "",
+   "text": "I'll finish in three seconds~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 254,
+   "glyphs": "0003 0128 001a 0109 003c 002c 0095 006d 0014 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:255",
+   "original": "",
+   "text": "This is a conspiracy~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 255,
+   "glyphs": "0025 0026 001d 0129 012a 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:256",
+   "original": "",
+   "text": "Pass~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 256,
+   "glyphs": "0078 0073 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:257",
+   "original": "",
+   "text": "Why can't you play anything?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 257,
+   "glyphs": "0090 001a 004b 006d 0048 0012 0028 001a 0015 000f 0036 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:258",
+   "original": "",
+   "text": "This is so irritating~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 258,
+   "glyphs": "008b 0116 006b 00e0 0014 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:259",
+   "original": "",
+   "text": "Playing that here would be stupid~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 259,
+   "glyphs": "0025 0025 001a 004b 0013 0022 000e 012b 0116 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:260",
+   "original": "",
+   "text": "I'll wait and see~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 260,
+   "glyphs": "00be 005d 0072 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:261",
+   "original": "",
+   "text": "Looks like this is my only option~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 261,
+   "glyphs": "0025 0026 0013 000f 0048 0012 0095 0022 0012 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:262",
+   "original": "",
+   "text": "You won't know until you try~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 262,
+   "glyphs": "0021 0020 002c 0095 0048 0012 0035/0058 000f 0029 0014 006d 0036 0028 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:263",
+   "original": "",
+   "text": "Nobody can play anything, right~!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 263,
+   "glyphs": "0042 0059 004b 006d 0048 0012 001a 0013 00bc 0036 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:264",
+   "original": "",
+   "text": "Humph!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 264,
+   "glyphs": "012c 012c 0075 009d 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:265",
+   "original": "",
+   "text": "This settles it~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 265,
+   "glyphs": "0025 0026 001a 0085 0014 0029 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:266",
+   "original": "",
+   "text": "Oh?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 266,
+   "glyphs": "0049 004a 0075 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:267",
+   "original": "",
+   "text": "Is it my turn yet~?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 267,
+   "glyphs": "0027 0022 0013 0044 0045 001b 0014 002e 001a 0015 000f 0036 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:268",
+   "original": "",
+   "text": "I suppose that's one way to play.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 268,
+   "glyphs": "0018 0075 0012 0019 000c 0059 0027 0029 0014 0015 0016 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:269",
+   "original": "",
+   "text": "Let's just go for it~!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 269,
+   "glyphs": "00ed 0098 00ed 0035 0012 0020 0065 0038 0012 0014 0013 00bc 0036 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:270",
+   "original": "",
+   "text": "Not quite right~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 270,
+   "glyphs": "006c 0097 006c 00c9 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:271",
+   "original": "",
+   "text": "This is a tough spot~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 271,
+   "glyphs": "00c2 0013 0012 0035 0025 00a1 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:272",
+   "original": "",
+   "text": "Feels like I can still keep going~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 272,
+   "glyphs": "0014 002e 0014 002e 0012 006a 0091 0020 002c 0116 009d 0103 0075 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:273",
+   "original": "",
+   "text": "Easy~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 273,
+   "glyphs": "00f5 00f6 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:274",
+   "original": "",
+   "text": "Like, what do you think you're doing~?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 274,
+   "glyphs": "0048 0010 0071 0013 0021 0046 0091 0020 002c 0116 009d 0103 0075 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:275",
+   "original": "",
+   "text": "Right on schedule~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 275,
+   "glyphs": "012d 012e 012f 0029 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:276",
+   "original": "",
+   "text": "Like, pardon me, madam~!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 276,
+   "glyphs": "0126 0034 0028 0027 0018 002b 006d 0020 002c 0116 009d 0103 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:277",
+   "original": "",
+   "text": "You're too weak, this isn't even a game~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 277,
+   "glyphs": "0130 0015 0131 002c/0132 0075 008b 0010 0048 0029 0014 006d 0036 0028 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:278",
+   "original": "",
+   "text": "Next time I'll go easy on you~!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 278,
+   "glyphs": "0025 0044 0041 001d/000c 00e8 00e9 0013 002c 0027 00b3 0014 0036 0015 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:279",
+   "original": "",
+   "text": "None of you are a match for me~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 279,
+   "glyphs": "0133 002f 0028 001b 0134 000c 0010 0048 0029 0014 006d 0036 0028 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:280",
+   "original": "",
+   "text": "At least I didn't go down~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 280,
+   "glyphs": "0135 0046 000e 0048 0012 002e 006a 0097 0136 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:281",
+   "original": "",
+   "text": "Piece of cake~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 281,
+   "glyphs": "0065 00bc 00a1 0012 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:282",
+   "original": "",
+   "text": "The real match is just beginning~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 282,
+   "glyphs": "003f 0040 001d 0025 0026 000f 000e 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:283",
+   "original": "",
+   "text": "Why, though~?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 283,
+   "glyphs": "0048 0028 001a 001a 0015 000f 0036 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:284",
+   "original": "",
+   "text": "This is cheating~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 284,
+   "glyphs": "0025 0028 0048 0044 006c 009d 00c9 00e0 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:285",
+   "original": "",
+   "text": "Again?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 285,
+   "glyphs": "0014 0022 001a 0015 000f 0036 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:286",
+   "original": "",
+   "text": "This is boring~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 286,
+   "glyphs": "00a6 0014 000e 0048 0012 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:287",
+   "original": "",
+   "text": "I can't stand being poor~!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 287,
+   "glyphs": "0108 009d 0137 0075 0010 001d/0022 003c 000e 0026 0014 006d 0036 0028 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:288",
+   "original": "",
+   "text": "Like, the absolute worst~!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 288,
+   "glyphs": "00f7 006c 0138 0075 0020 002c 0116 009d 0103 005b",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:289",
+   "original": "",
+   "text": "That's the expected result~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 289,
+   "glyphs": "00a2 0029 00d8 0044 00b4 00b5 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:290",
+   "original": "",
+   "text": "This is about right~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 290,
+   "glyphs": "0025 0028 0048 0059 0028 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:291",
+   "original": "",
+   "text": "I let you win on purpose!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 291,
+   "glyphs": "0023 00f9 0035 0040 006a 002c 0027 00b3 0014 0013 0022 0024",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:292",
+   "original": "",
+   "text": "This match is nothing~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 292,
+   "glyphs": "0025 0028 0048 003f 0040 0139 0098 0136 009d 013a 001a 0036 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:293",
+   "original": "",
+   "text": "Why are you spacing out~?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 293,
+   "glyphs": "0090 0113 0028 0021 0029 0013 002c 0091 001a 0015 000f 0036 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:294",
+   "original": "",
+   "text": "Operation begins.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 294,
+   "glyphs": "00d2 00d3 0054 00bb 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:295",
+   "original": "",
+   "text": "Initiative secured.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 295,
+   "glyphs": "006c 013b 0136 009c 0138 013c 013d 013e 013f 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:296",
+   "original": "",
+   "text": "Forces sufficient.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 296,
+   "glyphs": "00d3 006f 0140 0058 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:297",
+   "original": "",
+   "text": "...Forces insufficient.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 297,
+   "glyphs": "001e 001e 00d3 006f 001b 007e 00dd 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:298",
+   "original": "",
+   "text": "...Pass.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 298,
+   "glyphs": "001e 001e 0078 0073 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:299",
+   "original": "",
+   "text": "Skip it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 299,
+   "glyphs": "002a 002b 0013 002c 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:300",
+   "original": "",
+   "text": "Next.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 300,
+   "glyphs": "0041 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:301",
+   "original": "",
+   "text": "Observing.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 301,
+   "glyphs": "0141 0142 0124 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:302",
+   "original": "",
+   "text": "I'll pass.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 302,
+   "glyphs": "0021 0034 0035 002d 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:303",
+   "original": "",
+   "text": "...This one.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 303,
+   "glyphs": "001e 001e 0025 0026 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:304",
+   "original": "",
+   "text": "...Here.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 304,
+   "glyphs": "001e 001e 001d 0012 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:305",
+   "original": "",
+   "text": "Here goes.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 305,
+   "glyphs": "0061 002d 004c 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:306",
+   "original": "",
+   "text": "It's almost time.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 306,
+   "glyphs": "0018 00a1 0018 00a1 002e 0016 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:307",
+   "original": "",
+   "text": "How about it?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 307,
+   "glyphs": "003d 0019 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:308",
+   "original": "",
+   "text": "Maintaining current position.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 308,
+   "glyphs": "0143 0144 0145 0146 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:309",
+   "original": "",
+   "text": "...Don't stare at me.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 309,
+   "glyphs": "001e 001e 0103 0110 0103 0110 0072 0048 0012 001a 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:310",
+   "original": "",
+   "text": "No change on the front lines.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 310,
+   "glyphs": "00d3 0147 0010 0148 0144 0048 0013 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:311",
+   "original": "",
+   "text": "Hmm...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 311,
+   "glyphs": "001f 0019 0028 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:312",
+   "original": "",
+   "text": "We can't win like this...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 312,
+   "glyphs": "0025 0044 0014 0014 001a 001d 003f 002c 0048 0012 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:313",
+   "original": "",
+   "text": "Struggling.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 313,
+   "glyphs": "00da 00d3 0124 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:314",
+   "original": "",
+   "text": "Going according to plan.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 314,
+   "glyphs": "00d2 00d3 012f 0029 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:315",
+   "original": "",
+   "text": "We have the advantage.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 315,
+   "glyphs": "0081 0149 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:316",
+   "original": "",
+   "text": "I blundered...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 316,
+   "glyphs": "0013 0014 0020 0022 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "MGFONT.BIN:317",
+   "original": "",
+   "text": "The tide has turned.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 317,
+   "glyphs": "00d3 014a 001b 014b 00ad 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:318",
+   "original": "",
+   "text": "Revolution has broken out.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 318,
+   "glyphs": "014c 0077 014d 0114 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:319",
+   "original": "",
+   "text": "Total victory. Operation complete.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 319,
+   "glyphs": "00cd 00ce 003f 00cf 001a 00d2 00d3 0109 014e 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:320",
+   "original": "",
+   "text": "Proceeding smoothly.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 320,
+   "glyphs": "014f 005c 0010 00d9 0061 0124 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:321",
+   "original": "",
+   "text": "Target reached. Maintaining rank.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 321,
+   "glyphs": "0150 0151 0010 0152 0153 0017/014f 00b6 0071 0145 0146 0013 0014 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:322",
+   "original": "",
+   "text": "Just a little more...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 322,
+   "glyphs": "0027 0035 0069 0013 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:323",
+   "original": "",
+   "text": "Promoted one rank.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 323,
+   "glyphs": "0001 0154 0155 0156 00d9 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:324",
+   "original": "",
+   "text": "Promoted two ranks.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 324,
+   "glyphs": "0002 0154 0155 0156 00d9 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:325",
+   "original": "",
+   "text": "Falling back one step.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 325,
+   "glyphs": "0066 00d6 0157 0158 0013 0014 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:326",
+   "original": "",
+   "text": "Retreating for now.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 326,
+   "glyphs": "0066 0159 0158 015a 0013 0014 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:327",
+   "original": "",
+   "text": "Changing the plan.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 327,
+   "glyphs": "00d2 00d3 0071 015b 015c 0013 0014 0015 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:328",
+   "original": "",
+   "text": "Situation unfavorable.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 328,
+   "glyphs": "00d3 015d 001b 007e 00cf 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:329",
+   "original": "",
+   "text": "Situation extremely difficult...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 329,
+   "glyphs": "00d3 015d 001b 0050 0023 0034 002c 015e 00c2 001e 001e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:330",
+   "original": "",
+   "text": "...It's a failure.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 330,
+   "glyphs": "001e 001e 015f 00dc 002e 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:331",
+   "original": "",
+   "text": "...Operation over.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 331,
+   "glyphs": "001e 001e 00d2 00d3 0109 014e 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:332",
+   "original": "",
+   "text": "Fell just short of the goal.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 332,
+   "glyphs": "0150 0151 0010 0066 00d6 00d7 002b 001c 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:333",
+   "original": "",
+   "text": "Operation could not be completed.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 333,
+   "glyphs": "00d2 00d3 001b 00cd 0160 001a 0050 001c 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:334",
+   "original": "",
+   "text": "Fatal flaw in the tactics.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 334,
+   "glyphs": "00d3 0161 0010 0162 0077 0163 0164 0165 0017",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "MGFONT.BIN:335",
+   "original": "",
+   "text": "Aren't you doing it?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/MGFONT.BIN",
+   "record": 335,
+   "glyphs": "0021 000e 0048 0012 0044 003e",
+   "scriptHint": {
+    "voice": 15,
+    "op102": null
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  }
+ ]
+}

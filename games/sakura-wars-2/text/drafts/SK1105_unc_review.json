@@ -1,0 +1,40 @@
+{
+ "file": "SAKURA1/SK1105.BIN",
+ "rows": [
+  {
+   "id": "SK1105.BIN:7",
+   "text": "Ichiro and the others will be fine! They'll definitely come back!",
+   "speaker": "Serihiko",
+   "note": "",
+   "reason": "speaker: code 24 = Serihiko and 一郎ちゃん is his address for Ogami (see SK0704); not Kanna"
+  },
+  {
+   "id": "SK1105.BIN:9",
+   "text": "Ogami-san... I'm sure he'll come back.",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "speaker: code 26 = Kikunosuke (a Burai-gumi member watching the radio room), not Sakura (examined as context)"
+  },
+  {
+   "id": "SK1105.BIN:10",
+   "text": "Come on, Tsubaki! Smile, smile!",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker: code 23 = Tsubomi, cheering Tsubaki (examined as context); not Kanna"
+  },
+  {
+   "id": "SK1105.BIN:12",
+   "text": "This battle... it's really rough...",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: code 25 = Kotone; Sumire is on the Musashi, not in this room (examined as context)"
+  },
+  {
+   "id": "SK1105.BIN:86",
+   "text": "...!",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation/glyph sample row with no dialogue; nothing to translate"
+  }
+ ]
+}

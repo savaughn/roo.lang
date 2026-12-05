@@ -1,0 +1,145 @@
+{
+ "file": "SAKURA1/SK0503.BIN",
+ "rows": [
+  {
+   "id": "SK0503.BIN:14",
+   "text": "Hmph! It's always Sumire, so unfair! Iris wants a turn in the boat too!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "voice/wording: ずるい is 'unfair'"
+  },
+  {
+   "id": "SK0503.BIN:19",
+   "text": "Oh! Ah... oh, oh my...",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice: 'Whoa' too coarse for Sumire"
+  },
+  {
+   "id": "SK0503.BIN:32",
+   "text": "...Still, it's lucky it was only your swimsuit that came off, right, Sumire?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0503.BIN:58",
+   "text": "...Ohoho, but a swimsuit like that won't please any gentleman, you know.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice: ふふ is a laugh, not 'Hmph'"
+  },
+  {
+   "id": "SK0503.BIN:59",
+   "text": "Sumire's swimsuit creates a lot of water resistance. It is wasteful.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "voice/meaning: Reni flat and formal"
+  },
+  {
+   "id": "SK0503.BIN:73",
+   "text": "That's right! Reni herself is this cute! Right, Reni?",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "meaning: 'too' was wrong"
+  },
+  {
+   "id": "SK0503.BIN:75",
+   "text": "Honestly... the Ensign is hopeless, and Reni is no better.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "meaning: 少尉が少尉なら、レニもレニ"
+  },
+  {
+   "id": "SK0503.BIN:114",
+   "text": "Haha, Ogami-san, you're doing great! Like the loach-scooping dance, that is.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "term: ドジョウすくい is loach scooping"
+  },
+  {
+   "id": "SK0503.BIN:229",
+   "text": "Yes, I'd love for you to teach me hand and foot.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "wording: match next row's 手とり足とり echo"
+  },
+  {
+   "id": "SK0503.BIN:230",
+   "text": "H-hand and foot?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: match previous row"
+  },
+  {
+   "id": "SK0503.BIN:235",
+   "text": "...Captain! I would like to hear that story properly.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "voice: Maria formal, not 'shall we'"
+  },
+  {
+   "id": "SK0503.BIN:241",
+   "text": "Tell me about it. Way different from somebody who wheezed up the mountain.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0503.BIN:260",
+   "text": "Yeah. It looks like it'll go out, but it holds on. That's endearing.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker: そうだね is Ogami, not Sakura"
+  },
+  {
+   "id": "SK0503.BIN:270",
+   "text": "Tamaya!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: cheer speakers unmarked; Tamaya/Sakanaya alternation guessed from rows 278-279",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0503.BIN:271",
+   "text": "Sakanaya!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: cheer speakers unmarked; alternation guessed from rows 278-279",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0503.BIN:272",
+   "text": "Tamaya!",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: cheer speakers unmarked; alternation guessed from rows 278-279",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0503.BIN:273",
+   "text": "Sakanaya!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: cheer speakers unmarked; alternation guessed from rows 278-279",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0503.BIN:279",
+   "text": "Sakanaya!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "speaker: code 1 voice 0 is Ogami; Sakura says Tamaya just before"
+  },
+  {
+   "id": "SK0503.BIN:305",
+   "text": "Reni's chest... it looks kind of... like a girl's...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: dropped みたい"
+  },
+  {
+   "id": "SK0503.BIN:317",
+   "text": "S-sorry! I'll get out right away! Please, take your time!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: ごゆっくり"
+  }
+ ]
+}

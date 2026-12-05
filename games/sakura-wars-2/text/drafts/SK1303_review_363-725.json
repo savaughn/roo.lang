@@ -1,0 +1,663 @@
+{
+ "file": "SAKURA1/SK1303.BIN",
+ "rows": [
+  {
+   "id": "SK1303.BIN:365",
+   "text": "Now, who could this person be?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:369",
+   "text": "Do you recall the room the Flower Division had on the summer Atami trip?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "wording: summer trip dropped; speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:373",
+   "text": "Which of these is Sumire's Koubu Kai special attack?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:374",
+   "text": "Kanzaki Fuujin-ryuu: Renjaku no Mai",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: romanization consistency (long u)"
+  },
+  {
+   "id": "SK1303.BIN:375",
+   "text": "Kanzaki Fuujin-ryuu: Hiryuu no Mai",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: romanization consistency"
+  },
+  {
+   "id": "SK1303.BIN:376",
+   "text": "Kanzaki Fuujin-ryuu: Houou no Mai",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: romanization consistency"
+  },
+  {
+   "id": "SK1303.BIN:377",
+   "text": "Do you remember the name of Kasha's Masou Kihei?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:381",
+   "text": "What is the name of the special attack of Suiko's Masou Kihei, the Houkei?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:382",
+   "text": "Gogyou Soukoku: Setsuka Hamon Juuki",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: attack name readings (setsuka, juuki) are guesses",
+   "reason": "term: long vowels"
+  },
+  {
+   "id": "SK1303.BIN:383",
+   "text": "Gogyou Soukoku: Sekka Hamon Juuki",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: attack name readings (sekka, juuki) are guesses",
+   "reason": "term: long vowels"
+  },
+  {
+   "id": "SK1303.BIN:384",
+   "text": "Gogyou Soukoku: Snegurochka",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: long vowels"
+  },
+  {
+   "id": "SK1303.BIN:385",
+   "text": "What is the name of Sakura's special attack in the Tenbu?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:389",
+   "text": "Which of these is Orihime's correct special attack?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:393",
+   "text": "Episode 1, Ginza battle: which of these did the Wakiji destroy?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:397",
+   "text": "Episode 1, Ginza: how many people strike the \"Victory pose!\"?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:401",
+   "text": "What characters are written on the shoulder of Kongou's Dainichi-ken?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:402",
+   "text": "Kin (gold)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: option is a kanji, say which"
+  },
+  {
+   "id": "SK1303.BIN:403",
+   "text": "Gou (strong)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: option is a kanji, say which"
+  },
+  {
+   "id": "SK1303.BIN:404",
+   "text": "Hyaku (hundred)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: option is a kanji, say which"
+  },
+  {
+   "id": "SK1303.BIN:405",
+   "text": "How many arms does Tsuchigumo's Masou Kihei, the Hachiyou, have?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:409",
+   "text": "Which of these attacks from long range?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "wording; speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:413",
+   "text": "Where was the Kokki-kai's base?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:417",
+   "text": "What was Reni wearing while under Suiko's control?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:421",
+   "text": "Which of these is NOT one of Kiou's special attacks?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:425",
+   "text": "This annoying Wakiji can heal. What is its name?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:429",
+   "text": "Which of the Five Elements can create clones?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:433",
+   "text": "\"Shchelkunchik!\" Whose special attack is this?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "term: Russian word (Nutcracker), standard spelling; speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:437",
+   "text": "\"Washihai Godan!\" Whose special attack is this?",
+   "speaker": "Quiz Host",
+   "note": "UNCERTAIN: OCR flagged one glyph in this row; name read as Washihai Godan",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:441",
+   "text": "Which of these battles took place at night?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:445",
+   "text": "What is the weapon of Sumire's spirit armor?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:449",
+   "text": "Which of the Five Elements did NOT appear in the summer Atami battle?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:453",
+   "text": "Episode 4, Fukagawa battle: who shot down Kasha's detonator?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:457",
+   "text": "Which of these commands can be used by anyone besides Ogami-san?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:461",
+   "text": "Do you know the full name of the Teibou?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:465",
+   "text": "How many times can Ogami-san Protect a Flower Division member in one battle?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:469",
+   "text": "Which ability does the Wind command boost?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:473",
+   "text": "Which of these can attack from the farthest range?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:477",
+   "text": "Who is the first enemy you fight inside the Musashi?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:481",
+   "text": "What effect does Iris's special attack have?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:485",
+   "text": "What happens when an enemy stands on a Steam Stand?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:489",
+   "text": "What is the name of the giant Masou Kihei Kyogoku rides?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:490",
+   "text": "Shinnou (New Emperor)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: 新皇 is Shinnou in SK1203"
+  },
+  {
+   "id": "SK1303.BIN:491",
+   "text": "Shinnou (True Emperor)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: Shinnou, kanji differ"
+  },
+  {
+   "id": "SK1303.BIN:492",
+   "text": "Shinnou (New King)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term: Shinnou, kanji differ"
+  },
+  {
+   "id": "SK1303.BIN:493",
+   "text": "Which of these animals does not appear in a special attack?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:497",
+   "text": "What is the battle cry for Sumire and Kanna's combined attack?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:499",
+   "text": "\"Count on you.\" \"Yeah, yeah.\"",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: よろしく is not 'nice to meet you'"
+  },
+  {
+   "id": "SK1303.BIN:500",
+   "text": "\"Over to you.\" \"Leave it to me.\"",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning/wording"
+  },
+  {
+   "id": "SK1303.BIN:501",
+   "text": "What are the basic Attack, Defense, and Movement stats of the Tenbu?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:505",
+   "text": "During battle, what color do Five Element machines show on the comm screen?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:509",
+   "text": "What color was Yamazaki Shinnosuke's Yami Kamui?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:513",
+   "text": "Episode 2, Uguisudani: who gives the victory conditions on the comm?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:517",
+   "text": "Episode 2, Shibuya battle: what repair supply appears when you destroy materials?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:521",
+   "text": "Which car did Navy Minister Yamaguchi Kazutoyo ride when escaping the restaurant?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:525",
+   "text": "What is the name of Kasha's exclusive Wakiji unit?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:529",
+   "text": "If Ogami-san gets hurt saving the dog, what happens in battle?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:533",
+   "text": "What does Kongou say when he protects Suiko?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:537",
+   "text": "When Sakura's Majinki resonated with Kiou's, what color did it glow?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:541",
+   "text": "How many times does Kiou's Yami Kamui appear before the Flower Division?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:545",
+   "text": "This tough Kouma attacks from range. What is its name?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:549",
+   "text": "What does Orihime's Koubu Kai special attack \"Quattro Studioni\" mean in Japanese?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:553",
+   "text": "How many times do Kouma swoop down onto the Mikasa's deck?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "wording: plural Kouma; speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:557",
+   "text": "Which of these weapons was NOT developed by Mokujiki?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:561",
+   "text": "What does Maria's Koubu Kai special attack \"Pikavaya Dama\" mean in Japanese?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:565",
+   "text": "Which of Ogami-san's special attacks is the most powerful?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:566",
+   "text": "Rouko Mekkyaku: Tenrou Tenka",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: reading of the attack name is a guess",
+   "reason": "term: 狼虎 is Rouko, long vowels"
+  },
+  {
+   "id": "SK1303.BIN:567",
+   "text": "Rouko Mekkyaku: Tenchi Isshi",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: reading of the attack name is a guess",
+   "reason": "term: 狼虎 is Rouko"
+  },
+  {
+   "id": "SK1303.BIN:568",
+   "text": "Rouko Mekkyaku: Sanjin Seiko",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: reading of the attack name is a guess",
+   "reason": "term: 狼虎 is Rouko"
+  },
+  {
+   "id": "SK1303.BIN:569",
+   "text": "What is the magic chant for Ogami-san and Iris's combined attack, Iris Adult?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:573",
+   "text": "Episode 3, Kanzaki residence battle: where did Tsuchigumo stand?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:577",
+   "text": "Which of the Five Elements died first?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:581",
+   "text": "What does Orihime say when she retreats?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:585",
+   "text": "Episode 3, Kanzaki residence battle: what was NOT on the grounds?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:589",
+   "text": "What does Ogami-san say when he protects Sumire?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:593",
+   "text": "Which of these battles was fought in the snow?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:597",
+   "text": "What is the battle cry for Iris's special attack, Iris Petit Jean-Paul?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:601",
+   "text": "Which of these is the Mountain captain command?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:605",
+   "text": "Episode 2, Uguisudani: what flower was blooming beautifully there?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:609",
+   "text": "Which of these can't be destroyed?",
+   "speaker": "Quiz Host",
+   "note": "",
+   "reason": "speaker: quiz question is spoken by the host"
+  },
+  {
+   "id": "SK1303.BIN:637",
+   "text": "Heh... Even you can't breeze through this one, Ogami.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning/voice: 一筋縄ではいかない; Yoneda too soft"
+  },
+  {
+   "id": "SK1303.BIN:655",
+   "text": "So breakfast is ready now.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:659",
+   "text": "Good morning. Did you sleep well last night?",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:676",
+   "text": "Fufu, look at Ogami-san, sleeping so soundly...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: no 'again' in the source"
+  },
+  {
+   "id": "SK1303.BIN:678",
+   "text": "Darling... it's morning... As if I could say that...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: なんて... is self-teasing, not 'just kidding'"
+  },
+  {
+   "id": "SK1303.BIN:682",
+   "text": "Well then, itadakimasu.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: stray ellipsis"
+  },
+  {
+   "id": "SK1303.BIN:684",
+   "text": "Sakura made almost all of this morning's meal by herself.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:691",
+   "text": "Sakura, you've gotten better at seasoning too.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:693",
+   "text": "But I think this miso soup should be a little lighter.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:698",
+   "text": "Sakura, I think you should make the miso soup a little lighter.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:699",
+   "text": "Later, I'll teach you the knack.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:700",
+   "text": "Your father was quite particular about miso soup, too...",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:705",
+   "text": "Sakura, I think you should make the miso soup a little lighter.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:706",
+   "text": "Later, I'll teach you the knack.",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  },
+  {
+   "id": "SK1303.BIN:707",
+   "text": "Your father was quite particular about miso soup, too...",
+   "speaker": "Wakana",
+   "note": "",
+   "reason": "speaker: portrait 30 is Sakura's mother Wakana (Sakura says Mother), not Kaede"
+  }
+ ]
+}

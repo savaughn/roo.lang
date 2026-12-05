@@ -1,0 +1,313 @@
+{
+ "file": "SAKURA1/SK0202.BIN",
+ "rows": [
+  {
+   "id": "SK0202.BIN:963",
+   "text": "Papa and Mama gave it to Iris. They said to look at it when she's lonely.",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "term/wording: Iris refers to herself as Iris"
+  },
+  {
+   "id": "SK0202.BIN:965",
+   "text": "In this room, Papa and Mama are always with Iris!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "voice: Iris says Iris"
+  },
+  {
+   "id": "SK0202.BIN:989",
+   "text": "Big Brother, Kohran is at the Hanayashiki branch, so she's not here.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: \u82b1\u3084\u3057\u304d supports Hanayashiki (place name); kept as proper noun",
+   "reason": "term: place name, not Flower Mansion"
+  },
+  {
+   "id": "SK0202.BIN:996",
+   "text": "Oh, Big Brother! Let me see your watch!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "consistency with 1220"
+  },
+  {
+   "id": "SK0202.BIN:997",
+   "text": "...Five minutes till twelve. The welcome party's about to start.",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording/consistency with 1221"
+  },
+  {
+   "id": "SK0202.BIN:998",
+   "text": "Huh? Is it that late already? Right, let's head back to the dressing room.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency with 1222"
+  },
+  {
+   "id": "SK0202.BIN:1000",
+   "text": "Oh, Ogami. Good timing. I've got something to ask you...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice: Yoneda gruff"
+  },
+  {
+   "id": "SK0202.BIN:1007",
+   "text": "See what I mean...? To them, we're a thorn in their side.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording/voice"
+  },
+  {
+   "id": "SK0202.BIN:1025",
+   "text": "I'd gather intel. Know the enemy and yourself, fear no battle.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: proverb"
+  },
+  {
+   "id": "SK0202.BIN:1026",
+   "text": "Hoh, big talk. So where and how do you plan to gather it?",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice: Yoneda"
+  },
+  {
+   "id": "SK0202.BIN:1059",
+   "text": "Iris hates the smell of this disinfectant!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "voice: Iris says Iris"
+  },
+  {
+   "id": "SK0202.BIN:1151",
+   "text": "Ogami-san, I already checked there.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura from context of the search; uses \u308f\u305f\u3057, not her usual \u3042\u305f\u3057, so could be another staff girl",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0202.BIN:1198",
+   "text": "It's Eisenkleid.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: options must differ"
+  },
+  {
+   "id": "SK0202.BIN:1199",
+   "text": "It's Eisenkleed.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: options must differ (wrong-answer variant of Eisenkleid)"
+  },
+  {
+   "id": "SK0202.BIN:1200",
+   "text": "It's Eisencloud.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: parallel wrong answer"
+  },
+  {
+   "id": "SK0202.BIN:1201",
+   "text": "It's Eisenkleid.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term/choice: correct answer"
+  },
+  {
+   "id": "SK0202.BIN:1204",
+   "text": "It's Eisenkleed.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: matches option text"
+  },
+  {
+   "id": "SK0202.BIN:1205",
+   "text": "So close! It's not \"Eisenkleed,\"\nit's \"Eisenkleid.\"",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "term/consistency"
+  },
+  {
+   "id": "SK0202.BIN:1207",
+   "text": "It's Eisencloud.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: matches option text"
+  },
+  {
+   "id": "SK0202.BIN:1208",
+   "text": "So close! It's not \"Eisencloud,\"\nit's \"Eisenkleid.\"",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "term/consistency"
+  },
+  {
+   "id": "SK0202.BIN:1212",
+   "text": "Orihime's spirit armor is \"Eisenkleid.\"",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "term: \u970a\u5b50\u7532\u5191 (\u308a\u3087\u30fc\u3057\u304b\u3063\u3061\u3085\u3046 in kana) is spirit armor, not Koubu"
+  },
+  {
+   "id": "SK0202.BIN:1214",
+   "text": "Eisenkleid means \"Iron Dress,\" apparently.",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0202.BIN:1216",
+   "text": "Iron Dress, huh... Interesting name.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0202.BIN:1220",
+   "text": "Oh, Big Brother! Let me see your watch!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "consistency with 996"
+  },
+  {
+   "id": "SK0202.BIN:1221",
+   "text": "...Five minutes till twelve. The welcome party's about to start.",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "consistency with 997"
+  },
+  {
+   "id": "SK0202.BIN:1222",
+   "text": "Huh? Is it that late already? Right, let's head back to the dressing room.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency with 998"
+  },
+  {
+   "id": "SK0202.BIN:1223",
+   "text": "Wow... It's amazing!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris (exclamation, Ogami comments on the room next row); could be Ogami",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0202.BIN:1225",
+   "text": "Hey, there you are.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice: Yoneda"
+  },
+  {
+   "id": "SK0202.BIN:1226",
+   "text": "I got here first. Sorry to barge in~",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "meaning: singular, voice"
+  },
+  {
+   "id": "SK0202.BIN:1263",
+   "text": "Excuse me! Wow... what amazing decorations!",
+   "speaker": "Tsubaki",
+   "note": "",
+   "reason": "wording: Tsubaki arrives alone"
+  },
+  {
+   "id": "SK0202.BIN:1268",
+   "text": "...All right. I'll go get them later myself.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: Kasumi and Yuri, plural"
+  },
+  {
+   "id": "SK0202.BIN:1275",
+   "text": "...All right. I'll go get them later myself.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: everyone, plural"
+  },
+  {
+   "id": "SK0202.BIN:1284",
+   "text": "I'll wait here~. I'll leave the welcoming to the rest of you~",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0202.BIN:1288",
+   "text": "Come with Iris and welcome her from the terrace!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0202.BIN:1292",
+   "text": "...All right, let's go. Today I'll go along with whatever Iris wants.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0202.BIN:1318",
+   "text": "Divine sword Shirahatori. Entrusted by Kaede. A secret sword of the Fujieda family.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording: source order"
+  },
+  {
+   "id": "SK0202.BIN:1358",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "consistency with 1356-1357"
+  },
+  {
+   "id": "SK0202.BIN:1360",
+   "text": "Welcome to Pompadour Chikamatsu's fortunes... This is your fate.",
+   "speaker": "Chikamatsu",
+   "note": "UNCERTAIN: speaker is the fortune teller \u30dd\u30f3\u30d1\u30c9\u30a5\u30fc\u30eb\u30fb\u8fd1\u677e; romanization of Pompadour Chikamatsu unconfirmed",
+   "reason": "speaker/wording"
+  },
+  {
+   "id": "SK0202.BIN:1362",
+   "text": "Lucky color is purple. Luck is turning toward you, the savvy shopper.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0202.BIN:1402",
+   "text": "If you have a crush, go for it! The trick: after pushing, pull back a little.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: dropped trick/emphasis"
+  },
+  {
+   "id": "SK0202.BIN:1409",
+   "text": "Doubts and misunderstandings clear; luck slowly turns. Stay careful for now.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: dropped last clause"
+  },
+  {
+   "id": "SK0202.BIN:1414",
+   "text": "Don't rush. Take a settled, unbothered attitude and ride the flow of time.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0202.BIN:1422",
+   "text": "You devote yourself to others. Your feelings reach them; just await a reply.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: dropped clause"
+  },
+  {
+   "id": "SK0202.BIN:1424",
+   "text": "Luck is trending down... Humility and calm judgment will carry you through.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: dropped humility"
+  }
+ ]
+}

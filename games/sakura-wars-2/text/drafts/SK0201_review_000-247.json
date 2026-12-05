@@ -1,0 +1,89 @@
+{
+ "file": "SAKURA1/SK0201.BIN",
+ "rows": [
+  {
+   "id": "SK0201.BIN:5",
+   "text": "Got something to talk about. Come down to the underground command room, will ya?",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0201.BIN:25",
+   "text": "But Yamazaki said this capital is a cursed city...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0201.BIN:35",
+   "text": "Then I might've told you before, but let me tell you about Yamazaki.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice"
+  },
+  {
+   "id": "SK0201.BIN:45",
+   "text": "A photo from back then. Fujieda Ayame, once of the Assault Force, is in it too.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning: former member"
+  },
+  {
+   "id": "SK0201.BIN:55",
+   "text": "Who'd have thought we'd meet again like that, only to part ways...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0201.BIN:81",
+   "text": "But, Ogami... so the usual me is just a guy who drinks and laughs, huh?",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0201.BIN:123",
+   "text": "Yes! That's what the Flower Division is all about, right?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: menu choice; speaker Ogami.",
+   "reason": "speaker: reaction line, Sakura not Ogami"
+  },
+  {
+   "id": "SK0201.BIN:133",
+   "text": "You've gotten awfully full of yourself lately, Ogami-san!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "meaning: 調子いい is cocky, not cheerful"
+  },
+  {
+   "id": "SK0201.BIN:141",
+   "text": "Let's do it, Big Brother! A new friend is coming, so we have to throw a party!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0201.BIN:151",
+   "text": "For the venue, this dressing room is fine, same as last time...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0201.BIN:208",
+   "text": "Shintou Mekkyaku. A secret sword entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "note stale: Mekkyaku is the listed term"
+  },
+  {
+   "id": "SK0201.BIN:246",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "consistency with 244-245"
+  }
+ ]
+}

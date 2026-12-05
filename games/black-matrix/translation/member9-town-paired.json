@@ -1,0 +1,266 @@
+[
+  {
+    "member": 9,
+    "offset": 1238,
+    "source_sha256": "ffb14b29f71a9b35d733740d11629760ca561d99391a657073cdc78bde4226de",
+    "native_line_cells": [
+      7,
+      14,
+      11,
+      10
+    ],
+    "japanese": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "uncertainty": "The scene identifies a female NPC. She says she will be beaten if late.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 98,
+    "event_id": 3,
+    "text_layout": "proportional",
+    "speaker": "White-wing gal",
+    "english": "Sorry, I'm in a hurry My master will beat me badly if I'm late!",
+    "notes": "FIT: converted from paired english_lines to proportional english (wording unchanged)."
+  },
+  {
+    "member": 9,
+    "offset": 1372,
+    "source_sha256": "ca6e76ba898db35423070744c3db6ff3cc014abec203cd4fc4267e283865ad63",
+    "native_line_cells": [
+      7,
+      4,
+      12,
+      17
+    ],
+    "japanese": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 98,
+    "event_id": 4,
+    "text_layout": "proportional",
+    "speaker": "Black-wing man",
+    "english": "What?! You're just a slave... Don't talk to me while standing!",
+    "notes": "FIT: converted from paired english_lines to proportional english (wording unchanged)."
+  },
+  {
+    "member": 9,
+    "offset": 1464,
+    "source_sha256": "7fd18127ce61bea9e2564882d623b7c1aae752fb34083ba107a3332d4b0390e8",
+    "native_line_cells": [
+      14,
+      16
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Why're you wanderin' alone?",
+      "Ain't a stray slave, are ya?!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 99,
+    "event_id": 4
+  },
+  {
+    "member": 9,
+    "offset": 1570,
+    "source_sha256": "b37f9dbc48b724d0b14189c671f67a60eccafad3689d1643f444bc619ccdf8b9",
+    "native_line_cells": [
+      7,
+      5
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "uncertainty": "Native ellipsis tokens retained byte for byte.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 98,
+    "event_id": 5,
+    "text_layout": "proportional",
+    "english_lines": [
+      "Black-wing gal",
+      "..."
+    ],
+    "notes": "FIT: converted from paired english_lines to proportional english (wording unchanged). FIT: 7-cell label, hyphen dropped."
+  },
+  {
+    "member": 9,
+    "offset": 1602,
+    "source_sha256": "5d3c740e77b6f1ec458d978c453b6d9c1edacf5ebb26db6909d2079cf68e1640",
+    "native_line_cells": [
+      14,
+      4,
+      16,
+      12
+    ],
+    "japanese": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "How dare you speak to me!",
+      "I am",
+      "far too high-born to be addressed",
+      "by the likes of you!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 99,
+    "event_id": 5
+  },
+  {
+    "member": 9,
+    "offset": 1744,
+    "source_sha256": "e4a41091b2a395d9ad7e522fc16f53d906f0fe46a194a93d0511c80b3f135b25",
+    "native_line_cells": [
+      6,
+      7
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Shopkeeper",
+      null
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "uncertainty": "Native ellipsis tokens retained byte for byte.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 98,
+    "event_id": 6
+  },
+  {
+    "member": 9,
+    "offset": 1778,
+    "source_sha256": "e67cc7fe1094cbfbd028a11acd6e71b1a1daaeac6b5defa98ae5fdbb4c2bf597",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      null
+    ],
+    "pair_glyphs": true,
+    "uncertainty": "Native ellipsis tokens retained byte for byte.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 99,
+    "event_id": 6,
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay."
+  },
+  {
+    "member": 9,
+    "offset": 1792,
+    "source_sha256": "c66f467b9581301e45df84df8534e936c5bae0c8a416e88eac737dc25cb8ea08",
+    "native_line_cells": [
+      8
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Shut up!!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 100,
+    "event_id": 6
+  },
+  {
+    "member": 9,
+    "offset": 1814,
+    "source_sha256": "d38072e60281cabc9dc65e212767aec103bb54c343c569ba9b075371ae6092a1",
+    "native_line_cells": [
+      14,
+      11,
+      8
+    ],
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "I may be down on my luck...",
+      "but I ain't servin'",
+      "the likes of you!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "stock_replay_verified",
+    "evidence": "Exact source record and route copies from the stock Japanese town replay.",
+    "uncertainty": "The first line renders 腐っても as a refusal to lower his standards.",
+    "also_members": [
+      26,
+      43,
+      60,
+      77
+    ],
+    "trace_call": 101,
+    "event_id": 6
+  }
+]

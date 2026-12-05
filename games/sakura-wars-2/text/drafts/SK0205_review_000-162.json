@@ -1,0 +1,75 @@
+{
+  "file": "SAKURA1/SK0205.BIN",
+  "rows": [
+    {
+      "id": "SK0205.BIN:41",
+      "text": "That's great, Iris. Not just a letter, they even sent you sweets.",
+      "speaker": "Ogami",
+      "note": "",
+      "reason": "speaker (Ogami reply to the choice, not Kaede) / wording"
+    },
+    {
+      "id": "SK0205.BIN:72",
+      "text": "And I don't want you telling me about my mood, Ensign~!",
+      "speaker": "Orihime",
+      "note": "",
+      "reason": "voice (drawn-out Orihime ending)"
+    },
+    {
+      "id": "SK0205.BIN:78",
+      "text": "I just thought it was odd to get so thrilled over a letter from your father.",
+      "speaker": "Orihime",
+      "note": "",
+      "reason": "meaning (cold 'father', not 'Daddy'; addressed to Iris)"
+    },
+    {
+      "id": "SK0205.BIN:91",
+      "text": "I hate you, Orihime! I really, really hate you!",
+      "speaker": "Iris",
+      "note": "",
+      "reason": "wording (addressed to Orihime)"
+    },
+    {
+      "id": "SK0205.BIN:97",
+      "text": "What in the world was that just now~?",
+      "speaker": "Orihime",
+      "note": "",
+      "reason": "voice"
+    },
+    {
+      "id": "SK0205.BIN:108",
+      "text": "Orihime, what's wrong? You've been off ever since you heard Iris's story!",
+      "speaker": "Ogami",
+      "note": "",
+      "reason": "meaning (heard Iris's story, not 'we talked')"
+    },
+    {
+      "id": "SK0205.BIN:114",
+      "text": "Ogami-san, please go find Iris. She must be somewhere in the theater...",
+      "speaker": "Sakura",
+      "note": "",
+      "reason": "meaning (find, not look after)"
+    },
+    {
+      "id": "SK0205.BIN:159",
+      "text": "A scarf from Sakura. She knitted it in Ogami's favorite red.",
+      "speaker": "unknown",
+      "note": "",
+      "reason": "wording (consistent with 160/161)"
+    },
+    {
+      "id": "SK0205.BIN:160",
+      "text": "A scarf from Sakura. She knitted it in Ogami's favorite blue.",
+      "speaker": "unknown",
+      "note": "",
+      "reason": "wording (consistent with 159/161)"
+    },
+    {
+      "id": "SK0205.BIN:161",
+      "text": "A scarf from Sakura. She knitted it in Ogami's favorite yellow.",
+      "speaker": "unknown",
+      "note": "",
+      "reason": "wording (consistent)"
+    }
+  ]
+}

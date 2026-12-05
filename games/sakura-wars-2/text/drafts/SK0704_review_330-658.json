@@ -1,0 +1,117 @@
+{
+ "file": "SAKURA1/SK0704.BIN",
+ "rows": [
+  {
+   "id": "SK0704.BIN:341",
+   "text": "Go outside.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: parallel imperative"
+  },
+  {
+   "id": "SK0704.BIN:342",
+   "text": "No, no... my body's moving into the bath on its own...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning/tense: still happening"
+  },
+  {
+   "id": "SK0704.BIN:396",
+   "text": "Won't you bathe too, Ensign? Didn't the stage lights make you sweat?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording: second sentence is a question"
+  },
+  {
+   "id": "SK0704.BIN:399",
+   "text": "Farewell, Ensign. Do keep up the good work on your rounds.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "meaning: \u3054\u304d\u3052\u3093\u3088\u3046 is a parting, not 'good evening'"
+  },
+  {
+   "id": "SK0704.BIN:404",
+   "text": "Just what you'd expect of the Imperial Theater's pool.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0704.BIN:435",
+   "text": "Oh, Ogami-san! Thanks to YOU for always doing the rounds.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning: \u3054\u82e6\u52b4\u3055\u3093 returned to him"
+  },
+  {
+   "id": "SK0704.BIN:437",
+   "text": "I've got manju ready today. Want some?",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "consistency: manju (matches row 465)"
+  },
+  {
+   "id": "SK0704.BIN:438",
+   "text": "Manju... Well, since you're offering, I'll have some.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency: manju"
+  },
+  {
+   "id": "SK0704.BIN:439",
+   "text": "...Mm, delicious! This manju is really good, Kohran.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "consistency: manju"
+  },
+  {
+   "id": "SK0704.BIN:447",
+   "text": "Heh... with a name like Koubu, it's 'Rejoi-Koubu'! Get it? Ahahaha!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: pun \u3088\u308d\u3053\u3046\u3076 (yorokobu + Koubu) rebuilt as 'Rejoi-Koubu'; other puns possible",
+   "reason": "wording: pun reads better in English"
+  },
+  {
+   "id": "SK0704.BIN:483",
+   "text": "(I can't back down here!)",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0704.BIN:495",
+   "text": "True, it doesn't. But...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: short and parallel with the previous option"
+  },
+  {
+   "id": "SK0704.BIN:528",
+   "text": "...Yes. I'll be right here until you open the door, Orihime.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: he is speaking to her"
+  },
+  {
+   "id": "SK0704.BIN:580",
+   "text": "Sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: speaker Tsubaki vs photo-stall clerk (row 582 is the same line spoken by Clerk); portrait code not a known id",
+   "reason": "wording: awkward forced break"
+  },
+  {
+   "id": "SK0704.BIN:617",
+   "text": "Koutou Mukei. Secret sword of\nYamazaki Shinnosuke, entrusted\nby Kazuma.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: \u79d8\u5200 dropped; \u4e00\u99ac = Kazuma confirmed"
+  },
+  {
+   "id": "SK0704.BIN:656",
+   "text": "Scarf from Sakura.\nKnitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "consistency with rows 654-655"
+  }
+ ]
+}

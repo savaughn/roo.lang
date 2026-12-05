@@ -1,0 +1,56 @@
+{
+ "scope": "Emulator only (build/black-matrix/checkpoint-runner/ssrun, stock backend, --cart extram4). Asset-swap harness on copy-on-write clones (cp -c) of build/black-matrix/sd-full-v14/stock-test/Track01.iso; the stock-test image, games/ and tools/ were not modified. v12 checkpoints restored on v14 scratch images with the v14 stock-probe paired.bin (0x2400000) and font-literal.bin (0x604f4bc) loaded 0.5 s after restore, as in emu/fontfix. No hardware testing.",
+ "harness": {
+  "dir": "build/black-matrix/sd-full-v14/swap",
+  "tools": {
+   "mk.py": "clone stock-test into swap/img/NAME and patch one ISO9660 file in the clone (whole CMP member copy, raw bytes, or whole file)",
+   "r.sh": "runner taking CUE= instead of IMG=",
+   "card.sh": "test 1",
+   "sprite_swap.py": "test 2 (pixel copy, optional part-table entry swap)",
+   "popup.py / popup.sh": "test 3",
+   "spell.py / spell.sh": "test 4",
+   "iso.py": "ISO root dir + CMP member table reader"
+  },
+  "residency": "cp3620 runs reload GRAPHIC cards and CHAR member 0 from disc (VDP1 VRAM dump at 3700 = patched CHAR bytes; data base VRAM 0x25c21540). cp4230/cp4190 are mid-battle: CHAR member 0 is resident in VDP1 VRAM (verified identical to disc) and PARAMETA members are resident in low work RAM (member 1 at 0x0022b800, 6 at 0x0023b800, 5 at 0x0020c000, 0 at 0x0023c800), so tests 3/4 also --load the same patched bytes into the resident copy at restore+0.5 s.",
+  "runs": "56 ssrun runs (~11 s wall each, 6 in parallel): 40 cards, 3 standby, 2 RAM/VRAM dumps, 7 popups, 4 spells. Over the ~45 cap by 11 (2 extra standby runs + 2 dumps were needed to establish residency/trigger)."
+ },
+ "test1_battle_cards": {
+  "result": "reached: all 40 swapped cards (176-216 minus 208) plus 175 (emu/fontfix) shown fully revealed in English",
+  "method": "GRAPHIC.DAT member 175 bytes <- member N (all 44 sectors, table untouched); cp3620, presses 3622 c, 3626 start, 3632.5 up, 3633.3 c; shots 3654-3668 /2 s; full reveal at 3660 s (stable 3659-3661).",
+  "mosaic": "build/black-matrix/sd-full-v14/swap/out/cards-mosaic.png",
+  "mosaic_half": "build/black-matrix/sd-full-v14/swap/out/cards-mosaic-half.png",
+  "per_card": "build/black-matrix/sd-full-v14/swap/runs/cardN/shot_3660.0.png",
+  "japanese_or_garbled": "none. Notes: 207 title BLACK MATRIX in the original condensed lettering (kept by design); closing corner bracket sits low/right, detached from the text, on 176, 183, 187, 209, 211, 212, 213 (two-line titles); 210 brackets render as thin bars; 191 title is the smallest (two lines, readable at 1x)."
+ },
+ "test2_standby_banner": {
+  "result": "reached: 'Standby Mode' renders cleanly in English in the Placement Mode banner slot",
+  "method": "CHAR member 0: parts 87/88/89 pixels (104x16) copied into parts 90/91/92 (112x16), left-aligned, 8 px index-0 pad on the right; cp3620 + presses as test 1 + 3669 c, 3677 c; banner 3680-3690 s.",
+  "shots": [
+   "build/black-matrix/sd-full-v14/swap/out/standby-zoom.png",
+   "build/black-matrix/sd-full-v14/swap/out/standby-full-3684.png"
+  ],
+  "notes": "Banner sits ~4 px left of where a native 104-px draw would be (harness padding). Only one brightness state was captured in the 2 s shots. A first variant that also swapped the part-table entries (90-92 := 87-89) drew sheared noise (build/black-matrix/sd-full-v14/swap/out/standby-entryswap-artifact-zoom.png): the draw does not take size/address from the disc table entry, so that variant is a harness artifact, not a v14 defect."
+ },
+ "test3_popups": {
+  "result": "reached: MISS, STON, FREEZE, PARA, PSN, STATUS, SLEEP each shown in the GUARD popup slot",
+  "method": "part N ink (bbox, centred) into part 28's 24x8 box on disc and in resident VRAM 0x25c218c0; cp4230, DEX pokes and presses as forced-surfaces run gb; popup at 4257.0 s.",
+  "shots": "build/black-matrix/sd-full-v14/swap/out/popups-zoom.png",
+  "japanese_or_garbled": "none. STATUS ink is 25 px, so the harness's 24 px box clipped its right outline column (not a v14 issue; native box is 32 px). Parts 35/36 (UP / DOWN-style, not in sprite-text.json) not tested."
+ },
+ "test4_spell_descriptions": {
+  "result": "reached: 4 spell descriptions shown in the Short Sword description window",
+  "method": "v14 PARAMETA member 6 record (BE16 count + cells) rewritten as the member 1 item 0 description field (count + 50 cells, 0x0020 pad; file +38) on disc and in RAM 0x0022b826; cp4190, 4191 b, 4198 c; shot 4202 s.",
+  "slots": {
+   "4": "Petri-Toxin (50 cells)",
+   "10": "Zombie Burst (47)",
+   "12": "Oni Flare (50)",
+   "25": "Insult (50)"
+  },
+  "shots": [
+   "build/black-matrix/sd-full-v14/swap/out/spells-mosaic.png",
+   "build/black-matrix/sd-full-v14/swap/out/spells-desc-zoom.png"
+  ],
+  "window": "Item description field holds 50 cells; spell records are 128 bytes (up to 63 cells) but every translated spell except Zombify (51) fits 50. All three lines fit the item window, including the right-aligned 'Element:' line; no clipping.",
+  "japanese_or_garbled": "none in the descriptions. Header name '看守' is Japanese because the v12 checkpoint's resident unit names were not reloaded (same artifact as forced-surfaces goal 4)."
+ }
+}

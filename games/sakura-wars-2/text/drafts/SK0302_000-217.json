@@ -1,0 +1,1313 @@
+{
+ "file": "SAKURA1/SK0302.BIN",
+ "rows": [
+  {
+   "id": "SK0302.BIN:0",
+   "text": "No way... Director Yoneda, of all people, ending up like this...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:1",
+   "text": "If the Director is gone... what will become of the Imperial Assault Force?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:2",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:3",
+   "text": "No, I can't be this weak.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:4",
+   "text": "At a time like this, it's my job as Captain to cheer up the Flower Division.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:5",
+   "text": "They must be down too. Right, I'll go check on them.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:6",
+   "text": "No customers. The theater's closed until the summer show, so it can't be helped.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:7",
+   "text": "But maybe it's a good thing the theater is closed right now...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:8",
+   "text": "Nobody's here... it's so empty.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:9",
+   "text": "...It makes me feel lonely. I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:10",
+   "text": "...The Flower Division doesn't seem to be here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:11",
+   "text": "Can't be helped. Let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:12",
+   "text": "Welcome, Ogami-san! What can I get for you?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:13",
+   "text": "Buy a photo.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:14",
+   "text": "Talk to Tsubaki.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:15",
+   "text": "Leave.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:16",
+   "text": "Then, I'll take a photo, I suppose?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:17",
+   "text": "Sorry, Ogami-san. We can only sell the photos one at a time.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:18",
+   "text": "We have other customers to think of too, so please be patient.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:19",
+   "text": "You want a photo? Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:20",
+   "text": "That's Sakura's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:21",
+   "text": "Let's see... Sakura's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:22",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:23",
+   "text": "That's Sumire's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:24",
+   "text": "Let's see... Sumire's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:25",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:26",
+   "text": "That's Maria's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:27",
+   "text": "Let's see... Maria's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:28",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:29",
+   "text": "That's Kanna's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:30",
+   "text": "Let's see... Kanna's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:31",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:32",
+   "text": "That's Iris's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:33",
+   "text": "Let's see... Iris's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:34",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:35",
+   "text": "That's Kohran's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:36",
+   "text": "Let's see... Kohran's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:37",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:38",
+   "text": "That's Orihime's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:39",
+   "text": "Orihime's photos are really popular, so...",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: speaker inferred as Tsubaki from the shop setting (no portrait code)."
+  },
+  {
+   "id": "SK0302.BIN:40",
+   "text": "Please buy yours before they sell out!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:41",
+   "text": "Let's see... Orihime's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:42",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:43",
+   "text": "That's Reni's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:44",
+   "text": "Reni's photos just went on sale, so get yours early!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:45",
+   "text": "Let's see... Reni's photo, right?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:46",
+   "text": "That'll be fifty sen! Thank you as always!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:47",
+   "text": "Oh, you aren't buying a photo?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:48",
+   "text": "Tsubaki... you're doing well, aren't you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:49",
+   "text": "Yes. This is the theater's entrance, after all.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:50",
+   "text": "That's why I want to greet customers with smiles.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:51",
+   "text": "I see... You're strong, Tsubaki.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:52",
+   "text": "Hehe... thank you.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:53",
+   "text": "But... when there are no customers and I'm alone...",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:54",
+   "text": "...I still get really lonely.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:55",
+   "text": "The Manager will be fine. He'll surely come back healthy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:56",
+   "text": "Tsubaki. When he's back, please welcome the Manager for me.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:57",
+   "text": "...Yes! Leave it to me!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:58",
+   "text": "I'll be sure to greet him with a bright smile!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:59",
+   "text": "Leave Manager Yoneda's welcome to me!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:60",
+   "text": "Well, I'm going now. Good luck with your work.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:61",
+   "text": "Thank you as always! Please come again!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:62",
+   "text": "Tsubaki must be having a hard time too... she's trying so hard.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:63",
+   "text": "I'd better be strong too, so I don't lose heart.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:64",
+   "text": "Thank you! Next time, please buy a photo too!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:65",
+   "text": "...Tsubaki is working hard too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:66",
+   "text": "I guess nobody's eating a meal at a time like this.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:67",
+   "text": "The kitchen is empty too... I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:68",
+   "text": "...Nobody's come by since. Ah well, a wasted trip.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:69",
+   "text": "It's so damp... must be the rainy season.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:70",
+   "text": "Nobody's here, so... I guess I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:71",
+   "text": "No one here. The summer show is still a ways off, so no customers either.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:72",
+   "text": "...Guess I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:73",
+   "text": "Oh, Ogami-san. Do you need something?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:74",
+   "text": "Tell me some news.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:75",
+   "text": "I'll come back later.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:76",
+   "text": "...Sorry, Ogami-san. I'm out of gossip.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:77",
+   "text": "We've only been talking about gloomy things... Sorry about that.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:78",
+   "text": "The one who shot Manager Yoneda hasn't been caught yet, I hear.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:79",
+   "text": "The rumor says a foreign spy agency planned it... Is it true?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:80",
+   "text": "Hmm... I wonder.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:81",
+   "text": "The enemy from the other day called themselves the Kokki-kai, I hear.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:82",
+   "text": "...Yeah.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:83",
+   "text": "But what their goal is... we still don't know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:84",
+   "text": "How creepy... What's going on in this capital?",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:85",
+   "text": "Still... I wonder when Sumire will come back.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:86",
+   "text": "Yes, it's been two months since she went back to her family home. I'm worried.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:87",
+   "text": "Kanna, Kohran and Maria haven't come back yet either...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:88",
+   "text": "What's going to happen to the Flower Division now...?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:89",
+   "text": "Speaking of which... Saki isn't here?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:90",
+   "text": "Yes, Saki was going to do secretary-type work for Manager Yoneda.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:91",
+   "text": "So she isn't in this office.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:92",
+   "text": "But with what happened to Manager Yoneda... Saki must be worried too.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:93",
+   "text": "This month, the summer show \"King Lear\" is supposed to be held...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:94",
+   "text": "But can we even put on a show in this state?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:95",
+   "text": "I heard something, though...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:96",
+   "text": "When Manager Yoneda was found covered in blood in front of the War Ministry...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:97",
+   "text": "...He was apparently unconscious, as if he'd been trying to move forward...",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: opening words (まるで違って) unclear in the OCR; left out of the English."
+  },
+  {
+   "id": "SK0302.BIN:98",
+   "text": "...He must have been heading back to the theater until he passed out...",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:99",
+   "text": "...Manager Yoneda...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:100",
+   "text": "Of all times, this had to happen right after the Flower Division deployed...",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:101",
+   "text": "Normally, the Manager would be out on missions with the Flower Division too...",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:102",
+   "text": "Still... the culprit knew the Manager was going to the War Ministry...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:103",
+   "text": "Where did the culprit get that kind of information?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:104",
+   "text": "Manager Yoneda was shot from a building across from the War Ministry, I hear.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:105",
+   "text": "It was a long distance, yet the sniper hit him with a single shot...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:106",
+   "text": "The police think the sniper must be a highly trained expert.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:107",
+   "text": "They say no clues about the culprit were left at the scene, either...",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:108",
+   "text": "The investigation seems likely to be difficult.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:109",
+   "text": "Oh... Ogami-san, did you buy Maria's photo?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:110",
+   "text": "Maria's in America, isn't she? I wanted at least a photo of her.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:111",
+   "text": "Then, Ogami-san, should I give you Maria's communication number?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:112",
+   "text": "...Really?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:113",
+   "text": "I had Maria tell me it, for emergency calls.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:114",
+   "text": "I'm not sure whether I should tell Maria about what's happened...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:115",
+   "text": "Call 13900 and you can talk to Maria.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:116",
+   "text": "13900. Thanks, Yuri.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:117",
+   "text": "Oh... Ogami-san, did you buy Kanna's photo?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:118",
+   "text": "Yeah, she's away right now. I thought I'd at least keep her photo.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:119",
+   "text": "Yes. Without Kanna, the theater feels like its fire has gone out.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:120",
+   "text": "Oh, I know! Ogami-san, shall I tell you Kanna's communication number, too?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:121",
+   "text": "Eh...! Really?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:122",
+   "text": "Of course! ...Listen, Kanna's number is 14000.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:123",
+   "text": "Call 14000 on the Kinematron, and you can talk to Kanna.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:124",
+   "text": "Ogami-san, Kanna's training, so the Kinematron is the only way to reach her...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:125",
+   "text": "Hurry and let Kanna know, Ogami-san!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:126",
+   "text": "...Right, got it! Thanks, Yuri.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:127",
+   "text": "Oh... Ogami-san, did you buy Sumire's photo?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:128",
+   "text": "Yeah, Sumire went back to her family, right? At least I have her photo.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:129",
+   "text": "Then, Ogami-san, should I give you Sumire's communication number?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:130",
+   "text": "...Really?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:131",
+   "text": "I had Sumire tell me it, for emergency calls.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:132",
+   "text": "Sumire knows about this incident too, I'd think...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:133",
+   "text": "Ogami-san, why don't you try talking to her a little?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:134",
+   "text": "Call 13800 and you can talk with Sumire.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:135",
+   "text": "13800. Thanks, Yuri.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:136",
+   "text": "...Sorry. There hasn't been much good news this month...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:137",
+   "text": "But before long, some happy news is sure to come in!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:138",
+   "text": "Yes. And the Manager still hasn't paid for the liquor he bought on credit.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:139",
+   "text": "Ha ha, then he really does have to come back.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:140",
+   "text": "Well, I'm off. You two, good luck with your work.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:141",
+   "text": "Yes. Thank you for your hard work.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:142",
+   "text": "Come again!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:143",
+   "text": "Now... where should I go next?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:144",
+   "text": "Yuri, Kasumi, if anything else comes up about the Manager, let me know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:145",
+   "text": "Yes. Thank you for your hard work.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:146",
+   "text": "Come again!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:147",
+   "text": "Now... where should I go next?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:148",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:149",
+   "text": "Saki...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:150",
+   "text": "Oh... Ogami-san?",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:151",
+   "text": "What are you doing here...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:152",
+   "text": "Yes... I just found myself coming here, somehow.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:153",
+   "text": "If things were normal, I'd be here helping the Manager with his work today too...",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:154",
+   "text": "Even though I was with him, this happened... I'm sorry, Ogami-san.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:155",
+   "text": "While I was away from the Manager for a moment... I'm so frustrated.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:156",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:157",
+   "text": "Well, I'd better be going. See you, Ogami-san.",
+   "speaker": "Saki",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:158",
+   "text": "Saki...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:159",
+   "text": "Oh... Ogami-san...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:160",
+   "text": "Sakura... what's wrong?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:161",
+   "text": "...I was looking at a photo.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:162",
+   "text": "...A photo?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:163",
+   "text": "Yes... this photo on the desk.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:164",
+   "text": "It's from when Manager Yoneda was fighting alongside my father.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:165",
+   "text": "The one standing on the far right is my father.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:166",
+   "text": "My father lost his life in the Kouma War seven years ago...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:167",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:168",
+   "text": "Everyone except Manager Yoneda... they're all gone now.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:169",
+   "text": "Sakura...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:170",
+   "text": "If Manager Yoneda were gone too... I... I...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:171",
+   "text": "...Ogami-san! Manager Yoneda will be fine, right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:172",
+   "text": "He'll definitely come back to this room, right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:173",
+   "text": "Of course he'll come back.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:174",
+   "text": "...It might be difficult.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:175",
+   "text": "Of course he'll come back.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:176",
+   "text": "...It might be difficult.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:177",
+   "text": "Of course he'll come back.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:178",
+   "text": "...It might be difficult.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:179",
+   "text": "Gently place a hand on her shoulder.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0302.BIN:180",
+   "text": "Of course he'll come back. Manager Yoneda would never die.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:181",
+   "text": "...Right? He'll be working in this room again, in good spirits!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:182",
+   "text": "Well... I wonder about work. He'll probably just drink again.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:183",
+   "text": "Hehe, Ogami-san, you're silly!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:184",
+   "text": "Thank you. Talking with you, Ogami-san, has cheered me up a bit.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura from content (null portrait code)."
+  },
+  {
+   "id": "SK0302.BIN:185",
+   "text": "Well, I'll be going now... excuse me.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:186",
+   "text": "Good. I hope Sakura's spirits have lifted a bit.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:187",
+   "text": "All right, let's go check on the other members.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:188",
+   "text": "...It might be difficult. He may not regain consciousness.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:189",
+   "text": "No... no way! I... I don't believe that!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:190",
+   "text": "Manager Yoneda... will definitely come back!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:191",
+   "text": "S-Sakura!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:192",
+   "text": "What am I doing... At a time like this, I'm supposed to be cheering everyone up.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:193",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami (silence between his narration and Sakura's reply; no portrait code)."
+  },
+  {
+   "id": "SK0302.BIN:194",
+   "text": "Ogami-san...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:195",
+   "text": "...It's all right, Sakura. Manager Yoneda will definitely come back.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:196",
+   "text": "While Manager Yoneda is away, we'll hold down the fort together.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:197",
+   "text": "...Yes!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:198",
+   "text": "Thank you. Talking with you, Ogami-san, has cheered me up a bit.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura from content (null portrait code)."
+  },
+  {
+   "id": "SK0302.BIN:199",
+   "text": "Well, I'll be going now... excuse me.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:200",
+   "text": "Good. I hope Sakura's spirits have lifted a bit.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:201",
+   "text": "All right, let's go check on the other members.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:202",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:203",
+   "text": "It's easy to say something comforting, but... it's just empty comfort.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:204",
+   "text": "For now, let's think about protecting this theater well.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:205",
+   "text": "...Yes.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura from content (null portrait code)."
+  },
+  {
+   "id": "SK0302.BIN:206",
+   "text": "Well, I'll be going now... excuse me.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:207",
+   "text": "I should check on the other members too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:208",
+   "text": "Saki's already gone, it seems. I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:209",
+   "text": "Until Manager Yoneda returns, I need to protect this theater.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:210",
+   "text": "...Nobody's here. I thought Orihime would be here...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:211",
+   "text": "Can't be helped. I'll try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:212",
+   "text": "Sure enough, nobody's here. Let's try another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:213",
+   "text": "...Nobody's here. When there's no show, there's no reason to be in this room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:214",
+   "text": "At Reni's welcome party here, the Manager was still so lively...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:215",
+   "text": "This isn't the time to look back. I have to move forward.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:216",
+   "text": "Nobody's come by. Hmm...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0302.BIN:217",
+   "text": "...Hm? I hear something from the stage side?",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

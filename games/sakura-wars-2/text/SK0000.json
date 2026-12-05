@@ -1,0 +1,42 @@
+{
+ "format": "roo-translation-batch",
+ "version": 1,
+ "sourceId": "1d13bb6480e902cfbae25dfaada7e78fb9a831f9d3423545d335ce8375a26edd",
+ "file": "SAKURA1/SK0000.BIN",
+ "rows": [
+  {
+   "id": "SK0000.BIN:0",
+   "original": "",
+   "text": "This macro comes first. When it ends, the battle starts.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0000.BIN",
+   "record": 0,
+   "glyphs": "000b 000c 000d 000e 000f 0010 0011 0012 0013 0014 0015/0016 0017 0018 0019 001a 001b 001c 0014 0015",
+   "scriptHint": {
+    "voice": 0,
+    "op102": null
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0000.BIN:1",
+   "original": "",
+   "text": "Try bringing up the NBG.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0000.BIN",
+   "record": 1,
+   "glyphs": "001d 001e 001f 0020 0021 0022 0023 0024 0018 0015",
+   "scriptHint": {
+    "voice": 0,
+    "op102": null
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  }
+ ]
+}

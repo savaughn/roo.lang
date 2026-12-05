@@ -1,0 +1,35 @@
+{
+  "target": "T-20115G V1.001",
+  "pack_sha256": "c95c8878210ae387468cb9207ef1c24d7f4ab5d89f737a41e3535b33bf9e3829",
+  "added_executable_fad": 402,
+  "unchanged_v9_scenario_sectors": true,
+  "record": {
+    "address": "0x0607ab94",
+    "count": 8,
+    "english_labels": [
+      "SAVE",
+      "LOAD"
+    ]
+  },
+  "saroo": {
+    "evidence": "Original image plus the exact SD pack, no RAM injection.",
+    "seconds": 27.01,
+    "sdk_status": "DONE",
+    "paired_renderer_installed": true,
+    "executable_record_exact": true
+  },
+  "stock": {
+    "evidence": "Original and FMAP-materialized images. The localized replay injects the paired-font renderer at its stock diagnostic address.",
+    "seconds": 943,
+    "menu_input": "940:start:0.25",
+    "texture_address": "0x05c10360",
+    "exact_bytes_each_run": 768,
+    "menu_state_matches": true,
+    "menu_state": {
+      "menu": "0x00000002",
+      "submenu": "0x00000002",
+      "script_cursor": "0x2020423d",
+      "menu_text_cursor": "0x0607aba6"
+    }
+  }
+}

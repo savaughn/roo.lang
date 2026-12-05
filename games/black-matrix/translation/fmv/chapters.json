@@ -1,0 +1,582 @@
+{
+ "fonts": {
+  "title": [
+   "/System/Library/Fonts/Supplemental/Georgia Bold.ttf",
+   0
+  ],
+  "chapter": [
+   "/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf",
+   0
+  ]
+ },
+ "clips": {
+  "CHAP02": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 2"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Golgotha Prison"
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP03": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 3"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Temple of the Sun"
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP04": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 4"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "City of Greed"
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP05": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 5"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Canaan, City of Gluttony"
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP06": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 6"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      50,
+      150,
+      0,
+      288
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Beyond the Hills of",
+      "Narcissus Tazetta..."
+     ],
+     "box": [
+      230,
+      44
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP07": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 7"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Cities of Two Equalities"
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP08": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 8"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Noah, Land of Slaves"
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP09": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Chapter 9"
+     ],
+     "box": [
+      120,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Soul of Revival"
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  },
+  "CHAP10": {
+   "kind": "fit",
+   "ref_frame": 75,
+   "phases": [
+    {
+     "name": "ch",
+     "region": [
+      90,
+      192,
+      0,
+      288
+     ],
+     "frames": [
+      0,
+      72
+     ],
+     "hold": 45,
+     "hold_range": [
+      36,
+      55
+     ],
+     "lines": [
+      "Final Chapter"
+     ],
+     "box": [
+      150,
+      24
+     ],
+     "track": 1.5,
+     "font": "chapter",
+     "max_size": 22
+    },
+    {
+     "name": "ti",
+     "region": [
+      60,
+      135,
+      30,
+      260
+     ],
+     "frames": [
+      72,
+      158
+     ],
+     "hold": 105,
+     "hold_range": [
+      93,
+      127
+     ],
+     "lines": [
+      "Road to the End..."
+     ],
+     "box": [
+      170,
+      24
+     ],
+     "track": 0.0,
+     "font": "title",
+     "max_size": 22
+    }
+   ],
+   "note": "Titles follow games/black-matrix/translation/graphics/map-cards.json (MAP.DAT chapter-end cards) and glossary.json"
+  }
+ }
+}

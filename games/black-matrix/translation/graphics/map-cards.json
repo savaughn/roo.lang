@@ -1,0 +1,2928 @@
+{
+ "notes": "Specs only (text, font, size ladder, baseline anchors, erase rules, source hashes). Cards are re-rendered from the disc bytes at build time (graphics_replace.render_card). Titles follow the inventory readings; Narcissus Tazetta is the flower name (ナルシス・テーゼッタ, 水仙 in the chapter 6 narration). A later size/offset step is used when the cell budget requires it; \"abbreviated\" variants are the fallback when the full wording does not fit the cell capacity.",
+ "members": [
+  {
+   "member": 689,
+   "source_sha256": "ec0497656b42b7a8939992238b3336565563fe12b12322fbf4cc4d7404ecd331",
+   "japanese": "",
+   "english": "The Game Show version ends here. / This title will be powered up and released soon!! Please look forward to it!!",
+   "erase": [
+    {
+     "box": [
+      164,
+      36,
+      316,
+      100
+     ],
+     "classes": [
+      "red",
+      "purple",
+      "orange",
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      172,
+      110,
+      316,
+      124
+     ],
+     "classes": [
+      "red",
+      "purple",
+      "orange",
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      188,
+      125,
+      316,
+      147
+     ],
+     "classes": [
+      "red",
+      "purple",
+      "orange",
+      "grey"
+     ]
+    }
+   ],
+   "font": "Arial Rounded Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "The Game Show",
+       "x": 170,
+       "y": 57,
+       "size": [
+        14,
+        13,
+        12,
+        11
+       ],
+       "limit": 316,
+       "colour": [
+        204,
+        32,
+        72
+       ]
+      },
+      {
+       "text": "version ends here.",
+       "x": 182,
+       "y": 77,
+       "size": [
+        14,
+        13,
+        12,
+        11
+       ],
+       "limit": 316,
+       "colour": [
+        204,
+        32,
+        72
+       ]
+      },
+      {
+       "text": "This title will be powered up",
+       "x": 170,
+       "y": 122,
+       "size": [
+        10,
+        9,
+        8
+       ],
+       "limit": 316,
+       "colour": [
+        168,
+        20,
+        56
+       ]
+      },
+      {
+       "text": "and released soon!!",
+       "x": 178,
+       "y": 134,
+       "size": [
+        10,
+        9,
+        8
+       ],
+       "limit": 316,
+       "colour": [
+        168,
+        20,
+        56
+       ]
+      },
+      {
+       "text": "Please look forward to it!!",
+       "x": 174,
+       "y": 146,
+       "size": [
+        10,
+        9,
+        8
+       ],
+       "limit": 316,
+       "colour": [
+        168,
+        20,
+        56
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "member": 690,
+   "japanese": "",
+   "english": "Next Day",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Next Day",
+       "x": 160,
+       "y": 124,
+       "align": "c",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "bb79d8a6db95f9ac5179d2c515d48e79a048f025c961eee8d5ee0f7ec7661cea"
+  },
+  {
+   "member": 691,
+   "japanese": "",
+   "english": "Three Days Later",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Three Days Later",
+       "x": 160,
+       "y": 124,
+       "align": "c",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "09c0d56663137eaf67659eec4f9811607f9fef5656260ffd47f5f02c064bb308"
+  },
+  {
+   "member": 692,
+   "japanese": "",
+   "english": "Then, Three Days Later",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Then, Three Days Later",
+       "x": 160,
+       "y": 124,
+       "align": "c",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "33a29c6eb77482c9d2b875c18870aad4688c993af4a324462b51e4d11ffb94d2"
+  },
+  {
+   "member": 693,
+   "japanese": "",
+   "english": "One Week Later",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "One Week Later",
+       "x": 160,
+       "y": 124,
+       "align": "c",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "5568e4fc3825d1c5eac60e264f5a16ee27d7e3f94a0296d53df8f19c5619d1c5"
+  },
+  {
+   "member": 695,
+   "source_sha256": "84c21673f616bd2de20e108799b22309c9b7b30f2a462848632f86e6ef09af3a",
+   "japanese": "",
+   "english": "Wood Chopping Controls",
+   "erase": [
+    {
+     "box": [
+      70,
+      16,
+      248,
+      38
+     ],
+     "classes": [
+      "green"
+     ]
+    },
+    {
+     "box": [
+      196,
+      52,
+      282,
+      68
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      166,
+      93,
+      252,
+      108
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      120,
+      132,
+      206,
+      148
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      222,
+      133,
+      294,
+      148
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      60,
+      157,
+      286,
+      173
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      60,
+      173,
+      286,
+      188
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      60,
+      198,
+      286,
+      214
+     ],
+     "classes": [
+      "grey"
+     ]
+    }
+   ],
+   "font": "Arial.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Wood Chopping Controls",
+       "x": 160,
+       "y": 33,
+       "size": [
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12
+       ],
+       "align": "c",
+       "colour": null,
+       "limit": 300,
+       "font": "Arial Rounded Bold.ttf"
+      },
+      {
+       "text": "Raise axe",
+       "x": 197,
+       "y": 65,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Swing axe down",
+       "x": 168,
+       "y": 104,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Raise axe",
+       "x": 122,
+       "y": 144,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": ": Begin game",
+       "x": 222,
+       "y": 145,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Alternate A and C rapidly to raise",
+       "x": 62,
+       "y": 169,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "the axe-swing SPEED.",
+       "x": 62,
+       "y": 184,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Press B to bring the axe down.",
+       "x": 62,
+       "y": 210,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "member": 701,
+   "source_sha256": "433ef0876cebf3d3a5047c156e6fac2a3188165e9e5d25a5c84d26cec4ba6185",
+   "japanese": "",
+   "english": "Fishing Game Controls",
+   "erase": [
+    {
+     "box": [
+      68,
+      22,
+      252,
+      46
+     ],
+     "classes": [
+      "orange",
+      "yellow"
+     ]
+    },
+    {
+     "box": [
+      208,
+      56,
+      240,
+      84
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      172,
+      116,
+      202,
+      144
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      222,
+      126,
+      296,
+      142
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      82,
+      153,
+      290,
+      170
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      72,
+      171,
+      290,
+      186
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      50,
+      189,
+      294,
+      206
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      50,
+      206,
+      294,
+      222
+     ],
+     "classes": [
+      "grey"
+     ]
+    }
+   ],
+   "font": "Arial.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Fishing Game Controls",
+       "x": 160,
+       "y": 42,
+       "size": [
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12
+       ],
+       "align": "c",
+       "colour": null,
+       "limit": 300,
+       "font": "Arial Rounded Bold.ttf"
+      },
+      {
+       "text": "Confirm",
+       "x": 208,
+       "y": 66,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Mash",
+       "x": 208,
+       "y": 80,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Confirm",
+       "x": 172,
+       "y": 126,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Mash",
+       "x": 172,
+       "y": 140,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": ": Begin game",
+       "x": 222,
+       "y": 138,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "The moment this mark appears above",
+       "x": 83,
+       "y": 165,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "the hero's head, press A or C on time!!",
+       "x": 73,
+       "y": 182,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Mash A or C as fast as you can within",
+       "x": 51,
+       "y": 201,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "the time limit to fill the gauge!!",
+       "x": 51,
+       "y": 217,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "member": 707,
+   "source_sha256": "76d4c50dfa0381c7863b603d7e1a0080ad47bee5e900d9f9ed922937ad60f611",
+   "japanese": "",
+   "english": "Rat Counting Game Controls",
+   "erase": [
+    {
+     "box": [
+      28,
+      22,
+      292,
+      48
+     ],
+     "classes": [
+      "cyan",
+      "blue"
+     ]
+    },
+    {
+     "box": [
+      30,
+      66,
+      84,
+      98
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      244,
+      74,
+      276,
+      90
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      180,
+      144,
+      210,
+      160
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      224,
+      124,
+      298,
+      140
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      44,
+      182,
+      278,
+      200
+     ],
+     "classes": [
+      "grey"
+     ]
+    }
+   ],
+   "font": "Arial.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Rat Counting Game Controls",
+       "x": 160,
+       "y": 42,
+       "size": [
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12
+       ],
+       "align": "c",
+       "colour": null,
+       "limit": 310,
+       "font": "Arial Rounded Bold.ttf"
+      },
+      {
+       "text": "Up / Down",
+       "x": 18,
+       "y": 78,
+       "size": [
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8,
+        8,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Select number",
+       "x": 18,
+       "y": 94,
+       "size": [
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Confirm",
+       "x": 244,
+       "y": 86,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Confirm",
+       "x": 180,
+       "y": 156,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": ": Begin game",
+       "x": 224,
+       "y": 135,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Count the rats running around the screen!!",
+       "x": 46,
+       "y": 195,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 312,
+       "font": "Arial.ttf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "member": 713,
+   "source_sha256": "e97eb6d4a77c4821a5fcdbdd8096e6934356a0f5c5ffce2f09787948dbeebb4e",
+   "japanese": "",
+   "english": "Whack-a-Mole Controls",
+   "erase": [
+    {
+     "box": [
+      60,
+      15,
+      260,
+      40
+     ],
+     "classes": [
+      "red"
+     ]
+    },
+    {
+     "box": [
+      210,
+      50,
+      250,
+      68
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      230,
+      67,
+      268,
+      84
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      250,
+      82,
+      290,
+      99
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      50,
+      98,
+      90,
+      114
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      70,
+      114,
+      108,
+      130
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      90,
+      130,
+      130,
+      146
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      217,
+      141,
+      294,
+      156
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      18,
+      155,
+      240,
+      172
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      18,
+      172,
+      240,
+      186
+     ],
+     "classes": [
+      "grey"
+     ]
+    },
+    {
+     "box": [
+      18,
+      194,
+      308,
+      212
+     ],
+     "classes": [
+      "grey"
+     ]
+    }
+   ],
+   "font": "Arial.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Whack-a-Mole Controls",
+       "x": 160,
+       "y": 36,
+       "size": [
+        20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12
+       ],
+       "align": "c",
+       "colour": null,
+       "limit": 300,
+       "font": "Arial Rounded Bold.ttf"
+      },
+      {
+       "text": "to hit",
+       "x": 212,
+       "y": 63,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "to hit",
+       "x": 232,
+       "y": 79,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "to hit",
+       "x": 252,
+       "y": 94,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "to hit",
+       "x": 52,
+       "y": 110,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "to hit",
+       "x": 72,
+       "y": 126,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "to hit",
+       "x": 92,
+       "y": 142,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": ": Begin game",
+       "x": 217,
+       "y": 152,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "As in the diagram above, the button to hit with",
+       "x": 20,
+       "y": 168,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "is set by where each mole appears.",
+       "x": 20,
+       "y": 182,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      },
+      {
+       "text": "Hit as many moles as you can within the time limit.",
+       "x": 20,
+       "y": 208,
+       "size": [
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        8
+       ],
+       "align": "l",
+       "colour": [
+        255,
+        255,
+        255
+       ],
+       "limit": 316,
+       "font": "Arial.ttf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "member": 719,
+   "japanese": "",
+   "english": "Chapter 1 / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 1",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 1",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "166936b01afc4e860ef17bc5eb5dac502a8dfb2e382faa36a6edc57a46f09af4"
+  },
+  {
+   "member": 720,
+   "japanese": "",
+   "english": "Chapter 2 / Golgotha Prison / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 2",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Golgotha Prison",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 2",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Golgotha Prison",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "31f32aab399ae8d4fe04af7e52fd67af53a4794ebf777731b1d5d073a4f6e022"
+  },
+  {
+   "member": 721,
+   "japanese": "",
+   "english": "Chapter 3 / Temple of the Sun / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 3",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Temple of the Sun",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 3",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Temple of the Sun",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "8df0846a456db8170940b6ddfaf61a7f3c2d1646f10cc1ca787cf6d08d863719"
+  },
+  {
+   "member": 722,
+   "japanese": "",
+   "english": "Chapter 4 / City of Greed / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 4",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "City of Greed",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 4",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "City of Greed",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "7ad44f8405cbb55c38e0f8a1f72b5b1a08134086aebd53a639fbb74e7adcdfd1"
+  },
+  {
+   "member": 723,
+   "japanese": "",
+   "english": "Chapter 5 / Canaan, City of Gluttony / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 5",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Canaan, City of Gluttony",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 5",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Canaan, City of Gluttony",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "61abfcd250a55ebb5fef3e6f97d16ac5e5a54702bd6c0510f12109e7014de516"
+  },
+  {
+   "member": 724,
+   "japanese": "",
+   "english": "Chapter 6 / Beyond the Hills of / Narcissus Tazetta... / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 6",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Beyond the Hills of",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Narcissus Tazetta...",
+       "x": 16,
+       "y": 86,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 6",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Beyond the Hills of",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Narcissus Tazetta...",
+       "x": 16,
+       "y": 86,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "c0787577f350da9fd999e3c0ef5b43855d9fda1114b1572a0a0feb28a6a1a14a"
+  },
+  {
+   "member": 725,
+   "japanese": "",
+   "english": "Chapter 7 / Cities of Two Equalities / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 7",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Cities of Two Equalities",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 7",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Cities of Two Equalities",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "8d7d664beb34789f86622f7754482ee4fe1d1b5ab26094942a1c7ceda27e69a7"
+  },
+  {
+   "member": 726,
+   "japanese": "",
+   "english": "Chapter 8 / Noah, Land of Slaves / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 8",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Noah, Land of Slaves",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 8",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Noah, Land of Slaves",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "61e1fea6fff9949d791e9f9f2cdbbbabe1c3c3119a7662a3c2712b2b29399a0c"
+  },
+  {
+   "member": 727,
+   "japanese": "",
+   "english": "Chapter 9 / Soul of Revival / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Chapter 9",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Soul of Revival",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Ch. 9",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Soul of Revival",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "91822e9d3c5cdd2904015171c6314e6e0b81c502f293f0ae6481b8a26d46b5e1"
+  },
+  {
+   "member": 728,
+   "japanese": "",
+   "english": "Final Chapter / Road to the End... / End",
+   "erase": "all",
+   "colour": [
+    255,
+    255,
+    255
+   ],
+   "font": "Georgia Bold.ttf",
+   "variants": [
+    {
+     "label": "full",
+     "lines": [
+      {
+       "text": "Final Chapter",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Road to the End...",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "label": "abbreviated",
+     "lines": [
+      {
+       "text": "Final Ch.",
+       "x": 16,
+       "y": 38,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "Road to the End...",
+       "x": 16,
+       "y": 62,
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      },
+      {
+       "text": "End",
+       "x": 298,
+       "y": 220,
+       "align": "r",
+       "size": [
+        22,
+        20,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "source_sha256": "0e76e0ca33184d6bb6a51c2a4ee52c520e36628b7919825256ec1e9559e09363"
+  }
+ ]
+}

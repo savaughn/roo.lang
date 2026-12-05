@@ -1,0 +1,1403 @@
+{
+ "file": "SAKURA1/SK0102.BIN",
+ "rows": [
+  {
+   "id": "SK0102.BIN:0",
+   "text": "...Well, it's been ages. The Imperial Theater. I wonder if everyone's doing well?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:1",
+   "text": "Oh... Ogami!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:2",
+   "text": "Wow... it's really you! The real Ogami, right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:3",
+   "text": "Sakura...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:4",
+   "text": "I'm sorry. I said something silly...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:5",
+   "text": "I kept dreaming you'd come back, so I thought this was a dream.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:6",
+   "text": "Sakura...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:7",
+   "text": "I'm back.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:8",
+   "text": "This isn't a dream.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:9",
+   "text": "I dreamed of it too, many times.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:10",
+   "text": "I'm back... Sakura. It's good to see you again.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 1 (Sakura) conflicts with content; speaker set to Ogami by content."
+  },
+  {
+   "id": "SK0102.BIN:11",
+   "text": "Welcome back, Ogami...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Sakura)."
+  },
+  {
+   "id": "SK0102.BIN:12",
+   "text": "Let's do our best together again, starting now.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:13",
+   "text": "Likewise. I look forward to working with you.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:14",
+   "text": "I'm glad you dreamed of me... but this isn't a dream.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 65 (not a known character); speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:15",
+   "text": "Yes, that's right... we'll be together again, won't we?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Sakura)."
+  },
+  {
+   "id": "SK0102.BIN:16",
+   "text": "Let's do our best together again, Ogami.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:17",
+   "text": "Likewise, Sakura.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:18",
+   "text": "I dreamed of it too. Coming back to the Assault Force, and seeing you.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:19",
+   "text": "Ogami... thank you.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Sakura)."
+  },
+  {
+   "id": "SK0102.BIN:20",
+   "text": "So you felt the same as me... I'm so happy.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:21",
+   "text": "Sakura...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:22",
+   "text": "Ogami... say something. It's embarrassing.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Sakura)."
+  },
+  {
+   "id": "SK0102.BIN:23",
+   "text": "Sorry... the words just won't come out.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Ogami)."
+  },
+  {
+   "id": "SK0102.BIN:24",
+   "text": "But I really am glad to see you, Sakura. That's how I truly feel.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:25",
+   "text": "Somehow... it's slowly sinking in.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 65; speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:26",
+   "text": "The Grand Imperial Theater... this is where I'm stationed, and...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:27",
+   "text": "From today, I'm Captain of the Flower Division, working in this theater as...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:28",
+   "text": "Please keep taking care of us from now on.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:29",
+   "text": "...Understood. For the peace of the capital... I'll do my very best.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:30",
+   "text": "Oh, Ogami... I'm sorry I couldn't come pick you up.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:31",
+   "text": "Since this morning I've been thinking about Ogami... ...Ah!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:32",
+   "text": "...? My what?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:33",
+   "text": "Ah... no. It's nothing, really.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:34",
+   "text": "Well, I have something to do, so I'll excuse myself now.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:35",
+   "text": "What's this all about, all of a sudden? I'm curious.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:36",
+   "text": "...Ah! Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:37",
+   "text": "That voice...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:38",
+   "text": "Yay yay! It's Big Brother! Welcome home!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:39",
+   "text": "Iris has been waiting for you forever, Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:40",
+   "text": "It's Iris!",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:41",
+   "text": "Good to see you're well. You're in quite a good mood.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:42",
+   "text": "Hehe! Because Iris is so happy!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:43",
+   "text": "Look, Jean-Paul the teddy bear is happy too!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:44",
+   "text": "Haha... thank you.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:45",
+   "text": "Hey, Big Brother...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:46",
+   "text": "...Hm? What is it?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 19; speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:47",
+   "text": "Big Brother. I've changed, haven't I?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:48",
+   "text": "What do you mean?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:49",
+   "text": "You've gotten prettier.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:50",
+   "text": "What do you mean?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:51",
+   "text": "You've gotten prettier.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:52",
+   "text": "You've grown up.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:53",
+   "text": "...What do you mean?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 4 (Kanna in other rows) conflicts with content; Ogami's answer to Iris after the choice."
+  },
+  {
+   "id": "SK0102.BIN:54",
+   "text": "Hmph! Big Brother! You haven't seen me in ages, you know!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:55",
+   "text": "You're supposed to say I've gotten prettier, or that I've grown up!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:56",
+   "text": "...Ah, I see. Sorry.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:57",
+   "text": "Ugh, Big Brother, you still don't understand a girl's heart at all!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:58",
+   "text": "...Uh, I see.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:59",
+   "text": "Well... you look prettier than before.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 5 (Iris) conflicts with content; speaker set to Ogami by content."
+  },
+  {
+   "id": "SK0102.BIN:60",
+   "text": "Hehe, really? Yay! I'm so happy!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:61",
+   "text": "...Hmm, but Big Brother, don't you notice anything else?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:62",
+   "text": "...Eh? What else has changed?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:63",
+   "text": "Yeah, see, Iris is already eleven now.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:64",
+   "text": "Don't I seem more grown-up than before?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:65",
+   "text": "Y-yeah, you do.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:66",
+   "text": "Well... you've grown up since I last saw you.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 75 conflicts with content; speaker set to Ogami by content."
+  },
+  {
+   "id": "SK0102.BIN:67",
+   "text": "...Really? I knew you'd notice. You're amazing, Big Brother.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Iris)."
+  },
+  {
+   "id": "SK0102.BIN:68",
+   "text": "Iris is eleven now. I'm a real grown-up already, right?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:69",
+   "text": "Haha... yeah, you are.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:70",
+   "text": "Hehe... thanks, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:71",
+   "text": "...Big Brother! Why are you being so quiet?",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:72",
+   "text": "Ah... sorry. Your question came out of nowhere...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:73",
+   "text": "Hmph! Big Brother, you're so dense!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:74",
+   "text": "...Sorry, Iris.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:75",
+   "text": "...Oh, by the way, how is everyone else in the Flower Division?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:76",
+   "text": "Well, right now it's just Iris and Sakura here.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:77",
+   "text": "...Eh? What happened to everyone?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:78",
+   "text": "Sumire's grandpa collapsed, so she went home to be with him.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:79",
+   "text": "Kanna went off to Okinawa to train...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:80",
+   "text": "Maria is in New York on business...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:81",
+   "text": "Koran is on business at the Hanayashiki branch.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:82",
+   "text": "So I won't get to see everyone, then.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:83",
+   "text": "But it's okay! They're all coming back by summer, they said!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:84",
+   "text": "And since Big Brother is here, Iris can put up with being lonely.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:85",
+   "text": "I see... you're a good girl, Iris.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:86",
+   "text": "Oh! I know! Iris has to get ready soon.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:87",
+   "text": "Well then, Big Brother, Iris is going on ahead! Bye-bye!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:88",
+   "text": "Ah, Iris... she's already gone.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:89",
+   "text": "Still, what's this 'getting ready' about? I'm curious.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:90",
+   "text": "Yo, Ogami.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:91",
+   "text": "Ah, General Yoneda... you've arrived too?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:92",
+   "text": "Inside the Grand Imperial Theater I'm not 'General,' I'm 'Manager,' Ogami.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:93",
+   "text": "Ah... my apologies. I forgot myself.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:94",
+   "text": "Well, you just got back. Just be careful from now on.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:95",
+   "text": "From twelve hundred, you're appointed Captain of the Flower Division.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:96",
+   "text": "Fill in your papers at the office, then report to the manager's room by noon.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:97",
+   "text": "Yes, understood.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Ogami)."
+  },
+  {
+   "id": "SK0102.BIN:98",
+   "text": "Y-yes, understood.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Ogami)."
+  },
+  {
+   "id": "SK0102.BIN:99",
+   "text": "Yes, understood.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 1 (Sakura) conflicts with content; speaker set to Ogami by content."
+  },
+  {
+   "id": "SK0102.BIN:100",
+   "text": "Hm. A quick, clear answer, like a bell being struck. Good.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:101",
+   "text": "Y-yes, understood.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 83 (not a known character); speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:102",
+   "text": "...That took you a while to answer.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:103",
+   "text": "...",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 83 (not a known character); speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:104",
+   "text": "...Hey, Ogami. What's the answer?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:105",
+   "text": "Ah... s-sorry.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:106",
+   "text": "Sigh... you're as easygoing as ever, Ogami.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:107",
+   "text": "How quickly you answer, or how long you take, changes how people react.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:108",
+   "text": "As Flower Division captain, you'd better mind how you speak from now on.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:109",
+   "text": "...Well, it's still before twelve. Walk around the theater a bit.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:110",
+   "text": "The manager's room by twelve, huh...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:111",
+   "text": "I still have time, so I'll take a little stroll around the theater.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:112",
+   "text": "Damn! Somehow it's past twelve already!",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:113",
+   "text": "I have to hurry to the manager's room! Late on my very first day...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:114",
+   "text": "Ogami.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred as Kasumi from code 11 and content."
+  },
+  {
+   "id": "SK0102.BIN:115",
+   "text": "That voice...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:116",
+   "text": "Long time no see. Do you remember me? I'm Fujii Kasumi, from the office.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:117",
+   "text": "Kasumi... I'm working in this theater again.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:118",
+   "text": "Yes, Manager Yoneda told me. I look forward to working with you again.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:119",
+   "text": "By the way, Ogami, have you filled out your assignment papers yet?",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:120",
+   "text": "No... not yet.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:121",
+   "text": "I thought so. Please come to the office, then. We'll process them together.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:122",
+   "text": "Eek!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:123",
+   "text": "Whoa?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 0 on this line; speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:124",
+   "text": "Ah, Ogami! I'm so sorry!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:125",
+   "text": "I'm fine, Sakura. Are you all right?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:126",
+   "text": "I'm fine. Thank you.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:127",
+   "text": "I'm in a hurry, there's not much time... I'm really sorry.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:128",
+   "text": "Want a hand with something?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:129",
+   "text": "What are you doing?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:130",
+   "text": "Want a hand with something? You look so busy...",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 1 (Sakura) conflicts with content; speaker set to Ogami by content."
+  },
+  {
+   "id": "SK0102.BIN:131",
+   "text": "Oh, um... I'm grateful, but...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:132",
+   "text": "You just got back to the theater too, so please take it easy.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:133",
+   "text": "If that's the case... but if there's anything I can do, just tell me.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:134",
+   "text": "Yes. Thank you.",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: no script hint; speaker inferred from content (Sakura)."
+  },
+  {
+   "id": "SK0102.BIN:135",
+   "text": "You're in such a rush... what are you doing?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 123 (not a known character); speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:136",
+   "text": "Well, I'm just in the kitchen...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:137",
+   "text": "The kitchen? What are you doing there?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:138",
+   "text": "...Eh? Um, n-nothing!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:139",
+   "text": "...Ogami? Are you really all right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:140",
+   "text": "Sorry, sorry for not answering. I'm fine.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:141",
+   "text": "I'm such a klutz... I'm sorry.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:142",
+   "text": "I'm fine, don't worry. If you're busy, go on ahead.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: script code 123 (not a known character); speaker inferred as Ogami from content."
+  },
+  {
+   "id": "SK0102.BIN:143",
+   "text": "Oh... sorry.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:144",
+   "text": "Well, I'm in a hurry, so I'll be going now.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:145",
+   "text": "Haha... you really are in a hurry.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:146",
+   "text": "Still, what's she in such a rush about?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:147",
+   "text": "Ogami.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: speaker inferred as Kasumi from code 11 and content."
+  },
+  {
+   "id": "SK0102.BIN:148",
+   "text": "That voice...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:149",
+   "text": "Long time no see. Do you remember me? I'm Fujii Kasumi, from the office.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:150",
+   "text": "Kasumi... I'm working in this theater again.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:151",
+   "text": "Yes, Manager Yoneda told me. I look forward to working with you again.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:152",
+   "text": "By the way, Ogami, have you filled out your assignment papers yet?",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:153",
+   "text": "No... not yet.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:154",
+   "text": "I thought so. Please come to the office, then. We'll process them together.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:155",
+   "text": "Ogami, I'm sorry, but you can't go any further. It's off-limits.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:156",
+   "text": "Off-limits? Did something happen?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:157",
+   "text": "The basement floor is partly under renovation, so we can't go down.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:158",
+   "text": "And beyond here... only you are off-limits, Ogami.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:159",
+   "text": "Only me? What do you mean?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:160",
+   "text": "I'm sorry, but I can't say right now.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:161",
+   "text": "Anyway, please don't go any further. Please, okay?",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:162",
+   "text": "Ogami, I'm sorry, but this room and the basement floor are off-limits for now.",
+   "speaker": "Kasumi",
+   "note": "UNCERTAIN: no script hint (code 0); speaker inferred as Kasumi from content."
+  },
+  {
+   "id": "SK0102.BIN:163",
+   "text": "Oh, that's right... Well, can't be helped. I'll try another room.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:164",
+   "text": "Ah, Ogami!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:165",
+   "text": "Do you remember me? I'm Sakakibara Yuri, from the office.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:166",
+   "text": "Long time no see, Ogami. It's me, Fujii Kasumi, from the office.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:167",
+   "text": "Ogami, welcome!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:168",
+   "text": "Ah... sorry! I slipped into my usual habit.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:169",
+   "text": "I'm Takamura Tsubaki, at the kiosk. Come buy some photos again!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:170",
+   "text": "Everyone, long time no see! It's good to be back. Let's keep working together.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:171",
+   "text": "Then, Ogami, please fill in this assignment form.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:172",
+   "text": "Sure, sure. Let's see... this should be right, shouldn't it?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:173",
+   "text": "Yes, that's fine. Thank you very much.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:174",
+   "text": "Ogami, if you hear any interesting gossip, please tell me.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:175",
+   "text": "We've got lots of new photos in, so please come buy some!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:176",
+   "text": "I expect you'll be helping out with lots of work again. Take care of me.",
+   "speaker": "Kasumi",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:177",
+   "text": "Likewise. Everyone, I'm glad to be working with you.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:178",
+   "text": "Please take care of us!",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: script code 13 with no speaker name; group line from the staff, assigned to Tsubaki."
+  },
+  {
+   "id": "SK0102.BIN:179",
+   "text": "Now... where should I go next?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:180",
+   "text": "Ogami.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: script code 0 on this line; speaker inferred as Tsubaki from content."
+  },
+  {
+   "id": "SK0102.BIN:181",
+   "text": "Hey, Tsubaki. You seem in a good mood.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:182",
+   "text": "Yes! I'm so happy you came back, Ogami!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:183",
+   "text": "What's the best part about being back at the theater, Ogami?",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:184",
+   "text": "Being able to work for peace.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:185",
+   "text": "Maybe because I got to see you, Tsubaki?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:186",
+   "text": "Of course, being able to fight for peace.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:187",
+   "text": "Just like you, Ogami. What a manly answer!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:188",
+   "text": "Maybe because I got to see you, Tsubaki?",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:189",
+   "text": "Oh, you're just joking! Ogami, you really are a ladies' man!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:190",
+   "text": "Manly Ogami... playful Ogami... they're both the same Ogami, though...",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:191",
+   "text": "A manly answer sounds cool, and a playful one sounds fun. Either one suits you.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:192",
+   "text": "How you act every day changes how your words come across, you know.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:193",
+   "text": "I see...",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:194",
+   "text": "But maybe it's better not to worry about that too much.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:195",
+   "text": "Be yourself, Ogami. I think that's the best.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:196",
+   "text": "Well, I'm off now. If you have time, stop by the kiosk!",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:197",
+   "text": "Manly or playful... I wonder which one is really me.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:198",
+   "text": "Well... I should head to the manager's room soon.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:199",
+   "text": "Oh no! It's already past twelve!",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:200",
+   "text": "I have to hurry to the manager's room, or the manager will scold me!",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:201",
+   "text": "Oh, Ogami. Did you need something?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:202",
+   "text": "Tell me some gossip.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:203",
+   "text": "I'll come back later.",
+   "speaker": "Ogami Ichiro",
+   "note": "UNCERTAIN: menu choice (player option, not a spoken line); speaker assumed Ogami."
+  },
+  {
+   "id": "SK0102.BIN:204",
+   "text": "Oh, right... this past year while you were away from the capital...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:205",
+   "text": "Transportation in the capital has really developed a lot.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:206",
+   "text": "Oh? How so?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:207",
+   "text": "For example, steam taxis have really multiplied.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:208",
+   "text": "You can ride anywhere in the city for one yen, and they're fast and convenient!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:209",
+   "text": "Taxis are increasing faster than the trains now, you know!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:210",
+   "text": "Oh... I see.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:211",
+   "text": "Ogami, do you know Mikasa Memorial Park?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:212",
+   "text": "It's the airship battleship Mikasa, which crashed in the last battle...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:213",
+   "text": "Its bow is still there in Tokyo Bay.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:214",
+   "text": "Now the area is open to the public as a park. That's how it is.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:215",
+   "text": "Oh... is that right?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:216",
+   "text": "Since you were coming back, these past few days have been so busy.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:217",
+   "text": "Iris is running all over the theater in high spirits...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:218",
+   "text": "Sakura is also determined to clean up your room, Ogami.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:219",
+   "text": "While you were away, the theater had some renovations done.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:220",
+   "text": "Some new rooms were made, like the recreation room and the music room...",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:221",
+   "text": "The dining hall was redecorated too.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:222",
+   "text": "Wow... I'll go take a look later.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:223",
+   "text": "The basement floor is still off-limits for renovations. Be careful.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:224",
+   "text": "At the kiosk, we're selling new Flower Division photos.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:225",
+   "text": "You can only buy one a month, but buying them every month brings something good!",
+   "speaker": "Yuri",
+   "note": "UNCERTAIN: rumor line; 'something good' kept vague in English."
+  },
+  {
+   "id": "SK0102.BIN:226",
+   "text": "Something good?",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:227",
+   "text": "Hehe, that's a surprise for when you collect every single one!",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:228",
+   "text": "Hey, Ogami. I heard you went on a world cruise with the Navy?",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:229",
+   "text": "What was it like? Tell me something interesting, I'd love to hear it.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:230",
+   "text": "I can't talk about Navy matters outside, sorry.",
+   "speaker": "Ogami Ichiro",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:231",
+   "text": "Aw, no fun. ...Well, when I think about it, I suppose that's only natural.",
+   "speaker": "Yuri",
+   "note": ""
+  },
+  {
+   "id": "SK0102.BIN:232",
+   "text": "Then tell me some other gossip, okay?",
+   "speaker": "Yuri",
+   "note": ""
+  }
+ ]
+}

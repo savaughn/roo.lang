@@ -1,0 +1,100 @@
+{
+ "fonts": {
+  "epilogue": [
+   "/System/Library/Fonts/HelveticaNeue.ttc",
+   10
+  ]
+ },
+ "clips": {
+  "EPILOGUE": {
+   "kind": "fade",
+   "font": "epilogue",
+   "note": "Five white-on-black cards cross-fading; fitted jointly (non-negative LS amplitudes per frame). Sentence continues across cards.",
+   "cards": [
+    {
+     "id": "c1",
+     "t": [
+      0,
+      3.9
+     ],
+     "lines": [
+      "The Seven Virtues,",
+      "the law of this world,"
+     ],
+     "center_box": [
+      236,
+      60
+     ],
+     "max_size": 15
+    },
+    {
+     "id": "c2",
+     "t": [
+      4.0,
+      7.4
+     ],
+     "lines": [
+      "vanished along with",
+      "the High Priest's soul,"
+     ],
+     "center_box": [
+      236,
+      60
+     ],
+     "max_size": 15,
+     "hold": 5.5
+    },
+    {
+     "id": "c3",
+     "t": [
+      7.5,
+      10.4
+     ],
+     "lines": [
+      "and, just as",
+      "Pope Japheth had said,"
+     ],
+     "center_box": [
+      236,
+      60
+     ],
+     "max_size": 15,
+     "hold": 9.0
+    },
+    {
+     "id": "c4",
+     "t": [
+      10.6,
+      15.0
+     ],
+     "lines": [
+      "after the girl put on",
+      "the last armor,"
+     ],
+     "center_box": [
+      236,
+      60
+     ],
+     "max_size": 15,
+     "hold": 12.5
+    },
+    {
+     "id": "c5",
+     "t": [
+      15.5,
+      20.6
+     ],
+     "lines": [
+      "the world collapsed."
+     ],
+     "center_box": [
+      236,
+      60
+     ],
+     "max_size": 15,
+     "hold": 18.0
+    }
+   ]
+  }
+ }
+}

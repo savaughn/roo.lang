@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK0301.BIN",
+ "rows": [
+  {
+   "id": "SK0301.BIN:5",
+   "text": "Oh, Saki!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami greets Saki (row 7 repeats it); not Kayama"
+  },
+  {
+   "id": "SK0301.BIN:6",
+   "text": "Everyone...",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "confirmed: code 15 = Saki; she was with Yoneda"
+  },
+  {
+   "id": "SK0301.BIN:7",
+   "text": "Saki! How is Manager Yoneda doing?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami asks Saki about the Manager"
+  },
+  {
+   "id": "SK0301.BIN:8",
+   "text": "It's... he's in a very dangerous state.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "confirmed: code 15 = Saki"
+  },
+  {
+   "id": "SK0301.BIN:9",
+   "text": "For now his vitality keeps\nhim stable, but he's\nunconscious and critical.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "confirmed: code 15 = Saki"
+  },
+  {
+   "id": "SK0301.BIN:15",
+   "text": "I don't know... All we know is he was shot outside the Army Ministry...",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "confirmed: code 15 = Saki; she was beside him (row 16)"
+  },
+  {
+   "id": "SK0301.BIN:16",
+   "text": "I'm sorry... I was right beside him, and still this happened...",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "confirmed: code 15 = Saki, apologises for being beside him"
+  },
+  {
+   "id": "SK0301.BIN:23",
+   "text": "The doctor says his chance of waking is almost... zero, I'm told.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "confirmed: code 15 = Saki; the doctor report follows her earlier lines"
+  },
+  {
+   "id": "SK0301.BIN:24",
+   "text": "N-no way...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura echoes her row-10 distress; code 1"
+  },
+  {
+   "id": "SK0301.BIN:33",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation/glyph sample row with no dialogue; nothing to translate"
+  }
+ ]
+}

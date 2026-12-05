@@ -1,0 +1,4361 @@
+{
+  "target": {
+    "format": "roo-disc-target",
+    "version": 1,
+    "identity_hex": "47532d3930353120202056312e303035",
+    "ip_crc32": 859901366,
+    "first_read": {
+      "name": "0000.PRG",
+      "fad": 190,
+      "size": 427200,
+      "sha256": "8ac77dc754c8bda09c1e96472cf5909902243e2376d2c9eb02dfda09137688b2",
+      "load_address": 100679680
+    }
+  },
+  "ip_date": "19960130",
+  "entry12": "df0ae0f0600c6ff2d30a400e",
+  "file_count": 719,
+  "files": [
+    {
+      "name": "0000.PRG",
+      "fad": 190,
+      "size": 427200,
+      "sha256": "8ac77dc754c8bda09c1e96472cf5909902243e2376d2c9eb02dfda09137688b2"
+    },
+    {
+      "name": "1000.CPK",
+      "fad": 399,
+      "size": 95028,
+      "sha256": "38d2d1e8ecf25afe25a2eab142c17b9d1cdb42176172f38ad027a9dcc3202708"
+    },
+    {
+      "name": "1001.CPK",
+      "fad": 446,
+      "size": 205100,
+      "sha256": "d814ce6fcf84e7a77ffa6d600a2e98eb1691b553e8ec995c58178b8fdb3ddaea"
+    },
+    {
+      "name": "1002.CPK",
+      "fad": 547,
+      "size": 110252,
+      "sha256": "1fbeb1e1be501fa3207dd72251009b720f2a293e997d5df1e3ecfecb37f1e757"
+    },
+    {
+      "name": "1003.CPK",
+      "fad": 601,
+      "size": 248060,
+      "sha256": "4705a962114a08fa8eb3814c9d7b5fea670d7786edea0c6df2a7ae003f96b45b"
+    },
+    {
+      "name": "1004.CPK",
+      "fad": 723,
+      "size": 186546,
+      "sha256": "5dde425d8c412da8a124f3f814b758d1ea6fb60371f177e7d102e7a338dd28dc"
+    },
+    {
+      "name": "1005.CPK",
+      "fad": 815,
+      "size": 167930,
+      "sha256": "da7bb43afc40f5452cc09166859d8da39d98cb755da91b0f836d2b93aa7de799"
+    },
+    {
+      "name": "1006.CPK",
+      "fad": 897,
+      "size": 154956,
+      "sha256": "0a0e8e60eec7933a448ca166dfab9c6e343bd7daeb7ec63a8230b49b60c42a89"
+    },
+    {
+      "name": "1007.CPK",
+      "fad": 973,
+      "size": 285450,
+      "sha256": "0d705c35c416aa894fc4684f00e74055e320e869e62d42ea3fe6880ac6fcfb38"
+    },
+    {
+      "name": "1008.CPK",
+      "fad": 1113,
+      "size": 255300,
+      "sha256": "40fd345f32dc5ce27fe5d069703ffb591f74d4c21f4ba72b560ada0f08ec8459"
+    },
+    {
+      "name": "1009.CPK",
+      "fad": 1238,
+      "size": 192274,
+      "sha256": "0c851b9e4fc4ae0a674900bc0885584182486472f74ba5847ea9b8c41e670ac9"
+    },
+    {
+      "name": "1010.CPK",
+      "fad": 1332,
+      "size": 235130,
+      "sha256": "a3faf22e4b993032996b466c607b596a75cf2b32e06334f6735301bfc63e1f39"
+    },
+    {
+      "name": "1011.CPK",
+      "fad": 1447,
+      "size": 267024,
+      "sha256": "726d6e1f466aac4ad390f49020edb3187f9af1a03c183cd268098df5972c4042"
+    },
+    {
+      "name": "1012.CPK",
+      "fad": 1578,
+      "size": 227534,
+      "sha256": "11f2413e1c85b0eb1f80954ce540a85d3810ec61a73f0a9fd840d31f25742c86"
+    },
+    {
+      "name": "2000.CPK",
+      "fad": 1690,
+      "size": 12800,
+      "sha256": "957ceb636a992d6e9bca024239a89cc59b21be2bbc57ec0a55bd28fd8ab5ee2f"
+    },
+    {
+      "name": "2001.CPK",
+      "fad": 1697,
+      "size": 6848,
+      "sha256": "c15f0655d6f41076979ab1cf7da94a797bda0b8fbf7f8fab7849f5fe4c683812"
+    },
+    {
+      "name": "2002.CPK",
+      "fad": 1701,
+      "size": 184672,
+      "sha256": "6784414c324dd3e95562384da643fae7a1667f28c62ca1a3cd7d58db66c9c30b"
+    },
+    {
+      "name": "2003.CPK",
+      "fad": 1792,
+      "size": 50560,
+      "sha256": "6766a5e16e70ba71437bf05a706f5285440745197ba039710c60d3e6e9e05f9f"
+    },
+    {
+      "name": "2004.CPK",
+      "fad": 1817,
+      "size": 55168,
+      "sha256": "2816aa3b970c729ed963147265911f4f5bfb9043bc06fd1bcbc71bfbb057059d"
+    },
+    {
+      "name": "2005.CPK",
+      "fad": 1844,
+      "size": 446528,
+      "sha256": "55f59e2ec80487409870f0dadb661b9d24b995781ef76227fa58bcbff5ba21ed"
+    },
+    {
+      "name": "2006.CPK",
+      "fad": 2063,
+      "size": 16832,
+      "sha256": "24caa2284b0ce0036446aa4c4f4d854f320f2acb7bfd2f81420681f12aab5bca"
+    },
+    {
+      "name": "2007.CPK",
+      "fad": 2072,
+      "size": 52992,
+      "sha256": "cf478a527041c2f86856edd7445e24808b7b7459a1de31e09eea7666eaf20f34"
+    },
+    {
+      "name": "2008.CPK",
+      "fad": 2098,
+      "size": 30176,
+      "sha256": "659afe0837ba33fad010a98625674ea338eb0c1df6a1cc10db188f4a562c51da"
+    },
+    {
+      "name": "2009.CPK",
+      "fad": 2113,
+      "size": 50368,
+      "sha256": "7dfb6ba1f8aacc9e632220fb61cf1c93526d392be1c8410394d810e5e4cc83ae"
+    },
+    {
+      "name": "2010.CPK",
+      "fad": 2138,
+      "size": 71232,
+      "sha256": "cf9df4d7615fd756a4598c30c0a137ea64d0579e9a64befbc61a31f863e6269c"
+    },
+    {
+      "name": "2011.CPK",
+      "fad": 2173,
+      "size": 46534,
+      "sha256": "d05e2629b7f572e048f81929f4c6267913df307ab64269c38fda4ef93d69ea3d"
+    },
+    {
+      "name": "2012.CPK",
+      "fad": 2196,
+      "size": 46534,
+      "sha256": "a433dc89e280096a694710393168d3d32a9c0aa22dd74e1746dc2ae952ae807d"
+    },
+    {
+      "name": "2013.CPK",
+      "fad": 2219,
+      "size": 32768,
+      "sha256": "7ae625a840defd0028d8e395bee35312396bfb5b506a0aa4f9707f7a7774719d"
+    },
+    {
+      "name": "2014.CPK",
+      "fad": 2235,
+      "size": 296032,
+      "sha256": "fdc2f7cdd58fbfa0807b43872bfc902c14a234e3fbb69f79b17e8612d6c89363"
+    },
+    {
+      "name": "2015.CPK",
+      "fad": 2380,
+      "size": 5696,
+      "sha256": "43c6fd7f839e7b484d076cfd27f97d038b68496328da828714f9eb043cf47605"
+    },
+    {
+      "name": "2016.CPK",
+      "fad": 2383,
+      "size": 37568,
+      "sha256": "558b5bb29d6bd49d6dd24f6b2f47d884eb198e9cbcc1405847b74c84a019c35a"
+    },
+    {
+      "name": "2017.CPK",
+      "fad": 2402,
+      "size": 139552,
+      "sha256": "7193d39707bb99ab18fb9ccc911582d7d13b4c3f6419a15c72932bf55e329184"
+    },
+    {
+      "name": "2018.CPK",
+      "fad": 2471,
+      "size": 58176,
+      "sha256": "b74a24daee7223d469d51b74adb7a35d390bedaf925f71453fbfba5e48daf249"
+    },
+    {
+      "name": "2019.CPK",
+      "fad": 2500,
+      "size": 524288,
+      "sha256": "ce0012ec05f7d816824d9c1d947757f8fe72317e4c81468e975b136b82c82753"
+    },
+    {
+      "name": "2020.CPK",
+      "fad": 2756,
+      "size": 14240,
+      "sha256": "cf009a9f8f8c5dd397f85c9d757e899ca99f4aaac8be03c3d1239aaa6ca080a7"
+    },
+    {
+      "name": "2021.CPK",
+      "fad": 2763,
+      "size": 7360,
+      "sha256": "d11618af9c417ed5c91f222acfc1f1aebd5cad5f00fe83c3654841447802210c"
+    },
+    {
+      "name": "2022.CPK",
+      "fad": 2767,
+      "size": 107840,
+      "sha256": "f8b9601b6b7242a9035b59e9c2a41cd41473d47fe9bc607163a12c9edc7c110d"
+    },
+    {
+      "name": "2023.CPK",
+      "fad": 2820,
+      "size": 49472,
+      "sha256": "29be21805d4477423e08198204fef337f5dd371c0bc7a6c4709aeb134bea2b79"
+    },
+    {
+      "name": "2024.CPK",
+      "fad": 2845,
+      "size": 53248,
+      "sha256": "293dfeb207e457cc45496e9f83ea2de3e938784248c47dfab3280f6680cb915b"
+    },
+    {
+      "name": "2025.CPK",
+      "fad": 2871,
+      "size": 53248,
+      "sha256": "407881d541e01e634e3b616257dc8e9771c66156b6571839fd7b160fbf4e561d"
+    },
+    {
+      "name": "2026.CPK",
+      "fad": 2897,
+      "size": 53248,
+      "sha256": "8f254614a5418dcb1659bf02b050dec2990ea1cd7bb3080081f88eef081d24b0"
+    },
+    {
+      "name": "2027.CPK",
+      "fad": 2923,
+      "size": 53248,
+      "sha256": "324b720c883ca1d2a7a47c1f3b3014ee2c0c813b2ed54166c45ef58ce0fd387f"
+    },
+    {
+      "name": "2028.CPK",
+      "fad": 2949,
+      "size": 53248,
+      "sha256": "4a1f4e14e621affebe6ab6b3c24fe9510fc6e0d666921321503923a1ffa1ca00"
+    },
+    {
+      "name": "2029.CPK",
+      "fad": 2975,
+      "size": 53248,
+      "sha256": "8414036e99b8720d3a9a92876eb29fd7da22a4b131ee6753dd587afd47747254"
+    },
+    {
+      "name": "2030.CPK",
+      "fad": 3001,
+      "size": 53248,
+      "sha256": "0b1f7a01fe053bbcdfb698b9e0e2f022818489d6ee2ff213ac81fe1511010d6e"
+    },
+    {
+      "name": "2031.CPK",
+      "fad": 3027,
+      "size": 53248,
+      "sha256": "923159841f1bb07bf9f20691c8dcfc6dd4c1d2159586ed4613b6594e7596b65e"
+    },
+    {
+      "name": "2032.CPK",
+      "fad": 3053,
+      "size": 53248,
+      "sha256": "0487a21b9116090e87af08858b64e2bf070de39c2dbd9aee1b893ae473d34353"
+    },
+    {
+      "name": "2033.CPK",
+      "fad": 3079,
+      "size": 65536,
+      "sha256": "5c4cf635bbe22c8694e6f3bcae3c16b229ef8364213fd8085f0b046bba1c7cc2"
+    },
+    {
+      "name": "2034.CPK",
+      "fad": 3111,
+      "size": 65536,
+      "sha256": "5c4cf635bbe22c8694e6f3bcae3c16b229ef8364213fd8085f0b046bba1c7cc2"
+    },
+    {
+      "name": "2035.CPK",
+      "fad": 3143,
+      "size": 65536,
+      "sha256": "5c4cf635bbe22c8694e6f3bcae3c16b229ef8364213fd8085f0b046bba1c7cc2"
+    },
+    {
+      "name": "2036.CPK",
+      "fad": 3175,
+      "size": 65536,
+      "sha256": "5c4cf635bbe22c8694e6f3bcae3c16b229ef8364213fd8085f0b046bba1c7cc2"
+    },
+    {
+      "name": "2037.CPK",
+      "fad": 3207,
+      "size": 65536,
+      "sha256": "5c4cf635bbe22c8694e6f3bcae3c16b229ef8364213fd8085f0b046bba1c7cc2"
+    },
+    {
+      "name": "2038.CPK",
+      "fad": 3239,
+      "size": 65536,
+      "sha256": "5c4cf635bbe22c8694e6f3bcae3c16b229ef8364213fd8085f0b046bba1c7cc2"
+    },
+    {
+      "name": "2039.CPK",
+      "fad": 3271,
+      "size": 8192,
+      "sha256": "c53e56e9d6855506f86df9b3335fd06cce7855af1810fd0038e0284651626313"
+    },
+    {
+      "name": "2500.CPK",
+      "fad": 3275,
+      "size": 2592,
+      "sha256": "8630efc4b7cd06b6905ae0866e5be7d4e47711a4bd01d333e030ff0c16e44f4c"
+    },
+    {
+      "name": "2501.CPK",
+      "fad": 3277,
+      "size": 71680,
+      "sha256": "272fcdbf605be18cda2b9148574d4ddba93acbb17dd2e8dd7d405460636c94c1"
+    },
+    {
+      "name": "2502.CPK",
+      "fad": 3312,
+      "size": 71680,
+      "sha256": "f60c7400582734b87d2c5ae47b464591fd580412c6c0c1677cae7753cbb03d3d"
+    },
+    {
+      "name": "2503.CPK",
+      "fad": 3347,
+      "size": 71680,
+      "sha256": "ab8315fa7c3d8b02181d9efa679ede0cf6af67e431931e0e132e0aed334c46e6"
+    },
+    {
+      "name": "2504.CPK",
+      "fad": 3382,
+      "size": 71680,
+      "sha256": "1c4490e590c4294ff0dae4df0312a74975e0f58af13453ceded13673c2044606"
+    },
+    {
+      "name": "2505.CPK",
+      "fad": 3417,
+      "size": 71680,
+      "sha256": "ed8c932604590a72d2a45cf79029287fd0d8cda355ed44ff7a0eefa9be2e380f"
+    },
+    {
+      "name": "2506.CPK",
+      "fad": 3452,
+      "size": 71680,
+      "sha256": "616d881f38a5e23f784d570f3d9651df52d41783d6a71dcbcafbe6759e85f02d"
+    },
+    {
+      "name": "2507.CPK",
+      "fad": 3487,
+      "size": 71680,
+      "sha256": "8f526f51dc36d8509f341b3d4c73904c4626ac7f6cae408fe0c507570c338370"
+    },
+    {
+      "name": "2508.CPK",
+      "fad": 3522,
+      "size": 71680,
+      "sha256": "f5311b4667e405d6927379a09f5f6b21ad35eeb7867f031bc5187d623f89406b"
+    },
+    {
+      "name": "2509.CPK",
+      "fad": 3557,
+      "size": 71680,
+      "sha256": "b943d54623179d22ffc7d8688bac5309ea4709a794907d8f39155836084de3b1"
+    },
+    {
+      "name": "2510.CPK",
+      "fad": 3592,
+      "size": 71680,
+      "sha256": "44457b617b8361cd0d3cf1f659223327c2f98bd961c7e6433ed70098b362bc66"
+    },
+    {
+      "name": "2511.CPK",
+      "fad": 3627,
+      "size": 71680,
+      "sha256": "a31aa103a05ad15a50e16cac7cd0835ac4726eaa834d730f5cd6067fcb225548"
+    },
+    {
+      "name": "2512.CPK",
+      "fad": 3662,
+      "size": 71680,
+      "sha256": "7ad1a3af45ea6f3853aba7b3105db20aaaab0465983f8c548b8d925f4872f1a4"
+    },
+    {
+      "name": "2513.CPK",
+      "fad": 3697,
+      "size": 71680,
+      "sha256": "63f3ebe3f501095154bd07f1977bb17c8af01d00a3161931d317f3c2c02b8059"
+    },
+    {
+      "name": "2514.CPK",
+      "fad": 3732,
+      "size": 71680,
+      "sha256": "5c1f7018490d721c046a047fcb5fdf6b459251ed39a4d6d2aa4b6297ed6e2f39"
+    },
+    {
+      "name": "2515.CPK",
+      "fad": 3767,
+      "size": 50560,
+      "sha256": "6766a5e16e70ba71437bf05a706f5285440745197ba039710c60d3e6e9e05f9f"
+    },
+    {
+      "name": "2516.CPK",
+      "fad": 3792,
+      "size": 71680,
+      "sha256": "21ad4f764c63bae382b177cf0a3ee902f8b64a6c17054d4d57cbcf043883add3"
+    },
+    {
+      "name": "2517.CPK",
+      "fad": 3827,
+      "size": 71680,
+      "sha256": "3d7f1c3d0ebf1b3e1f258f783b4e9504d70d7e0394419a424344637827ee9970"
+    },
+    {
+      "name": "2518.CPK",
+      "fad": 3862,
+      "size": 71680,
+      "sha256": "4ce257f89ad537e7c0b40d473d87993c7c3a029258a2272744b313ac86408a94"
+    },
+    {
+      "name": "2519.CPK",
+      "fad": 3897,
+      "size": 71680,
+      "sha256": "1077c636e92ebaed3e96b549a70cd729d04eaacc0bda138a8ba9b92b33b7bce2"
+    },
+    {
+      "name": "2520.CPK",
+      "fad": 3932,
+      "size": 71680,
+      "sha256": "1077c636e92ebaed3e96b549a70cd729d04eaacc0bda138a8ba9b92b33b7bce2"
+    },
+    {
+      "name": "2521.CPK",
+      "fad": 3967,
+      "size": 71680,
+      "sha256": "43e71f9dc4815ce232f83bfd9eb7ac06188656d8812a2865f3a33a27106ad15f"
+    },
+    {
+      "name": "2522.CPK",
+      "fad": 4002,
+      "size": 71680,
+      "sha256": "39c08d82babe7803aa1d04945efad460f5113f085c0fb68f46b92d7dbca72e51"
+    },
+    {
+      "name": "2523.CPK",
+      "fad": 4037,
+      "size": 71680,
+      "sha256": "35ee66f311807c25a5abbd49a8666449bca6ae3de1cf78fbb70f7e552a3f13aa"
+    },
+    {
+      "name": "2524.CPK",
+      "fad": 4072,
+      "size": 71680,
+      "sha256": "ef4ddb19293be65047d9f4db9ddb273e2ebc4ca63d3ebccd330582876900ebeb"
+    },
+    {
+      "name": "2525.CPK",
+      "fad": 4107,
+      "size": 71680,
+      "sha256": "7ea91d8da7ac4d4abc6436887f4b59de95653c3be24db3dacb7c50e7a3eeb039"
+    },
+    {
+      "name": "2526.CPK",
+      "fad": 4142,
+      "size": 71680,
+      "sha256": "9546c2c504328b79b2a6976b2dbecb3bd389d928105de094d902d4caebd30e15"
+    },
+    {
+      "name": "2527.CPK",
+      "fad": 4177,
+      "size": 71680,
+      "sha256": "a964c57f6e4d8a3d713937413d75dbd67bf4ec2414dde04d854f8d2868e25563"
+    },
+    {
+      "name": "2528.CPK",
+      "fad": 4212,
+      "size": 71680,
+      "sha256": "594af0238c06b96b02e05cab684fe1530dfb479dc1c9e2b6d204acf3c6b4a867"
+    },
+    {
+      "name": "2529.CPK",
+      "fad": 4247,
+      "size": 71680,
+      "sha256": "e606fda63e90264e5610a0793c55d227ecb0c8f76bf07e9a09d4b6b7bb5d28e8"
+    },
+    {
+      "name": "2530.CPK",
+      "fad": 4282,
+      "size": 71680,
+      "sha256": "80db11202090812317c7547817b65f61b3f82b2cda1b1ddec90dff6b91c341bf"
+    },
+    {
+      "name": "2531.CPK",
+      "fad": 4317,
+      "size": 71680,
+      "sha256": "b0e3497c5b338d8183ee2ac9ed175c276fdcba9af93442cd6a5f279863d907f5"
+    },
+    {
+      "name": "2532.CPK",
+      "fad": 4352,
+      "size": 71680,
+      "sha256": "90e665d3efcf3edb3bdbceae0edc05c2a08c2418f20685cd79807a53082656e5"
+    },
+    {
+      "name": "2533.CPK",
+      "fad": 4387,
+      "size": 71680,
+      "sha256": "6c6e3a30562797fbc2e35269cf728a5bfef250a6b296dea45c05fbc161d83f96"
+    },
+    {
+      "name": "2534.CPK",
+      "fad": 4422,
+      "size": 71680,
+      "sha256": "44b12a683023254c9149b26ad6cced49fec186bbb5abd69183159c3ffa17b74d"
+    },
+    {
+      "name": "2535.CPK",
+      "fad": 4457,
+      "size": 71680,
+      "sha256": "51fef617cb0bc0b605906388f129f30057a51c91d7650d6c082e2e9fa829df65"
+    },
+    {
+      "name": "2536.CPK",
+      "fad": 4492,
+      "size": 71680,
+      "sha256": "812964bd1d27522ce7469c892536455690243e5a6e11f18f4019915be5ae03a8"
+    },
+    {
+      "name": "2537.CPK",
+      "fad": 4527,
+      "size": 71680,
+      "sha256": "4e84deefc41d158dfe10b84822af14565f71ddb7dca490b35f7e08edeaa2d2f4"
+    },
+    {
+      "name": "2538.CPK",
+      "fad": 4562,
+      "size": 71680,
+      "sha256": "8329a481a19ebd96a0e248bad84dc6731809242e08ce46370a8eb35bcfd31519"
+    },
+    {
+      "name": "2539.CPK",
+      "fad": 4597,
+      "size": 71680,
+      "sha256": "d3a8e746a6b0de686321a6c50e108d655088c837b7905d23eab8e2bf429f1852"
+    },
+    {
+      "name": "2540.CPK",
+      "fad": 4632,
+      "size": 71680,
+      "sha256": "75e50dd9c9446dbb64ccbb77a21cf242aa099278de2f2c2368b46898b56f65f1"
+    },
+    {
+      "name": "2541.CPK",
+      "fad": 4667,
+      "size": 71680,
+      "sha256": "5d71f9a3485b559d9d398589d82c9d2798a7471277b1d267f349c200e30d66a0"
+    },
+    {
+      "name": "2542.CPK",
+      "fad": 4702,
+      "size": 71680,
+      "sha256": "39f83a05bd3ae1451a3a4a227a8fddad4d64304e2cc714da8d4d70ff6d14ba1c"
+    },
+    {
+      "name": "2543.CPK",
+      "fad": 4737,
+      "size": 71680,
+      "sha256": "70902f43d508c9226de485e1a516de5c28f26b1ad2d6689c74f1ea56b2d04d95"
+    },
+    {
+      "name": "2544.CPK",
+      "fad": 4772,
+      "size": 71680,
+      "sha256": "015b28dfa9b444472d4ebb748f747be0d1877e41f1103b4e6727406d455f5147"
+    },
+    {
+      "name": "2545.CPK",
+      "fad": 4807,
+      "size": 71680,
+      "sha256": "3d21f8bc2768726295248fa8d8ecba0c8d72028e1b1a7cd70f80283c6b41487e"
+    },
+    {
+      "name": "2546.CPK",
+      "fad": 4842,
+      "size": 71680,
+      "sha256": "ecf2ef1b27ba5292b718a74042d41b3925fe4e9b0e7b695b5c863043282db6bb"
+    },
+    {
+      "name": "3100.ADP",
+      "fad": 5102,
+      "size": 6144,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3101.CPK",
+      "fad": 5103,
+      "size": 147456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3102.ADP",
+      "fad": 5199,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3103.CPK",
+      "fad": 5200,
+      "size": 407552,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3104.ADP",
+      "fad": 5430,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3105.CPK",
+      "fad": 5431,
+      "size": 241664,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3106.ADP",
+      "fad": 5571,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3107.CPK",
+      "fad": 5572,
+      "size": 278528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3108.ADP",
+      "fad": 5726,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3109.CPK",
+      "fad": 5727,
+      "size": 256000,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3110.ADP",
+      "fad": 5867,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3111.CPK",
+      "fad": 5868,
+      "size": 276480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3112.ADP",
+      "fad": 6022,
+      "size": 14336,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3113.CPK",
+      "fad": 6023,
+      "size": 122880,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3114.ADP",
+      "fad": 6095,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3115.CPK",
+      "fad": 6096,
+      "size": 239616,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3116.ADP",
+      "fad": 6226,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3117.CPK",
+      "fad": 6227,
+      "size": 153600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3118.ADP",
+      "fad": 6317,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3119.CPK",
+      "fad": 6318,
+      "size": 161792,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3120.ADP",
+      "fad": 6408,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3121.CPK",
+      "fad": 6409,
+      "size": 266240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3122.ADP",
+      "fad": 6552,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3123.CPK",
+      "fad": 6553,
+      "size": 264192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3124.ADP",
+      "fad": 6696,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3125.CPK",
+      "fad": 6697,
+      "size": 243712,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3126.ADP",
+      "fad": 6837,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3127.CPK",
+      "fad": 6838,
+      "size": 172032,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3128.ADP",
+      "fad": 6937,
+      "size": 38912,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3129.CPK",
+      "fad": 6938,
+      "size": 415744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3130.ADP",
+      "fad": 7166,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3131.CPK",
+      "fad": 7167,
+      "size": 241664,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3132.ADP",
+      "fad": 7307,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3133.CPK",
+      "fad": 7308,
+      "size": 409600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3134.ADP",
+      "fad": 7538,
+      "size": 38912,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3135.CPK",
+      "fad": 7539,
+      "size": 409600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3136.ADP",
+      "fad": 7759,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3137.CPK",
+      "fad": 7760,
+      "size": 153600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3138.ADP",
+      "fad": 7850,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3139.CPK",
+      "fad": 7851,
+      "size": 225280,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3140.ADP",
+      "fad": 7981,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3141.CPK",
+      "fad": 7982,
+      "size": 233472,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3142.ADP",
+      "fad": 8112,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3143.CPK",
+      "fad": 8113,
+      "size": 212992,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3144.ADP",
+      "fad": 8233,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3145.CPK",
+      "fad": 8234,
+      "size": 210944,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3146.ADP",
+      "fad": 8354,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3147.CPK",
+      "fad": 8355,
+      "size": 180224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3148.ADP",
+      "fad": 8451,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3149.CPK",
+      "fad": 8452,
+      "size": 235520,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3150.ADP",
+      "fad": 8582,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3151.CPK",
+      "fad": 8583,
+      "size": 415744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3152.ADP",
+      "fad": 8813,
+      "size": 38912,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3153.CPK",
+      "fad": 8814,
+      "size": 350208,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3154.ADP",
+      "fad": 9004,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3155.CPK",
+      "fad": 9005,
+      "size": 403456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3156.ADP",
+      "fad": 9225,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3157.CPK",
+      "fad": 9226,
+      "size": 387072,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3158.ADP",
+      "fad": 9442,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3159.CPK",
+      "fad": 9443,
+      "size": 407552,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3160.ADP",
+      "fad": 9673,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3161.CPK",
+      "fad": 9674,
+      "size": 436224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3200.ADP",
+      "fad": 9914,
+      "size": 12288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3201.CPK",
+      "fad": 9915,
+      "size": 98304,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3202.ADP",
+      "fad": 9969,
+      "size": 12288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3203.CPK",
+      "fad": 9970,
+      "size": 90112,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3204.ADP",
+      "fad": 10026,
+      "size": 12288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3205.CPK",
+      "fad": 10027,
+      "size": 108544,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3206.ADP",
+      "fad": 10087,
+      "size": 12288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3207.CPK",
+      "fad": 10088,
+      "size": 102400,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3208.ADP",
+      "fad": 10151,
+      "size": 12288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3209.CPK",
+      "fad": 10152,
+      "size": 108544,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3210.ADP",
+      "fad": 10212,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3211.CPK",
+      "fad": 10213,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3212.ADP",
+      "fad": 10330,
+      "size": 22528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3213.CPK",
+      "fad": 10331,
+      "size": 169984,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3214.ADP",
+      "fad": 10430,
+      "size": 22528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3215.CPK",
+      "fad": 10431,
+      "size": 163840,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3300.ADP",
+      "fad": 10527,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3301.CPK",
+      "fad": 10528,
+      "size": 163840,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3302.ADP",
+      "fad": 10626,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3303.CPK",
+      "fad": 10627,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3304.ADP",
+      "fad": 10744,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3305.CPK",
+      "fad": 10745,
+      "size": 145408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3306.ADP",
+      "fad": 10829,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3307.CPK",
+      "fad": 10830,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3308.ADP",
+      "fad": 10947,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3309.CPK",
+      "fad": 10948,
+      "size": 223232,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3310.ADP",
+      "fad": 11078,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3311.CPK",
+      "fad": 11079,
+      "size": 180224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3312.ADP",
+      "fad": 11183,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3313.CPK",
+      "fad": 11184,
+      "size": 153600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3314.ADP",
+      "fad": 11275,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3315.CPK",
+      "fad": 11276,
+      "size": 147456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3316.ADP",
+      "fad": 11360,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3317.CPK",
+      "fad": 11361,
+      "size": 145408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3318.ADP",
+      "fad": 11445,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3319.CPK",
+      "fad": 11446,
+      "size": 145408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3320.ADP",
+      "fad": 11530,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3321.CPK",
+      "fad": 11531,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3322.ADP",
+      "fad": 11648,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3323.CPK",
+      "fad": 11649,
+      "size": 397312,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3324.ADP",
+      "fad": 11874,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3325.CPK",
+      "fad": 11875,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3326.ADP",
+      "fad": 11992,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3327.CPK",
+      "fad": 11993,
+      "size": 149504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3328.ADP",
+      "fad": 12083,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3329.CPK",
+      "fad": 12084,
+      "size": 241664,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3330.ADP",
+      "fad": 12224,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3331.CPK",
+      "fad": 12225,
+      "size": 149504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3332.ADP",
+      "fad": 12315,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3333.CPK",
+      "fad": 12316,
+      "size": 143360,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3334.ADP",
+      "fad": 12397,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3335.CPK",
+      "fad": 12398,
+      "size": 413696,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3336.ADP",
+      "fad": 12628,
+      "size": 40960,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3337.CPK",
+      "fad": 12629,
+      "size": 405504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3338.ADP",
+      "fad": 12849,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3339.CPK",
+      "fad": 12850,
+      "size": 253952,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3340.ADP",
+      "fad": 12990,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3341.CPK",
+      "fad": 12991,
+      "size": 397312,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3342.ADP",
+      "fad": 13216,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3343.CPK",
+      "fad": 13217,
+      "size": 241664,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3344.ADP",
+      "fad": 13357,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3345.CPK",
+      "fad": 13358,
+      "size": 403456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3346.ADP",
+      "fad": 13578,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3347.CPK",
+      "fad": 13579,
+      "size": 407552,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3348.ADP",
+      "fad": 13809,
+      "size": 90112,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3349.CPK",
+      "fad": 13810,
+      "size": 905216,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3400.ADP",
+      "fad": 14305,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3401.CPK",
+      "fad": 14307,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3402.ADP",
+      "fad": 14323,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3403.CPK",
+      "fad": 14324,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3404.ADP",
+      "fad": 14441,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3405.CPK",
+      "fad": 14442,
+      "size": 206848,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3406.ADP",
+      "fad": 14559,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3407.CPK",
+      "fad": 14560,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3408.ADP",
+      "fad": 14677,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3409.CPK",
+      "fad": 14678,
+      "size": 145408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3410.ADP",
+      "fad": 14762,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3411.CPK",
+      "fad": 14763,
+      "size": 145408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3412.ADP",
+      "fad": 14847,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3413.CPK",
+      "fad": 14848,
+      "size": 145408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3414.ADP",
+      "fad": 14932,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3415.CPK",
+      "fad": 14933,
+      "size": 243712,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3416.ADP",
+      "fad": 15073,
+      "size": 22528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3417.CPK",
+      "fad": 15074,
+      "size": 180224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3418.ADP",
+      "fad": 15173,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3419.CPK",
+      "fad": 15174,
+      "size": 221184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3420.ADP",
+      "fad": 15294,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3421.CPK",
+      "fad": 15295,
+      "size": 227328,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3422.ADP",
+      "fad": 15425,
+      "size": 22528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3423.CPK",
+      "fad": 15426,
+      "size": 194560,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3424.ADP",
+      "fad": 15536,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3425.CPK",
+      "fad": 15537,
+      "size": 198656,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3426.ADP",
+      "fad": 15654,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3427.CPK",
+      "fad": 15655,
+      "size": 149504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3428.ADP",
+      "fad": 15745,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3429.CPK",
+      "fad": 15746,
+      "size": 159744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3430.ADP",
+      "fad": 15836,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3431.CPK",
+      "fad": 15837,
+      "size": 401408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3432.ADP",
+      "fad": 16053,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3433.CPK",
+      "fad": 16054,
+      "size": 153600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3434.ADP",
+      "fad": 16144,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3435.CPK",
+      "fad": 16145,
+      "size": 163840,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3436.ADP",
+      "fad": 16233,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3437.CPK",
+      "fad": 16234,
+      "size": 229376,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3438.ADP",
+      "fad": 16360,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3439.CPK",
+      "fad": 16361,
+      "size": 428032,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3500.ADP",
+      "fad": 16601,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3501.CPK",
+      "fad": 16602,
+      "size": 239616,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3502.ADP",
+      "fad": 16732,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3503.CPK",
+      "fad": 16733,
+      "size": 153600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3504.ADP",
+      "fad": 16823,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3505.CPK",
+      "fad": 16824,
+      "size": 233472,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3506.ADP",
+      "fad": 16954,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3507.CPK",
+      "fad": 16955,
+      "size": 221184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3508.ADP",
+      "fad": 17075,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3509.CPK",
+      "fad": 17076,
+      "size": 235520,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3600.ADP",
+      "fad": 17206,
+      "size": 49152,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3601.CPK",
+      "fad": 17211,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3602.ADP",
+      "fad": 17241,
+      "size": 40960,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3603.CPK",
+      "fad": 17245,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3604.ADP",
+      "fad": 17270,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3605.CPK",
+      "fad": 17271,
+      "size": 20480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3606.ADP",
+      "fad": 17294,
+      "size": 28672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3607.CPK",
+      "fad": 17295,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3608.ADP",
+      "fad": 17322,
+      "size": 57344,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3609.CPK",
+      "fad": 17323,
+      "size": 28672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3610.ADP",
+      "fad": 17378,
+      "size": 30720,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3611.CPK",
+      "fad": 17380,
+      "size": 14336,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3612.ADP",
+      "fad": 17402,
+      "size": 32768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3613.CPK",
+      "fad": 17403,
+      "size": 28672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3614.ADP",
+      "fad": 17434,
+      "size": 26624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3615.CPK",
+      "fad": 17435,
+      "size": 96256,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3616.ADP",
+      "fad": 17499,
+      "size": 55296,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3617.CPK",
+      "fad": 17502,
+      "size": 18432,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3618.ADP",
+      "fad": 17538,
+      "size": 43008,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3619.CPK",
+      "fad": 17539,
+      "size": 32768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3620.ADP",
+      "fad": 17580,
+      "size": 32768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3621.CPK",
+      "fad": 17581,
+      "size": 260096,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3622.ADP",
+      "fad": 17733,
+      "size": 20480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3623.CPK",
+      "fad": 17734,
+      "size": 165888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3700.ADP",
+      "fad": 17833,
+      "size": 30720,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3701.CPK",
+      "fad": 17834,
+      "size": 276480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3702.ADP",
+      "fad": 17984,
+      "size": 28672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3703.CPK",
+      "fad": 17985,
+      "size": 256000,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3704.ADP",
+      "fad": 18125,
+      "size": 63488,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3705.CPK",
+      "fad": 18132,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3706.ADP",
+      "fad": 18172,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3707.CPK",
+      "fad": 18173,
+      "size": 18432,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3708.ADP",
+      "fad": 18191,
+      "size": 14336,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3709.CPK",
+      "fad": 18192,
+      "size": 12288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3710.ADP",
+      "fad": 18205,
+      "size": 28672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3711.CPK",
+      "fad": 18206,
+      "size": 229376,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3712.ADP",
+      "fad": 18332,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3713.CPK",
+      "fad": 18333,
+      "size": 147456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3714.ADP",
+      "fad": 18414,
+      "size": 38912,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3715.CPK",
+      "fad": 18415,
+      "size": 268288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3716.ADP",
+      "fad": 18567,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3717.CPK",
+      "fad": 18568,
+      "size": 200704,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3718.ADP",
+      "fad": 18685,
+      "size": 30720,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3719.CPK",
+      "fad": 18686,
+      "size": 221184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3720.ADP",
+      "fad": 18814,
+      "size": 38912,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3721.CPK",
+      "fad": 18815,
+      "size": 34816,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3722.ADP",
+      "fad": 18852,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3723.CPK",
+      "fad": 18853,
+      "size": 22528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3724.ADP",
+      "fad": 18876,
+      "size": 30720,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3725.CPK",
+      "fad": 18877,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3726.ADP",
+      "fad": 18906,
+      "size": 20480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3727.CPK",
+      "fad": 18907,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3728.ADP",
+      "fad": 18931,
+      "size": 14336,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3729.CPK",
+      "fad": 18932,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3730.ADP",
+      "fad": 18948,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3731.CPK",
+      "fad": 18949,
+      "size": 237568,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3732.ADP",
+      "fad": 19089,
+      "size": 43008,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3733.CPK",
+      "fad": 19090,
+      "size": 346112,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3734.ADP",
+      "fad": 19288,
+      "size": 47104,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3735.CPK",
+      "fad": 19289,
+      "size": 32768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3736.ADP",
+      "fad": 19334,
+      "size": 22528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3737.CPK",
+      "fad": 19335,
+      "size": 28672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3738.ADP",
+      "fad": 19363,
+      "size": 8192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3739.CPK",
+      "fad": 19364,
+      "size": 14336,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3740.ADP",
+      "fad": 19378,
+      "size": 61440,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "3741.CPK",
+      "fad": 19379,
+      "size": 165888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4000.ADP",
+      "fad": 19502,
+      "size": 1972224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4001.CPK",
+      "fad": 19503,
+      "size": 14569472,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4002.ADP",
+      "fad": 27639,
+      "size": 733184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4003.CPK",
+      "fad": 27640,
+      "size": 10285056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4004.ADP",
+      "fad": 33025,
+      "size": 3303424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4005.CPK",
+      "fad": 33026,
+      "size": 8822784,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4006.ADP",
+      "fad": 39488,
+      "size": 169984,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4007.CPK",
+      "fad": 39489,
+      "size": 2252800,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4008.ADP",
+      "fad": 40679,
+      "size": 315392,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4009.CPK",
+      "fad": 40680,
+      "size": 4540416,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4010.ADP",
+      "fad": 43065,
+      "size": 153600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4011.CPK",
+      "fad": 43066,
+      "size": 753664,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4012.ADP",
+      "fad": 43526,
+      "size": 657408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "4013.CPK",
+      "fad": 43527,
+      "size": 2863104,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5001.ADP",
+      "fad": 45277,
+      "size": 212992,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5002.CPK",
+      "fad": 45278,
+      "size": 1738752,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5003.ADP",
+      "fad": 46241,
+      "size": 172032,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5004.CPK",
+      "fad": 46242,
+      "size": 1400832,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5005.ADP",
+      "fad": 47016,
+      "size": 1255424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5006.CPK",
+      "fad": 47017,
+      "size": 8794112,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5007.ADP",
+      "fad": 51929,
+      "size": 550912,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5008.CPK",
+      "fad": 51930,
+      "size": 4173824,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5009.ADP",
+      "fad": 54266,
+      "size": 901120,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5010.CPK",
+      "fad": 54267,
+      "size": 7845888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5011.ADP",
+      "fad": 58578,
+      "size": 536576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5012.CPK",
+      "fad": 58579,
+      "size": 4734976,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5013.ADP",
+      "fad": 61180,
+      "size": 765952,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5014.CPK",
+      "fad": 61181,
+      "size": 6782976,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5015.ADP",
+      "fad": 64907,
+      "size": 284672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5016.CPK",
+      "fad": 64908,
+      "size": 2304000,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5201.ADP",
+      "fad": 66177,
+      "size": 100352,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5202.CPK",
+      "fad": 66179,
+      "size": 43008,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5203.ADP",
+      "fad": 66252,
+      "size": 182272,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5204.CPK",
+      "fad": 66253,
+      "size": 1490944,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5205.ADP",
+      "fad": 67072,
+      "size": 153600,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5206.CPK",
+      "fad": 67078,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5207.ADP",
+      "fad": 67163,
+      "size": 20480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5208.CPK",
+      "fad": 67164,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5209.ADP",
+      "fad": 67183,
+      "size": 1665024,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5210.CPK",
+      "fad": 67184,
+      "size": 14145536,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5211.ADP",
+      "fad": 74960,
+      "size": 319488,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5212.CPK",
+      "fad": 74961,
+      "size": 2525184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5213.ADP",
+      "fad": 76377,
+      "size": 133120,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5214.CPK",
+      "fad": 76378,
+      "size": 1206272,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5215.ADP",
+      "fad": 77038,
+      "size": 133120,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5216.CPK",
+      "fad": 77039,
+      "size": 1202176,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5217.ADP",
+      "fad": 77699,
+      "size": 243712,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5218.CPK",
+      "fad": 77700,
+      "size": 1105920,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5219.ADP",
+      "fad": 78375,
+      "size": 1079296,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5220.CPK",
+      "fad": 78376,
+      "size": 9562112,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5221.ADP",
+      "fad": 83632,
+      "size": 75776,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5222.CPK",
+      "fad": 83633,
+      "size": 51200,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5223.ADP",
+      "fad": 83706,
+      "size": 231424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5224.CPK",
+      "fad": 83707,
+      "size": 1955840,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5225.ADP",
+      "fad": 84787,
+      "size": 317440,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5226.CPK",
+      "fad": 84788,
+      "size": 2306048,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5227.ADP",
+      "fad": 86076,
+      "size": 247808,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5228.CPK",
+      "fad": 86077,
+      "size": 1710080,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5229.ADP",
+      "fad": 87057,
+      "size": 290816,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5230.CPK",
+      "fad": 87058,
+      "size": 2146304,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5231.ADP",
+      "fad": 88258,
+      "size": 184320,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5232.CPK",
+      "fad": 88259,
+      "size": 501760,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5233.ADP",
+      "fad": 88628,
+      "size": 235520,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5234.CPK",
+      "fad": 88629,
+      "size": 2023424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5235.ADP",
+      "fad": 89745,
+      "size": 274432,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5236.CPK",
+      "fad": 89746,
+      "size": 2273280,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5237.ADP",
+      "fad": 90997,
+      "size": 172032,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5238.CPK",
+      "fad": 90998,
+      "size": 1312768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5239.ADP",
+      "fad": 91734,
+      "size": 145408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5240.CPK",
+      "fad": 91735,
+      "size": 1087488,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5241.ADP",
+      "fad": 92343,
+      "size": 503808,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5242.CPK",
+      "fad": 92344,
+      "size": 4018176,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5243.ADP",
+      "fad": 94592,
+      "size": 1015808,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5244.CPK",
+      "fad": 94593,
+      "size": 8806400,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5245.ADP",
+      "fad": 99435,
+      "size": 235520,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5246.CPK",
+      "fad": 99436,
+      "size": 2056192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5247.ADP",
+      "fad": 100570,
+      "size": 212992,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5248.CPK",
+      "fad": 100571,
+      "size": 2195456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5249.ADP",
+      "fad": 101759,
+      "size": 135168,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5250.CPK",
+      "fad": 101760,
+      "size": 1126400,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5251.ADP",
+      "fad": 102381,
+      "size": 165888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5252.CPK",
+      "fad": 102382,
+      "size": 1454080,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5253.ADP",
+      "fad": 103183,
+      "size": 411648,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5254.CPK",
+      "fad": 103184,
+      "size": 3217408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5255.ADP",
+      "fad": 104984,
+      "size": 131072,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5256.CPK",
+      "fad": 104985,
+      "size": 878592,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5257.ADP",
+      "fad": 105489,
+      "size": 219136,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5258.CPK",
+      "fad": 105490,
+      "size": 124928,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5259.ADP",
+      "fad": 105703,
+      "size": 272384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5260.CPK",
+      "fad": 105704,
+      "size": 1914880,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5261.ADP",
+      "fad": 106776,
+      "size": 30720,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5262.CPK",
+      "fad": 106777,
+      "size": 20480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5263.ADP",
+      "fad": 106806,
+      "size": 305152,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5264.CPK",
+      "fad": 106807,
+      "size": 2390016,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5265.ADP",
+      "fad": 108143,
+      "size": 196608,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5266.CPK",
+      "fad": 108144,
+      "size": 1826816,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5267.ADP",
+      "fad": 109144,
+      "size": 374784,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5268.CPK",
+      "fad": 109145,
+      "size": 3094528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5269.ADP",
+      "fad": 110846,
+      "size": 696320,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5270.CPK",
+      "fad": 110847,
+      "size": 6565888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5271.ADP",
+      "fad": 114417,
+      "size": 79872,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5272.CPK",
+      "fad": 114418,
+      "size": 743424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5273.ADP",
+      "fad": 114828,
+      "size": 90112,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5274.CPK",
+      "fad": 114829,
+      "size": 892928,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5275.ADP",
+      "fad": 115313,
+      "size": 90112,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5276.CPK",
+      "fad": 115314,
+      "size": 827392,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5277.ADP",
+      "fad": 115764,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5278.CPK",
+      "fad": 115765,
+      "size": 436224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5401.ADP",
+      "fad": 116005,
+      "size": 256000,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5402.CPK",
+      "fad": 116006,
+      "size": 2312192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5403.ADP",
+      "fad": 117266,
+      "size": 321536,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5404.CPK",
+      "fad": 117267,
+      "size": 2938880,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5405.ADP",
+      "fad": 118867,
+      "size": 110592,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5406.CPK",
+      "fad": 118868,
+      "size": 165888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5407.ADP",
+      "fad": 119030,
+      "size": 589824,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5408.CPK",
+      "fad": 119031,
+      "size": 3184640,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5409.ADP",
+      "fad": 120897,
+      "size": 454656,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5410.CPK",
+      "fad": 120898,
+      "size": 4003840,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5411.ADP",
+      "fad": 123103,
+      "size": 436224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5412.CPK",
+      "fad": 123104,
+      "size": 3633152,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5413.ADP",
+      "fad": 125102,
+      "size": 356352,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5414.CPK",
+      "fad": 125103,
+      "size": 3266560,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5415.ADP",
+      "fad": 126883,
+      "size": 350208,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5416.CPK",
+      "fad": 126884,
+      "size": 3178496,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5417.ADP",
+      "fad": 128614,
+      "size": 288768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5418.CPK",
+      "fad": 128615,
+      "size": 385024,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5419.ADP",
+      "fad": 128991,
+      "size": 464896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5420.CPK",
+      "fad": 128992,
+      "size": 3975168,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5421.ADP",
+      "fad": 131179,
+      "size": 94208,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5422.CPK",
+      "fad": 131180,
+      "size": 679936,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5423.ADP",
+      "fad": 131564,
+      "size": 524288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5424.CPK",
+      "fad": 131565,
+      "size": 1157120,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5425.ADP",
+      "fad": 132414,
+      "size": 129024,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5426.CPK",
+      "fad": 132415,
+      "size": 272384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5427.ADP",
+      "fad": 132616,
+      "size": 675840,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5428.CPK",
+      "fad": 132617,
+      "size": 5566464,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5429.ADP",
+      "fad": 135677,
+      "size": 399360,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5430.CPK",
+      "fad": 135678,
+      "size": 3655680,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5431.ADP",
+      "fad": 137668,
+      "size": 212992,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5432.CPK",
+      "fad": 137669,
+      "size": 206848,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5433.ADP",
+      "fad": 137876,
+      "size": 790528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5434.CPK",
+      "fad": 137877,
+      "size": 6813696,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5435.ADP",
+      "fad": 141621,
+      "size": 210944,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5436.CPK",
+      "fad": 141624,
+      "size": 59392,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5437.ADP",
+      "fad": 141761,
+      "size": 462848,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5438.CPK",
+      "fad": 141762,
+      "size": 3336192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5439.ADP",
+      "fad": 143626,
+      "size": 718848,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5440.CPK",
+      "fad": 143627,
+      "size": 6475776,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5441.ADP",
+      "fad": 147147,
+      "size": 464896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5442.CPK",
+      "fad": 147148,
+      "size": 3999744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5443.ADP",
+      "fad": 149353,
+      "size": 137216,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5444.CPK",
+      "fad": 149354,
+      "size": 106496,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5445.ADP",
+      "fad": 149487,
+      "size": 303104,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5446.CPK",
+      "fad": 149488,
+      "size": 2664448,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5447.ADP",
+      "fad": 150955,
+      "size": 544768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5448.CPK",
+      "fad": 150956,
+      "size": 4765696,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5449.ADP",
+      "fad": 153575,
+      "size": 671744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5450.CPK",
+      "fad": 153576,
+      "size": 1480704,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5451.ADP",
+      "fad": 154662,
+      "size": 198656,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5452.CPK",
+      "fad": 154663,
+      "size": 249856,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5453.ADP",
+      "fad": 154907,
+      "size": 905216,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5454.CPK",
+      "fad": 154908,
+      "size": 8517632,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5455.ADP",
+      "fad": 159538,
+      "size": 217088,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5456.CPK",
+      "fad": 159539,
+      "size": 1957888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5457.ADP",
+      "fad": 160609,
+      "size": 462848,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5458.CPK",
+      "fad": 160610,
+      "size": 4349952,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5459.ADP",
+      "fad": 162970,
+      "size": 129024,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5460.CPK",
+      "fad": 162971,
+      "size": 1077248,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5461.ADP",
+      "fad": 163565,
+      "size": 477184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5462.CPK",
+      "fad": 163566,
+      "size": 3987456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5463.ADP",
+      "fad": 165762,
+      "size": 215040,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5464.CPK",
+      "fad": 165763,
+      "size": 149504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5465.ADP",
+      "fad": 165972,
+      "size": 131072,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5466.CPK",
+      "fad": 165986,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5467.ADP",
+      "fad": 166061,
+      "size": 239616,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5468.CPK",
+      "fad": 166062,
+      "size": 137216,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5469.ADP",
+      "fad": 166295,
+      "size": 317440,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5470.CPK",
+      "fad": 166296,
+      "size": 1548288,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5471.ADP",
+      "fad": 167241,
+      "size": 387072,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5472.CPK",
+      "fad": 167242,
+      "size": 434176,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5473.ADP",
+      "fad": 167666,
+      "size": 141312,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5474.CPK",
+      "fad": 167667,
+      "size": 960512,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5475.ADP",
+      "fad": 168220,
+      "size": 325632,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5476.CPK",
+      "fad": 168221,
+      "size": 221184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5477.ADP",
+      "fad": 168538,
+      "size": 401408,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5478.CPK",
+      "fad": 168539,
+      "size": 249856,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5479.ADP",
+      "fad": 168930,
+      "size": 301056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5480.CPK",
+      "fad": 168931,
+      "size": 251904,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5481.ADP",
+      "fad": 169224,
+      "size": 231424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5482.CPK",
+      "fad": 169226,
+      "size": 100352,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5483.ADP",
+      "fad": 169395,
+      "size": 405504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5484.CPK",
+      "fad": 169397,
+      "size": 102400,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5485.ADP",
+      "fad": 169692,
+      "size": 77824,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5486.CPK",
+      "fad": 169693,
+      "size": 71680,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5487.ADP",
+      "fad": 169768,
+      "size": 280576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5488.CPK",
+      "fad": 169769,
+      "size": 301056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5489.ADP",
+      "fad": 170063,
+      "size": 124928,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5490.CPK",
+      "fad": 170064,
+      "size": 1157120,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5491.ADP",
+      "fad": 170694,
+      "size": 24576,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5492.CPK",
+      "fad": 170695,
+      "size": 18432,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5493.ADP",
+      "fad": 170718,
+      "size": 126976,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5494.CPK",
+      "fad": 170732,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5495.ADP",
+      "fad": 170807,
+      "size": 247808,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5496.CPK",
+      "fad": 170808,
+      "size": 788480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5601.ADP",
+      "fad": 171324,
+      "size": 110592,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5602.CPK",
+      "fad": 171325,
+      "size": 917504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5603.ADP",
+      "fad": 171829,
+      "size": 376832,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5604.CPK",
+      "fad": 171830,
+      "size": 1546240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5605.ADP",
+      "fad": 172775,
+      "size": 223232,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5606.CPK",
+      "fad": 172776,
+      "size": 2027520,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5607.ADP",
+      "fad": 173876,
+      "size": 192512,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5608.CPK",
+      "fad": 173877,
+      "size": 520192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5609.ADP",
+      "fad": 174258,
+      "size": 49152,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5610.CPK",
+      "fad": 174259,
+      "size": 34816,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5611.ADP",
+      "fad": 174306,
+      "size": 333824,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5612.CPK",
+      "fad": 174307,
+      "size": 382976,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5613.ADP",
+      "fad": 174681,
+      "size": 151552,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5614.CPK",
+      "fad": 174682,
+      "size": 1417216,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5615.ADP",
+      "fad": 175452,
+      "size": 157696,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5616.CPK",
+      "fad": 175469,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5617.ADP",
+      "fad": 175559,
+      "size": 274432,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5618.CPK",
+      "fad": 175560,
+      "size": 2527232,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5619.ADP",
+      "fad": 176940,
+      "size": 270336,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5620.CPK",
+      "fad": 176941,
+      "size": 661504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5621.ADP",
+      "fad": 177427,
+      "size": 739328,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5622.CPK",
+      "fad": 177428,
+      "size": 743424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5623.ADP",
+      "fad": 178154,
+      "size": 96256,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5624.CPK",
+      "fad": 178155,
+      "size": 591872,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5625.ADP",
+      "fad": 178498,
+      "size": 176128,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5626.CPK",
+      "fad": 178499,
+      "size": 1634304,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5627.ADP",
+      "fad": 179389,
+      "size": 147456,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5628.CPK",
+      "fad": 179390,
+      "size": 1269760,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5629.ADP",
+      "fad": 180092,
+      "size": 28672,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5630.CPK",
+      "fad": 180093,
+      "size": 16384,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5631.ADP",
+      "fad": 180120,
+      "size": 567296,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5632.CPK",
+      "fad": 180121,
+      "size": 5216256,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5633.ADP",
+      "fad": 182951,
+      "size": 294912,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5634.CPK",
+      "fad": 182952,
+      "size": 622592,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5635.ADP",
+      "fad": 183408,
+      "size": 108544,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5636.CPK",
+      "fad": 183420,
+      "size": 10240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5637.ADP",
+      "fad": 183485,
+      "size": 395264,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5638.CPK",
+      "fad": 183486,
+      "size": 237568,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5639.ADP",
+      "fad": 183871,
+      "size": 716800,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5640.CPK",
+      "fad": 183872,
+      "size": 782336,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5641.ADP",
+      "fad": 184636,
+      "size": 94208,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5642.CPK",
+      "fad": 184637,
+      "size": 67584,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5643.ADP",
+      "fad": 184728,
+      "size": 165888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5644.CPK",
+      "fad": 184729,
+      "size": 143360,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5645.ADP",
+      "fad": 184890,
+      "size": 180224,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5646.CPK",
+      "fad": 184891,
+      "size": 165888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5647.ADP",
+      "fad": 185066,
+      "size": 262144,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5648.CPK",
+      "fad": 185067,
+      "size": 411648,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5801.ADP",
+      "fad": 185469,
+      "size": 264192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5802.CPK",
+      "fad": 185470,
+      "size": 1951744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5803.ADP",
+      "fad": 186566,
+      "size": 116736,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5804.CPK",
+      "fad": 186567,
+      "size": 1017856,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5805.ADP",
+      "fad": 187134,
+      "size": 888832,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5806.CPK",
+      "fad": 187135,
+      "size": 7522304,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5807.ADP",
+      "fad": 191275,
+      "size": 137216,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5808.CPK",
+      "fad": 191276,
+      "size": 1046528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5809.ADP",
+      "fad": 191860,
+      "size": 532480,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5810.CPK",
+      "fad": 191861,
+      "size": 3899392,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5811.ADP",
+      "fad": 194037,
+      "size": 264192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5812.CPK",
+      "fad": 194038,
+      "size": 1855488,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5813.ADP",
+      "fad": 195078,
+      "size": 874496,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5814.CPK",
+      "fad": 195079,
+      "size": 6651904,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5815.ADP",
+      "fad": 198979,
+      "size": 235520,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5816.CPK",
+      "fad": 198980,
+      "size": 1873920,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5817.ADP",
+      "fad": 200028,
+      "size": 290816,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5818.CPK",
+      "fad": 200029,
+      "size": 1884160,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5819.ADP",
+      "fad": 201107,
+      "size": 684032,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5820.CPK",
+      "fad": 201108,
+      "size": 5566464,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5821.ADP",
+      "fad": 204168,
+      "size": 487424,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5822.CPK",
+      "fad": 204169,
+      "size": 4245504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5823.ADP",
+      "fad": 206509,
+      "size": 387072,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5824.CPK",
+      "fad": 206510,
+      "size": 2852864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5825.ADP",
+      "fad": 208102,
+      "size": 288768,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5826.CPK",
+      "fad": 208103,
+      "size": 2338816,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5827.ADP",
+      "fad": 209390,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5828.CPK",
+      "fad": 209391,
+      "size": 407552,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5829.ADP",
+      "fad": 209621,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5830.CPK",
+      "fad": 209622,
+      "size": 385024,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5831.ADP",
+      "fad": 209838,
+      "size": 45056,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "5832.CPK",
+      "fad": 209839,
+      "size": 428032,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6001.ADP",
+      "fad": 210079,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6002.CPK",
+      "fad": 210080,
+      "size": 239616,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6003.ADP",
+      "fad": 210220,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6004.CPK",
+      "fad": 210221,
+      "size": 206848,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6005.ADP",
+      "fad": 210347,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6006.CPK",
+      "fad": 210348,
+      "size": 217088,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6007.ADP",
+      "fad": 210474,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6008.CPK",
+      "fad": 210475,
+      "size": 200704,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6009.ADP",
+      "fad": 210595,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6010.CPK",
+      "fad": 210596,
+      "size": 208896,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6011.ADP",
+      "fad": 210722,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6012.CPK",
+      "fad": 210723,
+      "size": 221184,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6013.ADP",
+      "fad": 210849,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6014.CPK",
+      "fad": 210850,
+      "size": 198656,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6015.ADP",
+      "fad": 210970,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6016.CPK",
+      "fad": 210971,
+      "size": 223232,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6017.ADP",
+      "fad": 211104,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6018.CPK",
+      "fad": 211105,
+      "size": 440320,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6019.ADP",
+      "fad": 211339,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6020.CPK",
+      "fad": 211340,
+      "size": 440320,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6021.ADP",
+      "fad": 211574,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6022.CPK",
+      "fad": 211575,
+      "size": 442368,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6023.ADP",
+      "fad": 211809,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6024.CPK",
+      "fad": 211810,
+      "size": 450560,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6025.ADP",
+      "fad": 212057,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6026.CPK",
+      "fad": 212058,
+      "size": 440320,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6027.ADP",
+      "fad": 212292,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6028.CPK",
+      "fad": 212293,
+      "size": 442368,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6029.ADP",
+      "fad": 212527,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6030.CPK",
+      "fad": 212528,
+      "size": 438272,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6031.ADP",
+      "fad": 212762,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6032.CPK",
+      "fad": 212763,
+      "size": 444416,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6033.ADP",
+      "fad": 213010,
+      "size": 36864,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6034.CPK",
+      "fad": 213011,
+      "size": 22528,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6101.ADP",
+      "fad": 213046,
+      "size": 217088,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6102.CPK",
+      "fad": 213047,
+      "size": 2140160,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6103.ADP",
+      "fad": 214217,
+      "size": 204800,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6104.CPK",
+      "fad": 214218,
+      "size": 2031616,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6105.ADP",
+      "fad": 215328,
+      "size": 258048,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6106.CPK",
+      "fad": 215329,
+      "size": 2523136,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6107.ADP",
+      "fad": 216699,
+      "size": 307200,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6108.CPK",
+      "fad": 216700,
+      "size": 2994176,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6109.ADP",
+      "fad": 218330,
+      "size": 313344,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6110.CPK",
+      "fad": 218331,
+      "size": 3010560,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6111.ADP",
+      "fad": 219971,
+      "size": 299008,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6112.CPK",
+      "fad": 219972,
+      "size": 2940928,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6113.ADP",
+      "fad": 221572,
+      "size": 192512,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6114.CPK",
+      "fad": 221573,
+      "size": 1957888,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6115.ADP",
+      "fad": 222629,
+      "size": 235520,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6116.CPK",
+      "fad": 222630,
+      "size": 2297856,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6117.ADP",
+      "fad": 223880,
+      "size": 227328,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6118.CPK",
+      "fad": 223881,
+      "size": 2170880,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6119.ADP",
+      "fad": 225061,
+      "size": 251904,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6120.CPK",
+      "fad": 225062,
+      "size": 2463744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6121.ADP",
+      "fad": 226402,
+      "size": 366592,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6122.CPK",
+      "fad": 226403,
+      "size": 3514368,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6123.ADP",
+      "fad": 228313,
+      "size": 342016,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6124.CPK",
+      "fad": 228314,
+      "size": 3332096,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6125.ADP",
+      "fad": 230124,
+      "size": 296960,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6126.CPK",
+      "fad": 230125,
+      "size": 2834432,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6127.ADP",
+      "fad": 231665,
+      "size": 212992,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6128.CPK",
+      "fad": 231666,
+      "size": 2056192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6129.ADP",
+      "fad": 232786,
+      "size": 159744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6130.CPK",
+      "fad": 232787,
+      "size": 1544192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6131.ADP",
+      "fad": 233627,
+      "size": 290816,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6132.CPK",
+      "fad": 233628,
+      "size": 2867200,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6133.ADP",
+      "fad": 235188,
+      "size": 196608,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6134.CPK",
+      "fad": 235189,
+      "size": 2017280,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6135.ADP",
+      "fad": 236278,
+      "size": 237568,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6136.CPK",
+      "fad": 236279,
+      "size": 2314240,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6137.ADP",
+      "fad": 237539,
+      "size": 264192,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6138.CPK",
+      "fad": 237540,
+      "size": 2617344,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6139.ADP",
+      "fad": 238960,
+      "size": 356352,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6140.CPK",
+      "fad": 238961,
+      "size": 3436544,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6141.ADP",
+      "fad": 240831,
+      "size": 356352,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6142.CPK",
+      "fad": 240832,
+      "size": 3477504,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6143.ADP",
+      "fad": 242722,
+      "size": 350208,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6144.CPK",
+      "fad": 242723,
+      "size": 3248128,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6145.ADP",
+      "fad": 244493,
+      "size": 159744,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6146.CPK",
+      "fad": 244494,
+      "size": 1505280,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6147.ADP",
+      "fad": 245314,
+      "size": 473088,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6148.CPK",
+      "fad": 245315,
+      "size": 4515840,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6149.ADP",
+      "fad": 247765,
+      "size": 407552,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6150.CPK",
+      "fad": 247766,
+      "size": 3880960,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6151.ADP",
+      "fad": 249876,
+      "size": 774144,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6152.CPK",
+      "fad": 249877,
+      "size": 7008256,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6153.ADP",
+      "fad": 253687,
+      "size": 299008,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6154.CPK",
+      "fad": 253688,
+      "size": 2672640,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6155.ADP",
+      "fad": 255164,
+      "size": 282624,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    },
+    {
+      "name": "6156.CPK",
+      "fad": 255165,
+      "size": 2729984,
+      "storage": "outside track1; requires interleave-aware stream probe"
+    }
+  ],
+  "raw_tracks": [
+    {
+      "name": "Shin Seiki Evangelion (Japan) (Track 1).bin",
+      "bytes": 11117904,
+      "sha256": "486debdec198f48d26bd1c80d34be00b2e5f7da2ebca62cce97aa8bc1f0aa0f7"
+    },
+    {
+      "name": "Shin Seiki Evangelion (Japan) (Track 2).bin",
+      "bytes": 592534656,
+      "sha256": "65627fac609ea402df7779dfdab99f6a0b770827714a443a58f40c8a22c639a5"
+    },
+    {
+      "name": "Shin Seiki Evangelion (Japan) (Track 3).bin",
+      "bytes": 1060752,
+      "sha256": "5c189313013725559b72e6409f38b34df7e4c9fe0f2819b12fe207d057a1dee9"
+    },
+    {
+      "name": "Shin Seiki Evangelion (Japan) (Track 4).bin",
+      "bytes": 27031536,
+      "sha256": "e1bbb829a354e5eedef432fa9700f40f0a41cf1a7acf246726cccfbcc6966ea5"
+    },
+    {
+      "name": "Shin Seiki Evangelion (Japan) (Track 5).bin",
+      "bytes": 3325728,
+      "sha256": "fd2c69ba271a1a557263cbf745812e5ea945e6417e98c2102f25d4aa8070c6d8"
+    }
+  ]
+}

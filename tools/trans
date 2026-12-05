@@ -16,7 +16,8 @@ from toolchain import tool
 
 
 from saturn_disc import Disc
-from eng_fmap import combine_replacements, parse_pack, serialize_pack, validate_replacements
+from eng_fmap import (ExtendedDisc, combine_replacements, parse_pack, parse_vars, serialize_pack,
+                      validate_replacements, vars_payload, xtnd_count)
 
 
 def sections_from(data):
@@ -75,6 +76,37 @@ def add_disc(args):
     word = struct.unpack('<I', sections[b'DISC'])[0]
     print(f'{args.output}: {len(result)} bytes, v{version}, DISC word offset '
           + ('none' if word == NO_DISC_WORD else f'{word:#x}'))
+
+
+def blob_offset(value, blob_len, symbols, what):
+    """A BLOB data offset given as an int, a number in text or a BLOB symbol."""
+    if isinstance(value, str):
+        text = value.strip()
+        try:
+            value = int(text, 0)
+        except ValueError:
+            key = text.lstrip('_')
+            if key not in (symbols or {}):
+                raise ValueError(f'unknown {what} symbol {text!r}')
+            value = symbols[key]
+    pos = int(value)
+    if pos < 0 or pos + 4 > blob_len:
+        raise ValueError(f'{what} offset outside BLOB')
+    return pos
+
+
+def identity_sections(d, offset):
+    """MTCH and ENTR payloads for one disc, with the entry `offset` bytes into
+    its first-read file, and that file's 12 bytes there."""
+    _, fad, size = d.first()
+    first = d.file_bytes(fad, size)
+    identity, ipcrc = d.identity()
+    addr = struct.unpack_from('>I', d.ip, 0xf0)[0]
+    if offset < 0 or offset + 12 > len(first) or offset % 2 or offset % 2048 > 2036:
+        raise ValueError('entry must be aligned and wholly inside one sector')
+    mtch = identity + struct.pack('<IIII', ipcrc, zlib.crc32(first), fad, size)
+    entr = struct.pack('<IHHI', fad + offset // 2048, offset % 2048, 0, addr + offset) + first[offset:offset + 12]
+    return mtch, entr
 
 
 def build(args):
@@ -274,6 +306,28 @@ def build(args):
     if 'disc_word_offset' in manifest:
         parts.append((b'DISC', disc_payload(
             manifest['disc_word_offset'], len(blob), symbols)))
+    # One pack for several pressings or discs (docs/FORMAT.md, VARS). The
+    # runtime restores the entry bytes from BLOB, so they and the entry
+    # address must be the same on every variant.
+    variant_images = list(manifest.get('variant_images', [])) + list(getattr(args, 'variant_image', None) or [])
+    if variant_images:
+        if 'disc_word_offset' not in manifest:
+            raise ValueError('variant_images needs disc_word_offset: variants are for physical-disc packs')
+        if patches or 'cue' in manifest or 'cue_files' in manifest:
+            raise ValueError('variant_images cannot be combined with patch or cue tables')
+        word = manifest.get('variant_word_offset', 'none')
+        word = 0xffffffff if isinstance(word, str) and word.strip().lower() == 'none' else blob_offset(
+            word, len(blob), symbols, 'variant word')
+        if word != 0xffffffff and blob[word:word + 4] != bytes(4):
+            raise ValueError('variant word is not 0 in BLOB')
+        records = [(mtch, entr)]
+        for path in variant_images:
+            with Disc(manifest_path.parent / path) as other:
+                other_mtch, other_entr = identity_sections(other, offset)
+            if other_entr[8:] != entr[8:]:
+                raise ValueError(f'{path}: entry address or original entry bytes differ from the first image')
+            records.append((other_mtch, other_entr))
+        parts.append((b'VARS', vars_payload(word, records)))
     if subtitle_rows:
         # Optional authoring data; the loader ignores unknown sections. Runtime
         # offsets describe the layout, so editors need no game-name presets.
@@ -296,6 +350,17 @@ def check(args):
     ident, ipcrc = d.identity()
     m = s[b'MTCH']
     e = s[b'ENTR']
+    variants = parse_vars(s)
+    variant = None
+    if variants:
+        # The firmware's rule: the first record whose product, version and
+        # IP CRC equal the disc's. That record is then checked like a pack's own.
+        key = ident + struct.pack('<I', ipcrc)
+        variant = next((i for i, (vm, _) in enumerate(variants[1]) if vm[:20] == key), None)
+        if variant is None:
+            raise ValueError(f'no variant matches this disc ({ident.decode("ascii", "replace").strip()}, '
+                             f'IP CRC {ipcrc:08x}); the pack has {len(variants[1])}')
+        m, e = variants[1][variant]
     if len(m) != 32 or len(e) != 24 or m[:16] != ident:
         raise ValueError('product/version mismatch')
     expected_ip, expected_first, fad, size = struct.unpack_from('<IIII', m, 16)
@@ -304,6 +369,9 @@ def check(args):
     efad, off, _, addr = struct.unpack_from('<IHHI', e)
     if d.read(efad)[off:off + 12] != e[12:24]:
         raise ValueError('entry original bytes mismatch')
+    extra = xtnd_count(s, version)
+    if extra:
+        d = ExtendedDisc(d, extra)
     validate_replacements(s, version, d, efad)
     load, length = struct.unpack_from('<II', s[b'BLOB'])
     if load != 0x02800000 or length != len(s[b'BLOB']) - 8:
@@ -347,6 +415,8 @@ def check(args):
             if zlib.crc32(d.read(sector_fad)) != before_crc or zlib.crc32(payload) != after_crc:
                 raise ValueError(f'FILE source/replacement CRC mismatch at FAD {sector_fad}')
     print(f'OK: {ident.decode("ascii").strip()}, entry {addr:08x}, FAD {efad}+{off}, BLOB {length} bytes')
+    if variants:
+        print(f'Variant {variant} of {len(variants[1])}')
     report = subtitle_report(s[b'BLOB'], json.loads(s[b'EDIT']) if b'EDIT' in s else None)
     if report:
         print(report)
@@ -416,6 +486,14 @@ def dump_pack(data):
         text = 'invalid' if word is None else (
             'none' if word == NO_DISC_WORD else f'{word:#x} (BLOB data offset)')
         print(f'DISC: physical-disc pack, mode word {text}')
+    if b'VARS' in s:
+        word, records = parse_vars(s)
+        print(f'VARS: {len(records)} variants, variant word '
+              + ('none' if word == 0xffffffff else f'{word:#x} (BLOB data offset)'))
+        for i, (m, e) in enumerate(records):
+            ip, first, fad, size = struct.unpack_from('<IIII', m, 16)
+            print(f'  {i}: {m[:16].decode("ascii", "replace").strip()}, IP CRC {ip:08x}, first read FAD {fad} '
+                  f'size {size} CRC {first:08x}, entry {struct.unpack_from("<I", e, 8)[0]:08x}')
 
 
 def dump(args):
@@ -621,6 +699,8 @@ def main():
     b = sub.add_parser('build', help='build a pack from a flat runtime binary and a TOML manifest (docs/BUILDING_PACKS.md)')
     b.add_argument('manifest')
     b.add_argument('--image', help='disc image override for portable manifests')
+    b.add_argument('--variant-image', action='append', default=[],
+                   help='another pressing or disc the same pack serves (repeat); adds a VARS section')
     b.add_argument('-o', '--output', required=True)
     b.set_defaults(run=build)
     c = sub.add_parser('check', help='verify a pack against its matching disc image')

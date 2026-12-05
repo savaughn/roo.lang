@@ -1,0 +1,70 @@
+{
+  "cue": "build/riglord-saga-2/Riglordsaga 2 (Japan) (1M)/Riglordsaga 2 (Japan) (1M).cue",
+  "identity": "GS-9084   V1.100",
+  "first_read": "0_OP.BIN",
+  "load_address": "0x6004000",
+  "sha256": "0205600d95d8d5a99bc4a1a24c7464900ed4a13d2bced60d46c07a63e13a0289",
+  "filename_constants": [
+    {
+      "text": "0_TPLAY.BIN",
+      "address": "0x60297f4",
+      "pointer_literals": [
+        {
+          "address": "0x6005414",
+          "pc_relative_load_candidates": [
+            "0x60053b2"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "0_OP.BIN",
+      "address": "0x60298bc",
+      "pointer_literals": [
+        {
+          "address": "0x6007894",
+          "pc_relative_load_candidates": [
+            "0x600782c"
+          ]
+        },
+        {
+          "address": "0x600a548",
+          "pc_relative_load_candidates": [
+            "0x600a4c0"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "1_RIG2.BIN",
+      "address": "0x60298c8",
+      "pointer_literals": [
+        {
+          "address": "0x60079d0",
+          "pc_relative_load_candidates": [
+            "0x600796a"
+          ]
+        },
+        {
+          "address": "0x600a170",
+          "pc_relative_load_candidates": [
+            "0x600a102"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "TESTMAP.BIN",
+      "address": "0x602bbc4",
+      "pointer_literals": [
+        {
+          "address": "0x60064fc",
+          "pc_relative_load_candidates": [
+            "0x60064a0"
+          ]
+        }
+      ]
+    }
+  ],
+  "limit": "PC-relative matches are static candidates, not verified reachable code or safe hooks."
+}

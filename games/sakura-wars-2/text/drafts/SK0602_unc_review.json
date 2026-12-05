@@ -1,0 +1,159 @@
+{
+ "file": "SAKURA1/SK0602.BIN",
+ "rows": [
+  {
+   "id": "SK0602.BIN:51",
+   "text": "Saving is wise. By month's end you'll surely find what you want.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: glyph tile 0155 is the same tile as in 一生懸命 rows, so the game itself prints 懸命; English follows the sense (wise)"
+  },
+  {
+   "id": "SK0602.BIN:252",
+   "text": "I don't have much time, so I'll be going now. Excuse me.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "confirmed: Maria (formal leave-taking; next row Ogami calls her Maria)"
+  },
+  {
+   "id": "SK0602.BIN:283",
+   "text": "The matches and candles didn't get wet, either.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "confirmed: 283 and 286 are alternate branches (282 \"only a little wet\" vs 285 \"quite soaked\"), not one sequence"
+  },
+  {
+   "id": "SK0602.BIN:286",
+   "text": "About half the matches and candles were ruined, too.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "confirmed: bad-outcome branch, see 283"
+  },
+  {
+   "id": "SK0602.BIN:397",
+   "text": "Oh, Ogami-san. What do you need this time?",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "confirmed: Kasumi/Yuri by portrait codes 11/12 (held elsewhere) and by voice (Yuri 一人称あたし, Kasumi あら)"
+  },
+  {
+   "id": "SK0602.BIN:398",
+   "text": "You came to hear my gossip, right, Ogami-san?",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "confirmed: Kasumi/Yuri by portrait codes 11/12 (held elsewhere) and by voice (Yuri 一人称あたし, Kasumi あら)"
+  },
+  {
+   "id": "SK0602.BIN:399",
+   "text": "Oh, Ogami-san. You came back again, I see.",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "confirmed: Kasumi/Yuri by portrait codes 11/12 (held elsewhere) and by voice (Yuri 一人称あたし, Kasumi あら)"
+  },
+  {
+   "id": "SK0602.BIN:400",
+   "text": "Gossip? I'm all out, sorry~",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "confirmed: Kasumi/Yuri by portrait codes 11/12 (held elsewhere) and by voice (Yuri 一人称あたし, Kasumi あら)"
+  },
+  {
+   "id": "SK0602.BIN:402",
+   "text": "I'll dig up something good for next time, so look forward to it!",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "confirmed: Kasumi/Yuri by portrait codes 11/12 (held elsewhere) and by voice (Yuri 一人称あたし, Kasumi あら)"
+  },
+  {
+   "id": "SK0602.BIN:404",
+   "text": "Oh, Ogami-san. Did you need something?",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "confirmed: Kasumi/Yuri by portrait codes 11/12 (held elsewhere) and by voice (Yuri 一人称あたし, Kasumi あら)"
+  },
+  {
+   "id": "SK0602.BIN:405",
+   "text": "I've got loads of new gossip. Ask me anything!",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "confirmed: Kasumi/Yuri by portrait codes 11/12 (held elsewhere) and by voice (Yuri 一人称あたし, Kasumi あら)"
+  },
+  {
+   "id": "SK0602.BIN:1096",
+   "text": "My body moves into the bath on its own...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice row: shortened and made parallel with 1097"
+  },
+  {
+   "id": "SK0602.BIN:1097",
+   "text": "I'll get out of here.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice row: 外に出よう is \"let's get out\", not an imperative"
+  },
+  {
+   "id": "SK0602.BIN:1186",
+   "text": "No, that's wrong. Burai thorns are weapons for protecting what's precious.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone (Burai-gumi), not an unnamed theater-staff girl"
+  },
+  {
+   "id": "SK0602.BIN:1188",
+   "text": "Yes, exactly. Burai thorns are weapons for protecting what's precious.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone (Burai-gumi), not an unnamed theater-staff girl"
+  },
+  {
+   "id": "SK0602.BIN:1190",
+   "text": "No, that's wrong. Burai thorns are weapons for protecting what's precious.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone (Burai-gumi), not an unnamed theater-staff girl"
+  },
+  {
+   "id": "SK0602.BIN:1192",
+   "text": "Let me tell you. Burai thorns are weapons for protecting what's precious.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone (Burai-gumi), not an unnamed theater-staff girl"
+  },
+  {
+   "id": "SK0602.BIN:1193",
+   "text": "Though what we protect isn't ourselves, mind you.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "speaker: portrait code 25 = Kotone (Burai-gumi), not an unnamed theater-staff girl"
+  },
+  {
+   "id": "SK0602.BIN:1269",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: original record is empty (no glyphs); \"...\" is a placeholder. Whether the game shows anything (a pause beat) or the row should stay blank needs the running game, or the merge may leave text empty.",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK0602.BIN:1366",
+   "text": "Oh, right, that news we heard on the radio yesterday was something.",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "confirmed: Kasumi (Yuri replies in 1367, Kasumi continues in 1369; 952 is a camera code)"
+  },
+  {
+   "id": "SK0602.BIN:1452",
+   "text": "...That's not so unusual. Not for families like ours, bound to the Fujieda name.",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: 「藤」 taken as the Fujieda line; whether it means the Fuji/Fujieda branch or a wider 藤 lineage needs game lore or user confirmation (same row in SK0402/SK0501).",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK0602.BIN:1497",
+   "text": "But the Kouma War ten years ago completely tore the two of them apart...",
+   "speaker": "Kaede",
+   "note": "",
+   "reason": "confirmed: the glyph tile is the れ tile (345 uses), so the game text really reads だれど, a game typo for だけど; \"But\" stands"
+  }
+ ]
+}

@@ -1,0 +1,1016 @@
+{
+ "note": "Unique decoded sections of MEM01-17.PAC / MM01-31.PS sections 2,5,9,10,11 and MES_TLE.PS (section 0). en_ref = 2021 fan patch, reference only.",
+ "sections": [
+  {
+   "json": "MEM01_s5.json",
+   "format": "message",
+   "original_length": 548,
+   "strings": 8,
+   "en_ref_status": "aligned",
+   "with_en_ref": 8,
+   "en_ref_differs_from_jp": 8,
+   "en_ref_variants": 1,
+   "files": [
+    "MEM01.PAC:5",
+    "MEM02.PAC:5",
+    "MEM03.PAC:5",
+    "MEM04.PAC:5",
+    "MEM05.PAC:5",
+    "MEM06.PAC:5",
+    "MEM07.PAC:5",
+    "MEM08.PAC:5",
+    "MEM10.PAC:5",
+    "MEM11.PAC:5",
+    "MEM12.PAC:5",
+    "MEM13.PAC:5",
+    "MEM14.PAC:5",
+    "MEM15.PAC:5",
+    "MEM16.PAC:5",
+    "MEM17.PAC:5"
+   ]
+  },
+  {
+   "json": "MEM01_s2.json",
+   "format": "strings",
+   "original_length": 2718,
+   "strings": 27,
+   "en_ref_status": "aligned",
+   "with_en_ref": 27,
+   "en_ref_differs_from_jp": 27,
+   "en_ref_variants": 1,
+   "files": [
+    "MEM01.PAC:2",
+    "MEM02.PAC:2",
+    "MEM03.PAC:2",
+    "MEM04.PAC:2",
+    "MEM05.PAC:2",
+    "MEM06.PAC:2",
+    "MEM07.PAC:2",
+    "MEM08.PAC:2",
+    "MEM10.PAC:2",
+    "MEM11.PAC:2",
+    "MEM12.PAC:2",
+    "MEM13.PAC:2",
+    "MEM14.PAC:2",
+    "MEM15.PAC:2",
+    "MEM16.PAC:2",
+    "MEM17.PAC:2"
+   ]
+  },
+  {
+   "json": "MEM01_s9.json",
+   "format": "strings",
+   "original_length": 788,
+   "strings": 1,
+   "en_ref_status": "aligned",
+   "with_en_ref": 1,
+   "en_ref_differs_from_jp": 1,
+   "en_ref_variants": 1,
+   "files": [
+    "MEM01.PAC:9",
+    "MEM02.PAC:9",
+    "MEM03.PAC:9",
+    "MEM04.PAC:9",
+    "MEM05.PAC:9",
+    "MEM06.PAC:9",
+    "MEM07.PAC:9",
+    "MEM08.PAC:9",
+    "MEM10.PAC:9",
+    "MEM11.PAC:9",
+    "MEM12.PAC:9",
+    "MEM13.PAC:9",
+    "MEM14.PAC:9",
+    "MEM15.PAC:9",
+    "MEM16.PAC:9",
+    "MEM17.PAC:9"
+   ]
+  },
+  {
+   "json": "MEM01_s10.json",
+   "format": "strings",
+   "original_length": 4720,
+   "strings": 1,
+   "en_ref_status": "aligned",
+   "with_en_ref": 1,
+   "en_ref_differs_from_jp": 1,
+   "en_ref_variants": 2,
+   "files": [
+    "MEM01.PAC:10",
+    "MEM01.PAC:11",
+    "MEM02.PAC:10",
+    "MEM02.PAC:11",
+    "MEM03.PAC:10",
+    "MEM03.PAC:11",
+    "MEM04.PAC:10",
+    "MEM04.PAC:11",
+    "MEM05.PAC:10",
+    "MEM05.PAC:11",
+    "MEM06.PAC:10",
+    "MEM06.PAC:11",
+    "MEM07.PAC:10",
+    "MEM07.PAC:11",
+    "MEM08.PAC:10",
+    "MEM08.PAC:11",
+    "MEM10.PAC:10",
+    "MEM10.PAC:11",
+    "MEM11.PAC:10",
+    "MEM11.PAC:11",
+    "MEM12.PAC:10",
+    "MEM12.PAC:11",
+    "MEM13.PAC:10",
+    "MEM13.PAC:11",
+    "MEM14.PAC:10",
+    "MEM14.PAC:11",
+    "MEM15.PAC:10",
+    "MEM15.PAC:11",
+    "MEM16.PAC:10",
+    "MEM16.PAC:11",
+    "MEM17.PAC:10",
+    "MEM17.PAC:11"
+   ]
+  },
+  {
+   "json": "MM01_s5.json",
+   "format": "message",
+   "original_length": 732,
+   "strings": 11,
+   "en_ref_status": "aligned",
+   "with_en_ref": 11,
+   "en_ref_differs_from_jp": 11,
+   "en_ref_variants": 1,
+   "files": [
+    "MM01.PS:5"
+   ]
+  },
+  {
+   "json": "MM01_s2.json",
+   "format": "strings",
+   "original_length": 6496,
+   "strings": 32,
+   "en_ref_status": "aligned",
+   "with_en_ref": 32,
+   "en_ref_differs_from_jp": 32,
+   "en_ref_variants": 1,
+   "files": [
+    "MM01.PS:2",
+    "MM02.PS:2",
+    "MM03.PS:2",
+    "MM04.PS:2",
+    "MM05.PS:2",
+    "MM06.PS:2",
+    "MM07.PS:2",
+    "MM08.PS:2",
+    "MM09.PS:2",
+    "MM10.PS:2",
+    "MM11.PS:2",
+    "MM12.PS:2",
+    "MM13.PS:2",
+    "MM14.PS:2",
+    "MM15.PS:2",
+    "MM16.PS:2",
+    "MM17.PS:2",
+    "MM18.PS:2",
+    "MM19.PS:2",
+    "MM20.PS:2",
+    "MM21.PS:2",
+    "MM22.PS:2",
+    "MM23.PS:2",
+    "MM24.PS:2",
+    "MM25.PS:2",
+    "MM26.PS:2",
+    "MM27.PS:2",
+    "MM28.PS:2",
+    "MM29.PS:2",
+    "MM30.PS:2",
+    "MM31.PS:2"
+   ]
+  },
+  {
+   "json": "MM01_s9.json",
+   "format": "strings",
+   "original_length": 1108,
+   "strings": 1,
+   "en_ref_status": "aligned",
+   "with_en_ref": 1,
+   "en_ref_differs_from_jp": 1,
+   "en_ref_variants": 1,
+   "files": [
+    "MM01.PS:9",
+    "MM02.PS:9",
+    "MM03.PS:9",
+    "MM04.PS:9",
+    "MM05.PS:9",
+    "MM06.PS:9",
+    "MM07.PS:9",
+    "MM08.PS:9",
+    "MM09.PS:9",
+    "MM10.PS:9",
+    "MM11.PS:9",
+    "MM12.PS:9",
+    "MM13.PS:9",
+    "MM14.PS:9",
+    "MM15.PS:9",
+    "MM16.PS:9",
+    "MM17.PS:9",
+    "MM18.PS:9",
+    "MM19.PS:9",
+    "MM20.PS:9",
+    "MM21.PS:9",
+    "MM22.PS:9",
+    "MM23.PS:9",
+    "MM24.PS:9",
+    "MM25.PS:9",
+    "MM26.PS:9",
+    "MM27.PS:9",
+    "MM28.PS:9",
+    "MM29.PS:9",
+    "MM30.PS:9",
+    "MM31.PS:9"
+   ]
+  },
+  {
+   "json": "MM01_s10.json",
+   "format": "strings",
+   "original_length": 4688,
+   "strings": 1,
+   "en_ref_status": "aligned",
+   "with_en_ref": 1,
+   "en_ref_differs_from_jp": 1,
+   "en_ref_variants": 1,
+   "files": [
+    "MM01.PS:10",
+    "MM02.PS:10",
+    "MM03.PS:10",
+    "MM04.PS:10",
+    "MM05.PS:10",
+    "MM06.PS:10",
+    "MM07.PS:10",
+    "MM08.PS:10",
+    "MM09.PS:10",
+    "MM10.PS:10",
+    "MM11.PS:10",
+    "MM12.PS:10",
+    "MM13.PS:10",
+    "MM14.PS:10",
+    "MM15.PS:10",
+    "MM16.PS:10",
+    "MM17.PS:10",
+    "MM18.PS:10",
+    "MM19.PS:10",
+    "MM20.PS:10",
+    "MM21.PS:10",
+    "MM22.PS:10",
+    "MM23.PS:10",
+    "MM24.PS:10",
+    "MM25.PS:10",
+    "MM26.PS:10",
+    "MM27.PS:10",
+    "MM28.PS:10",
+    "MM29.PS:10",
+    "MM30.PS:10",
+    "MM31.PS:10"
+   ]
+  },
+  {
+   "json": "MM02_s5.json",
+   "format": "message",
+   "original_length": 1410,
+   "strings": 19,
+   "en_ref_status": "aligned",
+   "with_en_ref": 19,
+   "en_ref_differs_from_jp": 19,
+   "en_ref_variants": 1,
+   "files": [
+    "MM02.PS:5"
+   ]
+  },
+  {
+   "json": "MM03_s5.json",
+   "format": "message",
+   "original_length": 1016,
+   "strings": 18,
+   "en_ref_status": "aligned",
+   "with_en_ref": 18,
+   "en_ref_differs_from_jp": 18,
+   "en_ref_variants": 1,
+   "files": [
+    "MM03.PS:5"
+   ]
+  },
+  {
+   "json": "MM04_s5.json",
+   "format": "message",
+   "original_length": 1622,
+   "strings": 23,
+   "en_ref_status": "aligned",
+   "with_en_ref": 23,
+   "en_ref_differs_from_jp": 23,
+   "en_ref_variants": 1,
+   "files": [
+    "MM04.PS:5"
+   ]
+  },
+  {
+   "json": "MM05_s5.json",
+   "format": "message",
+   "original_length": 628,
+   "strings": 13,
+   "en_ref_status": "aligned",
+   "with_en_ref": 13,
+   "en_ref_differs_from_jp": 13,
+   "en_ref_variants": 1,
+   "files": [
+    "MM05.PS:5"
+   ]
+  },
+  {
+   "json": "MM06_s5.json",
+   "format": "message",
+   "original_length": 504,
+   "strings": 10,
+   "en_ref_status": "aligned",
+   "with_en_ref": 10,
+   "en_ref_differs_from_jp": 10,
+   "en_ref_variants": 1,
+   "files": [
+    "MM06.PS:5"
+   ]
+  },
+  {
+   "json": "MM07_s5.json",
+   "format": "message",
+   "original_length": 138,
+   "strings": 3,
+   "en_ref_status": "aligned",
+   "with_en_ref": 3,
+   "en_ref_differs_from_jp": 3,
+   "en_ref_variants": 1,
+   "files": [
+    "MM07.PS:5",
+    "MM08.PS:5",
+    "MM11.PS:5",
+    "MM12.PS:5",
+    "MM14.PS:5",
+    "MM15.PS:5",
+    "MM18.PS:5",
+    "MM19.PS:5",
+    "MM24.PS:5",
+    "MM25.PS:5",
+    "MM28.PS:5",
+    "MM29.PS:5"
+   ]
+  },
+  {
+   "json": "MM09_s5.json",
+   "format": "message",
+   "original_length": 2446,
+   "strings": 32,
+   "en_ref_status": "aligned",
+   "with_en_ref": 32,
+   "en_ref_differs_from_jp": 32,
+   "en_ref_variants": 1,
+   "files": [
+    "MM09.PS:5"
+   ]
+  },
+  {
+   "json": "MM10_s5.json",
+   "format": "message",
+   "original_length": 460,
+   "strings": 7,
+   "en_ref_status": "aligned",
+   "with_en_ref": 7,
+   "en_ref_differs_from_jp": 7,
+   "en_ref_variants": 1,
+   "files": [
+    "MM10.PS:5"
+   ]
+  },
+  {
+   "json": "MM13_s5.json",
+   "format": "message",
+   "original_length": 1350,
+   "strings": 18,
+   "en_ref_status": "aligned",
+   "with_en_ref": 18,
+   "en_ref_differs_from_jp": 18,
+   "en_ref_variants": 1,
+   "files": [
+    "MM13.PS:5"
+   ]
+  },
+  {
+   "json": "MM16_s5.json",
+   "format": "message",
+   "original_length": 548,
+   "strings": 6,
+   "en_ref_status": "aligned",
+   "with_en_ref": 6,
+   "en_ref_differs_from_jp": 6,
+   "en_ref_variants": 1,
+   "files": [
+    "MM16.PS:5"
+   ]
+  },
+  {
+   "json": "MM17_s5.json",
+   "format": "message",
+   "original_length": 784,
+   "strings": 9,
+   "en_ref_status": "aligned",
+   "with_en_ref": 9,
+   "en_ref_differs_from_jp": 9,
+   "en_ref_variants": 1,
+   "files": [
+    "MM17.PS:5"
+   ]
+  },
+  {
+   "json": "MM20_s5.json",
+   "format": "message",
+   "original_length": 1116,
+   "strings": 8,
+   "en_ref_status": "aligned",
+   "with_en_ref": 8,
+   "en_ref_differs_from_jp": 8,
+   "en_ref_variants": 1,
+   "files": [
+    "MM20.PS:5"
+   ]
+  },
+  {
+   "json": "MM21_s5.json",
+   "format": "message",
+   "original_length": 386,
+   "strings": 6,
+   "en_ref_status": "aligned",
+   "with_en_ref": 6,
+   "en_ref_differs_from_jp": 6,
+   "en_ref_variants": 1,
+   "files": [
+    "MM21.PS:5"
+   ]
+  },
+  {
+   "json": "MM22_s5.json",
+   "format": "message",
+   "original_length": 824,
+   "strings": 13,
+   "en_ref_status": "aligned",
+   "with_en_ref": 13,
+   "en_ref_differs_from_jp": 13,
+   "en_ref_variants": 1,
+   "files": [
+    "MM22.PS:5"
+   ]
+  },
+  {
+   "json": "MM23_s5.json",
+   "format": "message",
+   "original_length": 684,
+   "strings": 10,
+   "en_ref_status": "aligned",
+   "with_en_ref": 10,
+   "en_ref_differs_from_jp": 10,
+   "en_ref_variants": 1,
+   "files": [
+    "MM23.PS:5"
+   ]
+  },
+  {
+   "json": "MM26_s5.json",
+   "format": "message",
+   "original_length": 294,
+   "strings": 5,
+   "en_ref_status": "aligned",
+   "with_en_ref": 5,
+   "en_ref_differs_from_jp": 5,
+   "en_ref_variants": 1,
+   "files": [
+    "MM26.PS:5"
+   ]
+  },
+  {
+   "json": "MM27_s5.json",
+   "format": "message",
+   "original_length": 696,
+   "strings": 6,
+   "en_ref_status": "aligned",
+   "with_en_ref": 6,
+   "en_ref_differs_from_jp": 6,
+   "en_ref_variants": 1,
+   "files": [
+    "MM27.PS:5"
+   ]
+  },
+  {
+   "json": "MM30_s5.json",
+   "format": "message",
+   "original_length": 450,
+   "strings": 4,
+   "en_ref_status": "aligned",
+   "with_en_ref": 4,
+   "en_ref_differs_from_jp": 4,
+   "en_ref_variants": 1,
+   "files": [
+    "MM30.PS:5"
+   ]
+  },
+  {
+   "json": "MM31_s5.json",
+   "format": "message",
+   "original_length": 668,
+   "strings": 6,
+   "en_ref_status": "aligned",
+   "with_en_ref": 6,
+   "en_ref_differs_from_jp": 6,
+   "en_ref_variants": 1,
+   "files": [
+    "MM31.PS:5"
+   ]
+  },
+  {
+   "json": "MES_TLE_s0.json",
+   "format": "message",
+   "original_length": 4418,
+   "strings": 243,
+   "en_ref_status": "aligned",
+   "with_en_ref": 242,
+   "en_ref_differs_from_jp": 241,
+   "en_ref_variants": 1,
+   "files": [
+    "MES_TLE.PS:0"
+   ]
+  }
+ ],
+ "files": {
+  "MEM01.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM02.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM03.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM04.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM05.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM06.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM07.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM08.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM10.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM11.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM12.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM13.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM14.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM15.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM16.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MEM17.PAC": {
+   "5": "MEM01_s5.json",
+   "2": "MEM01_s2.json",
+   "9": "MEM01_s9.json",
+   "10": "MEM01_s10.json",
+   "11": "MEM01_s10.json"
+  },
+  "MM01.PS": {
+   "5": "MM01_s5.json",
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json"
+  },
+  "MM02.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM02_s5.json"
+  },
+  "MM03.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM03_s5.json"
+  },
+  "MM04.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM04_s5.json"
+  },
+  "MM05.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM05_s5.json"
+  },
+  "MM06.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM06_s5.json"
+  },
+  "MM07.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM08.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM09.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM09_s5.json"
+  },
+  "MM10.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM10_s5.json"
+  },
+  "MM11.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM12.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM13.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM13_s5.json"
+  },
+  "MM14.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM15.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM16.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM16_s5.json"
+  },
+  "MM17.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM17_s5.json"
+  },
+  "MM18.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM19.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM20.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM20_s5.json"
+  },
+  "MM21.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM21_s5.json"
+  },
+  "MM22.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM22_s5.json"
+  },
+  "MM23.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM23_s5.json"
+  },
+  "MM24.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM25.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM26.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM26_s5.json"
+  },
+  "MM27.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM27_s5.json"
+  },
+  "MM28.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM29.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM07_s5.json"
+  },
+  "MM30.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM30_s5.json"
+  },
+  "MM31.PS": {
+   "2": "MM01_s2.json",
+   "9": "MM01_s9.json",
+   "10": "MM01_s10.json",
+   "5": "MM31_s5.json"
+  },
+  "MES_TLE.PS": {
+   "0": "MES_TLE_s0.json"
+  }
+ },
+ "skipped_binary": [
+  {
+   "file": "MM01.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM02.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM03.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM04.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM05.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM06.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM07.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM08.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM09.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM10.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM11.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM12.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM13.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM14.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM15.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM16.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM17.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM18.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM19.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM20.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM21.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM22.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM23.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM24.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM25.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM26.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM27.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM28.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM29.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM30.PS",
+   "section": 11,
+   "bytes": 1280
+  },
+  {
+   "file": "MM31.PS",
+   "section": 11,
+   "bytes": 1280
+  }
+ ],
+ "totals": {
+  "unique_sections": 28,
+  "message": 22,
+  "strings": 6,
+  "records": 541,
+  "with_en_ref": 540,
+  "en_ref_differs": 539,
+  "unaligned_sections": 0,
+  "missing_sections": 0
+ }
+}

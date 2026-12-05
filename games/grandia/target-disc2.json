@@ -1,0 +1,13 @@
+{
+  "format": "roo-disc-target",
+  "version": 1,
+  "identity_hex": "542d343530374720202056312e303034",
+  "ip_crc32": 118091557,
+  "first_read": {
+    "name": "0",
+    "fad": 185,
+    "size": 12268,
+    "sha256": "439ac5bf7dfaad46cdae45b57546e2a107c2e1f73989821330bca87bba0a1cdc",
+    "load_address": 100704256
+  }
+}

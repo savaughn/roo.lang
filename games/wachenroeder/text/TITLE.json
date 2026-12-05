@@ -1,0 +1,4159 @@
+{
+ "file": "TITLE.PAC",
+ "sections": [
+  {
+   "index": 3,
+   "header_len": 52,
+   "slots": [
+    {
+     "index": 0,
+     "jp": "",
+     "en": ""
+    },
+    {
+     "index": 1,
+     "jp": "",
+     "en": ""
+    }
+   ],
+   "records": [
+    {
+     "index": 0,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　サウンド　　　ムービー鑑賞　　３Ｄバトル　ＶＯＩＣＥ鑑賞"
+      ]
+     ],
+     "en": "  Sound  Movies  3D Btl Voice ",
+     "en_ref": "Sound Movie watching 3D battle VOICE watching",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 1,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　　サウンド　　　　ステレオ　　　　モノラル　　"
+      ]
+     ],
+     "en": "  Sound   Stereo  Mono  ",
+     "en_ref": "Sound Stereo Monaural",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 2,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "　３Ｄバトル　　　ＯＦＦ　　　　　ＯＮ　　　"
+      ]
+     ],
+     "en": " 3D Btl  OFF     ON   ",
+     "en_ref": "3D Battle OFF ON",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 3,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": " | ",
+     "jp_pages": [
+      [
+       "",
+       ""
+      ]
+     ],
+     "en": "",
+     "en_ref": " | ",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 4,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ＳＥ消去"
+      ]
+     ],
+     "en": "Mute",
+     "en_ref": "SE Erase",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 5,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "カーソル移動"
+      ]
+     ],
+     "en": "Cursor",
+     "en_ref": "Move cursor",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 6,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "カーソル決定"
+      ]
+     ],
+     "en": "Select",
+     "en_ref": "Cursor determination",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 7,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "キャンセル"
+      ]
+     ],
+     "en": "Back ",
+     "en_ref": "Cancel",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 8,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "エラー"
+      ]
+     ],
+     "en": "Err",
+     "en_ref": "error",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 9,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "セーブＯＫ"
+      ]
+     ],
+     "en": "Saved",
+     "en_ref": "Save OK",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 10,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ウインドウ開"
+      ]
+     ],
+     "en": "WinOpn",
+     "en_ref": "Window open",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 11,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ウインドウ閉"
+      ]
+     ],
+     "en": "WinCls",
+     "en_ref": "Window closed",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 12,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "蒸気音１"
+      ]
+     ],
+     "en": "Stm1",
+     "en_ref": "Steam Sound 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 13,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "蒸気音２"
+      ]
+     ],
+     "en": "Stm2",
+     "en_ref": "Steam Sound 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 14,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "機械音１"
+      ]
+     ],
+     "en": "Mch1",
+     "en_ref": "Mechanical Sound 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 15,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "機械音２"
+      ]
+     ],
+     "en": "Mch2",
+     "en_ref": "Mechanical Sound 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 16,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "機械音３"
+      ]
+     ],
+     "en": "Mch3",
+     "en_ref": "Mechanical Sound 3",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 17,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "鋼鉄のドア"
+      ]
+     ],
+     "en": "SDoor",
+     "en_ref": "Steel Door",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 18,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "電子音１"
+      ]
+     ],
+     "en": "Elc1",
+     "en_ref": "Electronic sound 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 19,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "電子音２"
+      ]
+     ],
+     "en": "Elc2",
+     "en_ref": "Electronic sound 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 20,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ノイズ"
+      ]
+     ],
+     "en": "Noi",
+     "en_ref": "Noise",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 21,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "フィルムの回転音Ｌ"
+      ]
+     ],
+     "en": "FilmRot L",
+     "en_ref": "Film rotation sound L",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 22,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "アイドリング低音"
+      ]
+     ],
+     "en": "Idle low",
+     "en_ref": "Idling Bass",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 23,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "アイドリング中音"
+      ]
+     ],
+     "en": "Idle mid",
+     "en_ref": "Idling midrange",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 24,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "アイドリング高音"
+      ]
+     ],
+     "en": "Idle hi ",
+     "en_ref": "Idling treble",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 25,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "重低音　ＬＯＯＰ"
+      ]
+     ],
+     "en": "Bass LP ",
+     "en_ref": "Heavy bass LOOP",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 26,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "メーターＰＵ"
+      ]
+     ],
+     "en": "Mtr PU",
+     "en_ref": "Meter PU",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 27,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "シャッター音"
+      ]
+     ],
+     "en": "Shutr ",
+     "en_ref": "Shutter sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 28,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "レベルアップ１"
+      ]
+     ],
+     "en": "LvlUp 1",
+     "en_ref": "Level up 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 29,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "スイッチ"
+      ]
+     ],
+     "en": "Swch",
+     "en_ref": "switch",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 30,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "レバー"
+      ]
+     ],
+     "en": "Lvr",
+     "en_ref": "Lever",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 31,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ボックス"
+      ]
+     ],
+     "en": "Box ",
+     "en_ref": "Box",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 32,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "アイテムゲット"
+      ]
+     ],
+     "en": "ItemGet",
+     "en_ref": "Get Item",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 33,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "エレベーター　Ｌ"
+      ]
+     ],
+     "en": "Elevtr L",
+     "en_ref": "Elevator L",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 34,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "橋　　ＬＯＯＰ"
+      ]
+     ],
+     "en": "Brdg LP",
+     "en_ref": "Bridge LOOP",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 35,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "水路　ＬＯＯＰ"
+      ]
+     ],
+     "en": "Watr LP",
+     "en_ref": "Waterway LOOP",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 36,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "蛍光管ノイズ"
+      ]
+     ],
+     "en": "TubeNz",
+     "en_ref": "Fluorescent tube noise",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 37,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "地下水道"
+      ]
+     ],
+     "en": "Sewr",
+     "en_ref": "Sewerage",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 38,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "工事の作業音"
+      ]
+     ],
+     "en": "Constr",
+     "en_ref": "Construction work sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 39,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ベルトコンベアＬ"
+      ]
+     ],
+     "en": "Convey L",
+     "en_ref": "Belt Conveyor L",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 40,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "エマージェンシー"
+      ]
+     ],
+     "en": "Emergncy",
+     "en_ref": "Emergency",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 41,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "森のざわめき　Ｌ"
+      ]
+     ],
+     "en": "Forest L",
+     "en_ref": "Forest buzz L",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 42,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "結界バリア　　Ｌ"
+      ]
+     ],
+     "en": "Shield L",
+     "en_ref": "Barrier Barrier L",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 43,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "雷"
+      ]
+     ],
+     "en": "T",
+     "en_ref": "Lightning",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 44,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "草むら"
+      ]
+     ],
+     "en": "Grs",
+     "en_ref": "Grass Village",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 45,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "群衆　ＬＯＯＰ"
+      ]
+     ],
+     "en": "Crwd LP",
+     "en_ref": "Crowd LOOP",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 46,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "口笛"
+      ]
+     ],
+     "en": "Wh",
+     "en_ref": "Whistling",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 47,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "足音"
+      ]
+     ],
+     "en": "Ft",
+     "en_ref": "Footsteps",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 48,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "マント翻す"
+      ]
+     ],
+     "en": "Cloak",
+     "en_ref": "Cloak flip",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 49,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "たき火　ＬＯＯＰ"
+      ]
+     ],
+     "en": "Fire LP ",
+     "en_ref": "Bonfire LOOP",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 50,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "硝煙　ＬＯＯＰ"
+      ]
+     ],
+     "en": "Smk LP ",
+     "en_ref": "Smoke LOOP",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 51,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "轟砲音"
+      ]
+     ],
+     "en": "Gun",
+     "en_ref": "Roaring sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 52,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "殴打１重"
+      ]
+     ],
+     "en": "HvHt",
+     "en_ref": "Single strike",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 53,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "殴打２軽"
+      ]
+     ],
+     "en": "LtHt",
+     "en_ref": "Strike 2 Light",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 54,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "斬る"
+      ]
+     ],
+     "en": "Sl",
+     "en_ref": "Slash",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 55,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "刺す"
+      ]
+     ],
+     "en": "St",
+     "en_ref": "Stab",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 56,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "空振音"
+      ]
+     ],
+     "en": "Mis",
+     "en_ref": "Air vibration sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 57,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "振回音１"
+      ]
+     ],
+     "en": "Swg1",
+     "en_ref": "Swing sound 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 58,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "振回音２"
+      ]
+     ],
+     "en": "Swg2",
+     "en_ref": "Swing sound 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 59,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "剣を構える"
+      ]
+     ],
+     "en": "Draw ",
+     "en_ref": "Hold the sword",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 60,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "鞭を振るう"
+      ]
+     ],
+     "en": "Whip ",
+     "en_ref": "Whip",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 61,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "投てき"
+      ]
+     ],
+     "en": "Thr",
+     "en_ref": "Throwing",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 62,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "体当たり"
+      ]
+     ],
+     "en": "Ram ",
+     "en_ref": "Per body",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 63,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ブーメラン"
+      ]
+     ],
+     "en": "Bmrng",
+     "en_ref": "Boomerang",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 64,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "弓を射る"
+      ]
+     ],
+     "en": "Bow ",
+     "en_ref": "Shoot a bow",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 65,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "着地音"
+      ]
+     ],
+     "en": "Lnd",
+     "en_ref": "Landing sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 66,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ガード"
+      ]
+     ],
+     "en": "Grd",
+     "en_ref": "Guard",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 67,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "集光音"
+      ]
+     ],
+     "en": "Chg",
+     "en_ref": "Condensing sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 68,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "気溜音"
+      ]
+     ],
+     "en": "Air",
+     "en_ref": "Sound of air",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 69,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "光帯音"
+      ]
+     ],
+     "en": "Bnd",
+     "en_ref": "Light band sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 70,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "光降音"
+      ]
+     ],
+     "en": "LFl",
+     "en_ref": "Lightfall",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 71,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "光弾音"
+      ]
+     ],
+     "en": "Orb",
+     "en_ref": "Light Bullet",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 72,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "落下音"
+      ]
+     ],
+     "en": "Drp",
+     "en_ref": "Falling sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 73,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "竜巻音"
+      ]
+     ],
+     "en": "Tor",
+     "en_ref": "Tornado sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 74,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "熱波動音"
+      ]
+     ],
+     "en": "Heat",
+     "en_ref": "Heat wave sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 75,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "発火音"
+      ]
+     ],
+     "en": "Ign",
+     "en_ref": "Ignition sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 76,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "燃焼音"
+      ]
+     ],
+     "en": "Brn",
+     "en_ref": "Burning sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 77,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "焦音"
+      ]
+     ],
+     "en": "Sc",
+     "en_ref": "Burning sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 78,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "波紋音"
+      ]
+     ],
+     "en": "Rip",
+     "en_ref": "Ripples sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 79,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "噴水音"
+      ]
+     ],
+     "en": "Fnt",
+     "en_ref": "Fountain sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 80,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "毒の泡"
+      ]
+     ],
+     "en": "Psn",
+     "en_ref": "Poisonous Bubble",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 81,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "発射音"
+      ]
+     ],
+     "en": "Fir",
+     "en_ref": "Fire sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 82,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "射撃音"
+      ]
+     ],
+     "en": "Sht",
+     "en_ref": "Shooting sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 83,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "爆発音"
+      ]
+     ],
+     "en": "Exp",
+     "en_ref": "Explosion sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 84,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "砕岩音"
+      ]
+     ],
+     "en": "Rck",
+     "en_ref": "Crushing rock sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 85,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "打ち出し音"
+      ]
+     ],
+     "en": "Lnch ",
+     "en_ref": "Launch sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 86,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "電撃音"
+      ]
+     ],
+     "en": "Zap",
+     "en_ref": "Electric shock sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 87,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "落雷音"
+      ]
+     ],
+     "en": "Bol",
+     "en_ref": "Lightning strike",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 88,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ドア開き（普通）"
+      ]
+     ],
+     "en": "Door Nrm",
+     "en_ref": "Door open (normal)",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 89,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ドア開き（激しい）"
+      ]
+     ],
+     "en": "Door Hard",
+     "en_ref": "Door open (intense)",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 90,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "レベルアップ２"
+      ]
+     ],
+     "en": "LvlUp 2",
+     "en_ref": "Level up 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 91,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "草むら"
+      ]
+     ],
+     "en": "Grs",
+     "en_ref": "Grass Village",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 92,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "せせらぎ"
+      ]
+     ],
+     "en": "Rill",
+     "en_ref": "murmuring",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 93,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "殴打１"
+      ]
+     ],
+     "en": "Ht1",
+     "en_ref": "Strike 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 94,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "殴打２"
+      ]
+     ],
+     "en": "Ht2",
+     "en_ref": "Strike 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 95,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "殴打３"
+      ]
+     ],
+     "en": "Ht3",
+     "en_ref": "Strike 3",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 96,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "殴打４"
+      ]
+     ],
+     "en": "Ht4",
+     "en_ref": "Strike 4",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 97,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "殴打５"
+      ]
+     ],
+     "en": "Ht5",
+     "en_ref": "Strike 5",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 98,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "斬る　１"
+      ]
+     ],
+     "en": "Cut1",
+     "en_ref": "Slash 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 99,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "斬る　２"
+      ]
+     ],
+     "en": "Cut2",
+     "en_ref": "Slash 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 100,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "斬る　３"
+      ]
+     ],
+     "en": "Cut3",
+     "en_ref": "Slash 3",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 101,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "斬る　４"
+      ]
+     ],
+     "en": "Cut4",
+     "en_ref": "Slash 4",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 102,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "斬る　５"
+      ]
+     ],
+     "en": "Cut5",
+     "en_ref": "Slash 5",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 103,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "刺す　１"
+      ]
+     ],
+     "en": "Stb1",
+     "en_ref": "Stab 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 104,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "刺す　２"
+      ]
+     ],
+     "en": "Stb2",
+     "en_ref": "Stab 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 105,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "刺す　３"
+      ]
+     ],
+     "en": "Stb3",
+     "en_ref": "Stab 3",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 106,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "刺す　４"
+      ]
+     ],
+     "en": "Stb4",
+     "en_ref": "Stab 4",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 107,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "刺す　５"
+      ]
+     ],
+     "en": "Stb5",
+     "en_ref": "Stab 5",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 108,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "爆発音　１"
+      ]
+     ],
+     "en": "Exp 1",
+     "en_ref": "Explosion Sound 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 109,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "爆発音　２"
+      ]
+     ],
+     "en": "Exp 2",
+     "en_ref": "Explosion Sound 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 110,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "爆発音　３"
+      ]
+     ],
+     "en": "Exp 3",
+     "en_ref": "Explosion Sound 3",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 111,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "爆発音　４"
+      ]
+     ],
+     "en": "Exp 4",
+     "en_ref": "Explosion Sound 4",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 112,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "爆発音　５"
+      ]
+     ],
+     "en": "Exp 5",
+     "en_ref": "Explosion Sound 5",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 113,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "空振音"
+      ]
+     ],
+     "en": "Mis",
+     "en_ref": "Air vibration sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 114,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "振回音１"
+      ]
+     ],
+     "en": "Swg1",
+     "en_ref": "Swing sound 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 115,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "振回音２"
+      ]
+     ],
+     "en": "Swg2",
+     "en_ref": "Swing sound 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 116,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "剣を構える"
+      ]
+     ],
+     "en": "Draw ",
+     "en_ref": "Hold the sword",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 117,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "鞭を振るう"
+      ]
+     ],
+     "en": "Whip ",
+     "en_ref": "Whip",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 118,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "投てき"
+      ]
+     ],
+     "en": "Thr",
+     "en_ref": "Throwing",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 119,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "体当たり"
+      ]
+     ],
+     "en": "Ram ",
+     "en_ref": "Per body",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 120,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ブーメラン"
+      ]
+     ],
+     "en": "Bmrng",
+     "en_ref": "Boomerang",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 121,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "弓を射る"
+      ]
+     ],
+     "en": "Bow ",
+     "en_ref": "Shoot a bow",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 122,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ジャンプ"
+      ]
+     ],
+     "en": "Jump",
+     "en_ref": "Jump",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 123,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "着地音"
+      ]
+     ],
+     "en": "Lnd",
+     "en_ref": "Landing sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 124,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "転がる"
+      ]
+     ],
+     "en": "Rol",
+     "en_ref": "Rolling",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 125,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "羽ばたき"
+      ]
+     ],
+     "en": "Wing",
+     "en_ref": "Flapping",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 126,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "びんた"
+      ]
+     ],
+     "en": "Slp",
+     "en_ref": "Slap",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 127,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "走音１"
+      ]
+     ],
+     "en": "Rn1",
+     "en_ref": "Running sound 1",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 128,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "走音２"
+      ]
+     ],
+     "en": "Rn2",
+     "en_ref": "Running sound 2",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 129,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "倒れる"
+      ]
+     ],
+     "en": "Fal",
+     "en_ref": "collapse",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 130,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "集光音"
+      ]
+     ],
+     "en": "Chg",
+     "en_ref": "Condensing sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 131,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "気溜音"
+      ]
+     ],
+     "en": "Air",
+     "en_ref": "Sound of air",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 132,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "光帯音"
+      ]
+     ],
+     "en": "Bnd",
+     "en_ref": "Light band sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 133,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "光降音"
+      ]
+     ],
+     "en": "LFl",
+     "en_ref": "Lightfall",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 134,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "光弾音"
+      ]
+     ],
+     "en": "Orb",
+     "en_ref": "Light Bullet",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 135,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "落下音"
+      ]
+     ],
+     "en": "Drp",
+     "en_ref": "Falling sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 136,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "竜巻音"
+      ]
+     ],
+     "en": "Tor",
+     "en_ref": "Tornado sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 137,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "熱波動音"
+      ]
+     ],
+     "en": "Heat",
+     "en_ref": "Heat wave sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 138,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "発火音"
+      ]
+     ],
+     "en": "Ign",
+     "en_ref": "Ignition sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 139,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "燃焼音"
+      ]
+     ],
+     "en": "Brn",
+     "en_ref": "Burning sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 140,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "焦音"
+      ]
+     ],
+     "en": "Sc",
+     "en_ref": "Burning sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 141,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "波紋音"
+      ]
+     ],
+     "en": "Rip",
+     "en_ref": "Ripples sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 142,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "噴水音"
+      ]
+     ],
+     "en": "Fnt",
+     "en_ref": "Fountain sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 143,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "発射音"
+      ]
+     ],
+     "en": "Fir",
+     "en_ref": "Fire sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 144,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "射撃音"
+      ]
+     ],
+     "en": "Sht",
+     "en_ref": "Shooting sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 145,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "爆発音"
+      ]
+     ],
+     "en": "Exp",
+     "en_ref": "Explosion sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 146,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "砕岩音"
+      ]
+     ],
+     "en": "Rck",
+     "en_ref": "Crushing rock sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 147,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "打ち出し音"
+      ]
+     ],
+     "en": "Lnch ",
+     "en_ref": "Launch sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 148,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "電撃音"
+      ]
+     ],
+     "en": "Zap",
+     "en_ref": "Electric shock sound",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 149,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "オープニング"
+      ]
+     ],
+     "en": "Intro ",
+     "en_ref": "Opening",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 150,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "小道"
+      ]
+     ],
+     "en": "Ln",
+     "en_ref": "Path",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 151,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "裏路地"
+      ]
+     ],
+     "en": "Aly",
+     "en_ref": "Back alley",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 152,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ドラゴンアシュー"
+      ]
+     ],
+     "en": "DragnAsh",
+     "en_ref": "Dragon Ashe",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 153,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ドラゴンアシュー"
+      ]
+     ],
+     "en": "DragnAsh",
+     "en_ref": "Dragon Ashe",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 154,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "処刑場"
+      ]
+     ],
+     "en": "Exe",
+     "en_ref": "Execution Chamber",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 155,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "地下水道"
+      ]
+     ],
+     "en": "Sewr",
+     "en_ref": "Sewerage",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 156,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ムーンフラワーズ"
+      ]
+     ],
+     "en": "MoonFlwr",
+     "en_ref": "Moonflowers",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 157,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ジュアム村広場"
+      ]
+     ],
+     "en": "Juam Sq",
+     "en_ref": "Juam Village Square",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 158,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "採掘場"
+      ]
+     ],
+     "en": "Min",
+     "en_ref": "Quarry",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 159,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "繰車場"
+      ]
+     ],
+     "en": "Yrd",
+     "en_ref": "Wheelyard",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 160,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "プラットホーム"
+      ]
+     ],
+     "en": "Platfrm",
+     "en_ref": "Platform",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 161,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "プラットホーム"
+      ]
+     ],
+     "en": "Platfrm",
+     "en_ref": "Platform",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 162,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "裁きの塔"
+      ]
+     ],
+     "en": "ToJ ",
+     "en_ref": "Tower of Judgment",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 163,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "城門"
+      ]
+     ],
+     "en": "Gt",
+     "en_ref": "City Gate",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 164,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "杜人の隠れ里"
+      ]
+     ],
+     "en": "WdsVlg",
+     "en_ref": "Morito no Hidden Village",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 165,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ライラ宮"
+      ]
+     ],
+     "en": "Leom",
+     "en_ref": "Lyra Palace",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 166,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "制御室"
+      ]
+     ],
+     "en": "Ctl",
+     "en_ref": "Control Room",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 167,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "砂漠／ＧＧ入口"
+      ]
+     ],
+     "en": "Dsrt/GG",
+     "en_ref": "Desert % GG entrance",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 168,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ＧＧ／塔内部Ａ"
+      ]
+     ],
+     "en": "GG/TwrA",
+     "en_ref": "GG % Inside the tower A",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 169,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ＧＧ／塔内部Ｂ"
+      ]
+     ],
+     "en": "GG/TwrB",
+     "en_ref": "GG % Inside the tower B",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 170,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "地下水道"
+      ]
+     ],
+     "en": "Sewr",
+     "en_ref": "Sewerage",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 171,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "重水処理施設"
+      ]
+     ],
+     "en": "WatFac",
+     "en_ref": "Heavy Water Treatment Facility",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 172,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ライラ救出"
+      ]
+     ],
+     "en": "Leome",
+     "en_ref": "Rescue Lyra",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 173,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "制御室"
+      ]
+     ],
+     "en": "Ctl",
+     "en_ref": "Control Room",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 174,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "飛行船ハンガー"
+      ]
+     ],
+     "en": "AirHngr",
+     "en_ref": "Airship Hanger",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 175,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "列車砲内部Ａ"
+      ]
+     ],
+     "en": "TrnGnA",
+     "en_ref": "Inside the train gun A",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 176,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "列車砲内部Ｂ"
+      ]
+     ],
+     "en": "TrnGnB",
+     "en_ref": "Inside the train gun B",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 177,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "城門"
+      ]
+     ],
+     "en": "Gt",
+     "en_ref": "City Gate",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 178,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "宮殿内"
+      ]
+     ],
+     "en": "Pal",
+     "en_ref": "Inside the palace",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 179,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ラボ"
+      ]
+     ],
+     "en": "Lb",
+     "en_ref": "Lab",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 180,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ウラド"
+      ]
+     ],
+     "en": "Vld",
+     "en_ref": "Vlad",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 181,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "エンディング"
+      ]
+     ],
+     "en": "Ending",
+     "en_ref": "Ending",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 182,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "Ｄａｍｍｙ",
+     "jp_pages": [
+      [
+       "Ｄａｍｍｙ"
+      ]
+     ],
+     "en": "Dummy",
+     "en_ref": "Dummy",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 183,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０１",
+     "jp_pages": [
+      [
+       "ＢＧＭ０１"
+      ]
+     ],
+     "en": "BGM01",
+     "en_ref": "BGM01",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 184,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０２",
+     "jp_pages": [
+      [
+       "ＢＧＭ０２"
+      ]
+     ],
+     "en": "BGM02",
+     "en_ref": "BGM02",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 185,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０３",
+     "jp_pages": [
+      [
+       "ＢＧＭ０３"
+      ]
+     ],
+     "en": "BGM03",
+     "en_ref": "BGM03",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 186,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０４",
+     "jp_pages": [
+      [
+       "ＢＧＭ０４"
+      ]
+     ],
+     "en": "BGM04",
+     "en_ref": "BGM04",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 187,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０５",
+     "jp_pages": [
+      [
+       "ＢＧＭ０５"
+      ]
+     ],
+     "en": "BGM05",
+     "en_ref": "BGM05",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 188,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０６",
+     "jp_pages": [
+      [
+       "ＢＧＭ０６"
+      ]
+     ],
+     "en": "BGM06",
+     "en_ref": "BGM06",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 189,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０７　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ０７　Ｎ"
+      ]
+     ],
+     "en": "BGM07 N",
+     "en_ref": "BGM07 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 190,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０８　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ０８　Ｎ"
+      ]
+     ],
+     "en": "BGM08 N",
+     "en_ref": "BGM08 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 191,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ０９　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ０９　Ｎ"
+      ]
+     ],
+     "en": "BGM09 N",
+     "en_ref": "BGM09 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 192,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１０　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１０　Ｎ"
+      ]
+     ],
+     "en": "BGM10 N",
+     "en_ref": "BGM10 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 193,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１１　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１１　Ｎ"
+      ]
+     ],
+     "en": "BGM11 N",
+     "en_ref": "BGM11 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 194,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１２　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１２　Ｎ"
+      ]
+     ],
+     "en": "BGM12 N",
+     "en_ref": "BGM12 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 195,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１３",
+     "jp_pages": [
+      [
+       "ＢＧＭ１３"
+      ]
+     ],
+     "en": "BGM13",
+     "en_ref": "BGM13",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 196,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１４　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１４　Ｎ"
+      ]
+     ],
+     "en": "BGM14 N",
+     "en_ref": "BGM14 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 197,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１５　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１５　Ｎ"
+      ]
+     ],
+     "en": "BGM15 N",
+     "en_ref": "BGM15 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 198,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１６　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１６　Ｎ"
+      ]
+     ],
+     "en": "BGM16 N",
+     "en_ref": "BGM16 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 199,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１７",
+     "jp_pages": [
+      [
+       "ＢＧＭ１７"
+      ]
+     ],
+     "en": "BGM17",
+     "en_ref": "BGM17",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 200,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１８　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１８　Ｎ"
+      ]
+     ],
+     "en": "BGM18 N",
+     "en_ref": "BGM18 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 201,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ１９　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ１９　Ｎ"
+      ]
+     ],
+     "en": "BGM19 N",
+     "en_ref": "BGM19 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 202,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２０",
+     "jp_pages": [
+      [
+       "ＢＧＭ２０"
+      ]
+     ],
+     "en": "BGM20",
+     "en_ref": "BGM20",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 203,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２１　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ２１　Ｎ"
+      ]
+     ],
+     "en": "BGM21 N",
+     "en_ref": "BGM21 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 204,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２２",
+     "jp_pages": [
+      [
+       "ＢＧＭ２２"
+      ]
+     ],
+     "en": "BGM22",
+     "en_ref": "BGM22",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 205,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２３",
+     "jp_pages": [
+      [
+       "ＢＧＭ２３"
+      ]
+     ],
+     "en": "BGM23",
+     "en_ref": "BGM23",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 206,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２４",
+     "jp_pages": [
+      [
+       "ＢＧＭ２４"
+      ]
+     ],
+     "en": "BGM24",
+     "en_ref": "BGM24",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 207,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２５　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ２５　Ｎ"
+      ]
+     ],
+     "en": "BGM25 N",
+     "en_ref": "BGM25 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 208,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２６",
+     "jp_pages": [
+      [
+       "ＢＧＭ２６"
+      ]
+     ],
+     "en": "BGM26",
+     "en_ref": "BGM26",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 209,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２７　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ２７　Ｎ"
+      ]
+     ],
+     "en": "BGM27 N",
+     "en_ref": "BGM27 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 210,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２８",
+     "jp_pages": [
+      [
+       "ＢＧＭ２８"
+      ]
+     ],
+     "en": "BGM28",
+     "en_ref": "BGM28",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 211,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ２９",
+     "jp_pages": [
+      [
+       "ＢＧＭ２９"
+      ]
+     ],
+     "en": "BGM29",
+     "en_ref": "BGM29",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 212,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３０",
+     "jp_pages": [
+      [
+       "ＢＧＭ３０"
+      ]
+     ],
+     "en": "BGM30",
+     "en_ref": "BGM30",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 213,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３１",
+     "jp_pages": [
+      [
+       "ＢＧＭ３１"
+      ]
+     ],
+     "en": "BGM31",
+     "en_ref": "BGM31",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 214,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３２　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ３２　Ｎ"
+      ]
+     ],
+     "en": "BGM32 N",
+     "en_ref": "BGM32 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 215,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３３　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ３３　Ｎ"
+      ]
+     ],
+     "en": "BGM33 N",
+     "en_ref": "BGM33 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 216,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３４　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ３４　Ｎ"
+      ]
+     ],
+     "en": "BGM34 N",
+     "en_ref": "BGM34 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 217,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３５",
+     "jp_pages": [
+      [
+       "ＢＧＭ３５"
+      ]
+     ],
+     "en": "BGM35",
+     "en_ref": "BGM35",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 218,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３６",
+     "jp_pages": [
+      [
+       "ＢＧＭ３６"
+      ]
+     ],
+     "en": "BGM36",
+     "en_ref": "BGM36",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 219,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ３９",
+     "jp_pages": [
+      [
+       "ＢＧＭ３９"
+      ]
+     ],
+     "en": "BGM39",
+     "en_ref": "BGM39",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 220,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４０",
+     "jp_pages": [
+      [
+       "ＢＧＭ４０"
+      ]
+     ],
+     "en": "BGM40",
+     "en_ref": "BGM40",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 221,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４１",
+     "jp_pages": [
+      [
+       "ＢＧＭ４１"
+      ]
+     ],
+     "en": "BGM41",
+     "en_ref": "BGM41",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 222,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４２",
+     "jp_pages": [
+      [
+       "ＢＧＭ４２"
+      ]
+     ],
+     "en": "BGM42",
+     "en_ref": "BGM42",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 223,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４３",
+     "jp_pages": [
+      [
+       "ＢＧＭ４３"
+      ]
+     ],
+     "en": "BGM43",
+     "en_ref": "BGM43",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 224,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４４　Ｎ",
+     "jp_pages": [
+      [
+       "ＢＧＭ４４　Ｎ"
+      ]
+     ],
+     "en": "BGM44 N",
+     "en_ref": "BGM44 N",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 225,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４５",
+     "jp_pages": [
+      [
+       "ＢＧＭ４５"
+      ]
+     ],
+     "en": "BGM45",
+     "en_ref": "BGM45",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 226,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４６",
+     "jp_pages": [
+      [
+       "ＢＧＭ４６"
+      ]
+     ],
+     "en": "BGM46",
+     "en_ref": "BGM46",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 227,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４７",
+     "jp_pages": [
+      [
+       "ＢＧＭ４７"
+      ]
+     ],
+     "en": "BGM47",
+     "en_ref": "BGM47",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 228,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４８",
+     "jp_pages": [
+      [
+       "ＢＧＭ４８"
+      ]
+     ],
+     "en": "BGM48",
+     "en_ref": "BGM48",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 229,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ４９",
+     "jp_pages": [
+      [
+       "ＢＧＭ４９"
+      ]
+     ],
+     "en": "BGM49",
+     "en_ref": "BGM49",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 230,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＢＧＭ５０",
+     "jp_pages": [
+      [
+       "ＢＧＭ５０"
+      ]
+     ],
+     "en": "BGM50",
+     "en_ref": "BGM50",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 231,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       "ＢＧＭ消去"
+      ]
+     ],
+     "en": "Mute ",
+     "en_ref": "BGMEND",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 232,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ００",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ００"
+      ]
+     ],
+     "en": "MOVIE00",
+     "en_ref": "MOVIE00",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 233,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０１",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０１"
+      ]
+     ],
+     "en": "MOVIE01",
+     "en_ref": "MOVIE01",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 234,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０２",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０２"
+      ]
+     ],
+     "en": "MOVIE02",
+     "en_ref": "MOVIE02",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 235,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０３",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０３"
+      ]
+     ],
+     "en": "MOVIE03",
+     "en_ref": "MOVIE03",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 236,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０４",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０４"
+      ]
+     ],
+     "en": "MOVIE04",
+     "en_ref": "MOVIE04",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 237,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０５",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０５"
+      ]
+     ],
+     "en": "MOVIE05",
+     "en_ref": "MOVIE05",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 238,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０６",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０６"
+      ]
+     ],
+     "en": "MOVIE06",
+     "en_ref": "MOVIE06",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 239,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０７",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０７"
+      ]
+     ],
+     "en": "MOVIE07",
+     "en_ref": "MOVIE07",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 240,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０８",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０８"
+      ]
+     ],
+     "en": "MOVIE08",
+     "en_ref": "MOVIE08",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 241,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "ＭＯＶＩＥ０９",
+     "jp_pages": [
+      [
+       "ＭＯＶＩＥ０９"
+      ]
+     ],
+     "en": "MOVIE09",
+     "en_ref": "MOVIE09",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0002"
+    },
+    {
+     "index": 242,
+     "lead": "0000",
+     "speaker": "ケイン",
+     "flag15": false,
+     "jp": "",
+     "jp_pages": [
+      [
+       ""
+      ]
+     ],
+     "en": "",
+     "en_ref": "",
+     "en_ref_status": "aligned",
+     "tail_cue": null,
+     "terminator": "0004"
+    }
+   ],
+   "en_ref_slots": [
+    "Kane:",
+    "Master:"
+   ]
+  }
+ ]
+}

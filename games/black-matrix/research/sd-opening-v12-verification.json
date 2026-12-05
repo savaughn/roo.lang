@@ -1,0 +1,60 @@
+{
+  "target": "T-20115G V1.001",
+  "pack_sha256": "89986851c1d7056c990f41c76ce7ec41ec871fe1e46897e6bfc90ee4675bc3d2",
+  "evidence": "Japanese and localized stock replays with separate disc-matched checkpoints, except the Japanese south run which was cold.",
+  "evidence_detail": "The localized image materializes the exact FMAP sectors and relocates the same paired renderer to stock diagnostic RAM.",
+  "events": {
+    "south": {
+      "evidence": "Cooked image from SD pack sectors with stock RAM trace probe.",
+      "matching_loaded_members": [
+        9
+      ],
+      "cursors": {
+        "vm": "0x2020419b",
+        "message": "0x20204532"
+      },
+      "native_initializer_calls": 104,
+      "translated_calls": 95,
+      "matching_original_order_counts_and_styles": true
+    },
+    "event4": {
+      "evidence": "Cooked image from SD pack sectors with stock RAM trace probe.",
+      "matching_loaded_members": [
+        9
+      ],
+      "cursors": {
+        "vm": "0x2020419b",
+        "message": "0x202045f8"
+      },
+      "native_initializer_calls": 102,
+      "translated_calls": 93,
+      "matching_original_order_counts_and_styles": true
+    },
+    "event5": {
+      "evidence": "Cooked image from SD pack sectors with stock RAM trace probe.",
+      "matching_loaded_members": [
+        9
+      ],
+      "cursors": {
+        "vm": "0x202046a7",
+        "message": "0x202046a6"
+      },
+      "native_initializer_calls": 106,
+      "translated_calls": 97,
+      "matching_original_order_counts_and_styles": true
+    },
+    "event6": {
+      "evidence": "Cooked image from SD pack sectors with stock RAM trace probe.",
+      "matching_loaded_members": [
+        9
+      ],
+      "cursors": {
+        "vm": "0x20204713",
+        "message": "0x20204712"
+      },
+      "native_initializer_calls": 109,
+      "translated_calls": 97,
+      "matching_original_order_counts_and_styles": true
+    }
+  }
+}

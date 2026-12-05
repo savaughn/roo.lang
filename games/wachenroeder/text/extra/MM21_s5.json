@@ -1,0 +1,230 @@
+{
+ "file": "MM21.PS",
+ "section": 5,
+ "format": "message",
+ "files": [
+  {
+   "file": "MM21.PS",
+   "section": 5
+  }
+ ],
+ "original_length": 386,
+ "header_len": 172,
+ "slots": [
+  {
+   "index": 0,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 1,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 2,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 3,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 4,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 5,
+   "jp": "",
+   "en": ""
+  },
+  {
+   "index": 6,
+   "jp": "",
+   "en": ""
+  }
+ ],
+ "en_ref_status": "aligned",
+ "en_ref_source": {
+  "file": "MM21.PS",
+  "section": 5
+ },
+ "en_ref_variants": 1,
+ "en_ref_identical_to_jp": false,
+ "en_ref_slots": [
+  "Lucian:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Choice:",
+  "Choice:"
+ ],
+ "records": [
+  {
+   "index": 0,
+   "lead": "0001",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0001",
+    "00e0",
+    "0107",
+    "00ec",
+    "00e8",
+    "0029",
+    "0091",
+    "008d",
+    "013b",
+    "003b",
+    "016f",
+    "00e9",
+    "0029",
+    "0029",
+    "0000",
+    "05da",
+    "0320",
+    "011b",
+    "00d4",
+    "00da",
+    "00e2",
+    "00d7",
+    "00e8",
+    "0043",
+    "0043",
+    "0002"
+   ],
+   "en_ref": "Oh no, turn 51!    / I took too long.......",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 1,
+   "lead": "0001",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0001",
+    "00d8",
+    "00ec",
+    "0029",
+    "0029",
+    "0000",
+    "00dc",
+    "011c",
+    "00f3",
+    "00f1",
+    "00dc",
+    "0116",
+    "00f0",
+    "0043",
+    "0043",
+    "0002"
+   ],
+   "en_ref": "Damn it!           / I can't do         | anything......",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 2,
+   "lead": "0001",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0001",
+    "00dc",
+    "00dc",
+    "00f8",
+    "0021",
+    "07c0",
+    "00f4",
+    "01be",
+    "0961",
+    "08f6",
+    "00ec",
+    "00e8",
+    "00d5",
+    "0043",
+    "0043",
+    "0002"
+   ],
+   "en_ref": "I passed this      | place once / before......",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 3,
+   "lead": "0001",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0001",
+    "00e8",
+    "00ff",
+    "011c",
+    "0021",
+    "00cb",
+    "00e6",
+    "00dc",
+    "00d4",
+    "0112",
+    "071e",
+    "09e4",
+    "0000",
+    "00f0",
+    "00d6",
+    "0114",
+    "00f8",
+    "00e3",
+    "00e9",
+    "0022",
+    "0002"
+   ],
+   "en_ref": "Maybe I can enter  | from here. / I'm sure I can.   ",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 4,
+   "lead": "0001",
+   "terminator": "0002",
+   "jp": "",
+   "tokens": [
+    "0001",
+    "0111",
+    "00e0",
+    "0021",
+    "00cd",
+    "00d8",
+    "00e7",
+    "0029",
+    "0002"
+   ],
+   "en_ref": "Okay, let's go!   ",
+   "en_ref_status": "aligned",
+   "en": ""
+  },
+  {
+   "index": 5,
+   "lead": "0000",
+   "terminator": "0004",
+   "jp": "",
+   "tokens": [
+    "0000",
+    "0b16",
+    "06c5",
+    "0642",
+    "0118",
+    "0113",
+    "0004"
+   ],
+   "en_ref": "End of sentence.  ",
+   "en_ref_status": "aligned",
+   "en": ""
+  }
+ ],
+ "patch_decoded_length": 690
+}

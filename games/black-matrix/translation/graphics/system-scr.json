@@ -1,0 +1,303 @@
+{
+  "file": "SYSTEM.DAT",
+  "notes": "Specs only: text, font, size and position. Art is rendered at build time (graphics_replace.py) into the member's own name table/cell data (retile: same palette, same cell capacity). Japanese reading from the decoded images (build/black-matrix/graphics/system-scr.png); wording is ASR-free visual reading, audio n/a. 60 on member 2 has no unit in the Japanese and none is added.",
+  "members": [
+    {
+      "member": 27,
+      "source_sha256": "0edbeeded4209d83aaedf32d7ae00873253add3fa935a46f60546ae4f6706680",
+      "japanese": "",
+      "clear_rows": [
+        96,
+        136
+      ],
+      "lines": [
+        {
+          "text": "Choose your master",
+          "font": "Georgia Bold.ttf",
+          "size": [
+            24,
+            22,
+            20,
+            18
+          ],
+          "align": "center",
+          "baseline": 124
+        }
+      ]
+    },
+    {
+      "member": 0,
+      "source_sha256": "111f926e0fee0012b20c5868f719e24e22723569e8ce0e4e75b58628678dad75",
+      "japanese": "",
+      "clear_rows": "all",
+      "lines": [
+        {
+          "text": "<Warning>",
+          "font": "Arial Bold.ttf",
+          "size": [
+            22,
+            20
+          ],
+          "align": "center",
+          "baseline": 38
+        },
+        {
+          "text": "The Saturn's built-in backup RAM",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 63
+        },
+        {
+          "text": "is not ready yet.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 81
+        },
+        {
+          "text": "(It has not been initialized.)",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 99
+        },
+        {
+          "text": "Hold the L or R button and press the",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 135
+        },
+        {
+          "text": "Reset button to open the Saturn's",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 153
+        },
+        {
+          "text": "data management screen.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 171
+        }
+      ]
+    },
+    {
+      "member": 1,
+      "source_sha256": "cff02e7cbb7d1406a3957d8d007126f82077e276a01d656aa26d2bfb6e251540",
+      "japanese": "",
+      "clear_rows": "all",
+      "lines": [
+        {
+          "text": "<Warning>",
+          "font": "Arial Bold.ttf",
+          "size": [
+            22,
+            20
+          ],
+          "align": "center",
+          "baseline": 38
+        },
+        {
+          "text": "The backup RAM cartridge is not",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 70
+        },
+        {
+          "text": "ready yet.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 88
+        },
+        {
+          "text": "(It has not been initialized.)",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 106
+        },
+        {
+          "text": "Hold the L or R button and press the",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 142
+        },
+        {
+          "text": "Reset button to open the Saturn's",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 160
+        },
+        {
+          "text": "data management screen.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 178
+        }
+      ]
+    },
+    {
+      "member": 2,
+      "source_sha256": "1e372f7103b20366a71dfaca83984d9a93db17ee6b16a44a676f1923b2612e40",
+      "japanese": "",
+      "clear_rows": "all",
+      "lines": [
+        {
+          "text": "<Warning>",
+          "font": "Arial Bold.ttf",
+          "size": [
+            22,
+            20
+          ],
+          "align": "center",
+          "baseline": 38
+        },
+        {
+          "text": "If you start the game now, your",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 66
+        },
+        {
+          "text": "progress cannot be saved.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 83
+        },
+        {
+          "text": "Required free space: 60.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 101
+        },
+        {
+          "text": "Hold the L or R button and press the",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 119
+        },
+        {
+          "text": "Reset button to open the Saturn's",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 137
+        },
+        {
+          "text": "data management screen.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 155
+        },
+        {
+          "text": "Press Start to begin the game",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 182
+        },
+        {
+          "text": "without saving.",
+          "font": "Arial.ttf",
+          "size": [
+            15,
+            14,
+            13
+          ],
+          "x": 24,
+          "baseline": 200
+        }
+      ]
+    }
+  ]
+}

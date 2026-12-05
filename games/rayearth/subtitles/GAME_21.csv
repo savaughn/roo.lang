@@ -1,7 +1,7 @@
 id,japanese,english,note,cue,start,end
-game21_001,頭が,My head!,"Japanese medium ASR: 頭が (word timing 6.42–7.64 s); independent English pass: “My head!” Phrase completion is inferred; ASR-assisted draft, not audio-reviewed.",1,385,452
-game21_002,ラファーガ,Lafarga!,Japanese ASR rendered ラファーガー; English pass also recognizes “Rafager.” Normalize tentatively to Lafarga from prior clip context; scene/audio spelling not confirmed.,1,462,502
-game21_003,ラファーガ,Lafarga!,A distinct English-pass recognition at 9.52–13.00 s; Japanese ASR holds a long ラファーガー segment across this call. Repetition split is timing-led and tentative.,1,570,780
-game21_004,ラファーガ,Lafarga!,English pass recognizes the name at 17.82–18.56 s; Japanese pass has the same sustained name-call. Romanization and segmentation remain tentative.,1,1069,1114
-game21_005,落ち着きなさい,Calm down!,"Japanese medium ASR phrase at 19.36–21.40 s; independent English pass: “Calm down!” ASR-assisted draft, not audio-reviewed.",1,1162,1284
-game21_006,口ほどにもない,All talk.,"Japanese medium ASR phrase at 23.12–24.54 s. Idiomatic rendering “All talk.”; the independent English pass was literal and unreliable here. ASR-assisted draft, not audio-reviewed.",1,1387,1472
+game21_001,,My head!,"Japanese medium ASR: 頭が (word timing 6.42–7.64 s); independent English pass: “My head!” Phrase completion is inferred; ASR-assisted draft, not audio-reviewed.",1,385,452
+game21_002,,Rafaga!,Japanese ASR rendered ラファーガー; English pass also recognizes “Rafager.” Normalize tentatively to Lafarga from prior clip context; scene/audio spelling not confirmed.,1,462,502
+game21_003,,Rafaga!,A distinct English-pass recognition at 9.52–13.00 s; Japanese ASR holds a long ラファーガー segment across this call. Repetition split is timing-led and tentative.,1,570,780
+game21_004,,Rafaga!,English pass recognizes the name at 17.82–18.56 s; Japanese pass has the same sustained name-call. Romanization and segmentation remain tentative.,1,1069,1114
+game21_005,,Calm down!,"Japanese medium ASR phrase at 19.36–21.40 s; independent English pass: “Calm down!” ASR-assisted draft, not audio-reviewed.",1,1162,1284
+game21_006,,All talk.,"Japanese medium ASR phrase at 23.12–24.54 s. Idiomatic rendering “All talk.”; the independent English pass was literal and unreliable here. ASR-assisted draft, not audio-reviewed.",1,1387,1472

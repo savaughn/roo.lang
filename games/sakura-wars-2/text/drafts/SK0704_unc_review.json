@@ -1,0 +1,110 @@
+{
+ "file": "SAKURA1/SK0704.BIN",
+ "rows": [
+  {
+   "id": "SK0704.BIN:160",
+   "text": "Not bad, Captain.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "confirmed: Reni and Iris are the only others in the scene (rows 146-165); Reni answers Ogami with ね endings"
+  },
+  {
+   "id": "SK0704.BIN:340",
+   "text": "My body moves into the bath on its own...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: one of a two-option choice with row 341 (go into the bath / go outside), Ogami"
+  },
+  {
+   "id": "SK0704.BIN:410",
+   "text": "Oh, Ensign Ogami. What brings you here this late?",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "confirmed: code 25 = Kotone; Serihiko (24) and Kiku (26) are the others; speech/role fit"
+  },
+  {
+   "id": "SK0704.BIN:412",
+   "text": "Oh, thank you for your hard work. We're just starting our review meeting.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "confirmed: code 25 = Kotone"
+  },
+  {
+   "id": "SK0704.BIN:415",
+   "text": "U-um... Ogami-san... if you like, please have some.",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "confirmed: code 26 = Kikunosuke; Serihiko just mentioned the tea Kiku makes (row 414)"
+  },
+  {
+   "id": "SK0704.BIN:418",
+   "text": "S-Serihiko! No... that's not allowed!",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "confirmed: code 26 = Kikunosuke, shy objection to Serihiko"
+  },
+  {
+   "id": "SK0704.BIN:419",
+   "text": "That's right, Serihiko! Ensign Ogami belongs to everyone!",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "confirmed: code 25 = Kotone"
+  },
+  {
+   "id": "SK0704.BIN:424",
+   "text": "Now then, let's begin the review meeting.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "confirmed: code 25 = Kotone chairing the meeting"
+  },
+  {
+   "id": "SK0704.BIN:427",
+   "text": "Um... I think something a bit different would be better...",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "confirmed: code 26 = Kikunosuke, timid"
+  },
+  {
+   "id": "SK0704.BIN:428",
+   "text": "Then let's make this today's topic.",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "confirmed: code 25 = Kotone"
+  },
+  {
+   "id": "SK0704.BIN:430",
+   "text": "Oh, when you say autumn, it's surely...",
+   "speaker": "Serihiko",
+   "note": "",
+   "reason": "confirmed: code 379 is a pose cue, 24 = Serihiko; onee speech"
+  },
+  {
+   "id": "SK0704.BIN:431",
+   "text": "B-but... I...",
+   "speaker": "Kikunosuke",
+   "note": "",
+   "reason": "confirmed: code 26 = Kikunosuke"
+  },
+  {
+   "id": "SK0704.BIN:432",
+   "text": "So, to sum it up... that is...",
+   "speaker": "Kotone",
+   "note": "",
+   "reason": "confirmed: code 25 = Kotone"
+  },
+  {
+   "id": "SK0704.BIN:447",
+   "text": "Heh... with a name like Koubu, it's 'Rejoi-Koubu'! Get it? Ahahaha!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "confirmed: pun adaptation acceptable (yorokobu + Koubu)"
+  },
+  {
+   "id": "SK0704.BIN:580",
+   "text": "Sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Clerk",
+   "note": "",
+   "reason": "confirmed: generic kiosk-clerk line shared by every bank; unnamed -> Clerk (row 582 is the same line as Clerk)"
+  }
+ ]
+}

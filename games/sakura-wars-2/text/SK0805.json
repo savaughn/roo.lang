@@ -1,0 +1,4006 @@
+{
+ "format": "roo-translation-batch",
+ "version": 1,
+ "sourceId": "44f5b7a7534a0ebd82d1b6de6a6867ac93fc312e9433db401e997e8afc05d4b8",
+ "file": "SAKURA1/SK0805.BIN",
+ "rows": [
+  {
+   "id": "SK0805.BIN:0",
+   "original": "",
+   "text": "Kayama says everyone should be holed up in the operations room.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 0,
+   "glyphs": "000b 000c 000d 000e 000f 0010 0011/0012 0013 0014 0010 0015 0016 0017 0018 0019 001a/001b 001c 001d 001e 001f 001c 0020 0021 0010 0022 0023 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:1",
+   "original": "",
+   "text": "...Ogami-san. It's too quiet, isn't it?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 1,
+   "glyphs": "0025 0025 0026 0027 0028 0013 0024/0029 002a 001a 002b 001c 001e 0011/002c 002d 002e 002f 0030 0031 0013 002d 0032",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:2",
+   "original": "",
+   "text": "Yeah... Where did all those soldiers go?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 2,
+   "glyphs": "0033 0033 0011 0034 002d 001a 0025 0025/0033 0013 0014 001a 0026 0035 0020 0036 0037 0038 0036 0039 0010/003a 003b 002b 0036 0013 0023 0032",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:3",
+   "original": "",
+   "text": "Sakura, don't let your guard down. This could be a trap.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 3,
+   "glyphs": "0028 003c 003d 003c 0013 0011 003e 003f 002e 0021 0014 0024/001d 002a 0010 0040 0041 002d 001e 0042 002a 0014 0020 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:4",
+   "original": "",
+   "text": "I'll be fine. With the spirit sword Arataka...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 4,
+   "glyphs": "0033 0036 002b 0014 003d 0026 0043 0044 000f 002e 0024/001d 000d 0045 0046 0047 0048 0049 0033 002a 004a 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     0
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:5",
+   "original": "",
+   "text": "...Right. Then... let's go.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 5,
+   "glyphs": "0025 0025 004b 002b 0024/004c 004d 0025 0025 004e 001d 003b 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:6",
+   "original": "",
+   "text": "Everyone, are you all right? We've come to save you!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 6,
+   "glyphs": "0025 0025 0012 0013 0014 0011 0026 0043 0044 002d 004f/0050 0051 001a 0052 0036 0053 0054",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     2
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:7",
+   "original": "",
+   "text": "Ah! Big Brother! And Sakura!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 7,
+   "glyphs": "0033 0055 001f 0056/0057 0058 0039 004d 0013 0056 0000 0028 003c 003d 0054",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     0,
+     6,
+     2
+    ]
+   },
+   "speaker": "Iris",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:8",
+   "original": "",
+   "text": "You're late, you know! Finally, you've come!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 8,
+   "glyphs": "0059 002d 001f 0036 000f 0055 002e 0056/005a 0055 001f 005b 0011/0052 0030 002b 0036 005c 0055 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     7,
+     0,
+     2
+    ]
+   },
+   "speaker": "Orihime",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:9",
+   "original": "",
+   "text": "Hey, where'd the guys upstairs go? Did you and the Captain take 'em all out?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 9,
+   "glyphs": "0057 0020 0011 005d 000d 005e 005f 0010 003a 003b 002b 0036 0032/0030 0028 002d 0011 0060 0061 0062 0063 0036 0039 0049/005a 001f 0064 0051 0036 000d 002d 0032",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     4,
+     0,
+     1
+    ]
+   },
+   "speaker": "Kanna",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:10",
+   "original": "",
+   "text": "Well... when we got here, there was no one left...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 10,
+   "glyphs": "0029 002a 0049 0025 0025 0033 0036 002b 0036 0039 0049/0052 0036 005b 0065 001a 0010 0011/001e 003b 0011 0066 001e 0020 0014 003c 001c 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:11",
+   "original": "",
+   "text": "What?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 11,
+   "glyphs": "0067 000f 002e 001f 001c 004f",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     2,
+     0,
+     1
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:12",
+   "original": "",
+   "text": "All those soldiers just vanished... What is going on here?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 12,
+   "glyphs": "0033 002a 0023 0051 0026 0035 0020 0036 0037 0038 0049/0068 0069 006a 002e 0014 0013 001c 0025 0025/003a 003b 0020 003b 001d 005b 0014 0013 0023 006b 003b 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     8,
+     0,
+     0
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:13",
+   "original": "",
+   "text": "I don't know. But Mokujiki of the Five Elements held us back.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 13,
+   "glyphs": "006c 002d 003d 0014 0020 0024 0036 0023 0011/006d 0036 0039 0069 006e 006f 0070 002b 0036 000d 0010/0071 004e 0072 000d 0073 0074 0023 001f 0036 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:14",
+   "original": "",
+   "text": "It looks like the Kokki-kai is behind all this.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 14,
+   "glyphs": "003a 003b 005a 003d 0011 001d 000d 0075 0076 0025 0025/0077 0078 0079 0049 002d 003d 0013 000f 0020 0021/004b 003b 000f 002e 005c 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:15",
+   "original": "",
+   "text": "I thought as much... I'm sorry, Captain. I couldn't help at all...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 15,
+   "glyphs": "005a 0010 007a 0029 003b 000f 002b 0036 002d 0025 0025/007b 002b 007c 0033 007a 0030 0031 0013 0011 0062 0063 0024/0067 000d 0057 007d 001a 001e 0014 002a 0014 003c 001c 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     3,
+     0,
+     1
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:16",
+   "original": "",
+   "text": "It's all right. We had the new spirit armor, Tenbu.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 16,
+   "glyphs": "0020 005a 0011 0026 0043 0044 0028 0024 001d 001f 0039 001a 0010/007e 007f 0045 0080 0081 0082 0083 0084 0085 0049/0033 001f 0036 002d 003d 005c 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     2
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:17",
+   "original": "",
+   "text": "So the Tenbu's finally finished, huh!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 17,
+   "glyphs": "0029 003b 002d 0011 005b 003b 005b 003b 0084 0085 0049/0086 0087 002b 0036 0013 002d 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     6,
+     0,
+     2
+    ]
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:18",
+   "original": "",
+   "text": "With Tenbu we've got the power of a hundred! Kokki-kai don't scare us!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 18,
+   "glyphs": "0084 0085 0049 0033 001f 0036 003d 0088 0089 007d 005a 0056/001d 002a 000f 0011 0077 0078 0079 001e/008a 0020 001d 005b 0014 0020 000f 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     6,
+     0,
+     2
+    ]
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:19",
+   "original": "",
+   "text": "Wait! ...Someone's there!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 19,
+   "glyphs": "008b 001f 001c 0056/0025 0025 0066 002d 0020 0021 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     8,
+     0,
+     1
+    ]
+   },
+   "speaker": "Reni",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:20",
+   "original": "",
+   "text": "Heh heh... As expected of the Imperial Assault Force. Splendid work.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 20,
+   "glyphs": "008c 008c 008c 0025 0025/0028 002e 0049 0010 008d 008e 008f 0090 0091 0024/0092 0093 0014 0057 0094 0095 000f 002e 005c 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     60,
+     4,
+     0
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:21",
+   "original": "",
+   "text": "...That voice?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 21,
+   "glyphs": "0025 0025 0029 000d 0096 0010 004f",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:22",
+   "original": "",
+   "text": "It's been a while... Ensign Ogami Ichiro.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 22,
+   "glyphs": "0097 0028 002b 0098 007a 000f 002e 005c 0025 0025/0026 0027 0075 0099 009a 009b 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:23",
+   "original": "",
+   "text": "You're... Army Minister Kyogoku!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 23,
+   "glyphs": "0033 0014 0036 0010 0025 0025/009c 009d 009e 009f 0026 00a0 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     7
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:24",
+   "original": "",
+   "text": "No... Don't tell me you're the mastermind behind this coup?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 24,
+   "glyphs": "0030 0028 002d 0025 0025/0033 0014 0036 0049 0011 001d 000d 00a1 0055 00a2 00a3 0055 000d/00a4 00a5 00a6 0014 000d 000f 002e 002d 004f",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     7
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:25",
+   "original": "",
+   "text": "Heh heh... A coup? How rude.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 25,
+   "glyphs": "008c 008c 008c 0025 0025/00a1 0055 00a2 00a3 0055 0014 003a 005b 0011/00a7 00a8 000f 002e 004b 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:26",
+   "original": "",
+   "text": "What we do is a restoration... Call it the Taisho Restoration.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 26,
+   "glyphs": "00a9 00aa 000d 004e 00ab 0010 0011 00ac 007e 0025 0025/00ad 00ae 00ac 007e 005b/00af 0013 000f 001e 003d 0020 0030 002b 00b0 003b 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:27",
+   "original": "",
+   "text": "...Then what have you come here for?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 27,
+   "glyphs": "0025 0025 0020 001f 0036 0020 0011 001d 001d 00b1 0010/0067 0069 002b 001a 0052 0036 000d 000f 002e 002d 0032",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:28",
+   "original": "",
+   "text": "Just a greeting. A defense line this weak is no use to me at all.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 28,
+   "glyphs": "00b2 0033 0020 0028 0064 001a 0052 0036 0023 0051 000f 002e 0024/001d 000d 00b3 00b4 000d 00b5 00b6 00b7 0010 0011/00b8 001a 0010 0067 000d 00b9 001a 001e 001b 0036 0014 0020 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:29",
+   "original": "",
+   "text": "Know this: the capital is already in my hands.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 29,
+   "glyphs": "0025 0025 00ba 001f 001c 0057 003c 0024/001d 000d 008d 00bb 0010 002e 000f 001a 0011/00b8 000d 0094 005f 001a 0033 0021 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:30",
+   "original": "",
+   "text": "Stop joking around!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 30,
+   "glyphs": "008c 00bc 0051 0014 0020 000f 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:31",
+   "original": "",
+   "text": "I'm not joking. Shinguji Sakura.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 31,
+   "glyphs": "008c 00bc 0051 001c 0010 0020 0014 0020 0024/00bd 00be 00bf 0028 003c 003d 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:32",
+   "original": "",
+   "text": "Open your eyes. Don't waste your power on that petty thing you call justice.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 32,
+   "glyphs": "004b 003c 00c0 0069 0092 00c1 0020 001c 0012 006b 0024/00c2 000d 007d 0069 00ae 00c3 0014 003a 005b 0020 003b/00c4 003d 00c5 001e 000d 001a 00c6 003b 0014 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:33",
+   "original": "",
+   "text": "Like your father, you'll die a pointless death...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 33,
+   "glyphs": "0057 00c7 000d 00c8 005d 000d 004b 003b 001a/00c9 00ca 001a 002e 0021 0053 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:34",
+   "original": "",
+   "text": "What... what did you say?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 34,
+   "glyphs": "0014 0025 0025/0067 000f 002e 001f 001c 004f",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:35",
+   "original": "",
+   "text": "Mocking my father not once, but twice... I won't forgive you!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 35,
+   "glyphs": "0075 00b4 0014 003d 0022 0011 00cb 00b4 0030 000f 001e/0057 00c8 00cc 0069 00cd 00ce 002e 0021 0014 0013 001c/0025 0025 00cf 0028 0014 0020 0054",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:36",
+   "original": "",
+   "text": "Sakura!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 36,
+   "glyphs": "0028 003c 003d 003c 0013 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     7
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:37",
+   "original": "",
+   "text": "Draw your sword!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 37,
+   "glyphs": "00d0 0065 0014 0028 0020 0054",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:38",
+   "original": "",
+   "text": "Draw your sword! Kyogoku Keigo!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 38,
+   "glyphs": "0025 0025 00d0 0065 0014 0028 0020 0054/009c 009d 00d1 00d2 0054",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:39",
+   "original": "",
+   "text": "Heh... Can you cut down a man? A living, breathing human?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 39,
+   "glyphs": "0025 0025 008c 001f 0011 0033 0014 0036 001a 0011/0089 0049 00d3 002a 0021 000d 002d 0032/00d4 00d5 000d 0089 00d6 0069 00d3 002a 0021 000d 002d 0032",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:40",
+   "original": "",
+   "text": "Grr! If you won't draw, I'll make you draw!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 40,
+   "glyphs": "0025 0025 003c 001f 0056/00d0 002d 0014 0020 000d 0014 003d 0025 0025/00d0 002d 0031 001c 005a 0021 006c 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:41",
+   "original": "",
+   "text": "Haaaah!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 41,
+   "glyphs": "0010 00d7 00d7 00d7 00d7 00d7 00d7 00d7 001f 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:42",
+   "original": "",
+   "text": "Wh-what?!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 42,
+   "glyphs": "0014 0025 0025 0067 001f 004f",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:43",
+   "original": "",
+   "text": "You will not lay a hand on Lord Kyogoku...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 43,
+   "glyphs": "009c 009d 0028 0030 001a 0025 0025/0094 0069 00d8 002a 0021 001d 005b 0010 00cf 0028 00c5 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:44",
+   "original": "",
+   "text": "K-Kiou!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 44,
+   "glyphs": "0057 0025 0025 0078 00d9 001f 0054",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     7
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:45",
+   "original": "",
+   "text": "Get out of the way!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 45,
+   "glyphs": "0025 0025 003a 0065 0014 0028 0020 001f 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:46",
+   "original": "",
+   "text": "Futile... With your skill, you cannot beat me.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 46,
+   "glyphs": "00da 00db 0023 0025 0025/0057 00c7 000d 00dc 000f 0010 0011 00b8 001a 0010 00dd 001c 00c5 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:47",
+   "original": "",
+   "text": "I'll make you rust on this Koutou Mukei!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 47,
+   "glyphs": "001d 000d 00de 00df 00da 00e0 000d/00e1 00e2 001a 002b 001c 003c 002a 0021 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:48",
+   "original": "",
+   "text": "Heh heh heh... This is an interesting match.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 48,
+   "glyphs": "008c 001f 008c 001f 008c 0025 0025/001d 002a 0010 0011/0057 001e 002b 006b 0020 00dd 00e3 000f 002e 005c 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:49",
+   "original": "",
+   "text": "But Kiou, we must move to the next step. Withdraw.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 49,
+   "glyphs": "0023 0049 0011 0078 00d9 0024 0029 006b 0029 006b/00e4 000d 004e 00ab 001a 00e5 003d 005c 004a 0014 003d 0013 0024/00e6 0051 0020 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:50",
+   "original": "",
+   "text": "...Yes.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 50,
+   "glyphs": "0025 0025 0010 001f 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:51",
+   "original": "",
+   "text": "Well then, members of the Imperial Assault Force... I'll take my leave.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 51,
+   "glyphs": "0029 002a 000f 0010 0011/008d 008e 008f 0090 0091 000d 00e7 00e8 0025 0025/00a7 00a8 002b 0030 002e 004b 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:52",
+   "original": "",
+   "text": "Wait!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 52,
+   "glyphs": "008b 0039 0014 0028 0020 0056",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     7
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:53",
+   "original": "",
+   "text": "Girl... You'd best keep honing your sword skills.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 53,
+   "glyphs": "00e9 004b 0025 0025/0031 0020 00ea 0020 0046 000d 00dc 0069/00eb 0020 001c 0057 003c 001d 005b 0023 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:54",
+   "original": "",
+   "text": "With your skill, you still cannot cut down a man...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 54,
+   "glyphs": "0057 0030 00ec 000d 00dc 000f 0010/0030 0023 0089 0010 00d3 002a 00c5 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:55",
+   "original": "…………",
+   "text": "...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 55,
+   "glyphs": "0025 0025 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:56",
+   "original": "",
+   "text": "Sakura...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 56,
+   "glyphs": "0028 003c 003d 003c 0013 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:57",
+   "original": "",
+   "text": "Lord Kyogoku... The Taisho Restoration Army is being suppressed, bit by bit.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 57,
+   "glyphs": "009c 009d 00cc 0025 0025/00ad 00ae 00ac 007e 009f 0010 0011 00ed 00aa 001a/00ee 00ef 0028 002a 0064 0064 0033 007a 0030 002e 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:58",
+   "original": "",
+   "text": "Of course. What can those fools do?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 58,
+   "glyphs": "0025 0025 00f0 00f1 0023 0024/005a 0064 003d 001a 0067 0049 000f 0065 0021 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:59",
+   "original": "",
+   "text": "Just by sowing chaos in the capital, the Restoration Army did its job.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 59,
+   "glyphs": "008d 00bb 0069 00f2 00f3 0028 0031 0021 0023 0051 000f/00ac 007e 009f 0010 00f4 00f5/00c0 00f6 0069 00f7 0036 002b 0036 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:60",
+   "original": "",
+   "text": "Our preparations are already complete...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 60,
+   "glyphs": "001d 0039 003d 000d 00f8 00f9 0010 002e 000f 001a 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:61",
+   "original": "",
+   "text": "I see...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 61,
+   "glyphs": "0029 003b 002d 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:62",
+   "original": "",
+   "text": "Then I'll go break the seal over Shinjuku.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 62,
+   "glyphs": "0025 0025 000f 0010 0011 00b8 0010/007e 00fa 001a 00fb 0051 003d 002a 0036 00fc 00fd 0069/00fe 0065 00ff 0039 001a 0030 0020 007a 0030 002e 0024",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     17,
+     4,
+     1
+    ]
+   },
+   "speaker": "Kiou",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:63",
+   "original": "",
+   "text": "Heh heh... It will awaken soon. The true capital...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 63,
+   "glyphs": "008c 001f 008c 001f 008c 0025 0025/001e 003b 002e 0100 0011 00c0 0101 0070 0021 0053 0024/00bd 000d 0011 008d 00bb 0049 0025 0025",
+   "scriptHint": {
+    "voice": 8,
+    "op102": [
+     16,
+     4,
+     9
+    ]
+   },
+   "speaker": "Kyogoku",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:64",
+   "original": "",
+   "text": "Well... I'm just glad everyone is safe.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 64,
+   "glyphs": "005b 001e 002d 003c 0025 0025/0102 0049 00da 0093 000f/0014 001a 004b 007a 0023 001f 0036 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:65",
+   "original": "",
+   "text": "But Director Yoneda...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 65,
+   "glyphs": "002b 002d 002b 0011 0103 0104 0063 0105 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     3,
+     2,
+     1
+    ]
+   },
+   "speaker": "Maria",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:66",
+   "original": "",
+   "text": "Hm, I know. First, let's sort out the situation.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 66,
+   "glyphs": "0025 0025 003b 0106 0011 006c 002d 001f 001c 0020 0021 0024/0030 0022 0010 0011 0107 0108 0069 0109 010a 002b 004b 003b 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:67",
+   "original": "",
+   "text": "Ogami. Is there anything you want to ask me?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 67,
+   "glyphs": "0026 0027 0024/0067 002d 0011 0057 00c7 000d 010b 003b 002d 003d/010c 0065 0036 0020 001d 005b 0010 0014 0020 002d 0032",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:68",
+   "original": "",
+   "text": "Ask about Kyogoku.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 68,
+   "glyphs": "009c 009d 000d 001d 005b 001a 0064 0020 001c 010c 003c 0024",
+   "scriptHint": null,
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:69",
+   "original": "",
+   "text": "Ask about the coup.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 69,
+   "glyphs": "00a1 0055 00a2 00a3 0055 001a 0064 0020 001c 010c 003c 0024",
+   "scriptHint": null,
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:70",
+   "original": "",
+   "text": "Ask about the Majinki.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 70,
+   "glyphs": "010d 0027 010e 000d 001d 005b 001a 0064 0020 001c 010c 003c 0024",
+   "scriptHint": null,
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:71",
+   "original": "",
+   "text": "I'd like to ask about Kyogoku...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 71,
+   "glyphs": "009c 009d 000d 001d 005b 001a 0064 0020 001c/010c 0065 0036 0020 000d 000f 002e 0049 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     47,
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:72",
+   "original": "",
+   "text": "Hm. There's little doubt Kyogoku is the mastermind behind this turmoil.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 72,
+   "glyphs": "003b 0106 0024 001d 000d 00ab 00f3 000d 0077 010f 0049/009c 009d 0023 005b 0020 003b 001d 005b 0010/010b 0110 00d6 0111 0020 0033 0021 0030 0020 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:73",
+   "original": "",
+   "text": "And what's more... he appeared before us with Kiou in tow.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 73,
+   "glyphs": "002b 002d 001e 0025 0025/005a 0064 0010 0011 0078 00d9 0069 0064 002a 001c/00a9 00aa 000d 00c7 001a 0068 0069 0112 002b 0036 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:74",
+   "original": "",
+   "text": "Which means...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 74,
+   "glyphs": "0029 002a 0010 0011 0064 0030 007a 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     2,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:75",
+   "original": "",
+   "text": "The Kokki-kai were Kyogoku's underlings, too... That's what it means.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 75,
+   "glyphs": "0077 0078 0079 001e 0011 009c 009d 000d 0113 00c4 000d/00a6 0036 0039 0023 001f 0036 0025 0025/005b 0011 0020 003b 001d 005b 004b 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     1
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:76",
+   "original": "",
+   "text": "Damn you, Kyogoku... To think you'd go this far...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 76,
+   "glyphs": "009c 009d 0070 0025 0025/001d 001d 0030 000f 0026 0029 002a 0036 0093 0069/002b 001c 003c 002a 0021 005b 0010 0014 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:77",
+   "original": "",
+   "text": "What's the status of the coup forces?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 77,
+   "glyphs": "00a1 0055 00a2 00a3 0055 009f 000d 00ab 0114 0010/003a 003b 0014 001f 001c 0020 0021 0013 000f 002b 00b0 003b 0032",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     45,
+     2,
+     48,
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:78",
+   "original": "",
+   "text": "Navy Minister Yamaguchi says the navy is moving in to suppress them.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 78,
+   "glyphs": "0115 009f 0049 00ee 00ef 001a 0114 0051 001c/00ab 0065 0116 002b 0036 0011 005b 000d 005e 0117 0069/000c 0118 0115 009f 0026 00a0 002d 003d 0119 0051 0036 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:79",
+   "original": "",
+   "text": "Yokohama troops are joining the Kofu and Maebashi units to surround the capital.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 79,
+   "glyphs": "011a 011b 002d 003d 005d 009e 002b 0036 0061 0062 0049/0081 011c 005a 00c7 011d 000d 005e 0062 005b 005e 0117 0069 005b 007a/008d 00bb 0069 011e 011f 005f 005b 000d 001d 005b 0023 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:80",
+   "original": "",
+   "text": "Really? Then it's only a matter of time before the coup falls apart, huh.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 80,
+   "glyphs": "0120 0121 0122 002d 0032 0000 0029 0013 0014 003d 0011/00a1 0055 00a2 00a3 0055 0049 00a7 0123 002e 0021 000d 001e/0124 00d6 000d 0125 0126 005a 0014 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     6,
+     2,
+     2
+    ]
+   },
+   "speaker": "Kohran",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:81",
+   "original": "",
+   "text": "No... We can't let our guard down yet.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 81,
+   "glyphs": "0020 005a 0025 0025/0030 0023 0011 003e 003f 0010 0014 003d 005c 00ec 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:82",
+   "original": "",
+   "text": "Not until the ringleader of this turmoil is caught, anyway.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 82,
+   "glyphs": "001d 000d 00ab 00f3 000d 00a4 00a5 00a6 0049 0025 0025/0127 003d 006c 002a 0021 0030 000f 0010 0014 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:83",
+   "original": "",
+   "text": "Kyogoku Keigo...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 83,
+   "glyphs": "009c 009d 00d1 00d2 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     1
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:84",
+   "original": "",
+   "text": "Director Yoneda, what about the two remaining Majinki...?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 84,
+   "glyphs": "0103 0104 0063 0105 0011/0128 001f 0036 00cb 0064 000d 010d 0027 010e 0010 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     45,
+     3,
+     49,
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:85",
+   "original": "",
+   "text": "Right now... they're in their hands.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 85,
+   "glyphs": "0129 0010 0025 0025/005a 0064 003d 000d 0094 000d 012a 001a 0033 0021 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:86",
+   "original": "",
+   "text": "...We're sorry. We were right there, and yet...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 86,
+   "glyphs": "0025 0025 007b 002b 007c 0033 007a 0030 0031 0013 0024/00a9 00aa 0049 0064 0020 001c 0020 0014 0049 003d 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     25,
+     4,
+     1
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:87",
+   "original": "",
+   "text": "Don't fret. Thanks to your quick thinking, the Jewel was saved.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 87,
+   "glyphs": "0014 0033 001a 0025 0025/0057 00c7 0036 0039 000d 012b 012c 000d 0057 002d 012d 000f 0011/012e 0010 012f 003d 002a 0036 0013 0023 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     2
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:88",
+   "original": "",
+   "text": "What was stolen, we take back. That's all there is to it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 88,
+   "glyphs": "0130 006c 002a 0036 0131 0010 0132 007a 002d 00ec 002e 0024/0036 0023 0011 0029 002a 0023 0051 000d 001d 005b 004b 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     2
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:89",
+   "original": "…………",
+   "text": "...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 89,
+   "glyphs": "0025 0025 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     50,
+     3,
+     55,
+     4,
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:90",
+   "original": "",
+   "text": "...Director Yoneda.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 90,
+   "glyphs": "0025 0025 0103 0104 0063 0105 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:91",
+   "original": "",
+   "text": "If it's all right, please tell us more about the Majinki.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 91,
+   "glyphs": "004b 006b 002b 0051 002a 004a 0025 0025/010d 0027 010e 000d 001d 005b 0069 0011 003c 006c 002b 003c/0133 00ec 001c 003c 0023 0028 0020 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:92",
+   "original": "",
+   "text": "And... about the Haja power.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 92,
+   "glyphs": "0029 002b 001c 0025 0025/0134 0135 000d 007d 000d 001d 005b 0069 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:93",
+   "original": "",
+   "text": "Sakura...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 93,
+   "glyphs": "0028 003c 003d 003c 0013 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:94",
+   "original": "…………",
+   "text": "...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 94,
+   "glyphs": "0025 0025 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     1
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:95",
+   "original": "",
+   "text": "...Got it.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 95,
+   "glyphs": "0025 0025 006c 002d 001f 0036 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:96",
+   "original": "",
+   "text": "The Majinki... an ultimate ritual vessel that amplifies its holder's power.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 96,
+   "glyphs": "010d 0027 010e 0025 0025/0029 002a 0069 0136 0064 00a6 000d 007d 0069 0137 0138 0028 0031 0021/0139 009d 000d 013a 010e 0023 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:97",
+   "original": "",
+   "text": "In this Taisho era, two people have used the Majinki.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 97,
+   "glyphs": "001d 000d 00ad 00ae 000d 013b 013c 001a 0057 0020 001c 0025 0025/010d 0027 010e 0069 00f8 0020 0036 00a6 0049/00cb 0089 0020 0021 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:98",
+   "original": "",
+   "text": "One was Aoi Satan... formerly Yamazaki Shinnosuke.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 98,
+   "glyphs": "0075 0089 0010 0011 013d 013e 013f 0025 0025/002d 0064 001c 000d 0011 000c 0140 00bd 0141 0142 0023 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:99",
+   "original": "",
+   "text": "Two years ago... using the Majinki to boost his power...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 99,
+   "glyphs": "0129 002d 003d 0011 00cb 0143 00c7 0025 0025/010d 0027 010e 001a 004b 001f 001c/0029 000d 007d 0069 0137 0138 0028 0031 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:100",
+   "original": "",
+   "text": "...he raised Seima Castle, the sunken ancient city. We all remember.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 100,
+   "glyphs": "0115 0144 001a 0145 0106 0146 013c 00bb 0147 0083 0148 010d 0149 0069/014a 014b 0028 0031 0036 001d 005b 0010 0025 0025/014c 014d 001a 007e 002b 0020 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:101",
+   "original": "",
+   "text": "The other was Shinguji Kazuma. Sakura... he was your father.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 101,
+   "glyphs": "001e 003b 0075 0089 0010 0011 00bd 00be 00bf 0075 014e 0024/0028 003c 003d 0025 0025/0057 00c7 000d 0011 00c8 014f 0023 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:102",
+   "original": "…………",
+   "text": "...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 102,
+   "glyphs": "0025 0025 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     2,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:103",
+   "original": "",
+   "text": "Seven years ago... during the Kouma War, when a Kouma appeared in Nihonbashi...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 103,
+   "glyphs": "0129 002d 003d 0011 0150 0143 00c7 0025 0025/0151 0152 011d 001a 0153 010d 0049 0116 0112 002b 0036/0154 0153 010d 0016 0155 0156 001a 0057 0020 001c 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:104",
+   "original": "",
+   "text": "Kazuma borrowed the power of the Majinki and used the Haja power...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 104,
+   "glyphs": "0075 014e 0010 0011 010d 0027 010e 000d 007d 0069 0157 007a 001c/0134 0135 000d 007d 0069 0025 0025 00c6 001f 0036 000d 0023 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:105",
+   "original": "",
+   "text": "The Haja power is said to strain the caster's body and mind beyond imagining.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 105,
+   "glyphs": "0134 0135 000d 007d 0010 0025 0025/0158 00a6 000d 0159 00d5 001a 0011 015a 015b 0069 015c 002e 0021/00e3 015d 0069 015e 00ec 0021 005b 0020 003b 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     3
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:106",
+   "original": "",
+   "text": "Three months after the Kouma War... Kazuma passed away.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 106,
+   "glyphs": "0153 010d 0016 0155 000d 015f 0160 0161 0162 0025 0025/0075 014e 0010 0011 001d 000d 0163 0069 0164 001f 0036 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     3
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:107",
+   "original": "",
+   "text": "The Majinki grant humans powers beyond human limits...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 107,
+   "glyphs": "010d 0027 010e 0010 0011 0089 00d6 001a/0089 0165 000d 007d 0069 001e 0036 003d 002e 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:108",
+   "original": "",
+   "text": "We can't hand such a dangerous thing over to the Kokki-kai!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 108,
+   "glyphs": "0077 0078 0079 001a 0025 0025/0029 0013 0014 0166 0167 0014 001e 000d 0069/0168 002e 006c 0051 001a 0010 0020 002d 0014 0020 000d 004b 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     25,
+     4,
+     1
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:109",
+   "original": "",
+   "text": "So, Ichiro... please!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 109,
+   "glyphs": "0023 002d 003d 0011 0075 0099 0039 004d 0013 0025 0025/0057 0169 0020 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     24,
+     4,
+     1
+    ]
+   },
+   "speaker": "Kasumi",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:110",
+   "original": "",
+   "text": "The Majinki... the Majinki...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 110,
+   "glyphs": "010d 0027 010e 0069 0025 0025/010d 0027 010e 0069 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     26,
+     4,
+     1
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:111",
+   "original": "",
+   "text": "Everyone...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 111,
+   "glyphs": "0012 0014 0028 0013 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:112",
+   "original": "",
+   "text": "Understood!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 112,
+   "glyphs": "006c 002d 007a 0030 002b 0036 0056",
+   "scriptHint": null,
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:113",
+   "original": "",
+   "text": "But where are the Majinki...?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 113,
+   "glyphs": "002b 002d 002b 0011 010d 0027 010e 000d 016a 016b 0010 0025 0025 0032",
+   "scriptHint": null,
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:114",
+   "original": "",
+   "text": "Understood! I'll get the Majinki back, without fail!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 114,
+   "glyphs": "006c 002d 007a 0030 002b 0036 0056/010d 0027 010e 0010 0011 0065 001f 005b/0132 007a 016c 002b 001c 0012 0031 0030 002e 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     59,
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:115",
+   "original": "",
+   "text": "Ensign Ogami... Thank you!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 115,
+   "glyphs": "0026 0027 009a 009b 0025 0025/0033 007a 0049 005b 003b 00b2 00bc 0020 0030 002e 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     25,
+     4,
+     2
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:116",
+   "original": "",
+   "text": "If you get the Majinki back, I'll give you a kiss!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 116,
+   "glyphs": "010d 0027 010e 0069 0132 007a 016c 0031 0036 003d/016d 016e 0055 002b 001c 0033 012d 0021 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     24,
+     4,
+     2
+    ]
+   },
+   "speaker": "Kasumi",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:117",
+   "original": "",
+   "text": "Everyone... please do your best!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 117,
+   "glyphs": "0012 0014 0028 0013 0025 0025/0049 0013 004a 001f 001c 003c 0023 0028 0020 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     26,
+     4,
+     2
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:118",
+   "original": "",
+   "text": "But... I don't know where the Majinki are right now...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 118,
+   "glyphs": "002b 002d 002b 0025 0025/0129 0011 010d 0027 010e 0049 003a 001d 001a 0033 0021 000d 002d/006c 002d 007a 0030 0031 0013 0049 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     57,
+     2,
+     60,
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:119",
+   "original": "",
+   "text": "Then don't worry. The Majinki give off strong spirit power on their own.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 119,
+   "glyphs": "0029 002a 0014 003d 0159 0113 0020 003d 0014 0020 006c 0024/010d 0027 010e 0010 0011 0029 002a 016f 0170 000f/0171 0020 0045 007d 0069 00ff 001f 001c 0020 0021 000d 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     25,
+     4,
+     0
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:120",
+   "original": "",
+   "text": "If we track down the source of the spirit power...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 120,
+   "glyphs": "0045 007d 000d 0172 0173 0174 0069/0064 0065 005b 0070 002a 004a 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     26,
+     4,
+     0
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:121",
+   "original": "",
+   "text": "We're sure to find the Majinki's location soon!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 121,
+   "glyphs": "010d 0027 010e 000d 016a 016b 0010 0011/002e 0100 001a 0092 0064 002d 0021 0010 0022 004b 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     24,
+     4,
+     2
+    ]
+   },
+   "speaker": "Kasumi",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:122",
+   "original": "",
+   "text": "I-I see...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 122,
+   "glyphs": "0014 0011 0014 0021 010b 003a 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     2
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:123",
+   "original": "",
+   "text": "The Jewel is still in our hands.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 123,
+   "glyphs": "012e 0010 0011 0030 0023/00a9 00aa 000d 0094 000d 005f 001a 0033 0021 006c 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     25,
+     4,
+     0
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:124",
+   "original": "",
+   "text": "The Kokki-kai can't do much with just two Majinki... The match isn't over yet!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 124,
+   "glyphs": "0077 0078 0079 001e 0011 010d 0027 010e 00cb 0064 000f 0010/0067 001e 000f 0065 0014 0020 0010 0022 0025 0025/0030 0023 00dd 00e3 0010 0064 0020 001c 0020 0014 0020 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     25,
+     4,
+     0
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:125",
+   "original": "",
+   "text": "The two Majinki we failed to protect...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 125,
+   "glyphs": "0033 0036 002b 0036 0039 0049 0025 0025/012f 0021 001d 005b 0049 000f 0065 0014 002d 001f 0036/00cb 0064 000d 0025 0025 010d 0027 010e 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     26,
+     4,
+     0
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:126",
+   "original": "",
+   "text": "Ichiro... Be sure to get them back!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 126,
+   "glyphs": "0075 0099 0039 004d 0013 0025 0025/0065 001f 005b 0132 007a 0175 002b 001c 005c 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     24,
+     4,
+     0
+    ]
+   },
+   "speaker": "Kasumi",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:127",
+   "original": "",
+   "text": "...Y-yes.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 127,
+   "glyphs": "0025 0025 0010 0011 0010 0020 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:128",
+   "original": "",
+   "text": "Director Yoneda! The steam computer's spirit power radar...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 128,
+   "glyphs": "0103 0104 0063 0105 0056/0176 0177 0178 0179 012b 000d/0045 0080 007d 017a 0055 017b 0055 0049 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     1
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:129",
+   "original": "",
+   "text": "We've detected a strong spirit reaction that must be a Majinki!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 129,
+   "glyphs": "010d 0027 010e 005b 017c 006c 002a 0021/0171 0020 0045 007d 017d 017e 0069 017f 0042 002b 0030 002b 0036 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     1
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:130",
+   "original": "",
+   "text": "Good! Where is it?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 130,
+   "glyphs": "0029 003b 002d 0056/0029 002a 000f 0011 016a 016b 0010 004f",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:131",
+   "original": "",
+   "text": "It's Shinjuku... Looks like both Majinki are there!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 131,
+   "glyphs": "016a 016b 0010 0011 007e 00fa 0025 0025/003a 003b 005a 003d 0011 010d 0027 010e 0010 00cb 0064 005b 001e/0029 001d 001a 0033 0021 004b 003b 000f 002e 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     1
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:132",
+   "original": "",
+   "text": "Hm. Now it's our turn, huh.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 132,
+   "glyphs": "003b 0106 0024/0020 004b 0020 004b 0011 006d 0036 0039 000d/0116 0180 001f 001c 006c 0051 0023 0014 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     0
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:133",
+   "original": "",
+   "text": "Come on, Ogami! Give the sortie order!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 133,
+   "glyphs": "0028 0033 0011 0026 0027 0056/0116 0090 0181 0018 0069 0182 0106 00ea 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     0
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:134",
+   "original": "",
+   "text": "Imperial Assault Force, move out!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 134,
+   "glyphs": "008d 008e 008f 0090 0091 0011 0116 0090 0031 004b 0056",
+   "scriptHint": null,
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed"
+  },
+  {
+   "id": "SK0805.BIN:135",
+   "original": "",
+   "text": "Let's get the Majinki back!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 135,
+   "glyphs": "010d 0027 010e 0069 0132 007a 0175 002e 0053 0056",
+   "scriptHint": null,
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:136",
+   "original": "",
+   "text": "Imperial Assault Force, move out! Target: Shinjuku!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 136,
+   "glyphs": "008d 008e 008f 0090 0091 0011 0116 0090 0031 004b 0056/00c0 0183 0184 0185 0011 007e 00fa 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     64,
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:137",
+   "original": "",
+   "text": "Yes!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 137,
+   "glyphs": "0010 0020 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     2,
+     0
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:138",
+   "original": "",
+   "text": "I'm counting on you, Ogami!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 138,
+   "glyphs": "0182 0013 0023 006c 004b 0011 0026 0027 003c 0013 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     2
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:139",
+   "original": "",
+   "text": "Everyone... We'll get the Majinki back, no matter what!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 139,
+   "glyphs": "0012 0013 0014 0025 0025/0186 0022 0011 010d 0027 010e 0069 0132 007a 0175 002e 0053 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     62,
+     2,
+     65,
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:140",
+   "original": "",
+   "text": "Yes!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 140,
+   "glyphs": "0010 0020 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     1,
+     2,
+     0
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:141",
+   "original": "",
+   "text": "Ensign Ogami...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 141,
+   "glyphs": "0026 0027 009a 009b 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     25,
+     4,
+     0
+    ]
+   },
+   "speaker": "Sumire",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:142",
+   "original": "",
+   "text": "And... everyone in the Flower Division...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 142,
+   "glyphs": "0029 002b 001c 0011/0187 0188 000d 0012 0014 0028 0013 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     26,
+     4,
+     0
+    ]
+   },
+   "speaker": "Sakura",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:143",
+   "original": "",
+   "text": "I'm counting on you for the Majinki!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 143,
+   "glyphs": "010d 0027 010e 0069 0011 0182 0013 0023 006c 004b 0055 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     24,
+     4,
+     0
+    ]
+   },
+   "speaker": "Kasumi",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:144",
+   "original": "",
+   "text": "Hey, Ogami! What're you zoning out for?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 144,
+   "glyphs": "001d 003d 0011 0026 0027 0056/0067 0069 0189 0055 018a 005b/002b 001c 005a 0049 0021 0013 0023 004f",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     4
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:145",
+   "original": "",
+   "text": "Ah... S-sorry!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 145,
+   "glyphs": "0033 0025 0025/002e 0011 002e 0012 0030 0031 0013 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     6
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:146",
+   "original": "",
+   "text": "Imperial Assault Force, move out! Our destination is...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 146,
+   "glyphs": "008d 008e 008f 0090 0091 0011 0116 0090 0031 004b 0056/0116 0090 0184 0010 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     1
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:147",
+   "original": "",
+   "text": "...Huh? Where was it again?",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 147,
+   "glyphs": "0025 0025 0033 002a 0032/003a 001d 0023 001f 0036 001f 0051 0032",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     6,
+     6
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:148",
+   "original": "",
+   "text": "Shinjuku. Ogami... Please pull yourself together.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 148,
+   "glyphs": "007e 00fa 004b 0024/0026 0027 003c 0013 0025 0025/002b 001f 002d 007a 002b 001c 0039 00b0 003b 0023 0020 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     14,
+     5,
+     6
+    ]
+   },
+   "speaker": "Kaede",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:149",
+   "original": "",
+   "text": "Sheesh... This doesn't bode well.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 149,
+   "glyphs": "005a 002a 005a 002a 0025 0025/018b 0049 017c 0020 005a 003d 002a 0021 00ea 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     3
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:150",
+   "original": "",
+   "text": "Right, activate the Tenbu! Take the Majinki back from Kyogoku!",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 150,
+   "glyphs": "004b 002b 0011 0084 0085 018c 00ab 0056/010d 0027 010e 0069 0011 009c 009d 000d 0094 002d 003d/0132 007a 0175 002e 000d 0023 0056",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     9,
+     6,
+     1
+    ]
+   },
+   "speaker": "Yoneda",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:151",
+   "original": "",
+   "text": "Sorry, Ogami-san. I can only sell one\nphoto of each person.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 151,
+   "glyphs": "002e 0020 0030 0031 0013 0011 0026 0027 0028 0013 0024/018d 004c 0089 000d 0010 0011 0075 018e 0022 0064 002b 002d/0057 018f 007a 000f 0065 0014 0020 0013 000f 002e 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     15,
+     14,
+     0,
+     99,
+     1,
+     101,
+     13,
+     4,
+     3
+    ]
+   },
+   "speaker": "Clerk",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:152",
+   "original": "",
+   "text": "...I see. What a shame...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 152,
+   "glyphs": "0025 0025 0029 003b 002d 0024/0128 0190 0023 0014 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     3
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:153",
+   "original": "",
+   "text": "What a shame, Ogami-san. I can only sell one\nphoto of each person, I'm sorry~.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 153,
+   "glyphs": "0128 0190 000f 002e 0191 0011 0026 0027 0028 0013 0024/018d 004c 0089 000d 0010 0011 0075 018e 0022 0064 002b 002d/0057 018f 007a 000f 0065 0014 0020 0013 000f 002e 0191 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     102,
+     23,
+     4,
+     3
+    ]
+   },
+   "speaker": "Clerk",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:154",
+   "original": "",
+   "text": "Oh, that's right. What a shame...",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 154,
+   "glyphs": "0033 001f 0011 0029 003b 0023 001f 0036 005c 0024/0128 0190 0023 0014 0025 0025",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     3
+    ]
+   },
+   "speaker": "Ogami",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:155",
+   "original": "",
+   "text": "One of the Majinki: the Jewel. Entrusted by the Burai-gumi.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 155,
+   "glyphs": "010d 0027 010e 000d 0075 0064 0011 012e 0024/0192 0193 0188 002d 003d 0194 0028 002a 0036 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:156",
+   "original": "",
+   "text": "Spirit sword Arataka. A secret sword of the Shinguji family.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 156,
+   "glyphs": "0045 0046 0047 0048 0024/00bd 00be 00bf 0195 001a 0196 006c 0021 0197 0046 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:157",
+   "original": "",
+   "text": "Divine sword Shirahatori. A Fujieda family secret sword, entrusted by Kaede.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 157,
+   "glyphs": "0027 0046 0198 0199 019a 0024/002d 00ec 000f 002d 003d 0194 0028 002a 0036/019b 019c 0195 001a 0196 006c 0021 0197 0046 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:158",
+   "original": "",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 158,
+   "glyphs": "00de 00df 00da 00e0 0024/000c 0140 00bd 0141 0142 0049 019d 000d 016b 019e 00a6 0024/0075 014e 002d 003d 0194 0028 002a 0036 0197 00df 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:159",
+   "original": "",
+   "text": "Shintou Mekkyaku. A secret sword entrusted by Yoneda.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 159,
+   "glyphs": "0027 00df 019f 01a0 0024/0103 0104 002d 003d 0194 0028 002a 0036 0197 00df 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:160",
+   "original": "",
+   "text": "Ogami's uniform for the Imperial Theater.\nUsable in summer and winter.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 160,
+   "glyphs": "008d 01a1 000f 000d 0026 0027 000d 01a2 01a3 0024/01a4 0083 01a5 01a6 00f8 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:161",
+   "original": "",
+   "text": "A lighter entrusted to me by the inn.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 161,
+   "glyphs": "01a7 01a8 002d 003d 01a9 002d 001f 0036 01aa 01ab 00a3 0055 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:162",
+   "original": "",
+   "text": "A flower ornament Iris made for Reni.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 162,
+   "glyphs": "01ac 01ab 01ad 01ae 0049 0011 017a 01af 000d 0036 0070 001a/0015 001f 0036 0187 002d 00bc 007a 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:163",
+   "original": "",
+   "text": "Plates for the welcome party.\nSakura asked me to bring them.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 163,
+   "glyphs": "01b0 01b1 0079 000f 00c6 003b 0057 01b2 0024/0028 003c 003d 001a 0136 001f 001c 003c 0021 004b 003b 001a/0182 0030 002a 0036 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:164",
+   "original": "",
+   "text": "Sakura's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 164,
+   "glyphs": "0028 003c 003d 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:165",
+   "original": "",
+   "text": "Sakura's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 165,
+   "glyphs": "0028 003c 003d 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:166",
+   "original": "",
+   "text": "Sumire's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 166,
+   "glyphs": "002e 0012 002a 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:167",
+   "original": "",
+   "text": "Sumire's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 167,
+   "glyphs": "002e 0012 002a 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:168",
+   "original": "",
+   "text": "Maria's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 168,
+   "glyphs": "0122 01ad 01ac 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:169",
+   "original": "",
+   "text": "Maria's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 169,
+   "glyphs": "0122 01ad 01ac 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:170",
+   "original": "",
+   "text": "Kanna's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 170,
+   "glyphs": "01bd 0121 0041 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:171",
+   "original": "",
+   "text": "Kanna's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 171,
+   "glyphs": "01bd 0121 0041 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:172",
+   "original": "",
+   "text": "Iris's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 172,
+   "glyphs": "01ac 01ab 01ad 01ae 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:173",
+   "original": "",
+   "text": "Iris's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 173,
+   "glyphs": "01ac 01ab 01ad 01ae 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:174",
+   "original": "",
+   "text": "Kohran's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 174,
+   "glyphs": "01be 01bf 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:175",
+   "original": "",
+   "text": "Kohran's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 175,
+   "glyphs": "01be 01bf 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:176",
+   "original": "",
+   "text": "Orihime's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 176,
+   "glyphs": "01c0 01c1 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:177",
+   "original": "",
+   "text": "Orihime's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 177,
+   "glyphs": "01c0 01c1 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:178",
+   "original": "",
+   "text": "Reni's photo.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 178,
+   "glyphs": "017a 01af 000d 01b3 01b4 0122 01ab 01b5 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:179",
+   "original": "",
+   "text": "Reni's photo. New Year's special\nlimited edition.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 179,
+   "glyphs": "017a 01af 000d 01b3 01b4 0122 01ab 01b5 0024/0057 00ae 0161 0023 0051 000d/01ae 01b6 01b7 01b8 01b9 01ba 01bb 01bc 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:180",
+   "original": "",
+   "text": "Kusudama ball for the welcome party.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 180,
+   "glyphs": "01b0 01b1 0079 000f 00c6 003b 003c 002e 01c2 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:181",
+   "original": "",
+   "text": "Vase for the welcome party.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 181,
+   "glyphs": "01b0 01b1 0079 000f 00c6 003b 0187 01c3 0013 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:182",
+   "original": "",
+   "text": "Banner for the welcome party.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 182,
+   "glyphs": "01b0 01b1 0079 000f 00c6 003b 0036 002a 010f 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:183",
+   "original": "",
+   "text": "Kinematron. Kohran's invention, a videophone-style communicator.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 183,
+   "glyphs": "01c4 01c5 0122 01c6 01b4 0121 0024/01be 01bf 0049 0172 01c7 002b 0036 0011 01c8 0094 000d 01c9 0069/0092 0014 0049 003d 000e 0031 0021 01ca 0173 012b 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:184",
+   "original": "",
+   "text": "One of the Majinki: the Sword. Recovered from Kiou.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 184,
+   "glyphs": "010d 0027 010e 000d 0075 0064 0011 0046 0024/0078 00d9 002d 003d 0132 007a 0175 002b 0036 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:185",
+   "original": "",
+   "text": "One of the Majinki: the Mirror. Recovered from Kiou.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 185,
+   "glyphs": "010d 0027 010e 000d 0075 0064 0011 01cb 0024/0078 00d9 002d 003d 0132 007a 0175 002b 0036 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:186",
+   "original": "",
+   "text": "A piece of the Kinematron. An inn child\napparently found it on the shore.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 186,
+   "glyphs": "01c4 01c5 0122 01c6 01b4 0121 000d 0134 01cc 0024/01a7 01a8 000d 0080 01cd 0049 0011 0115 01ce 000f/01cf 001f 0036 003d 002b 0020 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:187",
+   "original": "",
+   "text": "A letter from Sakura.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 187,
+   "glyphs": "0028 003c 003d 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:188",
+   "original": "",
+   "text": "A letter from Sumire.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 188,
+   "glyphs": "002e 0012 002a 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:189",
+   "original": "",
+   "text": "A letter from Maria.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 189,
+   "glyphs": "0122 01ad 01ac 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:190",
+   "original": "",
+   "text": "A letter from Kanna.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 190,
+   "glyphs": "01bd 0121 0041 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:191",
+   "original": "",
+   "text": "A letter from Iris.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 191,
+   "glyphs": "01ac 01ab 01ad 01ae 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:192",
+   "original": "",
+   "text": "A letter from Kohran.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 192,
+   "glyphs": "01be 01bf 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:193",
+   "original": "",
+   "text": "A letter from Orihime.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 193,
+   "glyphs": "01c0 01c1 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:194",
+   "original": "",
+   "text": "A letter from Reni.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 194,
+   "glyphs": "017a 01af 002d 003d 001e 003d 001f 0036 0094 01d0 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:195",
+   "original": "",
+   "text": "A scarf from Sakura. She knitted it in Ogami's favorite red.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 195,
+   "glyphs": "0028 003c 003d 002d 003d 001e 003d 001f 0036 0122 01d1 01aa 0055 0024/0026 0027 000d 01d2 0065 0014 01d3 000f/01d4 0013 000f 003c 002a 0036 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:196",
+   "original": "",
+   "text": "A scarf from Sakura. She knitted it in Ogami's favorite blue.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 196,
+   "glyphs": "0028 003c 003d 002d 003d 001e 003d 001f 0036 0122 01d1 01aa 0055 0024/0026 0027 000d 01d2 0065 0014 01d5 000f/01d4 0013 000f 003c 002a 0036 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:197",
+   "original": "",
+   "text": "A scarf from Sakura. She knitted it in Ogami's favorite yellow.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 197,
+   "glyphs": "0028 003c 003d 002d 003d 001e 003d 001f 0036 0122 01d1 01aa 0055 0024/0026 0027 000d 01d2 0065 0014 01d6 01d7 000f/01d4 0013 000f 003c 002a 0036 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:198",
+   "original": "",
+   "text": "Macro finished.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 198,
+   "glyphs": "01d8 0122 00a1 01b4 0049 01d9 01da 002b 0030 002b 0036 0024",
+   "scriptHint": {
+    "voice": 0,
+    "op102": [
+     0,
+     4,
+     3
+    ]
+   },
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:199",
+   "original": "",
+   "text": "Go to the next macro.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 199,
+   "glyphs": "00e4 000d 0122 00a1 01b4 00b1 01db 0106 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:200",
+   "original": "",
+   "text": "Repeat this macro.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 200,
+   "glyphs": "001d 000d 0122 00a1 01b4 0069 01dc 007a 016c 002e 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:201",
+   "original": "",
+   "text": "Run a selected macro.",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 201,
+   "glyphs": "01dd 00f9 000d 0122 00a1 01b4 0069 01de 004e 002e 0021 0024",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:202",
+   "original": "",
+   "text": "1. Prologue",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 202,
+   "glyphs": "0001 01df 01e0 01b4 01b4 0055 01e1",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:203",
+   "original": "",
+   "text": "2. Omen",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 203,
+   "glyphs": "0002 01df 01e2 01e3",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:204",
+   "original": "",
+   "text": "3. Hanayashiki",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 204,
+   "glyphs": "0003 01df 0187 005a 002b 0065",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:205",
+   "original": "",
+   "text": "4. Father and Daughter",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 205,
+   "glyphs": "0004 01df 00c8 005b 00e9",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:206",
+   "original": "",
+   "text": "5. The Price",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 206,
+   "glyphs": "0005 01df 013c 01e4",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:207",
+   "original": "",
+   "text": "6. Epilogue",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 207,
+   "glyphs": "0006 01df 01e5 01e6 01b4 0055 01e1",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed-unchanged"
+  },
+  {
+   "id": "SK0805.BIN:208",
+   "original": "",
+   "text": "...!?()",
+   "note": "",
+   "readingStatus": "ocr-draft",
+   "uncertainGlyphs": 0,
+   "file": "SAKURA1/SK0805.BIN",
+   "record": 208,
+   "glyphs": "0025 0154 0156 01e7 01e8 01e9 01ea 0083 0024 0011 0056 0032 004f 0054 0000",
+   "scriptHint": null,
+   "speaker": "unknown",
+   "translationStatus": "agent-reviewed"
+  }
+ ]
+}

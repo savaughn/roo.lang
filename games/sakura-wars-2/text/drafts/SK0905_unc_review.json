@@ -1,0 +1,19 @@
+{
+ "file": "SAKURA1/SK0905.BIN",
+ "rows": [
+  {
+   "id": "SK0905.BIN:88",
+   "text": "Yeah!",
+   "speaker": "Everyone",
+   "note": "",
+   "reason": "speaker: voice id 19 is a shared group cheer clip; whole troupe answers Ogami"
+  },
+  {
+   "id": "SK0905.BIN:391",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation glyph table (identical in all banks), not dialogue; placeholder unified to ...!?"
+  }
+ ]
+}

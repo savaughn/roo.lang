@@ -1,0 +1,29 @@
+{
+  "target": "T-20115G V1.001",
+  "native_font_literal": "0x0604f4bc",
+  "native_renderer": "0x0603ead2",
+  "evidence": "Stock emulator diagnostic with paired tiles and temporary RAM hook.",
+  "record": {
+    "text": "My whole body hurts.",
+    "pairs": [
+      "My",
+      " w",
+      "ho",
+      "le",
+      " b",
+      "od",
+      "y ",
+      "hu",
+      "rt",
+      "s."
+    ],
+    "member": 6,
+    "offset": 78,
+    "count": 15
+  },
+  "custom_calls": 10,
+  "matched_bytes_per_buffer": 960,
+  "tile_sha256": "db64f5ce96b16fcf4aa961ee9ef8bf1371846c245ef6e1127e5cefe433f99b77",
+  "staging_ram_exact": true,
+  "vdp1_exact": true
+}

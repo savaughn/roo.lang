@@ -1,0 +1,208 @@
+{
+ "file": "SAKURA1/SKCM02.BIN",
+ "rows": [
+  {
+   "id": "SKCM02.BIN:22",
+   "text": "Eisenkleid! I hear it was a real star out there. Aww, I wish I'd seen it.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording; stale note"
+  },
+  {
+   "id": "SKCM02.BIN:75",
+   "text": "I'm glad, Big Brother.",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:98",
+   "text": "Oh, Ensign! However did you know my number?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:118",
+   "text": "I'll take your feelings to heart, Ensign. Thank you.",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:119",
+   "text": "I'm glad, Big Brother. Sumire says thanks!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:120",
+   "text": "Yeah. It's a relief to hear that from Sumire.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:127",
+   "text": "Oh, Ensign... however did you know this number?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:189",
+   "text": "...Yeah, looks like it. We'll never get an answer out of him.",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:206",
+   "text": "Yeah, she's really lively.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; read as Ogami answering about Iris",
+   "reason": "choice"
+  },
+  {
+   "id": "SKCM02.BIN:207",
+   "text": "She's so lively it's a problem.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; read as Ogami answering about Iris",
+   "reason": "choice"
+  },
+  {
+   "id": "SKCM02.BIN:208",
+   "text": "Yeah, she's really lively.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; read as Ogami answering about Iris",
+   "reason": "choice; identical to row 206"
+  },
+  {
+   "id": "SKCM02.BIN:209",
+   "text": "She's so lively it's a problem.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; read as Ogami answering about Iris",
+   "reason": "choice; identical to row 207"
+  },
+  {
+   "id": "SKCM02.BIN:211",
+   "text": "Yeah, she's really lively. Especially today.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning (subject is Iris)"
+  },
+  {
+   "id": "SKCM02.BIN:213",
+   "text": "Since Big Brother came back, the Theater's gotten so much brighter!",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: ていげき in kana, read as 帝劇 (the Theater) not 帝撃",
+   "reason": "term"
+  },
+  {
+   "id": "SKCM02.BIN:221",
+   "text": "Seriously, you're too lively. It's a problem.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content; Iris objects in the next row; code 5 is unreliable",
+   "reason": "speaker; meaning"
+  },
+  {
+   "id": "SKCM02.BIN:224",
+   "text": "Oh... s-sorry. I only meant it as a little joke...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SKCM02.BIN:226",
+   "text": "I'll have to ask you to watch what you say.",
+   "speaker": "Maria",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SKCM02.BIN:237",
+   "text": "Yeah, you're right.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SKCM02.BIN:242",
+   "text": "The Imperial Railway and a building by the Theater were bombed...",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SKCM02.BIN:243",
+   "text": "The Army officially denies sightings of a humanoid steam machine.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "meaning (dropped 正式に)"
+  },
+  {
+   "id": "SKCM02.BIN:251",
+   "text": "It's finally decided: the scholar dog Ben will perform in America.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SKCM02.BIN:276",
+   "text": "Go, our Shounen Red! Fight on, our Shounen Red! Look forward to next time!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term (Shounen Red as in row 12)"
+  },
+  {
+   "id": "SKCM02.BIN:279",
+   "text": "Can't be helped... Let's end the call here.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SKCM02.BIN:337",
+   "text": "Welcome to Pompadour Chikamatsu's Fortune Guide... Your destiny.",
+   "speaker": "Chikamatsu",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SKCM02.BIN:338",
+   "text": "Lucky color is peach. A fated encounter may bring good luck.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording (桃色 vs ピンク in row 344)"
+  },
+  {
+   "id": "SKCM02.BIN:345",
+   "text": "Lucky color is blue. Chatter may cost you luck. Be quiet now and then.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: OCR/source shows ラッキカラー (missing ー), probably a typo in the game text",
+   "reason": "OCR"
+  },
+  {
+   "id": "SKCM02.BIN:371",
+   "text": "Success, completion: the best luck. Others approve; things go your way.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning (dropped clause)"
+  },
+  {
+   "id": "SKCM02.BIN:386",
+   "text": "Doubts and misunderstandings clear, and luck turns. Stay careful for now.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning (dropped clause)"
+  },
+  {
+   "id": "SKCM02.BIN:388",
+   "text": "Saving is wise. By month's end you'll surely find what you want.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: OCR 懸命 likely 賢明 (wise)",
+   "reason": "OCR"
+  }
+ ]
+}

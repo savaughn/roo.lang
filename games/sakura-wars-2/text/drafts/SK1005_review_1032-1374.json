@@ -1,0 +1,82 @@
+{
+ "file": "SAKURA1/SK1005.BIN",
+ "rows": [
+  {
+   "id": "SK1005.BIN:1056",
+   "text": "I'm Captain of the Flower Division, Imperial Assault Force. Pleased to meet you.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: missing subject"
+  },
+  {
+   "id": "SK1005.BIN:1058",
+   "text": "Just 'nice to meet you' is fine. Let's be more relaxed, yes? Relaxed.",
+   "speaker": "Howard",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1005.BIN:1062",
+   "text": "Hahaha! He's a funny man! Ogami-san, you're quite the funny one!",
+   "speaker": "Howard",
+   "note": "",
+   "reason": "wording: ひずふぁにーまん = 'he's a funny man'"
+  },
+  {
+   "id": "SK1005.BIN:1071",
+   "text": "Since he's Kohran's teacher, I thought there'd be a huge research facility.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: Howard is male, wrong pronoun"
+  },
+  {
+   "id": "SK1005.BIN:1092",
+   "text": "Are you surprised? Startled, huh? This is my research room, see!",
+   "speaker": "Howard",
+   "note": "",
+   "reason": "meaning: 'are you surprised?' not 'Surprise!'"
+  },
+  {
+   "id": "SK1005.BIN:1200",
+   "text": "I want us to be like that, too.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: wish, not 'maybe someday'"
+  },
+  {
+   "id": "SK1005.BIN:1209",
+   "text": "I want us to be like that, too.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: wish, not 'maybe someday'"
+  },
+  {
+   "id": "SK1005.BIN:1251",
+   "text": "I see...",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "speaker: Reni reacts to Ogami's explanation"
+  },
+  {
+   "id": "SK1005.BIN:1286",
+   "text": "Got it. I'll do that.",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker inferred from content (reply to Ogami's advice); no voice/portrait data.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK1005.BIN:1300",
+   "text": "Honestly, Reni... If you hadn't said that, I'd feel a little better...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning: 'if you hadn't said that', not 'earlier'"
+  },
+  {
+   "id": "SK1005.BIN:1309",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "term: Kazuma now a confirmed name"
+  }
+ ]
+}

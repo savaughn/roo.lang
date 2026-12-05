@@ -1,0 +1,6 @@
+id,japanese,english,note,cue,start,end
+4007_01,,Shinji has lost his|memories.,"Uncertain opening source: full-clip and focused ASR both say 「人によって」, but focused ASR misrecognizes the name; it does not confirm 「使徒によって」. English is a neutral draft. Japanese not audio-reviewed.",4007,384,1728
+4007_02,,"An attack exploits his fear,|putting NERV in danger.",ASR-assisted Japanese from one cached Whisper medium pass; English draft. Japanese wording not audio-reviewed.,4007,1872,3984
+4007_03,,Can Shinji pilot Eva again?,ASR-assisted Japanese from one cached Whisper medium pass; English draft. ASR renders Eva with a long vowel; normalized to the series name. Japanese wording not audio-reviewed.,4007,4224,5832
+4007_04,,Next time: his enemy...,Uncertain: one-pass ASR only; 「己の敵は」 may be misrecognized promo narration. Provisional English; Japanese not audio-reviewed.,4007,6000,7104
+4007_05,,This time: fan service|on the Saturn!,"Uncertain promo wording: one-pass ASR only, especially 「サターンでサービスや」. Provisional English; Japanese not audio-reviewed.",4007,7440,8664

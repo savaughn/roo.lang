@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK0302.BIN",
+ "rows": [
+  {
+   "id": "SK0302.BIN:552",
+   "text": "A red shadow defies the capital's villains. His name: Shonen Red!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term: match SK0206:441"
+  },
+  {
+   "id": "SK0302.BIN:553",
+   "text": "Shonen Red, a dashing hero of justice, is fighting for the capital's peace today!",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: match 442 style"
+  },
+  {
+   "id": "SK0302.BIN:554",
+   "text": "Serial Radio Drama\nShonen Red\nThe Terror of the Mummy Man, Part Two",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term: match SK0206:443 title"
+  },
+  {
+   "id": "SK0302.BIN:557",
+   "text": "\"Halt! Stop right there!\" Shonen Red's twin Colts spit fire.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: quote style"
+  },
+  {
+   "id": "SK0302.BIN:560",
+   "text": "\"Very well, Miss. I will pursue that bizarre Mummy Man!\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: quote style"
+  },
+  {
+   "id": "SK0302.BIN:561",
+   "text": "\"Oh, Shonen Red! Please be careful. Take good care of yourself!\"",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: quote style"
+  },
+  {
+   "id": "SK0302.BIN:562",
+   "text": "\"Thank you, Miss!\" Vroooom! And off roars the Red-go.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term: Red Scooter is not in the original: レッド号 vs steam bike"
+  },
+  {
+   "id": "SK0302.BIN:563",
+   "text": "The Mummy Man runs into the night; the Red-go's searchlight catches him.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "term: レッド号"
+  },
+  {
+   "id": "SK0302.BIN:564",
+   "text": "Soon the Mummy Man vanishes into a sinister Western mansion in a thicket.",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "meaning: dropped 怪しげ/洋館 nuance"
+  },
+  {
+   "id": "SK0302.BIN:566",
+   "text": "Fight on, Shonen Red!\nGo, our Shonen Red! {FFFB:10}To be continued",
+   "speaker": "Radio",
+   "note": "",
+   "reason": "wording: match SK0206:455 (space added before pause)"
+  }
+ ]
+}

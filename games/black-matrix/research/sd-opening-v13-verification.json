@@ -1,0 +1,38 @@
+{
+  "target": "T-20115G V1.001",
+  "pack_sha256": "845818f53c63b640eb1eafcc92e058eb56550e3b50321c6d6edaecbbfbb865dc",
+  "evidence": "Original and v13 stock replays from disc-matched checkpoints. Exact v13 pack also booted in SAROO from the original CUE.",
+  "scenario_and_prior_tiles_match_verified_v12": true,
+  "stock_town_menu": {
+    "seconds": 1044.01,
+    "labels": [
+      "EQUIP",
+      "INFUSE",
+      "SHOP",
+      "SAVE",
+      "LOAD",
+      "CONFIG",
+      "EXIT"
+    ],
+    "matched_vdp1_bytes": 2016,
+    "menu_cursors_and_state_match": true
+  },
+  "saroo_boot": {
+    "seconds": 27.01,
+    "menu_records_match": true,
+    "paired_renderer_installed": true
+  },
+  "battle_menu": {
+    "labels": [
+      "EQUIP",
+      "INFUSE",
+      "SHOP",
+      "SAVE",
+      "LOAD",
+      "CONFIG",
+      "DEPLOY"
+    ],
+    "executable_record_in_ram": true,
+    "live_battle_menu_replay_pending": true
+  }
+}

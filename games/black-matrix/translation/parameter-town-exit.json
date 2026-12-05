@@ -1,0 +1,15 @@
+[
+  {
+    "member": 5,
+    "offset": 8192,
+    "source_sha256": "c86e9a6db7f5fa314816590514ed02ab47d895e71549ce6fb5ffb17af17113a9",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Leave town?"
+    ],
+    "pair_glyphs": true,
+    "evidence": "Native initializer received the exact PARAMETA.DAT member 5 record at 0x2020e000 from 0x06060de8, style 0."
+  }
+]

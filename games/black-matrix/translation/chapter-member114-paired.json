@@ -1,0 +1,106 @@
+[
+  {
+    "member": 114,
+    "offset": 540,
+    "source_sha256": "a605695700a79f53a81d4da8f1548c319f636678c40ee79f840283285c060675",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Guard",
+      "This is your waiting room!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Guard labels are read from the glyph sheet. Provisional native-glyph-sheet transcription; post-arrest b scene context; runtime unverified."
+  },
+  {
+    "member": 114,
+    "offset": 740,
+    "source_sha256": "e0023937442d8162dcee6386df0b545a6eb20f1fa6397a2c3add8985ef4b2b47",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Muscular man",
+      "..."
+    ],
+    "pair_glyphs": true,
+    "notes": "Speaker label and pause retained. Provisional native-glyph-sheet transcription; post-arrest b scene context; runtime unverified."
+  },
+  {
+    "member": 114,
+    "offset": 784,
+    "source_sha256": "0c92af7a06eb26dd79d39ef69823e88b12d7297b4675eb9a81c95abdceb64258",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Stuck in the same cell as me?",
+      "You've got some real bad luck!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Confident; rough, boastful register. Provisional native-glyph-sheet transcription; post-arrest b scene context; runtime unverified."
+  },
+  {
+    "member": 114,
+    "offset": 862,
+    "source_sha256": "008d1155842bdadbbbd9cb3726b750815babe310ccd71877f980b43120867beb",
+    "japanese": [
+      "【f100 dynamic name】",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "..."
+    ],
+    "pair_glyphs": true,
+    "notes": "f100 dynamic speaker line preserved; pause retained. Provisional native-glyph-sheet transcription; post-arrest b scene context; runtime unverified."
+  },
+  {
+    "member": 114,
+    "offset": 900,
+    "source_sha256": "6789675780cd7d5c81fd6d032be9288d55ef941abed81675a41ce8e0d7ee10f8",
+    "japanese": [
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Muscular man",
+      "Eh, whatever!",
+      "More to the point,",
+      "I've been bored stiff here."
+    ],
+    "pair_glyphs": true,
+    "notes": "Speaker label clear; colloquial wording compacted. Provisional native-glyph-sheet transcription; post-arrest b scene context; runtime unverified."
+  },
+  {
+    "member": 114,
+    "offset": 1122,
+    "source_sha256": "688d050044fee7f8fc5d976fe7660d77fe900c1aa93d73130cf579a71fe480ba",
+    "japanese": [
+      "",
+      ""
+    ],
+    "notes": "Confident. Provisional native-glyph-sheet transcription; post-arrest b scene context; runtime unverified. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "text_layout": "proportional",
+    "english": "Care to test your strength with me?"
+  },
+  {
+    "member": 114,
+    "offset": 1178,
+    "source_sha256": "bf094afa0752a686c968b5987d0cd91e8f8432fe84c74f1173739baa90d4f12f",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Bet you'll be fun to fight!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Slightly idiomatic rendering of the boast. Provisional native-glyph-sheet transcription; post-arrest b scene context; runtime unverified."
+  }
+]

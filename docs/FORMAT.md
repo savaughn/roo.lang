@@ -13,12 +13,15 @@ is another pack file. For an SD-card image, the pack sits beside the `.cue` or
 folder can be chosen in Kangaroo's per-game picker. For a physical disc, the
 pack is `/SAROO/TRANS/<product-id>_<version>.lang`, with the product ID and
 version as in the disc's IP header and spaces removed, for example
-`T-20115G_V1.001.lang`, and it needs a `DISC` section.
+`T-20115G_V1.001.lang`, and it needs a `DISC` section. If that file is missing
+or does not match the disc, Kangaroo built from 2026-12-03 then tries
+`/SAROO/TRANS/<product-id>.lang`, for example `GS-9018.lang`: the name of a pack
+that lists every pressing or disc it serves in a `VARS` section (below). Older
+firmware looks only for the name with the version.
 
 Until 2026-11-30 the extension was `.eng`. The format did not change. Kangaroo
-built from that date looks for the `.lang` name first and still loads a `.eng`
-when no `.lang` is there; older firmware finds only `.eng`. To move a pack
-between the two, rename the file. The tools here write `.lang`. Build records
+built from that date finds only `.lang`; older firmware finds only `.eng`. To
+move a pack between the two, rename the file. The tools here write `.lang`. Build records
 and paths in this repository that name a `.eng` refer to packs built before the
 change, which still exist under those names.
 
@@ -96,6 +99,57 @@ manifest key `disc_word_offset` (an offset, a BLOB symbol, or `"none"`), and
 `trans add-disc in.lang out.lang [--word-offset N]` adds it to an existing pack,
 fixing offsets and FMAP alignment. `trans dump` accepts a pack and lists its
 sections.
+
+`VARS` (optional, physical-disc packs) lets one pack serve several pressings
+or discs of a game. All integers are little-endian:
+
+| `VARS` field | Type | Meaning |
+|---|---|---|
+| word offset | u32 | Byte offset within BLOB's data of a big-endian u32 variant word, or `0xffffffff` for none |
+| count | u32 | Number of variants, 1 to 16 |
+| records | count x 56 bytes | For each variant a 32-byte `MTCH` payload followed by a 24-byte `ENTR` payload, in the layouts above |
+
+Record 0 equals the pack's own `MTCH` and `ENTR`, which describe variant 0 and
+are all a loader without `VARS` support reads. No two records share their
+first 20 bytes (product, version and IP CRC). The builder leaves the variant
+word 0. On a physical-disc boot the Saturn menu sends the disc's 16 product
+and version bytes and its IP CRC; the firmware compares those 20 bytes with
+the pack's own `MTCH`, then with each record in order, takes the first that is
+equal, returns that record's `MTCH` and `ENTR` to the menu and writes its
+index to the variant word, as it writes the `DISC` mode word. The first-read
+CRC and the entry bytes are then checked against that record, as for any
+pack. No record equal: no pack is applied. A menu older than `VARS` sends no
+CRC, and the first record with the disc's product and version is returned;
+that menu's own CRC compare then refuses a wrong one. A pack with `VARS`
+needs `DISC`. The firmware selects a variant and writes one number; the pack's
+runtime reads the word and uses that variant's addresses. SD-image loads
+ignore `VARS` and use the pack's own `MTCH` and `ENTR`; variants for `FMAP`
+packs are not defined. The runtime's entry stub restores the entry bytes from
+BLOB, so `trans build` requires the entry address and the 12 original entry
+bytes to be the same on every variant. `trans build` adds the section from the
+manifest keys `variant_images` (a list of further images; the manifest's
+`image` is variant 0) and `variant_word_offset` (an offset, a BLOB symbol, or
+`"none"`), or from `--variant-image` on the command line; a build for one
+image has no `VARS`. `trans dump` lists the variants, and `trans check PACK
+IMAGE` prints which variant the image matches and checks that one. Rayearth
+(`GS-9018`, V1.006 and V1.007) is the first user; see
+[MULTI_REVISION_PACKS.md](MULTI_REVISION_PACKS.md).
+
+`XTND` (optional, v2 only, 4 bytes) appends sectors to the first track, for
+SD images whose replacement data no longer fits the original data track. It
+holds a little-endian u32 count N, 1 to 262,144. When the pack activates, the
+firmware moves every later track and the leadout N sectors later (their file
+data is unchanged) and presents FADs from the end of track 1's stored sectors,
+for N sectors, as zero-filled Mode 1 data sectors. FMAP runs may target those
+sectors; their source CRC is that of zero data. The shift happens before the
+console reads the TOC, so the game sees a longer track 1. The pack must also
+repoint the ISO directory records that should use the new sectors and any
+record that points into a moved CD-DA track, and should grow the PVD volume
+size. Physical-disc boots reject a pack with `XTND`. Firmware without `XTND`
+support ignores the section, then fails the FMAP check on the appended runs,
+so the game boots untranslated rather than half-patched. `trans check`
+validates such packs against the extended layout. Grandia (T-4507G) is the
+first user.
 
 The roo.lang builder also emits a `PTCH` section for its Saturn runtime.
 Kangaroo does not interpret it: the builder embeds the runtime's patch table

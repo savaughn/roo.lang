@@ -1,15 +1,15 @@
 id,japanese,english,note,cue,start,end
-game37_001,よくやったな、マジック・ナイト,"You did well,|Magic Knights.","Focused Japanese retry supports this plural address; English pass agrees on the phrase. Retained frame at 3.8 s shows the addressee close-up. English pass starts at clip start while focused Japanese recognizes it at 1.14 s, so the cue begins at 0.",1,0,239
-game37_002,グル!,Clef!,Japanese retry says `グル!` and English pass hears “Kuru!”; retained 3.8 s source frame shows Clef in close-up immediately before the call. “Clef!” is a tentative contextual normalization.,1,239,283
-game37_003,これで、これで本当によかったのか!,Was this... really|the right choice?,Focused Japanese retry and English pass support the question; phrase timing follows focused Japanese.,1,351,511
-game37_004,これこそ、真にエメロード姫が望んだことだったのだ,This was what Princess|Emeraude truly wanted.,Japanese and English passes broadly agree; translation follows the Japanese subject and wording. Timing is Japanese ASR-assisted.,1,527,1002
-game37_005,案ずるな、心配は要らない,Don't worry.|There's no need to worry.,Japanese ASR renders the first word as `暗ずるな`; normalized to likely `案ずるな` from context. English pass hears “Don't worry” twice. Wording is tentative.,1,1002,1222
-game37_006,エメロード姫!,Princess Emeraude!,Japanese and English passes agree on the name; English pass begins at 23.30 s and Japanese timing at 24.06 s. Start follows Japanese.,1,1443,1524
-game37_007,光、海、風,Hikaru... Umi... Fuu...,"Japanese ASR gives literal kanji for light/sea/wind; rendering as the characters' names is a contextual inference, not an official-script check.",1,1549,1698
-game37_008,あなたたちは、エメロード姫と一緒に生きているのだ,You are living with|Princess Emeraude.,Japanese-only phrase; remaining word timestamps collapse to 29.98 s and English pass omits this clause. Caption timing and wording are tentative.,1,1698,1799
-game37_009,本当に強くなりました,You have grown so strong.,Japanese and English passes support this meaning; timing follows Japanese.,1,1799,1946
-game37_010,体も そして心も,Your body...|and your heart...,Japanese and English passes agree on the two linked fragments.,1,1946,2159
-game37_011,その意志の強さを,The strength of your will...,Japanese and English passes support this fragment.,1,2197,2356
-game37_012,心の強さを,and of your heart...,Japanese and English passes support this fragment.,1,2356,2477
-game37_013,忘れないで,Never forget it.,Japanese and English passes agree.,1,2477,2548
-game37_014,エミオード姫,Princess Emeraude!,Japanese ASR gives an uncertain variant `エミオード`; English pass phonetically renders “Emiyoudo.” Canonical name spelling is inferred from the repeated earlier address; tentative.,1,2548,2632
+game37_001,,"You did well,|Magic Knights.","Focused Japanese retry supports this plural address; English pass agrees on the phrase. Retained frame at 3.8 s shows the addressee close-up. English pass starts at clip start while focused Japanese recognizes it at 1.14 s, so the cue begins at 0.",1,0,239
+game37_002,,Clef!,Japanese retry says `グル!` and English pass hears “Kuru!”; retained 3.8 s source frame shows Clef in close-up immediately before the call. “Clef!” is a tentative contextual normalization.,1,239,283
+game37_003,,Was this... really|the right choice?,Focused Japanese retry and English pass support the question; phrase timing follows focused Japanese.,1,351,511
+game37_004,,This was what Princess|Emeraude truly wanted.,Japanese and English passes broadly agree; translation follows the Japanese subject and wording. Timing is Japanese ASR-assisted.,1,527,1002
+game37_005,,Don't worry.|There's no need to worry.,Japanese ASR renders the first word as `暗ずるな`; normalized to likely `案ずるな` from context. English pass hears “Don't worry” twice. Wording is tentative.,1,1002,1222
+game37_006,,Princess Emeraude!,Japanese and English passes agree on the name; English pass begins at 23.30 s and Japanese timing at 24.06 s. Start follows Japanese.,1,1443,1524
+game37_007,,Hikaru... Umi... Fuu...,"Japanese ASR gives literal kanji for light/sea/wind; rendering as the characters' names is a contextual inference, not an official-script check.",1,1549,1698
+game37_008,,You are living with|Princess Emeraude.,Japanese-only phrase; remaining word timestamps collapse to 29.98 s and English pass omits this clause. Caption timing and wording are tentative.,1,1698,1799
+game37_009,,You have grown so strong.,Japanese and English passes support this meaning; timing follows Japanese.,1,1799,1946
+game37_010,,Your body...|and your heart...,Japanese and English passes agree on the two linked fragments.,1,1946,2159
+game37_011,,The strength of your will...,Japanese and English passes support this fragment.,1,2197,2356
+game37_012,,and of your heart...,Japanese and English passes support this fragment.,1,2356,2477
+game37_013,,Never forget it.,Japanese and English passes agree.,1,2477,2548
+game37_014,,Princess Emeraude!,Japanese ASR gives an uncertain variant `エミオード`; English pass phonetically renders “Emiyoudo.” Canonical name spelling is inferred from the repeated earlier address; tentative.,1,2548,2632

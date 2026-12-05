@@ -1,0 +1,61 @@
+{
+ "file": "SAKURA1/SK0603.BIN",
+ "rows": [
+  {
+   "id": "SK0603.BIN:13",
+   "text": "To protect the capital.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: one of the five menu options answering Reni (rows 13-17), Ogami"
+  },
+  {
+   "id": "SK0603.BIN:14",
+   "text": "For justice.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: menu option, Ogami"
+  },
+  {
+   "id": "SK0603.BIN:15",
+   "text": "To protect the capital.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: menu option, Ogami"
+  },
+  {
+   "id": "SK0603.BIN:16",
+   "text": "For justice.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: menu option, Ogami"
+  },
+  {
+   "id": "SK0603.BIN:17",
+   "text": "To find the Blue Bird.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: menu option, Ogami"
+  },
+  {
+   "id": "SK0603.BIN:147",
+   "text": "...",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "confirmed: record has an empty glyph string (no codes at all, not an OCR gap); no text exists, placeholder ellipsis for the Reni beat"
+  },
+  {
+   "id": "SK0603.BIN:198",
+   "text": "I'm so sorry, Ogami-san. I can only sell one photo of each person~.",
+   "speaker": "Clerk",
+   "note": "",
+   "reason": "confirmed: generic kiosk-clerk line shared by every bank; unnamed -> Clerk"
+  },
+  {
+   "id": "SK0603.BIN:208",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation/glyph sample row with no dialogue; nothing to translate"
+  }
+ ]
+}

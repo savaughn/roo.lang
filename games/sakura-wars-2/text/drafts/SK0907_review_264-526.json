@@ -1,0 +1,201 @@
+{
+ "file": "SAKURA1/SK0907.BIN",
+ "rows": [
+  {
+   "id": "SK0907.BIN:270",
+   "text": "Ha ha... Iris, you sure are full of energy.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: vocative"
+  },
+  {
+   "id": "SK0907.BIN:273",
+   "text": "You are a good girl, Iris...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: vocative"
+  },
+  {
+   "id": "SK0907.BIN:303",
+   "text": "That's... that's a different matter!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0907.BIN:305",
+   "text": "Uh... Iris, it's almost twelve. I... I'm going back to the Imperial Theater.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0907.BIN:339",
+   "text": "Exactly. Just being yourself is best, Kohran.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: vocative"
+  },
+  {
+   "id": "SK0907.BIN:354",
+   "text": "A special cracker that fires 16 shots in a row... It's called 'Mr. Firecracker'!",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: ばくちくくん rendered as Mr. Firecracker; check against other banks if the gadget recurs.",
+   "reason": "term: ばくちくくん name pun"
+  },
+  {
+   "id": "SK0907.BIN:355",
+   "text": "F-Firecracker? Seriously?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "term"
+  },
+  {
+   "id": "SK0907.BIN:360",
+   "text": "Being yourself is best, Kohran. After all.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: vocative"
+  },
+  {
+   "id": "SK0907.BIN:362",
+   "text": "...Ogami-san. Now then... Merry Christmas.",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning: 改めて"
+  },
+  {
+   "id": "SK0907.BIN:449",
+   "text": "Sorry, Ogami-san. I can only sell one\nphoto of each person.",
+   "speaker": "Kikunosuke",
+   "note": "UNCERTAIN: portrait code 26 (Kikunosuke) used as speaker; clerk at the photo stall.",
+   "reason": "speaker/term"
+  },
+  {
+   "id": "SK0907.BIN:451",
+   "text": "I'm sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Tsubomi",
+   "note": "",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0907.BIN:468",
+   "text": "Shiro",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:469",
+   "text": "Hanamaru",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:470",
+   "text": "Dai",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:471",
+   "text": "Torte",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:472",
+   "text": "Ron",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:473",
+   "text": "Altair",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:474",
+   "text": "Hund",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:475",
+   "text": "Sakura",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:476",
+   "text": "Sumire",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:477",
+   "text": "Maria",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:478",
+   "text": "Kanna",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:479",
+   "text": "Iris",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:480",
+   "text": "Kohran",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:481",
+   "text": "Orihime",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:482",
+   "text": "Reni",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "speaker: name-option row"
+  },
+  {
+   "id": "SK0907.BIN:511",
+   "text": "Kinematron. Kohran's invention, a communicator for talking face to face.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "meaning: dropped face detail"
+  },
+  {
+   "id": "SK0907.BIN:525",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "consistency"
+  }
+ ]
+}

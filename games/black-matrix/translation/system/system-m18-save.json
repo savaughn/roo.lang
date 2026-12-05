@@ -1,0 +1,1325 @@
+[
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 0,
+  "source_sha256": "eb95f25d1be2663ef32b7acb980024fe652b93d633cd094478ac6d6f813bc418",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Not in use~"
+  ],
+  "fit": {
+   "chars": 11,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Leftover developer text (\"not using this one~\"), probably never shown."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 44,
+  "source_sha256": "0e2e72805c91eeeb0f3d2a3e4c6f5f3ec1aabb3b57b809f13a4eae2126bdc5f8",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.1         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 1 label (chapter number glyph reads as '１', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 88,
+  "source_sha256": "23bf9b810d2d1a8c0f90e2c1b20056a0172977bcefbfa8114069d8b338363fb3",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.2         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 2 label (chapter number glyph reads as '２', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 132,
+  "source_sha256": "b2931f7b7d3b34a1f43e06367e2bd472e6239ff0ef90c8c8d7801fbc918a236f",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.3         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 3 label (chapter number glyph reads as 'З', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 176,
+  "source_sha256": "d9d6e82c7560662cf106384279190a00acfae5244ff88d677b6db4f83dc987da",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.4        Lv"
+  ],
+  "fit": {
+   "px": 76,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 4 label (chapter number glyph reads as '４', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 220,
+  "source_sha256": "cdff196ed42b779153084bb3897cdd53a9e3fb639ac145ec2e9a2b0c03816013",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.5         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 5 label (chapter number glyph reads as 'Б', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 264,
+  "source_sha256": "889e3d28146e437ca2b79a73fe440d518c61ce8f89172ba6d75dc2b3d54bd639",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.6         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 6 label (chapter number glyph reads as 'Б', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 308,
+  "source_sha256": "f2c8ef17a6d1923af1480932f0bca0ed89c7f75aa621d612dccf9e9a168ef2fe",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.7         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 7 label (chapter number glyph reads as '７', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 352,
+  "source_sha256": "15f24db45fb5242b5aaefb7ea5e62674f511232171669a55febc0fb72f43aa90",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.8         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 8 label (chapter number glyph reads as 'B', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 396,
+  "source_sha256": "c75699eccf10c5e8ff68c971b903d72ab4b6c93f002e44c129bfcab8a8787c78",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.9         Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 9 label (chapter number glyph reads as '９', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 440,
+  "source_sha256": "e069e2be05eb768f67d909fdcffb03662efe58c025e894a6f4030cf9f5980700",
+  "native_cells": 17,
+  "japanese": [
+   ""
+  ],
+  "text_layout": "proportional",
+  "english_lines": [
+   "Ch.10       Lv"
+  ],
+  "fit": {
+   "px": 80,
+   "max_px": 272,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Chapter 10 label (chapter number glyph reads as 'Ш', UNCERTAIN glyph; chapter index taken from record order). \"Lv\" kept at cell 4 (64 px) like the source; the 11 trailing blank cells hold the level digits drawn by the game."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 484,
+  "source_sha256": "a37c53f2c201f66cbd7b93791723c80f462c8a11f994b6ebca089d335984d2fe",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name1"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 528,
+  "source_sha256": "bdf861ee4bcf4a675ccf855f1df09b3fe4b7c22f736aabd0065ae14cb4320258",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name2"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 572,
+  "source_sha256": "57b067486c57779dc4f19a5eba6f8616ac2df27548a693f0d997f177aabcc699",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name3"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 616,
+  "source_sha256": "7d0fb66fc7244b6d4d6ba676524e260dc7c1ac302258629f5a1662d7d1760991",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name4"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 660,
+  "source_sha256": "f38b550b8c7d9df8ddef2ba06420bbf67acd7c8a6f09b16af89e3cc9ebda6cb1",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name5"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 704,
+  "source_sha256": "3d2693689909afc58a4ddcc6df73efde20dad1ff5842307cd47a186d31789b72",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name6"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 748,
+  "source_sha256": "0f6ccc07df5f165ead7794db357f6a104e8630181d58931f9992b7644b411bac",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name7"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 792,
+  "source_sha256": "a31183dc1ab66bde472003c33c6ff588ca31a33757704c21c47e75bdcb1f0668",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name8"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 836,
+  "source_sha256": "5f41db89af4913e8921b3c7868fe9a418fe975ee60f2ac93c0b39051b44eb7e2",
+  "native_cells": 7,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name9"
+  ],
+  "fit": {
+   "chars": 12,
+   "max_chars": 14,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 880,
+  "source_sha256": "da5493e98d70790e90047bdd0a8e0182c39f9bb30c523aee89ee9f6afd93a2e5",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name10"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 924,
+  "source_sha256": "c72486b02addc7663105fb6f391d60abf74abf014a3a26490ae3394203fca1bd",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name11"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 968,
+  "source_sha256": "a54e30bb8111153e26a980b03eea36839bf4b0184298e772034b6be33b5341ed",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name12"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1012,
+  "source_sha256": "d7d1de0e4ca8db3658ff333d796761482375b1db20fad02503b0f1ab3762d7da",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name13"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1056,
+  "source_sha256": "2895672f59e564b83e30a96937e28de8f3bf9b924e8c532341cc1d41171328c4",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name14"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1100,
+  "source_sha256": "588e278c83bea5c33a8fa45340d3f0009d01473e3425e000183b93b390af6ac6",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name15"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1144,
+  "source_sha256": "c72338a900d817920c585936bc376b351172db922cac29dbf470daac3d746e6c",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name16"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1188,
+  "source_sha256": "ef3d45410adcc270a24f23e059bc423f303aa3b63fab34f3ed7548e1bf8533c7",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name17"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1232,
+  "source_sha256": "df471a7ba08094a89f7d9b93b5ce51c982e36d53bd9c4c710551219e4327e59a",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name18"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1276,
+  "source_sha256": "0417c58a4bc42834007d29730f0fd4c0488f1ca15cda6331aa12a82807848821",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name19"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1320,
+  "source_sha256": "d73b03a44fdf57021a949210cbd69a5d39389466f6c37423a94c5fdd2b3f55b2",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name20"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1364,
+  "source_sha256": "9ff30d677660bbda68a255fea275ad1e44a26bac599f2da82e0310ee81641d6f",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name21"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1408,
+  "source_sha256": "46f0a32b77d3a543880a98c5b51fd99bf2e062169580c6222d7dc3880126228d",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name22"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1452,
+  "source_sha256": "256f0d70a3cfcab3a93d66fdf978f71e31478ff0c8bba822a341a58367cdb2a8",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name23"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1496,
+  "source_sha256": "003cb4ea3dd69559f60d5c4fc5e4fb5281cda473f03ada10daae6ebb703ae685",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name24"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1540,
+  "source_sha256": "d3e7bf7ea7727574ef05367212dfbf9ddab14013e41bc0f2841d9ac56c0be444",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name25"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1584,
+  "source_sha256": "bcdb6b01487a526d478fe40ffc7d301fc9968fb4662068d338b049633ecd07f7",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name26"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1628,
+  "source_sha256": "6834e6608d925c3a6f7f95dfd58e9fe177d36b5a37970a61f8f5fe0211d08cd0",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name27"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1672,
+  "source_sha256": "2ac015a4015a864fe143075518282b2dac876cd5fa50641c5a68e892389d0b97",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name28"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1716,
+  "source_sha256": "a8a2bed317f093801da939ebe31f61b552b852628ebd0ba5ea95a37a283bc62e",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name29"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1760,
+  "source_sha256": "35e136fe96653b44abe37549352110166d82190334d10bda3601bf21f687a47a",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name30"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1804,
+  "source_sha256": "6f96b25bc60fed39abcd892495cceea1c7a49688b40bc6a986519b9ef38ff2d4",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name31"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1848,
+  "source_sha256": "b2176f96940bc280670d8a507782d4265a54be8d67694b02e41f2af9de4719e2",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name32"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1892,
+  "source_sha256": "f575009c7986e472eee20dc01126a44c1bd3bc4c515e8cbe15d110c71574a1a8",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name33"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1936,
+  "source_sha256": "e8d82de851c787a192edffaaa0d8217767c5b2f372db12cca6f72538932be31e",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name34"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 1980,
+  "source_sha256": "54ee4a646e742dd3b72b8487412cdc22e803a90c546098fd55b3c9bc53150407",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name35"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2024,
+  "source_sha256": "f006275494dab6b260e4c0d593a807253cf9675a31b958c387e9644c0f8f8bdc",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name36"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2068,
+  "source_sha256": "8575759902bb435eaf87151a76e3fa1f20603f9ecb478a8fa0a9e0754d24c2e4",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name37"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2112,
+  "source_sha256": "3be68af4b34699f6c6be9183142e152ef67537d6233f5eba8402a16a2aa30ab2",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name38"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2156,
+  "source_sha256": "90722f7a51b6132e707288f6730e1016a33e3222b1d1626438a67a58bbc8a7fd",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name39"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2200,
+  "source_sha256": "a462afd9bb9e58b47b2321adc5c2d4b8e04c145259227dd7c37a0a2ad414b965",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name40"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2244,
+  "source_sha256": "0b59740582a7e2e0181f59fb4b52001c5150f4415ba25428f8d6e22d517b6d61",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name41"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2288,
+  "source_sha256": "0afa2379fe3dbea008502070926043409d54e5a01225ec8b4a13bab70e7d562e",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name42"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2332,
+  "source_sha256": "977874846d023dc85ac04ad9063c0fe5cd9592eb4417f78e6623ba2ca62b9010",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name43"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2376,
+  "source_sha256": "9905614bc3c812f0591635de2ebc562f7b4b92c5ddbfc09f8868cbaf7682764c",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name44"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2420,
+  "source_sha256": "f3317cc2fd6512d7f2cd629d08ae1a51f499d810c080b3265303cda6c5e0475f",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   " Place Name45"
+  ],
+  "fit": {
+   "chars": 13,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Save-slot template (場所 place / 名前 name + slot number); placeholder text probably overwritten at runtime. UNCERTAIN: runtime use."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2508,
+  "source_sha256": "0951c5fc71dd8f8340c3a34fb227dd2e1b45afb3ea2afc2a1b3dee3110b0be2a",
+  "native_cells": 3,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "N/A"
+  ],
+  "fit": {
+   "chars": 6,
+   "max_chars": 6,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "3 cells = 6 chars exactly. FIT (13 px cells): 'Unused' -> 'N/A'."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2552,
+  "source_sha256": "b3566e296c39a8714af6f2f137c7c4ceade708e5e5062aeb0251c183e4b8840e",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Low space"
+  ],
+  "fit": {
+   "chars": 16,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "16 chars = 8 cells exactly. FIT (13 px cells): 'Not enough space' -> 'Low space'."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2596,
+  "source_sha256": "ff87f28edfef8128b08269451f5e1a66612f80932397dbca508c90960ef7c294",
+  "native_cells": 11,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "This data is unusable"
+  ],
+  "fit": {
+   "chars": 21,
+   "max_chars": 22,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Same meaning as PARAMETA m5 slot 39."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2640,
+  "source_sha256": "70e3a753f302685f1972714f7f4b42d3ce302c7deadd37b61768acd88a8597ac",
+  "native_cells": 10,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Version mismatch"
+  ],
+  "fit": {
+   "chars": 16,
+   "max_chars": 20,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": ""
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2684,
+  "source_sha256": "094379a16bb2af28b493e21f64b2ef639723d8592a8aa2de66f77cb774960d8c",
+  "native_cells": 8,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Data is invalid"
+  ],
+  "fit": {
+   "chars": 15,
+   "max_chars": 16,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": ""
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2728,
+  "source_sha256": "135e7a7690c385ed3c28362e99138371f3d0c9e811afe18e43565c2344de28d7",
+  "native_cells": 4,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Error 6"
+  ],
+  "fit": {
+   "chars": 7,
+   "max_chars": 8,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Numbered placeholder error."
+ },
+ {
+  "file": "SYSTEM.DAT",
+  "member": 18,
+  "offset": 2772,
+  "source_sha256": "12d22db3202e1358e503b38510a505b379159653f5cc71e484d1137e94a39aa1",
+  "native_cells": 4,
+  "japanese": [
+   ""
+  ],
+  "pair_glyphs": true,
+  "english_lines": [
+   "Error 7"
+  ],
+  "fit": {
+   "chars": 7,
+   "max_chars": 8,
+   "fits": true
+  },
+  "fit_check": "measured (counted records at arbitrary offsets are not supported by build_sd.replace_messages; paired = 2 chars per cell, proportional = 16 px per cell)",
+  "notes": "Numbered placeholder error."
+ }
+]

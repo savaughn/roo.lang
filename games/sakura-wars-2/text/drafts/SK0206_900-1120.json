@@ -1,0 +1,1331 @@
+{
+ "file": "SAKURA1/SK0206.BIN",
+ "rows": [
+  {
+   "id": "SK0206.BIN:900",
+   "text": "Ogami-san, it's my ankle that hurts, not there... Would you rub it?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:901",
+   "text": "(Maybe I should take her arm and help her up.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:902",
+   "text": "Take arm",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row, check label against the menu box"
+  },
+  {
+   "id": "SK0206.BIN:903",
+   "text": "Saki... I'll lend you my arm. Come on, stand up...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:904",
+   "text": "Oh... thank you very much.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:905",
+   "text": "(What lovely black hair...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:906",
+   "text": "Touch hair",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row, check label against the menu box"
+  },
+  {
+   "id": "SK0206.BIN:907",
+   "text": "Eek. Ogami-san, don't touch me there.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:908",
+   "text": "(Her fall must have hurt. She's making a face.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:909",
+   "text": "No... don't look at me with this face.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:910",
+   "text": "My ankle hurts... I wonder if I twisted it.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:911",
+   "text": "Ogami-san... would you rub my ankle?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:912",
+   "text": "Saki... can you stand?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:913",
+   "text": "My ankle hurts... I can't manage alone.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:914",
+   "text": "(Looks like she twisted her ankle a little.)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:915",
+   "text": "Touch ankle",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row, check label against the menu box"
+  },
+  {
+   "id": "SK0206.BIN:916",
+   "text": "Saki... is it here that hurts?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:917",
+   "text": "Ah... there... ahh, that feels good.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:918",
+   "text": "Just like that for a while. Rub it gently.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:919",
+   "text": "Ahh... that's nice.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:920",
+   "text": "Harder... please.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:921",
+   "text": "No... don't rub so roughly...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:922",
+   "text": "Be gentle, Ogami-san.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:923",
+   "text": "(Wow... what a big chest...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:924",
+   "text": "(N-no! I can't be thinking that at a time like this!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:925",
+   "text": "Touch chest",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row, check label against the menu box"
+  },
+  {
+   "id": "SK0206.BIN:926",
+   "text": "Saki... is it here that hurts?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:927",
+   "text": "Ah... that's my chest.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:928",
+   "text": "Ogami-san... you're rather bold, aren't you?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:929",
+   "text": "Ogami-san, don't take advantage of the moment and try anything strange.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:930",
+   "text": "(Damn... she saw through me...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:931",
+   "text": "Leer at chest",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row, check label against the menu box"
+  },
+  {
+   "id": "SK0206.BIN:932",
+   "text": "(Haa... still, it's so big...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:933",
+   "text": "Saki, is your waist all right?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:934",
+   "text": "Yes... it was my ankle I twisted.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:935",
+   "text": "But since you're here, would you rub my waist too?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:936",
+   "text": "What? Oh... this is a problem.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:937",
+   "text": "Touch waist",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row, check label against the menu box"
+  },
+  {
+   "id": "SK0206.BIN:938",
+   "text": "Ahh... yes... gently... rub...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:939",
+   "text": "Hehe... you're good at rubbing, Ogami-san.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:940",
+   "text": "R-really? Haha, hahaha...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:941",
+   "text": "Ahh... yes... gently... rub...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:942",
+   "text": "(Wow... she's so sultry...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:943",
+   "text": "No... Ogami-san, don't stare so. I'm embarrassed.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:944",
+   "text": "Touch leg",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row, check label against the menu box"
+  },
+  {
+   "id": "SK0206.BIN:945",
+   "text": "Saki... is it here that hurts?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:946",
+   "text": "Ah... n-no, lower... around my ankle.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:947",
+   "text": "Ah... no... Ogami-san...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:948",
+   "text": "Not there... don't rub me there...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:949",
+   "text": "Ogami-san... where are you going?",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:950",
+   "text": "Leaving me when I can't walk... how cruel!",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:951",
+   "text": "A-all right. I'll stay a little longer.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:952",
+   "text": "Please, Ogami-san... stay by my side a little longer...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:953",
+   "text": "With shoes like those, no wonder you tripped...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:954",
+   "text": "Saki... think you can stand?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:955",
+   "text": "Yes... somehow. The pain in my ankle has eased.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:956",
+   "text": "Good... looks like you can walk now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:957",
+   "text": "Yes... it's thanks to you, Ogami-san.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:958",
+   "text": "You stayed with me while I fell over... you're so kind.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:959",
+   "text": "You held me gently, too...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:960",
+   "text": "You rubbed my twisted ankle gently. I was happy.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:961",
+   "text": "You rubbed my twisted ankle over and over. I was so happy.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:962",
+   "text": "I don't like how you stared at my legs with those lecherous eyes, though...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:963",
+   "text": "You rubbed my legs too, didn't you? Hehe, thank you.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:964",
+   "text": "And you rubbed my legs again and again...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:965",
+   "text": "I was so happy. Thank you very much.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:966",
+   "text": "And you even rubbed my waist so gently. I was touched.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:967",
+   "text": "But I don't like that you touched my chest in all the confusion.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:968",
+   "text": "You touched my chest again and again in the confusion. I don't like that.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:969",
+   "text": "...Ogami-san. So you were doing that with Saki, alone?",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: speaker inferred as Sakura from the voice, later named by Ogami (971); code blank"
+  },
+  {
+   "id": "SK0206.BIN:970",
+   "text": "Wh-what? That voice...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:971",
+   "text": "S-Sakura!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:972",
+   "text": "With Iris missing and everything in such a mess, you're far too unserious!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:973",
+   "text": "Sorry for interrupting! I'm going back to my room!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:974",
+   "text": "Sakura! Wait, please hear me out!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:975",
+   "text": "Ogami-san, thanks to you, my ankle seems completely better.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:976",
+   "text": "Sakura scolded you. What a misfortune. Well then, good night.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker inferred as Saki (Ogami calls her サキくん); not in Terms list"
+  },
+  {
+   "id": "SK0206.BIN:977",
+   "text": "S-Saki...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:978",
+   "text": "It all started when you dragged me into this, Saki...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:979",
+   "text": "Well... I did get a little carried away too, but...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:980",
+   "text": "Still... Sakura didn't have to get so angry, either.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:981",
+   "text": "Ahh... I'm in trouble now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:982",
+   "text": "Hey, long time no see, Ogami! Glad you're doing well. I'm so happy!",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:983",
+   "text": "...W-who are you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:984",
+   "text": "What, what, what?! You forgot? You're a poor friend, you know.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:985",
+   "text": "Have you forgotten Kayama Yuichi, who sat beside you at the naval academy?",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:986",
+   "text": "...Kayama?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:987",
+   "text": "So it's Kayama! Wow, you've gotten quite handsome...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:988",
+   "text": "By the way, what are you doing in a place like this?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:989",
+   "text": "How happy I am to meet my classmate again like this...",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:990",
+   "text": "A-answer my question, Kayama! Why are you here?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:991",
+   "text": "Well, well... that doesn't matter, does it? Hey~",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:992",
+   "text": "Anyway, Ogami. Good fortune breeds misfortune, as they say.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:993",
+   "text": "Carry on flirting with girls and you'll get hurt one of these days.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:994",
+   "text": "Ugh...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:995",
+   "text": "...Well, I'll be taking my leave now.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:996",
+   "text": "H-hey, Kayama!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:997",
+   "text": "Oh, right... Ogami, go check the attic room.",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:998",
+   "text": "What you're searching for is surely there...",
+   "speaker": "Kayama",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:999",
+   "text": "Kayama...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1000",
+   "text": "One of the Mashinki, the Jewel. Entrusted to Ogami by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 魔神器 (Mashinki) and 無頼組 (Burai-gumi) not in Terms; romanized from kana"
+  },
+  {
+   "id": "SK0206.BIN:1001",
+   "text": "Reiken Koyo, a secret sword handed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: sword name 霊剣荒鷹 romanized by guess (Koyo); not in Terms"
+  },
+  {
+   "id": "SK0206.BIN:1002",
+   "text": "Shinken Hakuuchou, a secret sword of the Fujieda family. Entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: sword name 神剣白羽鳥 romanized by guess; not in Terms"
+  },
+  {
+   "id": "SK0206.BIN:1003",
+   "text": "Kotou Mukei, owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: sword name and names 山崎真之介 / 一馬 romanized by guess; not in Terms"
+  },
+  {
+   "id": "SK0206.BIN:1004",
+   "text": "Shintou Mekkyaku, a secret blade entrusted to Ogami by Yoneda.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: sword name 神刀滅却 romanized by guess; not in Terms"
+  },
+  {
+   "id": "SK0206.BIN:1005",
+   "text": "Ogami's uniform for the Imperial Theater. Usable in summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1006",
+   "text": "A lighter entrusted to Ogami by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1007",
+   "text": "A flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1008",
+   "text": "Plates for the welcome party. Sakura asked Ogami to bring them.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1009",
+   "text": "Sakura's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1010",
+   "text": "Sakura's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1011",
+   "text": "Sumire's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1012",
+   "text": "Sumire's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1013",
+   "text": "Maria's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1014",
+   "text": "Maria's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1015",
+   "text": "Kanna's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1016",
+   "text": "Kanna's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1017",
+   "text": "Iris's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1018",
+   "text": "Iris's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1019",
+   "text": "Kohran's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1020",
+   "text": "Kohran's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1021",
+   "text": "Orihime's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1022",
+   "text": "Orihime's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1023",
+   "text": "Reni's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1024",
+   "text": "Reni's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1025",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1026",
+   "text": "Vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1027",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1028",
+   "text": "Kinematron. Kohran's invention: lets you talk while seeing the caller.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1029",
+   "text": "One of the Mashinki, the sword. Recovered from the Oni King.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 魔神器 (Mashinki) and 鬼王 (Oni King) not in Terms; translated by guess"
+  },
+  {
+   "id": "SK0206.BIN:1030",
+   "text": "One of the Mashinki, the mirror. Recovered from the Oni King.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 魔神器 (Mashinki) and 鬼王 (Oni King) not in Terms; translated by guess"
+  },
+  {
+   "id": "SK0206.BIN:1031",
+   "text": "Kinematron fragment. A child at the inn apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1032",
+   "text": "A letter Sakura gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1033",
+   "text": "A letter Sumire gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1034",
+   "text": "A letter Maria gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1035",
+   "text": "A letter Kanna gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1036",
+   "text": "A letter Iris gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1037",
+   "text": "A letter Kohran gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1038",
+   "text": "A letter Orihime gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1039",
+   "text": "A letter Reni gave Ogami.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1040",
+   "text": "A scarf Sakura gave Ogami. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1041",
+   "text": "A scarf Sakura gave Ogami. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1042",
+   "text": "A scarf Sakura gave Ogami. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1043",
+   "text": "...",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation sample row; no speaker or meaning"
+  },
+  {
+   "id": "SK0206.BIN:1044",
+   "text": "Welcome to Ponpadour Chikamatsu's fortune guide... This is your fate.",
+   "speaker": "Chikamatsu",
+   "note": "UNCERTAIN: fortune teller name Ponpadour Chikamatsu not in Terms; speaker inferred from this opening line"
+  },
+  {
+   "id": "SK0206.BIN:1045",
+   "text": "Lucky color: pink. A fated meeting may bring good luck.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: fortune slip text (1045-1120); speaker set to unknown, teller not stated"
+  },
+  {
+   "id": "SK0206.BIN:1046",
+   "text": "Lucky color: purple. As a clever shopper, your luck is rising.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1047",
+   "text": "Lucky color: red. Only forward now. Take the first step boldly.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1048",
+   "text": "Lucky color: black. Choose a chic outfit for a different mood.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1049",
+   "text": "Lucky color: yellow. Don't overthink it. Trust your instincts today.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1050",
+   "text": "Lucky color: green. Routine won't do. Challenge with a fresh idea.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1051",
+   "text": "Lucky color: pink. Don't stiffen up. A nap will lift your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1052",
+   "text": "Lucky color: blue. Too much chatter may cost you luck. Be quiet now and then.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1053",
+   "text": "Lucky color: white. The people around you will surely help you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1054",
+   "text": "Cherish new encounters. But don't neglect the ones you already have.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1055",
+   "text": "A great wall will appear before you. But a way will surely open.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1056",
+   "text": "The place closest to heaven is today's lucky spot. What you seek will turn up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1057",
+   "text": "Those closest to you understand each other least. Time may resolve it.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1058",
+   "text": "A bold act will bring luck. Act with your heart, not your head.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1059",
+   "text": "A strong partner will appear to help you. Leaning on them is a good idea.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1060",
+   "text": "Today you'll meet someone who may shape your whole life. Be careful.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1061",
+   "text": "Someone out there needs a helping hand from you. Value kindness.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1062",
+   "text": "Your fate shows danger from water, but a bold act will draw luck to you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1063",
+   "text": "You have many worries. Refresh yourself among greenery.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1064",
+   "text": "Rest your body. Taking a long break now and then matters.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1065",
+   "text": "The quiet ones often think deeply. Be a support for them.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1066",
+   "text": "A major turning point is near. You may be betrayed by someone you trusted.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1067",
+   "text": "People can always understand each other. Never give up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1068",
+   "text": "Your fate shows danger from fire. Take care with burns.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1069",
+   "text": "Be honest about your feelings. Surely they'll understand you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1070",
+   "text": "White snow will bring you and your lover closer. Go out on a snowy night.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1071",
+   "text": "Keyword: waves. Go to the seaside today. A fated meeting may await.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1072",
+   "text": "Independence and ambition are rising. In love, be passionate and you'll win.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1073",
+   "text": "Study and work go smoothly. Being ambitious will lift your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1074",
+   "text": "Money luck is wasteful this week. When in doubt, don't buy.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1075",
+   "text": "Watch what you eat. Avoid foods that chill the body.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1076",
+   "text": "This month your luck peaks, and love luck is hot this week. Act boldly!",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1077",
+   "text": "Good fortune arrives. Starting something new this week brings luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1078",
+   "text": "Success and completion. You'll win others' approval and get your way.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1079",
+   "text": "If you've hesitated over something, take it on now. It will go as you wish.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1080",
+   "text": "Watch what you eat. Avoid foods that chill the body.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1081",
+   "text": "Love luck soars this month. Venus is at a good angle; someone special is near.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1082",
+   "text": "Another chance will come. A former lover or friend may be reconciled.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1083",
+   "text": "Act boldly this week and others will take notice. A new development may appear.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1084",
+   "text": "A windfall may come. Your interests widen, so watch your spending.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1085",
+   "text": "Your fate shows you'll stub your little toe on a dresser. Be careful.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1086",
+   "text": "If you have a secret crush, go for it! Push, then pull back a little.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1087",
+   "text": "Choose carefully. Giving in to a dangerous temptation may bring regret.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1088",
+   "text": "Circumstances change easily now. Avoid rash acts and respond with care.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1089",
+   "text": "Pushing too hard may leave you going nowhere. Reflect on yourself a little.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1090",
+   "text": "Your health improves toward the weekend. But don't stay up late.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1091",
+   "text": "Your sincerity shines. Be careful, and love will turn out well.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1092",
+   "text": "By working for others or giving advice, you'll become someone people rely on.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1093",
+   "text": "Doubts clear and misunderstandings resolve. Luck turns slowly.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1094",
+   "text": "Don't go forward; hold your ground. Carelessness and conceit lead to failure.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1095",
+   "text": "Saving money is wise. By month's end you'll surely find something you want.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1096",
+   "text": "You'll meet many people, but romance may not develop. Don't rush this week.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1097",
+   "text": "A sign of lost confidence... Staying still on your own also keeps your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1098",
+   "text": "Don't rush now. Take a steady attitude and ride the flow of time.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1099",
+   "text": "Spend generously this week and it may return doubled. Watch your spending.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1100",
+   "text": "Your health improves toward the weekend. But don't stay up late.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1101",
+   "text": "Light conversation draws the crowd. Romance rises too, but keep to one person.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1102",
+   "text": "Your heart may change, and mystical things may draw you in. Beware a love triangle.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1103",
+   "text": "A secret may come out or trust may be lost. An unexpected pitfall...",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1104",
+   "text": "Social expenses will pile up. Don't skimp; think of it as an investment.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1105",
+   "text": "Watch for injury and illness from carelessness. Small things can add up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1106",
+   "text": "You devote yourself to others. Your feelings are getting through, so wait.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1107",
+   "text": "Inexperience may trip you up. Advice from someone older may open your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1108",
+   "text": "Luck is trending down. Humility and calm judgment will carry you through.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1109",
+   "text": "Widen your world. More good friendships come. Value small encounters.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1110",
+   "text": "Riding a bike along a riverbank may lead to an interesting incident.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1111",
+   "text": "This week you'll meet your ideal person. Your favorite shop may be the place.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1112",
+   "text": "Opposition from others is likely. Don't be too stubborn; hear them out.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1113",
+   "text": "A balanced relationship and a serious approach will help you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1114",
+   "text": "If you push openly, others will interfere and you may come up empty...",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1115",
+   "text": "Money luck is trending down this week. When in doubt, don't buy.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1116",
+   "text": "Your relationship may advance. Museum or gallery dates are recommended.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1117",
+   "text": "Energy overflows; you shine in any situation. In love, feelings are mutual.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1118",
+   "text": "Past efforts bear fruit. Work and love go smoothly. You feel well.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1119",
+   "text": "Luck peaks. It may go too far, so care for others as well.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0206.BIN:1120",
+   "text": "Watch your fingertips. A small injury may turn into something serious.",
+   "speaker": "unknown",
+   "note": ""
+  }
+ ]
+}

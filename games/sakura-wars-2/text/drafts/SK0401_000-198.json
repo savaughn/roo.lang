@@ -1,0 +1,1199 @@
+{
+ "file": "SAKURA1/SK0401.BIN",
+ "rows": [
+  {
+   "id": "SK0401.BIN:0",
+   "text": "...Phew, it's hot. Visiting the Manager is no small chore.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:1",
+   "text": "Oh my, it's summer for sure now.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:2",
+   "text": "You look awfully cool, Sakura.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:3",
+   "text": "Hehe, it's called a summer dress. It suits me, doesn't it, Ogami-san?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:4",
+   "text": "It suits you well.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:5",
+   "text": "I like your usual clothes better.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:6",
+   "text": "It suits you! It's a fresh change from your usual look, and I like it.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:7",
+   "text": "Thank you. I'm glad... that you like it, Ogami-san.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:8",
+   "text": "I'm glad I finally tried wearing it. Phew, I'm so relieved.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:9",
+   "text": "Hmm... I think I still prefer your usual clothes...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:10",
+   "text": "I still think kimono suit you better, Sakura.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:11",
+   "text": "I see... I wore it especially, so it's a shame...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:12",
+   "text": "...Sorry. I don't really know much about women's clothes...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:13",
+   "text": "Oh... s-sorry. I didn't mean to put you on the spot...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:14",
+   "text": "...But that's so like you, Ogami-san. Hehehe.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:15",
+   "text": "W-well then, shall we head inside the hospital?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (code 55 unidentified)."
+  },
+  {
+   "id": "SK0401.BIN:16",
+   "text": "Woof woof!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:17",
+   "text": "...Oh?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:18",
+   "text": "Woof!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:19",
+   "text": "Aww, what a cute puppy. There, there.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:20",
+   "text": "No collar... looks like a stray.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:21",
+   "text": "Woof!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:22",
+   "text": "...Ah, it's gone.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:23",
+   "text": "What a cute little pup... I wish we could keep it at the Imperial Theater...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:24",
+   "text": "Ah!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:25",
+   "text": "(Damn! That car isn't slowing down at all!)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:26",
+   "text": "Eek! The puppy!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:27",
+   "text": "Ngh!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:28",
+   "text": "Run out and save it!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:29",
+   "text": "Damn! Please, make it in time!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:30",
+   "text": "Ogami-san!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:31",
+   "text": "Whoa, what do we do, Sakura!",
+   "speaker": "Bystander",
+   "note": "UNCERTAIN: bystander; speaker inferred from content (code 60)."
+  },
+  {
+   "id": "SK0401.BIN:32",
+   "text": "O-Ogami-san! Please, stay calm!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:33",
+   "text": "Oh no, the car's right on top of him! Eek!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:34",
+   "text": "...Damn! Now it's all or nothing!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:35",
+   "text": "Ogami-saaan!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:36",
+   "text": "Ogami-saaan!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:37",
+   "text": "Urrgh!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:38",
+   "text": "Gnnn!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:39",
+   "text": "Yelp!",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:40",
+   "text": "Ogami-san!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:41",
+   "text": "Ogami-san, the puppy! Are you both all right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:42",
+   "text": "...I-I'm fine, somehow.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:43",
+   "text": "Diving in without hesitation... turned out for the best, it seems.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:44",
+   "text": "Ow... Did I sprain my ankle, diving in like that?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (code 65 unidentified)."
+  },
+  {
+   "id": "SK0401.BIN:45",
+   "text": "Whimper...",
+   "speaker": "Dog",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:46",
+   "text": "Haha, this guy... you could be a little grateful to me, you know.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:47",
+   "text": "Thank goodness... neither Ogami-san nor the puppy is badly hurt...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:48",
+   "text": "Hold it!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:49",
+   "text": "Jumping in front of our car like that? What do you think you're doing?",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:50",
+   "text": "What if we'd been hurt? Depending on your answer, you won't get off lightly!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:51",
+   "text": "But if I hadn't, your car would have run over this puppy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:52",
+   "text": "What? You dare claim a mutt's life matters more than ours?",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:53",
+   "text": "Hold on! Whatever the reason, isn't that a bit rude of all of you?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:54",
+   "text": "You there... what's with that tone toward Imperial military men?",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:55",
+   "text": "That insignia... you're Army officers...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:56",
+   "text": "Oh? You're a military man too? State your rank and name.",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:57",
+   "text": "Imperial Navy Ensign Ogami Ichiro!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:58",
+   "text": "You don't get to know my name!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:59",
+   "text": "Imperial Navy Ensign Ogami Ichiro!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:60",
+   "text": "So you're Ogami Ichiro. I've heard your name.",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:61",
+   "text": "So you're captain of that worthless all-girl Imperial Assault Force?",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:62",
+   "text": "What?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:63",
+   "text": "You don't get to know my name!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (code 11); spoken version of choice 58."
+  },
+  {
+   "id": "SK0401.BIN:64",
+   "text": "What did you say?!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:65",
+   "text": "...Wait. I know that face.",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:66",
+   "text": "Captain of that useless all-girl Imperial Assault Force... Ogami Ichiro?",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:67",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:68",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:69",
+   "text": "You! Answer the question!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:70",
+   "text": "...Wait. I know that face.",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:71",
+   "text": "Captain of that useless all-girl Imperial Assault Force... Ogami Ichiro?",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:72",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:73",
+   "text": "You... strolling around in broad daylight with women, all flashy...",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:74",
+   "text": "And on top of that, blocking our path? Outrageous!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:75",
+   "text": "So I'll teach you a lesson with my fists! Men like you are ruining Japan!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:76",
+   "text": "What? What are you doing to Ogami-san?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:77",
+   "text": "Ogami! Clench your teeth!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:78",
+   "text": "Fight back.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:79",
+   "text": "I haven't done anything wrong! If you're going to hit me, I'll hit back!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:80",
+   "text": "Oh? Make a scene here and it becomes an Army-Navy problem.",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:81",
+   "text": "(Damn... with the Manager away, trouble is the last thing we need...)",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:82",
+   "text": "So you've made up your mind? Here I come!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:83",
+   "text": "Ogami-san! I'll help you!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:84",
+   "text": "Wait, Sakura! Make a scene here and it becomes an Army-Navy problem.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:85",
+   "text": "With the Manager away... trouble is the last thing we need.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:86",
+   "text": "Ogami-san...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:87",
+   "text": "Hmph, you spineless fool! Here I come!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:88",
+   "text": "...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:89",
+   "text": "Insolent wretch! Salute Army Minister Kyogoku Keigo, Your Excellency!",
+   "speaker": "Army Officer",
+   "note": "UNCERTAIN: Army officer; speaker inferred from content (code 42)."
+  },
+  {
+   "id": "SK0401.BIN:90",
+   "text": "Kyogoku... Keigo?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:91",
+   "text": "So you're Ensign Ogami Ichiro?",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:92",
+   "text": "You have fine eyes.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:93",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:94",
+   "text": "And you... you have your father's look about you, Shinguji Sakura...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:95",
+   "text": "Huh? Father... you knew my father?!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:96",
+   "text": "Yes... what a pitiful man. By now, he must be...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:97",
+   "text": "He died a foolish, pointless death. I'm sure he regrets it in the afterlife...",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:98",
+   "text": "What?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:99",
+   "text": "Stop it, Sakura!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:100",
+   "text": "Don't die a pointless death like your father.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:101",
+   "text": "Live more wisely, won't you, Shinguji Sakura.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:102",
+   "text": "What... what did you just say...!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:103",
+   "text": "Well, excuse me.",
+   "speaker": "Kyogoku",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:104",
+   "text": "Wait!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:105",
+   "text": "Sakura!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:106",
+   "text": "I won't forgive him. Mocking Father like that... I will never forgive him!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:107",
+   "text": "...Sakura.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:108",
+   "text": "Ogami-san... does it hurt?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:109",
+   "text": "I'm fine... This is nothing.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:110",
+   "text": "But that bruise...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:111",
+   "text": "Oh, this? At least the puppy got saved. This is nothing, don't worry.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:112",
+   "text": "Ogami-san...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:113",
+   "text": "The way you held back so there wouldn't be a scene... I think it was admirable.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:114",
+   "text": "...Haha, thanks.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:115",
+   "text": "...Sakura. Please keep what happened earlier from the Manager.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:116",
+   "text": "Huh? But...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:117",
+   "text": "I don't want to worry Manager Yoneda while he's in the hospital.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:118",
+   "text": "Ogami-san...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:119",
+   "text": "...Well, let's go to the Manager's room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:120",
+   "text": "I'm sorry, Director. It's all because we fell short...",
+   "speaker": "Guard",
+   "note": "UNCERTAIN: Guard; speaker inferred from content (code 60)."
+  },
+  {
+   "id": "SK0401.BIN:121",
+   "text": "...Hm? Someone's in the Manager's room. I can hear voices.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:122",
+   "text": "Don't sweat it. I never figured I'd get shot in a place like that, either.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:123",
+   "text": "Guess I survived again, stubborn as ever. Wahahaha!",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:124",
+   "text": "...Now get back to your own work. Quit moping.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:125",
+   "text": "Understood. I'll return to my duties. Excuse me.",
+   "speaker": "Guard",
+   "note": "UNCERTAIN: Guard; speaker inferred from content (code 60)."
+  },
+  {
+   "id": "SK0401.BIN:126",
+   "text": "Damn it... I was right there, and still...",
+   "speaker": "Guard",
+   "note": "UNCERTAIN: Guard; speaker inferred from content (code 60)."
+  },
+  {
+   "id": "SK0401.BIN:127",
+   "text": "...Kayama? Is that you?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:128",
+   "text": "Whoa! Ogami?!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:129",
+   "text": "Ah, Ogami! The sea is great, isn't it? Summer means the beach, after all.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:130",
+   "text": "Yeah... it is nice.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:131",
+   "text": "What were you doing with the Manager?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:132",
+   "text": "Yeah... it is nice.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:133",
+   "text": "What were you doing with the Manager?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:134",
+   "text": "...This is a hospital.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:135",
+   "text": "The summer sea, huh... yeah, it is nice.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:136",
+   "text": "Right, Ogami? Summer at the beach is the best!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:137",
+   "text": "Ah, having such an understanding friend makes me happy.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:138",
+   "text": "What were you talking about with the Manager in there?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row (player option)."
+  },
+  {
+   "id": "SK0401.BIN:139",
+   "text": "W-what... Just work stuff.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:140",
+   "text": "...Work? Come to think of it, what do you do for work?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:141",
+   "text": "W-well, never mind. Don't sweat the small stuff.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:142",
+   "text": "...This is a hospital, not the beach, Kayama.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from content (code 79 unidentified)."
+  },
+  {
+   "id": "SK0401.BIN:143",
+   "text": "Ugh...",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:144",
+   "text": "H-hospitals are nice too. The smell of disinfectant makes me unbearably happy.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:145",
+   "text": "What's wrong with you...?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:146",
+   "text": "What's wrong, Ogami? Don't you agree?",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:147",
+   "text": "All of a sudden you say 'sea'... I don't know what to say.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:148",
+   "text": "Haha, come on! Your name as a former naval ensign will be in tears, Ogami!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:149",
+   "text": "W-well then, I'll be going now.",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:150",
+   "text": "'Illness drops away with the spirit.' Tell Manager Yoneda to get well. See ya!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: Kayama; speaker inferred from name and content (code 10)."
+  },
+  {
+   "id": "SK0401.BIN:151",
+   "text": "Don't you mean 'sickness comes from the mind'?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:152",
+   "text": "So your name's Kayama? What an interesting person.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:153",
+   "text": "Well, he's certainly an interesting guy.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:154",
+   "text": "...Well, shall we go into the room too?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:155",
+   "text": "...Oh, it's you two.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:156",
+   "text": "Hello, Manager Yoneda.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:157",
+   "text": "Manager... how are you feeling?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:158",
+   "text": "Heh, I keep telling 'em this little scratch is nothing.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:159",
+   "text": "That damn doctor keeps going on about total bed rest...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:160",
+   "text": "So... when do you think you'll be discharged?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:161",
+   "text": "Ah... they say I can get out next month.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:162",
+   "text": "I see... Either way, please take care of yourself.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:163",
+   "text": "...By the way, Ogami, what's with that injury? Get in a fight?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:164",
+   "text": "Ah, th-this... I tripped just now...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:165",
+   "text": "Hmm... that's fishy, isn't it? Did someone catch you cheating, Ogami-san?",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: Kohran; speaker inferred from Kansai speech (code 60)."
+  },
+  {
+   "id": "SK0401.BIN:166",
+   "text": "...Huh?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:167",
+   "text": "Yoo-hoo! Long time no see. You doing well?",
+   "speaker": "Kohran",
+   "note": "UNCERTAIN: Kohran; speaker inferred from Kansai speech (code 40)."
+  },
+  {
+   "id": "SK0401.BIN:168",
+   "text": "...Kohran!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:169",
+   "text": "Oh, Kohran! Weren't you supposed to be working at the Hanayashiki branch?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:170",
+   "text": "That job's finally wrapped up, so I get to come back to the Imperial Theater.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:171",
+   "text": "So on the way back to the theater, I figured I'd check on Yoneda.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:172",
+   "text": "Heh, I'm fine, and you keep coming back.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:173",
+   "text": "But Ogami-san... what happened, really? Your handsome face is a mess.",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:174",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:175",
+   "text": "...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:176",
+   "text": "I'm sorry, Ogami-san, but I just can't keep quiet about it.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:177",
+   "text": "...Sakura!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:178",
+   "text": "Um... Manager Yoneda. Do you know the Army Minister, Kyogoku Keigo?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:179",
+   "text": "...Yeah, I know him. What's going on?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:180",
+   "text": "...Yes. Actually, I got into an argument with his entourage just now.",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:181",
+   "text": "Ogami-san didn't want a big deal, so he let them hit him in silence...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:182",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:183",
+   "text": "...I see. So that's how it was...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:184",
+   "text": "That guy... Kyogoku Keigo rose to Army Minister at a young age.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:185",
+   "text": "Everyone wants disarmament, but he pushes 'a state ruled by the military.'",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:186",
+   "text": "They say he's winning over a bunch of hot-blooded young Army officers.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:187",
+   "text": "Well, Ogami, you held your temper. Good job.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:188",
+   "text": "A rich man never fights... Oops, the Imperial Theater has no money. Haha... ow...",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:189",
+   "text": "But I still can't forgive him! He even brought Father into it...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:190",
+   "text": "I see... So he said something about Kazuma?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:191",
+   "text": "Well, just hang in there. Don't take his bait... you hear me?",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:192",
+   "text": "But...",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:193",
+   "text": "Oops, time for rounds already.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:194",
+   "text": "You two, I put you through a rough time just visiting me today.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:195",
+   "text": "...N-no.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:196",
+   "text": "Don't mind me, you two head home too. At this rate I can't enjoy a drink.",
+   "speaker": "Yoneda",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:197",
+   "text": "Yoneda, you're an injured man, so take it easy. Well, I'll be back!",
+   "speaker": "Kohran",
+   "note": ""
+  },
+  {
+   "id": "SK0401.BIN:198",
+   "text": "Well then, Manager, we'll take our leave.",
+   "speaker": "Ogami",
+   "note": ""
+  }
+ ]
+}

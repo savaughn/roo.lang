@@ -1,0 +1,33 @@
+{
+ "file": "SAKURA1/SK1101.BIN",
+ "rows": [
+  {
+   "id": "SK1101.BIN:153",
+   "text": "And if we try to take down Kyogoku, my father as Kiou will surely get in the way.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1101.BIN:199",
+   "text": "Got it. ...Ogami... Musashi... without fail!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: voiced (v10) line ends '武蔵を……必ず！' with no verb; only the audio shows if a word is spoken",
+   "reason": "unresolvable"
+  },
+  {
+   "id": "SK1101.BIN:264",
+   "text": "...But only if we know Musashi's weak point.",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "wording: stray \"the\" before Musashi; speaker Reni confirmed (portrait 8)"
+  },
+  {
+   "id": "SK1101.BIN:279",
+   "text": "At top speed, fire the main guns at its head, then force our way in.",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: OCR 口頭部 (glyph 01ba used twice, 頭 01f9 once); likely 頭部 or 後頭部; a glyph view would settle it",
+   "reason": "unresolvable"
+  }
+ ]
+}

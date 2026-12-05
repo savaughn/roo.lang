@@ -1,0 +1,61 @@
+{
+ "format": "roo-diary-page-batch",
+ "version": 1,
+ "file": "DIARY/ENIKKI08.BIN",
+ "rows": [
+  {
+   "id": "DIARY/ENIKKI08.BIN:0",
+   "writer": "Hikaru",
+   "number": 16,
+   "original": "",
+   "text": "We stayed at an inn, but in the middle of the night Umi woke me up and told me to look out the window. I saw lots of villagers walking around. Where are they going? The innkeeper asked us, so we decided to look into it.",
+   "note": "Source has a double space after 見えた。; normalized to one.",
+   "readingStatus": "image-read by drafting agent; not checked against another source"
+  },
+  {
+   "id": "DIARY/ENIKKI08.BIN:1",
+   "writer": "Umi",
+   "number": 16,
+   "original": "",
+   "text": "Wow, what a shock. I was sleeping at the inn, but I suddenly woke up and looked outside, and the men of the village seemed to be gathering somewhere! Where on earth are they going? What on earth is there? I'm so curious, curious, curious!",
+   "note": "Source reads いった何 (probably a typo of いったい何); transcribed as shown.",
+   "readingStatus": "image-read by drafting agent; not checked against another source"
+  },
+  {
+   "id": "DIARY/ENIKKI08.BIN:2",
+   "writer": "Fuu",
+   "number": 16,
+   "original": "",
+   "text": "I was sound asleep, yet Miss Umi tried to wake me up. It gave me quite a start. But what could this mean? The village men slipping out of their homes night after night to gather somewhere...",
+   "note": "",
+   "readingStatus": "image-read by drafting agent; not checked against another source"
+  },
+  {
+   "id": "DIARY/ENIKKI08.BIN:3",
+   "writer": "Hikaru",
+   "number": 17,
+   "original": "",
+   "text": "There was a suspicious cave, and when we tried to go in, Ferio was there. He says he'll help us, but Fuu said no. Poor Ferio. But what's gotten into Fuu, anyway?",
+   "note": "",
+   "readingStatus": "image-read by drafting agent; not checked against another source"
+  },
+  {
+   "id": "DIARY/ENIKKI08.BIN:4",
+   "writer": "Umi",
+   "number": 17,
+   "original": "",
+   "text": "Fuu is so frustrating. Even so, she didn't have to say such awful things to him. Well, I can kind of understand how she feels. If Fuu could just be a little more honest, it'd be so much easier for her.",
+   "note": "",
+   "readingStatus": "image-read by drafting agent; not checked against another source"
+  },
+  {
+   "id": "DIARY/ENIKKI08.BIN:5",
+   "writer": "Fuu",
+   "number": 17,
+   "original": "",
+   "text": "Something is wrong with me. What has come over me? I am acting strange. I do not understand it at all.",
+   "note": "",
+   "readingStatus": "image-read by drafting agent; not checked against another source"
+  }
+ ]
+}

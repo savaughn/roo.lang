@@ -1,0 +1,5 @@
+id,japanese,english,note,cue,start,end
+5004_02,,Shinji! Shinji!,"ASR-assisted Japanese; English draft, not audio-reviewed. ASR segment ends in Korean-script garbage (박めよ); avg_logprob -1.83 for whole movie. Only 「シンジ君!シンジ君」 trusted.",5004,1836,3612
+5004_03,,Shinji!,"ASR-assisted Japanese; English draft, not audio-reviewed. Whole movie has avg_logprob -1.83; possible duplicate of the previous call.",5004,3612,4740
+5004_04,,I...,"ASR-assisted Japanese; English draft, not audio-reviewed. Low-confidence ASR (-1.83); speaker assumed Shinji.",5004,6348,7896
+5004_05,,I... Who am I?,"ASR-assisted Japanese; English draft, not audio-reviewed. Low-confidence ASR (-1.83); speaker assumed Shinji.",5004,7896,9072

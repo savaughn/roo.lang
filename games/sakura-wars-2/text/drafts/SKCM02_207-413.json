@@ -1,0 +1,1247 @@
+{
+ "file": "SAKURA1/SKCM02.BIN",
+ "rows": [
+  {
+   "id": "SKCM02.BIN:207",
+   "text": "You're way too energetic, it's a problem.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; Ogami's reply option."
+  },
+  {
+   "id": "SKCM02.BIN:208",
+   "text": "Ah, I really am full of energy.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; Ogami's reply option."
+  },
+  {
+   "id": "SKCM02.BIN:209",
+   "text": "You're way too energetic, it's a problem.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; Ogami's reply option."
+  },
+  {
+   "id": "SKCM02.BIN:210",
+   "text": "Um... I'm doing fine too.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu-choice row; Ogami's reply option."
+  },
+  {
+   "id": "SKCM02.BIN:211",
+   "text": "Ah, I really am. Especially today.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:212",
+   "text": "Hehe! It's because I'm with Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:213",
+   "text": "Since Big Brother came back, the Assault Force has gotten so much brighter!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:214",
+   "text": "I see... That's good, Iris.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:215",
+   "text": "Captain, you seem to be keeping the Flower Division together well.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: speaker inferred as Maria (calls Ogami Captain; no code)."
+  },
+  {
+   "id": "SKCM02.BIN:216",
+   "text": "Ha ha... I'm managing, somehow.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:217",
+   "text": "Um... I'm doing fine too.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:218",
+   "text": "Oh, I'm sorry. I've been talking only with Iris...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:219",
+   "text": "It's good to see you're doing well too, Captain.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:220",
+   "text": "You're full of energy too, Big Brother, because Iris is right beside you!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:221",
+   "text": "You're way too energetic, it's a problem.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:222",
+   "text": "Big Brother, that's mean! Why is it bad if Iris is energetic?",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris (no code; Big Brother address)."
+  },
+  {
+   "id": "SKCM02.BIN:223",
+   "text": "That's right, Captain. Even so, you went too far.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: speaker inferred as Maria (formal, calls Ogami Captain; no code)."
+  },
+  {
+   "id": "SKCM02.BIN:224",
+   "text": "Oh... s-sorry. I was only joking, I think...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:225",
+   "text": "Even if it's a joke to you, Captain, others may not take it that way...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:226",
+   "text": "You need to be careful with what you say. It causes problems.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:227",
+   "text": "S-sorry. I'll be careful.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:228",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:229",
+   "text": "Oh... Captain, I'm sorry. I've been talking only with Iris...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:230",
+   "text": "No, it's fine. You both seemed to be having fun.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:231",
+   "text": "As expected of Big Brother! You're so kind.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:232",
+   "text": "Iris... I can't go back to Japan until summer, but...",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:233",
+   "text": "Be sure to listen carefully to what the Captain says.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:234",
+   "text": "Okay!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:235",
+   "text": "Well then, Captain. I'll take my leave. Do your best.",
+   "speaker": "Maria",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:236",
+   "text": "Glad you got to talk with Maria, Big Brother.",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:237",
+   "text": "Yeah, that's right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:238",
+   "text": "Maria isn't answering, huh.",
+   "speaker": "Iris",
+   "note": "UNCERTAIN: speaker inferred as Iris (no code; calls Ogami Big Brother style)."
+  },
+  {
+   "id": "SKCM02.BIN:239",
+   "text": "Maybe she went to another room.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:240",
+   "text": "Good afternoon. It's time for the Capital News.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:241",
+   "text": "Our first story is a follow-up on last month's Ginza building bombing.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:242",
+   "text": "The Teitetsu and a building by the Imperial Theater were bombed. As for this case...",
+   "speaker": "Radio",
+   "note": "UNCERTAIN: 帝鉄 rendered as Teitetsu; not in the term list."
+  },
+  {
+   "id": "SKCM02.BIN:243",
+   "text": "The Army denied eyewitness reports of a humanoid steam machine used in sabotage.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:244",
+   "text": "The cause is unknown, but a steam pipe accident is now seen as most likely.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:245",
+   "text": "Next, news of the Imperial Assault Force, back in the capital after a year.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:246",
+   "text": "After the Tokyo Bay battle, the Assault Force was thought inactive, but...",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:247",
+   "text": "They reappeared a year later in last month's Ginza bombing to help repairs.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:248",
+   "text": "Eyewitnesses also say all of the Assault Force's spirit armor has been renewed...",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:249",
+   "text": "One unit with an unusual shape was also seen, we are told.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:250",
+   "text": "And now for something happy. Here is news of a clever doggy.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:251",
+   "text": "The scholar dog Ben's American performance has finally been decided.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:252",
+   "text": "Ben refused to leave his owner's side, and the staff were troubled...",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:253",
+   "text": "But once the owner agreed to travel to America too, the event could finally be held.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:254",
+   "text": "We hope Ben has great success in America as well.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:255",
+   "text": "Finally, here is this week's weather forecast.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:256",
+   "text": "High pressure over the Sea of Japan brings clear skies for early summer.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:257",
+   "text": "Many of the capital's places of leisure are expected to be crowded with tourists.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:258",
+   "text": "We hope everyone has a pleasant weekend.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:259",
+   "text": "That was the Capital News, brought to you by the Capital Daily.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:260",
+   "text": "Due to unstable reception, please stand by for a moment.",
+   "speaker": "Radio",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:261",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:262",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:263",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:264",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:265",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:266",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:267",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:268",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:269",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:270",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:271",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:272",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:273",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:274",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:275",
+   "text": "",
+   "speaker": "Radio",
+   "note": "control code; left Japanese"
+  },
+  {
+   "id": "SKCM02.BIN:276",
+   "text": "Go, our Shonen Red! Fight, our Shonen Red! Look forward to his next exploits!",
+   "speaker": "Radio",
+   "note": "UNCERTAIN: speaker inferred as radio drama closing narration (no code)."
+  },
+  {
+   "id": "SKCM02.BIN:277",
+   "text": "Five more minutes and it'll be twelve, Big Brother!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:278",
+   "text": "Huh? Is it that late already?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:279",
+   "text": "Well, I guess. Let's end the call here.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:280",
+   "text": "Big Brother, hurry, hurry!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:281",
+   "text": "Okay, okay. I'm coming right now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:282",
+   "text": "There's not much time before twelve, so let's go, Iris.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:283",
+   "text": "Aww, Big Brother, show me how to use this!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:284",
+   "text": "But... there's no time...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:285",
+   "text": "Ugh! Then don't come here in the first place!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:286",
+   "text": "Yeah!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami (short reply; code 141 unidentified)."
+  },
+  {
+   "id": "SKCM02.BIN:287",
+   "text": "Then, Big Brother. Let's go to another room!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:288",
+   "text": "Yeah, that's right. So, where should we go?",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:289",
+   "text": "Sorry, Ogami-san. We can only sell one photo of each person.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred as shop clerk (code 43 unidentified)."
+  },
+  {
+   "id": "SKCM02.BIN:290",
+   "text": "I see... That's too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:291",
+   "text": "Sorry, Ogami-san. We can only sell one photo of each person.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: speaker inferred as shop clerk (code 185 unidentified)."
+  },
+  {
+   "id": "SKCM02.BIN:292",
+   "text": "Oh, right. Too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:293",
+   "text": "One of the Majinki: the Jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:294",
+   "text": "Spirit sword Arataka. A secret sword passed down in the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:295",
+   "text": "Divine sword Shirahatori. A secret sword of the Fujieda family, entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:296",
+   "text": "Koutou Mukei, once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: 一馬 read as Kazuma."
+  },
+  {
+   "id": "SKCM02.BIN:297",
+   "text": "Shintou Mekkyaku. A secret blade entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:298",
+   "text": "Ogami's Imperial Theater uniform. Good for summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:299",
+   "text": "Lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:300",
+   "text": "Flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:301",
+   "text": "Plate for the welcome party. Sakura asked that it be brought.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:302",
+   "text": "Sakura's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:303",
+   "text": "Sakura's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:304",
+   "text": "Sumire's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:305",
+   "text": "Sumire's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:306",
+   "text": "Maria's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:307",
+   "text": "Maria's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:308",
+   "text": "Kanna's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:309",
+   "text": "Kanna's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:310",
+   "text": "Iris's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:311",
+   "text": "Iris's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:312",
+   "text": "Kohran's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:313",
+   "text": "Kohran's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:314",
+   "text": "Orihime's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:315",
+   "text": "Orihime's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:316",
+   "text": "Reni's photo.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:317",
+   "text": "Reni's photo. New Year's only, special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:318",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:319",
+   "text": "Flower vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:320",
+   "text": "Hanging banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:321",
+   "text": "Kinematron, Kohran's invention: a communicator that shows the other's face.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:322",
+   "text": "One of the Majinki: the sword. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:323",
+   "text": "One of the Majinki: the mirror. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:324",
+   "text": "Kinematron fragment. An inn child seems to have found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:325",
+   "text": "Letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:326",
+   "text": "Letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:327",
+   "text": "Letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:328",
+   "text": "Letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:329",
+   "text": "Letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:330",
+   "text": "Letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:331",
+   "text": "Letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:332",
+   "text": "Letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:333",
+   "text": "Scarf from Sakura. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:334",
+   "text": "Scarf from Sakura. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:335",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:336",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation sample row; no dialogue."
+  },
+  {
+   "id": "SKCM02.BIN:337",
+   "text": "Welcome to Pompadour Chikamatsu's fortune guide... This is your fate.",
+   "speaker": "Chikamatsu",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:338",
+   "text": "Lucky color: pink. A fateful meeting may bring you luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:339",
+   "text": "Lucky color: purple. Your luck is picking up for a savvy shopper.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:340",
+   "text": "Lucky color: red. Now is the time to move forward, so take the first step boldly.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:341",
+   "text": "Lucky color: black. Choose a chic outfit to change your mood.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:342",
+   "text": "Lucky color: yellow. Rather than overthinking, trust your intuition today.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:343",
+   "text": "Lucky color: green. Business as usual won't do; take on the challenge with ideas.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:344",
+   "text": "Lucky color: pink. Don't take things too hard; a nap will raise your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:345",
+   "text": "Lucky color: blue. Chatter may cost you luck, so keep quiet now and then.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:346",
+   "text": "Lucky color: white. The people around you will surely lend a helping hand.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:347",
+   "text": "Cherish new encounters, but don't neglect old friendships.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:348",
+   "text": "A great wall will appear before you. But the way will surely open.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:349",
+   "text": "Your lucky spot today is the place nearest heaven. What you seek should turn up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:350",
+   "text": "Those closest to you understand each other the least. Time may resolve it.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:351",
+   "text": "A bold action will bring you luck. Act with your heart, not your head.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:352",
+   "text": "A strong partner will appear to help you. Leaning on them is good luck too.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:353",
+   "text": "Today you'll meet someone who will shape your whole life. Be careful.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:354",
+   "text": "Someone is waiting for a helping hand from you. Cherish kindness.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:355",
+   "text": "A sign of water danger shows, but a bold move will draw luck to you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:356",
+   "text": "You have many worries. Why not clear your head among the greenery?",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:357",
+   "text": "Take care of your body. Taking time to rest is important.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:358",
+   "text": "Quiet people often think deeply. Be there for them.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:359",
+   "text": "A big turning point is near. You may be betrayed by someone you trusted.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:360",
+   "text": "People can always understand each other. Never give up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:361",
+   "text": "A sign of fire danger shows. Take care of burns and such.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:362",
+   "text": "Honestly express your feelings. Surely they'll understand you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:363",
+   "text": "White snow will bring you and your lover closer. Go out on a snowy night.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:364",
+   "text": "The keyword is 'wave'. Go to the seaside today; a fated meeting may happen.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:365",
+   "text": "Your independence and ambition are rising. In love, be passionate and win.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:366",
+   "text": "Study and work will go smoothly. Holding ambitions boosts your fortune.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:367",
+   "text": "This week money is tight. When in doubt, don't buy.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:368",
+   "text": "Watch what you eat. Avoid things that chill your body.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:369",
+   "text": "This month your luck peaks. Love luck is great this week. Take action!",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:370",
+   "text": "Good fortune and success are coming. Starting something new this week helps.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:371",
+   "text": "Success and completion, the best fortune. Others will back your plans.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:372",
+   "text": "Now is the time to take on what you've hesitated over. Things will go as you wish.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:373",
+   "text": "Watch what you eat. Avoid things that chill your body.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:374",
+   "text": "Love luck soars this month. Venus is well placed; a lovely person is near.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:375",
+   "text": "Chances will come again. Signs point to rekindling with an old lover or friend.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:376",
+   "text": "Act boldly this week and others will notice you. A new development may appear.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:377",
+   "text": "A windfall is in sight. Your interests widen this season, but watch your spending.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:378",
+   "text": "A sign that you'll stub your little toe on the dresser. Be careful.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:379",
+   "text": "Unrequited love? Go for it! Pull back a little after you push.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:380",
+   "text": "Choose carefully. Give in to a tempting risk here and you may regret it.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:381",
+   "text": "Situations change easily. Avoid reckless action and respond with caution.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:382",
+   "text": "If you're too eager, you may come up empty. Reflecting on yourself is good luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:383",
+   "text": "Health grows steady toward the weekend. But staying up late is not good.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:384",
+   "text": "Your sincerity shines. Be patient and love will turn for the better.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:385",
+   "text": "Helping others and giving advice will make you someone people rely on.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:386",
+   "text": "Doubts fade and misunderstandings clear. Luck slowly rises.",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: meaning cut to fit; the Japanese final clause (be cautious for now) is dropped."
+  },
+  {
+   "id": "SKCM02.BIN:387",
+   "text": "Keep things as they are. Carelessness and conceit lead to failure.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:388",
+   "text": "Saving money is wise. By month's end, something you want will be found.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:389",
+   "text": "Many meetings, but they may not grow into romance. Don't rush this week.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:390",
+   "text": "Signs of lost confidence... Waiting on your own also keeps your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:391",
+   "text": "Don't rush this period. Ride the current of time with a steady, come-what-may heart.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:392",
+   "text": "Spend freely this week and it may return doubled, but watch where it goes.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:393",
+   "text": "Health grows steady toward the weekend. But staying up late is not good.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:394",
+   "text": "Light talk draws popularity. Love luck rises too, but keep to one person.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:395",
+   "text": "Changing hearts and mysterious things attract you. Beware love triangles.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:396",
+   "text": "A secret may come out, or your trust may be lost. An unexpected pitfall...",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:397",
+   "text": "Social expenses will pile up. Don't skimp; think of it as an investment.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:398",
+   "text": "Watch for injuries and illness from carelessness. Small things add up.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:399",
+   "text": "You give yourself fully to others. Your feelings are getting through.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:400",
+   "text": "Lack of experience may trip you up. Advice from an older person can open your luck.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:401",
+   "text": "Luck is trending down... Humility and calm judgment will see you through.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:402",
+   "text": "Widen your activity range and you'll meet good people. Cherish small encounters.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:403",
+   "text": "Ride a bike along the riverbank and you may find an interesting incident.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:404",
+   "text": "This week you may meet your ideal person at a favorite shop of yours.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:405",
+   "text": "Opposition from those around you may come. Don't be too stubborn; listen to advice.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:406",
+   "text": "A balanced relationship and sincere dating will help you.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:407",
+   "text": "If you act openly, outside interference may come in and leave you with nothing...",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:408",
+   "text": "This week money is tight. When in doubt, don't buy.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:409",
+   "text": "A chance to draw closer. Museum or art gallery dates are recommended.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:410",
+   "text": "Energy overflows and you shine in any situation. In love, mutual affection.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:411",
+   "text": "Your efforts bear fruit; work and relationships go smoothly. Feeling great.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:412",
+   "text": "Luck is at its peak. It may go too far, so remember kindness toward others.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SKCM02.BIN:413",
+   "text": "Watch your fingertips. A small injury may turn into something serious.",
+   "speaker": "unknown",
+   "note": ""
+  }
+ ]
+}

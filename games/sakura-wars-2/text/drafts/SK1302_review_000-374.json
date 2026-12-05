@@ -1,0 +1,33 @@
+{
+ "file": "SAKURA1/SK1302.BIN",
+ "rows": [
+  {
+   "id": "SK1302.BIN:133",
+   "text": "Heh, ain't it something? Burn the spirit armor's glory into your eyes.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice: understated 'not bad' for いいだろう; gruff boast"
+  },
+  {
+   "id": "SK1302.BIN:134",
+   "text": "I'm a little busy at the moment... Maybe another time.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording: duplicated 'now'"
+  },
+  {
+   "id": "SK1302.BIN:135",
+   "text": "Hey now... I go to the trouble of explaining and you brush me off. No fun.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "voice: gruff Yoneda, 'no fun' alone too bland"
+  },
+  {
+   "id": "SK1302.BIN:200",
+   "text": "Use Cover, and let the member who covers take the enemy's main attacks...",
+   "speaker": "Yoneda",
+   "note": "UNCERTAIN: \"Cover\" for the game command かばう is a guess at the command name.",
+   "reason": "meaning: かばった隊員 is the covering member, not 'unit covering you'"
+  }
+ ]
+}

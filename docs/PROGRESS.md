@@ -18,7 +18,7 @@ emulator analysis; physical-disc behavior still requires a Saturn test.
 - Implemented: `tools/trans build`, `check`, `dump`; SH-2 entry stub
   built with GCC 3.4, restores the 12 bytes, applies boot `PTCH` records
   with original-byte checks, purges the master cache and returns. Mednafen
-  has a `saroo` cart with 8 MB at `0x02800000`, and `ssrun --eng` loads a
+  has a `saroo` cart with 8 MB at `0x02800000`, and `ssrun --pack` loads a
   specified pack.
 - Verified: OutRun (JP) pack passes `trans check`; emulator logs the entry
   sector patch and the Saturn stub marker, then advances to the title and

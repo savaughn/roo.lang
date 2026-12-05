@@ -1,0 +1,19 @@
+{
+ "file": "SAKURA1/SK1102.BIN",
+ "rows": [
+  {
+   "id": "SK1102.BIN:101",
+   "text": "A scarf from Sakura. She knitted it in Ogami's favorite blue.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: item description (identical to 100/102); voice flag looks spurious, text unaffected"
+  },
+  {
+   "id": "SK1102.BIN:103",
+   "text": "...!",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation sample row"
+  }
+ ]
+}

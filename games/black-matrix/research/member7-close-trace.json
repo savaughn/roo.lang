@@ -1,0 +1,77 @@
+{
+  "seconds": 930.01,
+  "new_calls": [
+    {
+      "trace": 78,
+      "offset": 4632,
+      "style": 1,
+      "count": 29,
+      "members": [
+        7
+      ],
+      "source_sha256": "619b124505f6d39255af0914f3cf218086a96e21948f2df8da97e9285cf872d3"
+    },
+    {
+      "trace": 79,
+      "offset": 4706,
+      "style": 1,
+      "count": 25,
+      "members": [
+        7
+      ],
+      "source_sha256": "12789e88a92752b20642430ad33d8e0cd93d6d7472ac4569e8d7458de341ef00"
+    },
+    {
+      "trace": 80,
+      "offset": 4772,
+      "style": 1,
+      "count": 43,
+      "members": [
+        7
+      ],
+      "source_sha256": "1f1793eb76ba02d27da3720c003f2f3214cb6f5b9dbb2de879b020009cca106d"
+    },
+    {
+      "trace": 81,
+      "offset": 4874,
+      "style": 1,
+      "count": 25,
+      "members": [
+        7
+      ],
+      "source_sha256": "ba24fdd9b77b24595f4a762f9db5610efbf9f1264646f36685c05f41d85815cd"
+    },
+    {
+      "trace": 82,
+      "offset": 4940,
+      "style": 1,
+      "count": 19,
+      "members": [
+        7
+      ],
+      "source_sha256": "5b9f3eb1d85ecc0ba5013ddf798d7b8f68da58e7b313bab25a4c0052bf4b5194"
+    },
+    {
+      "trace": 83,
+      "offset": 4994,
+      "style": 1,
+      "count": 11,
+      "members": [
+        7
+      ],
+      "source_sha256": "e41339daa8d922e6fe6c10717ac7425ae2919e08b741f2ab22811cffb3d1f53c"
+    },
+    {
+      "trace": 84,
+      "offset": 5036,
+      "style": 1,
+      "count": 29,
+      "members": [
+        7
+      ],
+      "source_sha256": "ca5b7e8b78e34d6f974727e3dceae25f3c7d8bf12d2193a4a3f7bc243b7ffadb"
+    }
+  ],
+  "loaded_member": 8,
+  "vm_cursor": "0x2020423d"
+}

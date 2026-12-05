@@ -1,6 +1,6 @@
 id,japanese,english,note,cue,start,end
-game32_001,ましんを出すよ、みんな!,"Everyone, summon your|Rune Gods!",ASR-assisted Japanese (10.84–12.56 s). Contextual terminology: Mashin rendered as “Rune Gods”; this terminology was not verified against an official source.,1,650,754
-game32_002,いいわよ!,All right!,ASR-assisted Japanese; straightforward reply rendered as “All right!” Timing from the focused Japanese pass (13.00–14.24 s). Not audio-reviewed.,1,780,855
-game32_003,ウィンター!,Windam!,Full Japanese ASR: ウィンターン!; focused retry: ウィンター!. Tentative normalization to Windam from the transformation sequence/context. Exact spoken name unresolved; not audio- or official-source verified.,1,889,942
-game32_004,フェレース!,Celes!,Full and focused Japanese passes phoneticize this call as フェレース!; spelling Celes is a tentative normalization from the blue-haired hero/Mashin context. Wording remains uncertain; not audio- or official-source verified.,1,1136,1200
-game32_005,レイアース!,Rayearth!,"Full and focused Japanese passes agree on レイアース!. Rendered as Rayearth from its clear phonetic form and character context. ASR-assisted, not audio- or official-source verified.",1,1360,1480
+game32_001,,"Everyone, summon your|Mashin!",ASR-assisted Japanese (10.84–12.56 s). Contextual terminology: Mashin rendered as “Rune Gods”; this terminology was not verified against an official source.,1,650,754
+game32_002,,All right!,ASR-assisted Japanese; straightforward reply rendered as “All right!” Timing from the focused Japanese pass (13.00–14.24 s). Not audio-reviewed.,1,780,855
+game32_003,,Windam!,Full Japanese ASR: ウィンターン!; focused retry: ウィンター!. Tentative normalization to Windam from the transformation sequence/context. Exact spoken name unresolved; not audio- or official-source verified.,1,889,942
+game32_004,,Ceres!,Full and focused Japanese passes phoneticize this call as フェレース!; spelling Celes is a tentative normalization from the blue-haired hero/Mashin context. Wording remains uncertain; not audio- or official-source verified.,1,1136,1200
+game32_005,,Rayearth!,"Full and focused Japanese passes agree on レイアース!. Rendered as Rayearth from its clear phonetic form and character context. ASR-assisted, not audio- or official-source verified.",1,1360,1480

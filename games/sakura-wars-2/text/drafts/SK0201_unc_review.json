@@ -1,0 +1,26 @@
+{
+ "file": "SAKURA1/SK0201.BIN",
+ "rows": [
+  {
+   "id": "SK0201.BIN:15",
+   "text": "That's right. The man who led the enemy that hit the theater last month...",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "confirmed: 襲ってきた敵 is the only reading that parses; English correct"
+  },
+  {
+   "id": "SK0201.BIN:123",
+   "text": "Yes! That's what the Flower Division is all about, right?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura answers the choice (note was stale)"
+  },
+  {
+   "id": "SK0201.BIN:247",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation sample row"
+  }
+ ]
+}

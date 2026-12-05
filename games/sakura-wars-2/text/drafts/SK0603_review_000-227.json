@@ -1,0 +1,138 @@
+{
+ "file": "SAKURA1/SK0603.BIN",
+ "rows": [
+  {
+   "id": "SK0603.BIN:13",
+   "text": "To protect the capital.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker assumed Ogami.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0603.BIN:14",
+   "text": "For justice.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker assumed Ogami.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0603.BIN:15",
+   "text": "To protect the capital.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker assumed Ogami.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0603.BIN:16",
+   "text": "For justice.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker assumed Ogami.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0603.BIN:17",
+   "text": "To find the Blue Bird.",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: menu choice; speaker assumed Ogami.",
+   "reason": "choice"
+  },
+  {
+   "id": "SK0603.BIN:18",
+   "text": "To protect the capital. It's the mission of the Imperial Assault Force, after all.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning (dropped 'our mission')"
+  },
+  {
+   "id": "SK0603.BIN:24",
+   "text": "Justice that destroys evil... Bloodstained ideals... Fight for that?",
+   "speaker": "Reni",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0603.BIN:26",
+   "text": "Heh... isn't it obvious? To find the Blue Bird.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "note (spoken line, not a menu row)"
+  },
+  {
+   "id": "SK0603.BIN:27",
+   "text": "Come on, let's go look for the Blue Bird of Happiness together!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0603.BIN:42",
+   "text": "What do I fight for... huh? Hmm...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning (I, not 'am I' echo)"
+  },
+  {
+   "id": "SK0603.BIN:60",
+   "text": "Don't hesitate, Ogami. Waver and the enemy's tricks get you. Hold to your belief.",
+   "speaker": "Kayama",
+   "note": "",
+   "reason": "meaning (術中)"
+  },
+  {
+   "id": "SK0603.BIN:64",
+   "text": "Seriously, what's with that guy, every single time?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0603.BIN:71",
+   "text": "I see... You were in the courtyard earlier to make this.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning (cause/effect reversed)"
+  },
+  {
+   "id": "SK0603.BIN:118",
+   "text": "We of the Flower Division stay by you, watching over you. That's proof.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "meaning (dropped 見守って)"
+  },
+  {
+   "id": "SK0603.BIN:133",
+   "text": "Heh heh... A false friend, that is.",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "meaning (偽りの = false, qualifying friend)"
+  },
+  {
+   "id": "SK0603.BIN:150",
+   "text": "Imperial Assault Force... your comrade Reni will be taken by Kageyama Saki...",
+   "speaker": "Saki",
+   "note": "",
+   "reason": "note (name given by task context)"
+  },
+  {
+   "id": "SK0603.BIN:160",
+   "text": "A flower garland Iris made for Reni.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "term (garland, as in rows 70-73)"
+  },
+  {
+   "id": "SK0603.BIN:196",
+   "text": "Sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "speaker (portrait 11)"
+  },
+  {
+   "id": "SK0603.BIN:198",
+   "text": "I'm so sorry, Ogami-san. I can only sell one photo of each person~.",
+   "speaker": "Clerk",
+   "note": "UNCERTAIN: portrait code 84 differs from row 196 (11 Kasumi); may be another staff girl.",
+   "reason": "tone (apology, not 'what a shame')"
+  }
+ ]
+}

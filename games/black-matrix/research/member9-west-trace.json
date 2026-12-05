@@ -1,0 +1,67 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Stock emulator on the unchanged rerelease. The west NPC exchange repeats on A. The first sequence is listed below.",
+  "replay_seconds": 1122,
+  "inputs": {
+    "prelude": "Reproduce member13-north-trace.json through 1040 seconds.",
+    "movement": [
+      "1042:left:0.25",
+      "1044:left:0.25",
+      "1046:up:0.25"
+    ],
+    "advance": "A every 3 seconds from 1050 through 1119."
+  },
+  "event": {
+    "member": 9,
+    "tile": [
+      8,
+      9
+    ],
+    "event_id": 2
+  },
+  "calls": [
+    {
+      "trace": 98,
+      "offset": 1042,
+      "style": 1,
+      "count": 38,
+      "members": [
+        9,
+        26,
+        43,
+        60,
+        77
+      ],
+      "source_sha256": "0fa3f41a0bf8141ada556b48460215d507c05e6e92fae98be15797468edec2fd"
+    },
+    {
+      "trace": 99,
+      "offset": 1124,
+      "style": 1,
+      "count": 12,
+      "members": [
+        9,
+        26,
+        43,
+        60,
+        77
+      ],
+      "source_sha256": "0b975fafd9d63b712a2df7ad1d42b727f9e2815a4b5598a538c440a24cab0544"
+    },
+    {
+      "trace": 100,
+      "offset": 1154,
+      "style": 1,
+      "count": 20,
+      "members": [
+        9,
+        26,
+        43,
+        60,
+        77
+      ],
+      "source_sha256": "41e6e4957dba9dd665200cca05adca9d8a2fc2e4074e685df06d2f6940cd9ce0"
+    }
+  ],
+  "observed_repetitions": 6
+}

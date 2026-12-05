@@ -1,0 +1,136 @@
+[
+  {
+    "member": 5,
+    "slot": 0,
+    "offset": 0,
+    "source_sha256": "25f30986e3e2187580df762f935f7cb9ce59973029801485fe992f9037e35cdb",
+    "english_lines": [
+      "!!WARNING!",
+      "!!WARNING!",
+      "!!WARNING!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft; repeated warning retained on all three source lines."
+  },
+  {
+    "member": 5,
+    "slot": 2,
+    "offset": 256,
+    "source_sha256": "eaeab121cb090a278867a3361e644a3992de8554dcc81e0d38f97a4d1e20c7a1",
+    "english_lines": [
+      "Is this OK?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft of the general confirmation question."
+  },
+  {
+    "member": 5,
+    "slot": 3,
+    "offset": 384,
+    "source_sha256": "e8d4fdad221d077e4c8a0ee5b77946f896756d3518967fb429e4b6861a894ca5",
+    "english_lines": [
+      null,
+      "Use it?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft. Preserve the F103 item reference line unchanged."
+  },
+  {
+    "member": 5,
+    "slot": 4,
+    "offset": 512,
+    "source_sha256": "65eb1c9b548fae8f6d5e1ce61ddec571b936a8f7e2d1dc25a5a81f3a5d82353c",
+    "english_lines": [
+      "Select BLOOD.",
+      null,
+      null
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft. Only the plain BLOOD selection prompt is translated; retain both controller instruction lines byte for byte."
+  },
+  {
+    "member": 5,
+    "slot": 5,
+    "offset": 640,
+    "source_sha256": "b1e6372b8630557bec0da07fadeffa32884455f8232fcead9d082ea8e14acd20",
+    "english_lines": [
+      null,
+      "has awakened."
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft. Preserve the F103 item reference line unchanged."
+  },
+  {
+    "member": 5,
+    "slot": 9,
+    "offset": 1152,
+    "source_sha256": "facd3f838a3d4d9c4ab39f72f462ef3de167f62e09f25e9483f19b022f3ff79f",
+    "english_lines": [
+      null,
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft. Preserve the F103 item reference line unchanged."
+  },
+  {
+    "member": 5,
+    "slot": 11,
+    "offset": 1408,
+    "source_sha256": "3096cab90f097db15a22324b6766ec82541a02f0279389928b6e1c829d68a17b",
+    "english_lines": [
+      null,
+      null,
+      "Are you sure?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft. Preserve both dynamic/control-bearing lines byte for byte."
+  },
+  {
+    "member": 5,
+    "slot": 12,
+    "offset": 1536,
+    "source_sha256": "0a447bef7c1628b531f6ed469a94af605fe83c70e51368ee7645e6102c4d5835",
+    "english_lines": [
+      "Not enough money!!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft of the insufficient-funds message."
+  },
+  {
+    "member": 5,
+    "slot": 13,
+    "offset": 1664,
+    "source_sha256": "23c32d174bd93cd944ca0a7435ce6a16e18ab9fae5d348fca474cf966ff2e7d7",
+    "english_lines": [
+      "Inventory is full!"
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft of the full-inventory message."
+  },
+  {
+    "member": 5,
+    "slot": 14,
+    "offset": 1792,
+    "source_sha256": "aa31e0ab7db367fe34fd41cdcb2ad739b6fd4463ece206ee50a5c01c00074a9f",
+    "english_lines": [
+      "A button changes mode,",
+      "C button allocates bonus.",
+      "Start button to finish."
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft. Final Japanese verb contains unresolved glyph IDs; “finish” is a contextual draft from the parameter allocation instructions and should receive language review."
+  },
+  {
+    "member": 5,
+    "slot": 16,
+    "offset": 2048,
+    "source_sha256": "db524e7d72bd7a47ee1079ef09d7eaed0da0e4a694c32b276b1daca6c9a7ce18",
+    "english_lines": [
+      "Distribute bonus points.",
+      null,
+      null
+    ],
+    "pair_glyphs": true,
+    "notes": "Paired ASCII draft. Preserve both controller-icon instruction lines byte for byte."
+  }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "offset": 464388,
+  "slots": 32,
+  "slot_cells": 6,
+  "source_sha256": "e2e9a1ca2e5a96a81a81129c060893796224085f684068014d0b2a2e82f805c8",
+  "japanese": {
+   "0": "",
+   "6": "",
+   "13": "",
+   "14": "",
+   "26": ""
+  },
+  "english_slots": [
+   "Toxic Curse",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Toxic Twist",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Astral",
+   "Zombie Riot",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "Focus",
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  "text_layout": "proportional",
+  "notes": "Spell/skill name strip 0x71604..0x71783 (32 slots x 6 cells, slot k = spell slot k). Fixed-strip row: the whole original region is hash-checked and only the five slots no counted exec window covers are written (the other 27 slots are written by the exec-labels windows with spell_slots). Slot cells are drawn at the 13 px exec-label stride (6 cells = 78 px max), same renderer as the window labels. Slot 0 cell 2 (0x71608) and slot 26 cell 3 (0x71742) are blank cells that double as 32-token count words of exec windows; the strip write replaces them with tile cells, which is harmless only if the game draws the strip as plain cells (the windows are a builder artifact; consumer not traced; not run on screen). FIT (78 px): 'Poison Curse' -> 'Toxic Curse', 'Toxic Twister' -> 'Toxic Twist', 'Zombie Rage' -> 'Zombie Riot' (85/87/83 px to 77/74/75). UNCERTAIN: 毒怨 = poison grudge/curse; 気合 = Focus/Fighting spirit."
+ }
+]

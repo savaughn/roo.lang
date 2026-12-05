@@ -1,0 +1,72 @@
+{
+  "target": "T-20115G V1.001",
+  "file": "1ST.BIN",
+  "file_sha256": "fb9f8484510437d89623a96fc4d0678cd525dd52f95934729cd2b74b6e44daa3",
+  "evidence": "Static SH-2 call path and counted source records. No execution of this table observed.",
+  "initializer": "0x0604caa4",
+  "call": "0x0604680c",
+  "style": 0,
+  "table_stride": 32,
+  "records": [
+    {
+      "index": 0,
+      "address": "0x0607abb6",
+      "file_offset": "0x727b6",
+      "fad": 402,
+      "token_count": 10,
+      "record_sha256": "6c4ddb61c4e2ef267af5c79a40606159323752776a4769c7c9ae75a3e3fb61d1",
+      "japanese": "",
+      "english_draft": "HP rose."
+    },
+    {
+      "index": 1,
+      "address": "0x0607abd6",
+      "file_offset": "0x727d6",
+      "fad": 402,
+      "token_count": 10,
+      "record_sha256": "6db0da1606cbbed9c70cc052317d7bafc6780971df02ed7f24288d4cd48981cc",
+      "japanese": "",
+      "english_draft": "BP rose."
+    },
+    {
+      "index": 2,
+      "address": "0x0607abf6",
+      "file_offset": "0x727f6",
+      "fad": 402,
+      "token_count": 11,
+      "record_sha256": "ec52c7a83d0e9ee7414a9dbbcdf5a22b1e1d69ac92cd43574440e331ca5752f7",
+      "japanese": "",
+      "english_draft": "STR rose."
+    },
+    {
+      "index": 3,
+      "address": "0x0607ac16",
+      "file_offset": "0x72816",
+      "fad": 403,
+      "token_count": 11,
+      "record_sha256": "569e29b402116dd15b078d642604545641994d8310bcbddc7f87724206c72e20",
+      "japanese": "",
+      "english_draft": "INT rose."
+    },
+    {
+      "index": 4,
+      "address": "0x0607ac36",
+      "file_offset": "0x72836",
+      "fad": 403,
+      "token_count": 11,
+      "record_sha256": "295ad17a4dd3795ef7d3a296a46c5b102b0c04a75abf4862fc500f9345b74f4c",
+      "japanese": "",
+      "english_draft": "DEX rose."
+    },
+    {
+      "index": 5,
+      "address": "0x0607ac56",
+      "file_offset": "0x72856",
+      "fad": 403,
+      "token_count": 11,
+      "record_sha256": "6308bb95aa2d016e17306ce1dbc9699f788bf12f27e07482c683dd5bc625ebd1",
+      "japanese": "",
+      "english_draft": "VIT rose."
+    }
+  ]
+}

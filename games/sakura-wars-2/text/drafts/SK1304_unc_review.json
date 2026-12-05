@@ -1,0 +1,159 @@
+{
+ "file": "SAKURA1/SK1304.BIN",
+ "rows": [
+  {
+   "id": "SK1304.BIN:7",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:47",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:51",
+   "text": "Sa-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:52",
+   "text": "Sakura",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:54",
+   "text": "Su-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:55",
+   "text": "Sumire",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:57",
+   "text": "Ma-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:58",
+   "text": "Maria",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:60",
+   "text": "Ka-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:61",
+   "text": "Kanna",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:63",
+   "text": "A-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:64",
+   "text": "Iris",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:66",
+   "text": "Ko-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:67",
+   "text": "Kohran",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:69",
+   "text": "O-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:70",
+   "text": "Orihime",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:72",
+   "text": "Re-",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:73",
+   "text": "Reni",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed"
+  },
+  {
+   "id": "SK1304.BIN:80",
+   "text": "Somehow...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: prefix of the name-slot sentence (contents settled by 76/81)"
+  },
+  {
+   "id": "SK1304.BIN:81",
+   "text": "{SP}just came to mind...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: how the engine joins prefix + name + this suffix (space or none after the inserted name) is unverified; needs the running game on screen",
+   "reason": "unresolvable: join of prefix/name/suffix needs the game; wording itself fine"
+  },
+  {
+   "id": "SK1304.BIN:110",
+   "text": "!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: \"I'll dream of\" + runtime name + \"!\" matches 109"
+  },
+  {
+   "id": "SK1304.BIN:123",
+   "text": "!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: \"I'll dream of\" + runtime name + \"!\" matches 122"
+  }
+ ]
+}

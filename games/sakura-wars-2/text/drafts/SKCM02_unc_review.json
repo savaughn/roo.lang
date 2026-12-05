@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SKCM02.BIN",
+ "rows": [
+  {
+   "id": "SKCM02.BIN:206",
+   "text": "Yeah, she's really lively.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice answering Maria about Iris"
+  },
+  {
+   "id": "SKCM02.BIN:207",
+   "text": "She's so lively it's a problem.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice"
+  },
+  {
+   "id": "SKCM02.BIN:208",
+   "text": "Yeah, she's really lively.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice (branch copy of 206)"
+  },
+  {
+   "id": "SKCM02.BIN:209",
+   "text": "She's so lively it's a problem.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice (branch copy of 207)"
+  },
+  {
+   "id": "SKCM02.BIN:213",
+   "text": "Since Big Brother came back, the Theater's gotten so much brighter!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "confirmed: Iris; theater reading is natural (ていげき in kana, both readings give same sense)"
+  },
+  {
+   "id": "SKCM02.BIN:221",
+   "text": "Seriously, you're too lively. It's a problem.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami, repeats choice 207/209 and Iris objects in 222"
+  },
+  {
+   "id": "SKCM02.BIN:296",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: Kazuma is Sakura's late father per term list"
+  },
+  {
+   "id": "SKCM02.BIN:336",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: punctuation sample row"
+  },
+  {
+   "id": "SKCM02.BIN:345",
+   "text": "Lucky color is blue. Chatter may cost you luck. Be quiet now and then.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: glyph stream lacks the long-vowel mark (ラッキ), game typo; English unaffected"
+  },
+  {
+   "id": "SKCM02.BIN:388",
+   "text": "Saving is wise. By month's end you'll surely find what you want.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: 貯金が賢明 is the only sensible reading; English \"wise\" correct either way"
+  }
+ ]
+}

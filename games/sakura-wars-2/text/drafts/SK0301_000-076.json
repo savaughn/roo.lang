@@ -1,0 +1,467 @@
+{
+ "file": "SAKURA1/SK0301.BIN",
+ "rows": [
+  {
+   "id": "SK0301.BIN:0",
+   "text": "So this is the army hospital Manager Yoneda was taken to!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami (code 29 unidentified; arrival line)."
+  },
+  {
+   "id": "SK0301.BIN:1",
+   "text": "...Ogami-san. Manager Yoneda will be all right, won't he?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:2",
+   "text": "Our Manager Yoneda can't die... That's impossible, right?",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:3",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:4",
+   "text": "...We have to hurry. Every second counts now.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:5",
+   "text": "Oh, Saki-kun!",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama (code 29); 'Saki-kun' kept as a form of address, not in term list."
+  },
+  {
+   "id": "SK0301.BIN:6",
+   "text": "Everyone...",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 15 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:7",
+   "text": "Saki-kun! How is Manager Yoneda doing?",
+   "speaker": "Kayama",
+   "note": "UNCERTAIN: speaker inferred as Kayama from the address; code 0 conflicts."
+  },
+  {
+   "id": "SK0301.BIN:8",
+   "text": "It's... he's in a very dangerous state.",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 15 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:9",
+   "text": "For now his vitality keeps him stable, but he's unconscious, critical...",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 15 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:10",
+   "text": "...No way!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:11",
+   "text": "Uncle... Iris just talked with him this morning...",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:12",
+   "text": "He said he'd mail Iris's letter... He was so full of energy!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:13",
+   "text": "Waaah! Uncle, Uncle!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:14",
+   "text": "...Who on earth shot him?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami (code 30 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:15",
+   "text": "I don't know... All we know is he was shot outside the Army Ministry...",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 15 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:16",
+   "text": "I'm sorry... I was right beside him, and still this happened...",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 15 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:17",
+   "text": "...Anyway, let's ask to see him for ourselves.",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: speaker inferred as Maria (code 7 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:18",
+   "text": "...Yeah, you're right.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:19",
+   "text": "Manager Yoneda! Ogami Ichiro, coming in.",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:20",
+   "text": "...!",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:21",
+   "text": "Manager Yoneda!",
+   "speaker": "Sakura",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:22",
+   "text": "Uncle! Uncle!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:23",
+   "text": "The doctor says his chance of waking is almost... zero, I'm told.",
+   "speaker": "Kaede",
+   "note": "UNCERTAIN: speaker inferred as Kaede (code 15 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:24",
+   "text": "N-no way...",
+   "speaker": "Sakura",
+   "note": "UNCERTAIN: the same line is spoken by Ogami in another branch; speaker here from code 1."
+  },
+  {
+   "id": "SK0301.BIN:25",
+   "text": "Waaaah! Uncle, Uncle!",
+   "speaker": "Iris",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:26",
+   "text": "...",
+   "speaker": "Maria",
+   "note": "UNCERTAIN: speaker inferred as Maria (code 7 unidentified; silent line)."
+  },
+  {
+   "id": "SK0301.BIN:27",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred as Ogami (code 8 unidentified; silent line)."
+  },
+  {
+   "id": "SK0301.BIN:28",
+   "text": "Manager Yoneda...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:29",
+   "text": "Sorry, Ogami-san. We can only sell one photo of each person.",
+   "speaker": "Tsubaki",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:30",
+   "text": "...I see. That's too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:31",
+   "text": "That's a shame, Ogami-san. We can only sell one of each person's photo.",
+   "speaker": "Tsubaki",
+   "note": "UNCERTAIN: speaker inferred as Tsubaki (clerk; code 104 unidentified)."
+  },
+  {
+   "id": "SK0301.BIN:32",
+   "text": "Ah, that's right. Too bad...",
+   "speaker": "Ogami",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:33",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "UNCERTAIN: punctuation glyph row, not dialogue; text copied from the reviewed twin row."
+  },
+  {
+   "id": "SK0301.BIN:34",
+   "text": "One of the Majinki: the Jewel. Entrusted by the Burai-gumi.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:35",
+   "text": "Spirit sword Arataka. A secret sword of the Shinguji family.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:36",
+   "text": "Divine sword Shirahatori. A Fujieda family secret sword, entrusted by Kaede.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:37",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:38",
+   "text": "Shintou Mekkyaku. A secret sword entrusted by Yoneda.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:39",
+   "text": "Ogami's Imperial Theater uniform. Usable in summer and winter.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:40",
+   "text": "A lighter left in the inn's safekeeping.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:41",
+   "text": "A flower ornament Iris made for Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:42",
+   "text": "Plates for the welcome party. Asked to bring them to Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:43",
+   "text": "Sakura's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:44",
+   "text": "Sakura's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:45",
+   "text": "Sumire's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:46",
+   "text": "Sumire's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:47",
+   "text": "Maria's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:48",
+   "text": "Maria's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:49",
+   "text": "Kanna's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:50",
+   "text": "Kanna's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:51",
+   "text": "Iris's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:52",
+   "text": "Iris's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:53",
+   "text": "Kohran's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:54",
+   "text": "Kohran's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:55",
+   "text": "Orihime's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:56",
+   "text": "Orihime's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:57",
+   "text": "Reni's photo card.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:58",
+   "text": "Reni's photo card. New Year's special limited edition.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:59",
+   "text": "Kusudama ball for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:60",
+   "text": "Flower vase for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:61",
+   "text": "Banner for the welcome party.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:62",
+   "text": "Kinematron. Kohran's invention, a videophone-style communicator.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:63",
+   "text": "One of the Majinki: the Sword. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:64",
+   "text": "One of the Majinki: the Mirror. Recovered from Kiou.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:65",
+   "text": "Kinematron fragment. An inn child apparently found it on the beach.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:66",
+   "text": "A letter from Sakura.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:67",
+   "text": "A letter from Sumire.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:68",
+   "text": "A letter from Maria.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:69",
+   "text": "A letter from Kanna.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:70",
+   "text": "A letter from Iris.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:71",
+   "text": "A letter from Kohran.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:72",
+   "text": "A letter from Orihime.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:73",
+   "text": "A letter from Reni.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:74",
+   "text": "A scarf from Sakura. Knitted in red, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:75",
+   "text": "A scarf from Sakura. Knitted in blue, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  },
+  {
+   "id": "SK0301.BIN:76",
+   "text": "A scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": ""
+  }
+ ]
+}

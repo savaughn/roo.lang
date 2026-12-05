@@ -1,0 +1,304 @@
+[
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 1910,
+    "trace_call": 15,
+    "style": 1,
+    "source_sha256": "36e9ad8c1db487b1b36e1752bc1eddad438ea0803279aff31eef34ed6d78d1ee",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "【F101 dynamic speaker/name】",
+      ""
+    ],
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "F101 line is dynamic and retained. ちがうっ!! rendered “That's not it!!”; the exact referent of “it” depends on prior dialogue.",
+    "text_layout": "proportional",
+    "speaker": "{f101}",
+    "english": "That's wrong!!",
+    "notes": "FIT: converted from paired english_lines to proportional english (wording unchanged)."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 1948,
+    "trace_call": 16,
+    "style": 1,
+    "source_sha256": "0c94a2aeb68b48741bea2f292c33376a1f6f23c88156a520d5e0fa4ad175b7b6",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "I..."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "Native raster reads 私は・・・ (“I...”); this is an unfinished utterance, not a punctuation-only row."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 1976,
+    "trace_call": 17,
+    "style": 1,
+    "source_sha256": "eda9880d199e0a70131f4ef46a39b542ba6e355cd85944987c52d865e26e9071",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "I'm in love",
+      "with him!!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "Directly says “I love him”; intensity rendered as “I really do love him!!”."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2070,
+    "trace_call": 18,
+    "style": 1,
+    "source_sha256": "60bb43bf185a3b95e6296e7b96c1cbe85d6bd2514a9cc1d2d6e6d5d27bcb2129",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Inquisitor",
+      "Ah!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "審問官 is rendered “Inquisitor”; あっ is “Ah!”."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2100,
+    "trace_call": 19,
+    "style": 1,
+    "source_sha256": "067df674ed0bd7801762b40cfdad1a70ac276d4823a7ffe6e10716aea757d6a9",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "【F100 dynamic speaker/name】",
+      " !?"
+    ],
+    "english_lines": [
+      null,
+      "!?"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "F100 dynamic line and punctuation-only reaction retained exactly.",
+    "text_layout": "proportional"
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2134,
+    "trace_call": 20,
+    "style": 1,
+    "source_sha256": "75606e1d9cf9adb67da522abf255f4f34042e019a08526ce30d5bc53ae7bc697",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Inquisitor",
+      "'Love,' she says?!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "Rendered 『愛』だとぉ〜! as “Love, you say?!”; exact force of the final drawn-out glyph is uncertain."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2176,
+    "trace_call": 21,
+    "style": 1,
+    "source_sha256": "4a6b41c61a55ea8024e6eaebe8b55d7bea445db650e96217c4059cca2936b194",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Inquisitor",
+      null
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "審問官長 rendered “Chief Inq.”; the following ellipsis-only pause line is retained exactly.",
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2218,
+    "trace_call": 22,
+    "style": 1,
+    "source_sha256": "9a9d60ac2115c8225767a8815003605025ccc3e6d53fae67dc36bc657de642e3",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "Even here, it's called 'romance',",
+      "but it's only the delusion of",
+      "humans in heat!"
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "Local hints resolve 俗, 恋, 発情期, 勘違い. “Human estrus misunderstood” compresses a statement that love is a misunderstanding of human estrus.",
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2312,
+    "trace_call": 23,
+    "style": 1,
+    "source_sha256": "9b1c824fc4a23739457a6d3b11d56c71fa3ee3f5c33de9547e15644687b6c981",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "【F101 dynamic speaker/name】",
+      ""
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "F101 dynamic speaker and ellipsis-only pause retained exactly."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2352,
+    "trace_call": 24,
+    "style": 1,
+    "source_sha256": "768cb1988dd6db54da42e909484c09bba00f36a95481952dfd61973e2afda84c",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "0616 is tentatively read 悸 by context as 動悸 (“palpitations”), though local shape suggestion gave 憚. Translation reflects the likely heartbeat reading; verify the glyph before final.",
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "text_layout": "proportional",
+    "speaker": "Chief Inquisitor",
+    "english": "Once in heat, any animal's heart races, blood rushes upward"
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2466,
+    "trace_call": 25,
+    "style": 1,
+    "source_sha256": "34d030aeaab9d3932ef9298666805f4eec3dd62cc1217f3c57965e0c00b66e6b",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "and every so often they shout",
+      "utter nonsense."
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "叫 (shout) was confirmed by local hint. “Nonsensical” is a compact rendering of 訳の分からない."
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2540,
+    "trace_call": 26,
+    "style": 1,
+    "source_sha256": "f85f54733360acf005b966c1c2285a93975625af54a59e8a56688da1981ba7be",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "好き is translated “love” in context; exact nuance between affection and romantic love is unresolved from this snippet.",
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending. FIT: converted from paired english_lines to proportional english (wording unchanged).",
+    "text_layout": "proportional",
+    "english": "Then, by all means, go ahead and do what you like with him!"
+  },
+  {
+    "member": 10,
+    "also_members": [],
+    "offset": 2620,
+    "trace_call": 27,
+    "style": 1,
+    "source_sha256": "e28b78d5687bf43f7a358542058366d4dc323b009c75f27828a99660a05eb46c",
+    "trace_members": [
+      10
+    ],
+    "japanese": [
+      "【F100 dynamic speaker/name】",
+      ""
+    ],
+    "english_lines": [
+      null,
+      null
+    ],
+    "pair_glyphs": true,
+    "review_status": "paired_font_draft_fit_checked_runtime_unverified",
+    "evidence": "Exact story-after-town trace call and local native-font review sheet/kanji hints. No audio or emulator screenshots used.",
+    "uncertainty": "F100 dynamic speaker and ellipsis-only pause retained exactly."
+  }
+]

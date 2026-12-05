@@ -1,0 +1,61 @@
+{
+ "file": "SAKURA1/SK0703.BIN",
+ "rows": [
+  {
+   "id": "SK0703.BIN:29",
+   "text": "Nobody's here...",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker set to Orihime from op102 second code 7 and the -desu speech on the next rows.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0703.BIN:30",
+   "text": "The man who stood in front of the theater... I thought it might be him, but...",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker Orihime from op102 code 7 and -desu-kedo speech; 'him' is presumably Ogata.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0703.BIN:31",
+   "text": "Oh well... time to go back to my room.",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker Orihime from op102 code 7; 'room' presumably her room.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0703.BIN:32",
+   "text": "...",
+   "speaker": "Orihime",
+   "note": "UNCERTAIN: speaker Orihime from op102 second code 7.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0703.BIN:49",
+   "text": "A mere painter like me and Carino? They would never allow it.",
+   "speaker": "Ogata",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0703.BIN:60",
+   "text": "I neglected my daughter and her mother for ten years. I'm no father.",
+   "speaker": "Ogata",
+   "note": "",
+   "reason": "meaning"
+  },
+  {
+   "id": "SK0703.BIN:67",
+   "text": "...T-that voice?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0703.BIN:160",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording"
+  }
+ ]
+}

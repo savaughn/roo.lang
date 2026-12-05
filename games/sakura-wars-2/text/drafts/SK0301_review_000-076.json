@@ -1,0 +1,75 @@
+{
+ "file": "SAKURA1/SK0301.BIN",
+ "rows": [
+  {
+   "id": "SK0301.BIN:5",
+   "text": "Oh, Saki!",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred (code 29 also on Ogami lines); draft said Kayama.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0301.BIN:6",
+   "text": "Everyone...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker Saki inferred; code 15 is shared by this whole run of lines, and it fits Yoneda's secretary who was beside him (draft said Kaede).",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0301.BIN:7",
+   "text": "Saki! How is Manager Yoneda doing?",
+   "speaker": "Ogami",
+   "note": "UNCERTAIN: speaker inferred from the address; draft said Kayama.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0301.BIN:8",
+   "text": "It's... he's in a very dangerous state.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker Saki inferred; code 15 is shared by this whole run of lines, and it fits Yoneda's secretary who was beside him (draft said Kaede).",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0301.BIN:9",
+   "text": "For now his vitality keeps\nhim stable, but he's\nunconscious and critical.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker Saki inferred; code 15 is shared by this whole run of lines, and it fits Yoneda's secretary who was beside him (draft said Kaede).",
+   "reason": "meaning (vitality, critical state) + speaker"
+  },
+  {
+   "id": "SK0301.BIN:15",
+   "text": "I don't know... All we know is he was shot outside the Army Ministry...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker Saki inferred; code 15 is shared by this whole run of lines, and it fits Yoneda's secretary who was beside him (draft said Kaede).",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0301.BIN:16",
+   "text": "I'm sorry... I was right beside him, and still this happened...",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker Saki inferred; code 15 is shared by this whole run of lines, and it fits Yoneda's secretary who was beside him (draft said Kaede).",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0301.BIN:23",
+   "text": "The doctor says his chance of waking is almost... zero, I'm told.",
+   "speaker": "Saki",
+   "note": "UNCERTAIN: speaker Saki inferred; code 15 is shared by this whole run of lines, and it fits Yoneda's secretary who was beside him (draft said Kaede). Sentence-final wa could also suit Kaede.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK0301.BIN:31",
+   "text": "I'm sorry, Ogami-san. I can only sell one photo of each person.",
+   "speaker": "Tsubaki",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK0301.BIN:76",
+   "text": "Scarf from Sakura. Knitted in yellow, Ogami's favorite color.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "consistency with rows 74-75"
+  }
+ ]
+}

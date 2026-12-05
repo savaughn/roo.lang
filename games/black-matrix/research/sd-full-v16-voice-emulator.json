@@ -1,0 +1,33 @@
+{
+ "target": "T-20115G V1.001",
+ "pack_path": "build/black-matrix/sd-full-v16/Black-Matrix (Japan) (Rerelease).eng",
+ "pack_sha256": "0e15990d57f26883a8c0dad6a316d49641686715fb2b96801b3b97e354ef69d1",
+ "feature": "voice-only subtitles: SD entry sd_voice_entry.c hooks VM opcode 55 (slot 0x0607b268) and empty slot 53 (0x0607b260); rows translation/system/voice-subtitles.json (33 cues, 324:532 skipped as non-speech)",
+ "saroo_backend": {
+  "evidence": "exact final pack, --backend saroo --eng, 40 s cold boot",
+  "slots_0x0607b260": [
+   "0x028002d8 (voice_return)",
+   "0x06063b10 (54 native)",
+   "0x02800210 (voice_play)"
+  ],
+  "font_literal": "0x0280015c",
+  "result": "roo_main passed all 61 V1.001 check words and patched both slots"
+ },
+ "stock_backend": {
+  "method": "v12 checkpoint build/black-matrix/sd-full-v12/emu/cp2920 (member 116) restored on the v16 stock-test image; at 2921 s the v16 tile table + hook (sd_voice_entry.c + paired-font.c + voice-subtitles.c compiled at 0x02400000), the font literal, the trace probe and, for hooked runs, slot 53/55 words were loaded. Member 116 text drawn before member 117 loads is garbled (v12 tokens with v16 tiles); members 117/118 load from the v16 image. Run script build/black-matrix/sd-full-v16/emu/run.sh.",
+  "runs": {
+   "h2": "hook, VOICE on: member 118 heroine-1 branch (Dominna) shows all five flashback lines with the F101 speaker label, each window closing when the clip ends (emu/h2/mosaic-flashback.png, 2996-3014 s)",
+   "c2": "control, no hook: no text during the clips (the reported bug)",
+   "f1": "hook installed but cue count zeroed: native 55 fall-through, no text, trace identical to control",
+   "v4": "hook, VOICE switched off at 2999.5 s (config halfword 0x20200404 = 0): lines 2-5 shown as button-wait messages (22/23), advanced with A, no hang (emu/v4/mosaic.png)",
+   "v2_v3": "VOICE off from 2921 s: member 118 skips the flashback itself (branch on variable 0x9002 at member offset 0x167 to 958); the hook is not entered (script byte untouched, voice cell 0)"
+  },
+  "trace": "message initializer trace: h2, f1, v4 and v2 match control c2 call for call (29 calls: member 118 records 966..2246 in order, same style/token count; end VM cursor 0x20204911 in h2 and c2). Class-a voiced records 1018..2246 of member 118 (start kind message) unchanged."
+ },
+ "not_checked": [
+  "singles 217:5120, 359:8607, 360:3578 not reached in an emulator (static cue bytes checked only)",
+  "play+message class-a cues (e.g. member 113) not replayed; they fall through because the clip index is not listed and the next opcode is 21",
+  "no physical Saturn / SAROO hardware test",
+  "English for singles is ASR-assisted/inferred, not audio-reviewed"
+ ]
+}

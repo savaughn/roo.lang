@@ -1,0 +1,55 @@
+{
+ "scope": "Emulator only (build/black-matrix/checkpoint-runner/ssrun, stock backend, --cart extram4). RAM pokes via --load are test aids, listed per goal. No hardware testing.",
+ "images": {
+  "v14": "build/black-matrix/sd-full-v14/stock-test/stock-test.cue + stock-probe (built 2026-11-09 with prepare_stock_trace.py --font-base 0x2400000 and materialize_stock_test.py from the v14 .eng)",
+  "v12": "build/black-matrix/sd-full-v12/stock-test (with v12 checkpoints cp3620/cp3700/cp3740/cp4190/cp4230)",
+  "v12_v14_diff": "1ST.BIN identical. PARAMETA.DAT differs only in 8-24 byte runs at 0x88 stride from 0x1992b to 0x3a839 (unit-name fields); CHAR.DAT differs only at 0x10043-0x1032c (paired-glyph IDs 0x3cxx renumbered in a token text record); GRAPHIC.DAT adds the cards. Sprites (CHAR member 0) and PARAMETA non-name bytes are equal, so goals 1-4 used v12 checkpoints with the v12 image."
+ },
+ "runner": "build/black-matrix/sd-full-v14/emu/r.sh (CP=checkpoint IMG=v12|v14, extra args in RX; dumps land in the run dir). zsh pitfall: unquoted $P is not word-split, use ${=P}. Pokes in build/black-matrix/sd-full-v14/emu/pk/. About 33 ssrun runs.",
+ "unit_table": {
+  "note": "Records are 0x88 bytes; player-side records sit BEFORE 0x06082f00 in this battle: 0x06082d68 Reblobus (LV3 HP42/48 BP0/18 at t=4246), 0x06082df0, 0x06082e78 (Abel?), 0x06082f00 (LV4 HP40); guards at 0x06082f88 + 0x88*k (k=0..4).",
+  "fields_BE16_word_index": "w8 LV; w9 name cell count, w10.. name cells; w20 HP cur, w21 HP max, w22 HP base; w23 BP cur, w24 BP max, w25 BP base; w26 STR base, w27 STR shown (incl. weapon); w31/w32 INT; w36/w37 DEX (confirmed: poking 99 shows DEX 99 on the enemy Stats screen); w41/w42 VIT; w66/w67 map position. w46/w47 are not the equipment shown on Stats (poking them changed nothing)."
+ },
+ "goal1_guard_miss": {
+  "result": "GUARD reached; MISS not reached",
+  "guard": "Run gb: CP=v12 cp4230, presses 4232 c, 4236 c, 4239/4240/4241 down (Wait), 4242.5 c, 4244 down, 4245 down (cursor wraps Avoid->Retort->Guard), 4246.5 c, 4249 START, 4251 c (Turn). Pokes DEX(w36,w37)=99 on records 0x06082d68/df0/e78/f00 at 4246 and 4262 (files pk/dex_*.bin at +0x48). Guard attack on Reblobus showed the English 'GUARD' popup at 4257.0-4257.5 s.",
+  "guard_shots": [
+   "build/black-matrix/sd-full-v14/emu/gb/guard_zoom_4257.0.png",
+   "build/black-matrix/sd-full-v14/emu/gb/guard_zoom_4257.5.png",
+   "build/black-matrix/sd-full-v14/emu/gb/atk1.png"
+  ],
+  "not_miss": "Wait submenu cursor starts on Avoid. ga (Retort, VIT 99): popup '1' then Reblobus retort '23'. gc (Avoid, player DEX 99): popup '1'. ge (Avoid, player DEX 99 + all guards DEX 0 at 0x06082f88..+0x48): popup '1'. Player strike miss: gd/gf from cp4190 with guard DEX=99 opened the guard's Stats (cursor starts on the guard; b then c reopens it) instead of striking, so no strike was made.",
+  "japanese_or_garbled": "none in popups"
+ },
+ "goal2_status": {
+  "result": "not attempted (no status field identified in the unit record)"
+ },
+ "goal3_standby_banner": {
+  "result": "not reached; trigger not found",
+  "findings": "CHAR member 0 is resident in VDP1 VRAM; part 92 (Placement Mode, brightest) is drawn with CMDSRCA 0x47f4, CMDSIZE 0x0e10 at (194,202); Standby parts 87/88/89 sit at VRAM 0x22ee0/0x23220/0x23560 (CMDSRCA 0x45dc/0x4644/0x46ac, size 0x0d10). Bank-0 sprite draw is 0x060092f2 with bank handle *0x06084040 (r7 = part for constant calls, e.g. MISS part 29 at 0x060246ae, NORMAL part 56 at 0x06025fb2). No immediate 87/88/89 is passed to it; 'mov #90,r7' at 0x060352fe goes to 0x0603a458 (screen fade/timer, not a sprite). Placement-mode state machine is around 0x060351a0 (29 states, index at 0x06084594). The VDP1 command shadow (0x060a8a88) is rebuilt every frame, so a one-shot --load cannot force the banner."
+ },
+ "goal4_item_spell_descriptions": {
+  "result": "partly: an equipment description window was seen; no Item-list or spell description",
+  "seen": "gf: cp4190 + 4191 b, 4198 c opens the guard's Stats: equipment 'Short Sword' with description window 'STR + 3' (English) at 4199-4206 s; the header name is Japanese '看守' because this is the v12 image (v14 changes unit names, not verified on v14).",
+  "shots": [
+   "build/black-matrix/sd-full-v14/emu/gf/item_desc_zoom.png",
+   "build/black-matrix/sd-full-v14/emu/gf/all.png"
+  ],
+  "not_found": "Inventory not located: a RAM diff across 'You got a weapon!' (iv0 at 3741 vs iv1 at 3790 from cp3740) showed no change in the unit records and no clear item array. Town Shop/Ritual flags and spell entries not attempted."
+ },
+ "goal5_battle_card": {
+  "result": "v14 card 175 shown in English; other card indices not reached",
+  "seen": "Run cd2: CP=v12 cp3620 restored with IMG=v14, presses 3622 c, 3626 START, 3632.5 up, 3633.3 c: card fades in 3654-3666 s: 'Chapter 2  Battle 2', 'Escape' in corner brackets, 'VICTORY CONDITION  Defeat all enemies'.",
+  "shots": [
+   "build/black-matrix/sd-full-v14/emu/cd2/card175_v14.png",
+   "build/black-matrix/sd-full-v14/emu/cd2/mosaic.png"
+  ],
+  "index_lead": "0x0600c13c: member = 0xaf + BE16 at (*(u32*)0x0607e264) + 0x18e (pointer 0x20200400, so 0x0020058e, value 0), loaded with category 6 to 0x260ac000 through 0x0603e54c. Pokes of 0x0020058e to 15/32 at 3621/3628/3634.5 and of 0x06083eb2 (table ac ad ae af b0 a2) and 0x0608544c to 190 at 3634.5 did not change the card; the 0x0020058e dump after the run was still 0.",
+  "mixed_checkpoint_artifact": "After the card, the placement message read 'Character placement can be changedB:: Ilk a urn, then a new spot.' because the v12 checkpoint carries the v12 paired font in RAM while the v14 disc supplies renumbered paired-glyph IDs (CHAR.DAT 0x10000 record). This is a test-setup artifact, not a v14 defect; a v14 cold run is needed to check it. Shot: build/black-matrix/sd-full-v14/emu/cd2/mixed_garble_zoom.png"
+ },
+ "mixed_garble_resolved": {
+  "run": "build/black-matrix/sd-full-v14/emu/fontfix (v12 cp3620 restored on the v14 image, with the v14 stock-probe paired.bin and font-literal.bin loaded at 3620.5 s)",
+  "seen": "Battle 2 card fades in stage by stage in English (Chapter 2 Battle 2 / Escape / VICTORY CONDITION Defeat all enemies); placement messages 'Character placement can be changed. Pick a unit, then a new spot.' and 'Press START to end placement change.' render correctly; Placement Mode banner.",
+  "conclusion": "The 'changedB:: Ilk a urn' garble came from the v12 tile table in the restored RAM, not from v14."
+ }
+}

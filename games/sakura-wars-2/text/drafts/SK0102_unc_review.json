@@ -1,0 +1,271 @@
+{
+ "file": "SAKURA1/SK0102.BIN",
+ "rows": [
+  {
+   "id": "SK0102.BIN:251",
+   "text": "I can see myself in Ogami-san's eyes...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (大神さん, answers Ogami 252)"
+  },
+  {
+   "id": "SK0102.BIN:408",
+   "text": "Guess who?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura, voiced; 415/422 replies code 1"
+  },
+  {
+   "id": "SK0102.BIN:467",
+   "text": "...Thanks, Big Brother. Hearing that from you makes Iris so happy!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "confirmed: Iris (お兄ちゃん, アイリス)"
+  },
+  {
+   "id": "SK0102.BIN:472",
+   "text": "Staring...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami joins the staring contest after Iris starts it"
+  },
+  {
+   "id": "SK0102.BIN:487",
+   "text": "Jean-Paul... I hope we get along from now on.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami to Jean-Paul (俺)"
+  },
+  {
+   "id": "SK0102.BIN:500",
+   "text": "Big Brother, please stay friendly with Jean-Paul from now on!",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "confirmed: Iris"
+  },
+  {
+   "id": "SK0102.BIN:501",
+   "text": "...Big Brother, where are you looking?",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "confirmed: Iris"
+  },
+  {
+   "id": "SK0102.BIN:530",
+   "text": "I wonder if you were talking about me just now?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami; Sakura reacts in 531"
+  },
+  {
+   "id": "SK0102.BIN:540",
+   "text": "Big Brother... he's as cool as ever, and so kind.",
+   "speaker": "Iris",
+   "note": "",
+   "reason": "confirmed: Iris talking about Big Brother after he left; Sakura answers"
+  },
+  {
+   "id": "SK0102.BIN:590",
+   "text": "The Flower Division lounge. Sumire always drank tea here...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: row reads お茶 and 飲んで fixes tea; glyph shape itself not inspected"
+  },
+  {
+   "id": "SK0102.BIN:605",
+   "text": "...First I'll greet the Manager. That comes first.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami thinking"
+  },
+  {
+   "id": "SK0102.BIN:636",
+   "text": "Let Sakura walk me.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: player choice, parallel with 637/638"
+  },
+  {
+   "id": "SK0102.BIN:639",
+   "text": "Well... Sakura, let's go together.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami (さくらくん)"
+  },
+  {
+   "id": "SK0102.BIN:640",
+   "text": "Yes, I'd be delighted!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura answers Ogami choice"
+  },
+  {
+   "id": "SK0102.BIN:691",
+   "text": "Right. Tie on, and...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami dressing"
+  },
+  {
+   "id": "SK0102.BIN:719",
+   "text": "Ogami-san... that looks really good on you.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (大神さん, polite)"
+  },
+  {
+   "id": "SK0102.BIN:729",
+   "text": "Eek! O-Ogami-san, you're stark naked!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura"
+  },
+  {
+   "id": "SK0102.BIN:741",
+   "text": "As expected of you, Ogami-san. I'm impressed too.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura"
+  },
+  {
+   "id": "SK0102.BIN:747",
+   "text": "Yes, indeed... Ogami-san, you should fold your clothes properly.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura; Iris 746 sets up"
+  },
+  {
+   "id": "SK0102.BIN:761",
+   "text": "Ogami-san...",
+   "speaker": "Kasumi",
+   "note": "",
+   "reason": "confirmed: toast split Kasumi/Yuri/Tsubaki by codes 11/12/13"
+  },
+  {
+   "id": "SK0102.BIN:762",
+   "text": "To the Grand Imperial Theater...",
+   "speaker": "Yuri",
+   "note": "",
+   "reason": "confirmed: Yuri, code 12"
+  },
+  {
+   "id": "SK0102.BIN:763",
+   "text": "Welcome back!",
+   "speaker": "Tsubaki",
+   "note": "",
+   "reason": "confirmed: Tsubaki, code 13"
+  },
+  {
+   "id": "SK0102.BIN:780",
+   "text": "Well... she's in the Flower Division, so she's probably an eccentric type?",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami choice-result line, Sakura answers 781"
+  },
+  {
+   "id": "SK0102.BIN:781",
+   "text": "Ogami-san. Does that mean we're eccentric too?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura"
+  },
+  {
+   "id": "SK0102.BIN:784",
+   "text": "She's new to Japan, so she won't know a lot. We should be kind to her.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami, Sakura answers 785"
+  },
+  {
+   "id": "SK0102.BIN:785",
+   "text": "Yes. When I first came from Sendai, I was anxious too...",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (Sendai)"
+  },
+  {
+   "id": "SK0102.BIN:788",
+   "text": "...Ogami-san. What do you mean by that?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura"
+  },
+  {
+   "id": "SK0102.BIN:792",
+   "text": "...I wonder what kind of person she'll be. I can't imagine.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami, Sakura answers 793"
+  },
+  {
+   "id": "SK0102.BIN:805",
+   "text": "Everyone, nice to meet you~.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: Orihime, code 7, stale note"
+  },
+  {
+   "id": "SK0102.BIN:807",
+   "text": "Greet her formally.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: player choice"
+  },
+  {
+   "id": "SK0102.BIN:808",
+   "text": "Greet her casually.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: player choice"
+  },
+  {
+   "id": "SK0102.BIN:818",
+   "text": "I was assigned to the Imperial Assault Force today too. Let's work together.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami (俺)"
+  },
+  {
+   "id": "SK0102.BIN:826",
+   "text": "Sulking like that. If you've got something to say, go ahead and say it.",
+   "speaker": "Orihime",
+   "note": "",
+   "reason": "confirmed: Orihime (〜ですか〜)"
+  },
+  {
+   "id": "SK0102.BIN:854",
+   "text": "Orihime!",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami calling after Orihime"
+  },
+  {
+   "id": "SK0102.BIN:855",
+   "text": "...",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "confirmed: Ogami silent beat"
+  },
+  {
+   "id": "SK0102.BIN:878",
+   "text": "Ogami-san... was it all right not to go after Orihime?",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (no お兄ちゃん so not Iris; 857 same voice)"
+  },
+  {
+   "id": "SK0102.BIN:881",
+   "text": "Ogami-san. I wonder what's wrong with Orihime.",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "confirmed: Sakura (code 1, voiced)"
+  },
+  {
+   "id": "SK0102.BIN:931",
+   "text": "...!?",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "confirmed: glyph/punctuation sample row, placeholder"
+  }
+ ]
+}

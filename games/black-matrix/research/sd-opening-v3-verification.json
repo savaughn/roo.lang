@@ -1,0 +1,38 @@
+{
+  "target": "T-20115G V1.001",
+  "pack_sha256": "684b6f8184f4b5ac8dfc0153299f7f9f42f3b44dd76de60b76cedab3f1c0f429",
+  "translated_messages": 23,
+  "fmap_runs": 6,
+  "fmap_sectors": 6,
+  "translation_control_check": {
+    "added_records": 7,
+    "changed_bytes_vs_v2": 199,
+    "preserves_counts_line_breaks_and_all_control_tokens": true
+  },
+  "stock_backend": {
+    "evidence": "Local cooked image materialized from the SD pack FMAP. Stock emulator did not load the .eng itself.",
+    "seconds": 445.01,
+    "frames": 26623,
+    "loaded_member": 6,
+    "exact_rebuilt_member_match": true,
+    "matching_original_stock_cursors": {
+      "vm": "0x202047ff",
+      "message": "0x202047fe"
+    },
+    "first_differing_frame_hash_seconds": [
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ]
+  },
+  "baseline_saroo": {
+    "first_bios_pc_after_transition_seconds": 392.805,
+    "same_result_with_mednafen_seek_timing": true,
+    "scope": "Existing test input path and emulator build. Hardware untested."
+  }
+}

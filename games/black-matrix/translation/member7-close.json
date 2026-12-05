@@ -1,0 +1,111 @@
+[
+  {
+    "member": 7,
+    "offset": 4632,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "You've lost your memories\n",
+      "of this world,"
+    ],
+    "notes": "Native raster is clear. English is shortened to fit the original line budgets.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "619b124505f6d39255af0914f3cf218086a96e21948f2df8da97e9285cf872d3"
+  },
+  {
+    "member": 7,
+    "offset": 4706,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "so you aren't used to",
+      "this world's ways, right?"
+    ],
+    "notes": "Raster reads 常識 (common sense); the compressed English conveys that the world's norms are unfamiliar to the player.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "12789e88a92752b20642430ad33d8e0cd93d6d7472ac4569e8d7458de341ef00"
+  },
+  {
+    "member": 7,
+    "offset": 4772,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "So until I feel safe",
+      "sending you outside",
+      "the house..."
+    ],
+    "notes": "Raster reads 安心 and 家の外. The original sentence trails off; English preserves the unfinished thought and is compacted to fit.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "1f1793eb76ba02d27da3720c003f2f3214cb6f5b9dbb2de879b020009cca106d"
+  },
+  {
+    "member": 7,
+    "offset": 4874,
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "please don't go past",
+      "the fence on your own."
+    ],
+    "notes": "The source bitmap confirms 家の柵の外. English keeps the fence boundary and condenses the request.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "ba24fdd9b77b24595f4a762f9db5610efbf9f1264646f36685c05f41d85815cd"
+  },
+  {
+    "member": 7,
+    "offset": 4940,
+    "japanese": [
+      "【⟦f101⟧⟦001e⟧",
+      "",
+      ""
+    ],
+    "english_lines": [
+      null,
+      "Okay?",
+      "Don't go outside."
+    ],
+    "notes": "F101/dynamic speaker label stays byte for byte. The raster reads 'Okay? Don't go outside'; English is compressed to fit.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "5b9f3eb1d85ecc0ba5013ddf798d7b8f68da58e7b313bab25a4c0052bf4b5194"
+  },
+  {
+    "member": 7,
+    "offset": 4994,
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Our secret promise."
+    ],
+    "notes": "Raster reads 二人だけの約束, a promise between the two of them. 'Our pact' is shortened to fit.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "e41339daa8d922e6fe6c10717ac7425ae2919e08b741f2ab22811cffb3d1f53c"
+  },
+  {
+    "member": 7,
+    "offset": 5036,
+    "japanese": [
+      "",
+      "",
+      ""
+    ],
+    "english_lines": [
+      "For now,",
+      "you need to do",
+      "your rehab properly!"
+    ],
+    "notes": "The original quoted term is rehabilitation. English uses the compact word rehab.",
+    "evidence": "Native glyph review and exact stock initializer trace match. Pack replay pending.",
+    "source_sha256": "ca5b7e8b78e34d6f974727e3dceae25f3c7d8bf12d2193a4a3f7bc243b7ffadb"
+  }
+]

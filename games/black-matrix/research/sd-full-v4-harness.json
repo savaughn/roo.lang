@@ -1,0 +1,48 @@
+{
+ "task": "sd-full-v4: final punctuation in tiles, 13 px exec labels, town-exit Yes/No",
+ "pack": "build/black-matrix/sd-full-v4/Black-Matrix (Japan) (Rerelease).eng",
+ "pack_sha256": "c17bdc3af6ae521d1f7738b4f327c5fc243e18b36cce7d24565e973cfd515293",
+ "build": {
+  "command": "CROSS_COMPILE=.../sh-elf- python3 games/black-matrix/translation/build_full.py --out build/black-matrix/sd-full-v4",
+  "failures": 0,
+  "unique_tiles": 13376,
+  "blob_bytes": 1284640,
+  "native_punctuation_rows": 2,
+  "ellipsis_split_rows": 1,
+  "native_punctuation_row_list": [
+   "member 64 offset 0x3ae (ellipsis split, last resort)",
+   "member 334 offset 0xb56 (padding placement)"
+  ]
+ },
+ "tests": [
+  "tests/test_black_matrix_text.py: 73 ok",
+  "research/test_scenario_vm.py: all checks passed"
+ ],
+ "punctuation": {
+  "rule": "tiles unless text needs the 17th column; ellipsis never split unless no other layout fits",
+  "harness_dir": "build/black-matrix/record-harness/full-v4-punct/",
+  "records": 20,
+  "passed": 20,
+  "mosaics": [
+   "mosaic-en-1.png",
+   "mosaic-en-2.png",
+   "mosaic-en-3.png"
+  ],
+  "findings": "gaps gone in 10:794/1208, 11:4084, 45:2764, 62:2764, 147:1300 ('then!', 'insane'!!', 'forget it!'); ellipses whole in 28:2184, 10:2176, 269:1886, 63:362; 64:942 still shows the last-resort split ellipsis; 334:2902 puts the second '!' in the 17th column (small, near the continue arrow). Speaker-name fields on 114:862, 269:1886, 11:7976, 63:362 still show katakana (harness takes dynamic names from the checkpoint, as in v3)."
+ },
+ "exec_labels": {
+  "layout": "proportional 13 px slices under build_full --layout proportional (executable rows now follow the builder layout); town/battle menu labels Title case, 3 cells = 39 px",
+  "run": "build/black-matrix/checkpoint-runner/full-v4-town-menu/ (mosaic.png, menu-zoom-6x.png, yesno-zoom-12x.png, run/shot_*.png)",
+  "guard_cold_run": "build/black-matrix/checkpoint-runner/full-v4-guard/ (guard.mcs at 1040.01 s, probe font base 0x02400000)",
+  "result": "town menu legible: Equip, Ritual, Shop, Save, Load, Setup, Exit, no overlap; Yes/No box legible",
+  "unverified": "map SAVE/LOAD, unit/battle menus, status messages and spell strips were not run in the emulator"
+ },
+ "yes_no": {
+  "record": "1ST.BIN offset 462396 (0x70e3c), 6 cells: [は,blank,い][い,い,え]",
+  "row": "translation/system/exec-labels.json",
+  "layout": "native glyph tokens (text_layout native). First attempt with tile tokens drew garbage: this box is not drawn by the tile-aware bulk renderer (VDP1 sprites at X 235/248/261, textures 0x05c13420..)",
+  "siblings": "none found: no other counted kana record in 1ST.BIN, and no Yes/No record in PARAMETA/SYSTEM/CHAR (token scan of all files)"
+ },
+ "emulator_runs": 7,
+ "does_not_prove": "SAROO or hardware behavior; other exec records; Yes/No cursor behaviour beyond the screenshot"
+}

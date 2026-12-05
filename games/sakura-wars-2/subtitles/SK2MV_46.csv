@@ -1,0 +1,9 @@
+id,japanese,english,note,cue,start,end
+mv46_01,,Good evening!,ASR-draft; no human listening; UNCERTAIN: ASR start garbled (おこ prefix),47,133,213
+mv46_02,,I'm Beni-yakko!,ASR-draft; no human listening; stronger-model text review; UNCERTAIN: reviewer inference (no listening) that ASR でにやっこ is 紅やっこ (Kohran as a geisha); どす is Kyoto speech,47,215,270
+mv46_03,,I'm Sakura-yakko!,ASR-draft; no human listening; stronger-model text review; UNCERTAIN: geisha stage name; ASR only,47,271,339
+mv46_04,,Nice to meet you!,ASR-draft; no human listening,47,346,376
+mv46_05,,Next time on Sakura Wars 2,ASR-draft; no human listening; stronger-model text review; ASR 対戦 read as 大戦 (title),47,423,478
+mv46_06,,Rampage! The Fireball|Geisha Girls!,ASR-draft; no human listening; stronger-model text review; UNCERTAIN: ひのたま read as 火の玉 (fireball); episode title from ASR,47,478,555
+mv46_07,,Taisho cherry blossoms|in a storm of romance!,ASR-draft; no human listening; stronger-model text review; Reviewer inference (no listening): series tagline 太正桜に浪漫の嵐; ASR text was garbled,47,567,635
+mv46_08,,We won't let villains|get away with it!,ASR-draft; no human listening; stronger-model text review; Kansai speech (許さへんで),47,660,717

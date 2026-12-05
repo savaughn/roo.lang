@@ -1,0 +1,110 @@
+{
+ "file": "SAKURA1/SK1007.BIN",
+ "rows": [
+  {
+   "id": "SK1007.BIN:6",
+   "text": "I see... It was a body double!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "wording: stilted dialect rendering"
+  },
+  {
+   "id": "SK1007.BIN:8",
+   "text": "If this seal breaks, the spirits sealed under the capital are unleashed...",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "meaning: dropped \"sealed deep\"/power"
+  },
+  {
+   "id": "SK1007.BIN:9",
+   "text": "Yes, all to restore this capital to its proper form... A purification.",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "meaning: \u3059\u3079\u3066\u306f...\u305f\u3081 (purpose) lost"
+  },
+  {
+   "id": "SK1007.BIN:21",
+   "text": "Once the Hakkimon Fuuma-jin activates, no one can stop the capital's collapse.",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "term: romanization Fuuma-jin"
+  },
+  {
+   "id": "SK1007.BIN:22",
+   "text": "I won't let you have your way! Draw your sword, Kyogoku Keigo!",
+   "speaker": "Sakura",
+   "note": "",
+   "reason": "note cleared: Keigo confirmed by caller"
+  },
+  {
+   "id": "SK1007.BIN:23",
+   "text": "I won't let you touch Lord Kyogoku! Your life is mine to take!",
+   "speaker": "Kiou",
+   "note": "UNCERTAIN: speaker set to Kiou from code 17 matching Kiou's silent rows 29/32 (Kongou is code 18); Kongou possible.",
+   "reason": "speaker"
+  },
+  {
+   "id": "SK1007.BIN:34",
+   "text": "The time has come... All that remains is to activate the Fuuma-jin.",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "term: Fuuma-jin"
+  },
+  {
+   "id": "SK1007.BIN:35",
+   "text": "Capital, reveal your true form! Kyogoku bears all your regret and rage!",
+   "speaker": "Kyogoku",
+   "note": "",
+   "reason": "wording: natural self-reference"
+  },
+  {
+   "id": "SK1007.BIN:37",
+   "text": "Yaaaah!",
+   "speaker": "Kyogoku",
+   "note": "UNCERTAIN: cry (\u3044\u3084\u3041) may be a kiai or a scream; speaker chain suggests Kyogoku.",
+   "reason": "wording: kiai not Nooo"
+  },
+  {
+   "id": "SK1007.BIN:38",
+   "text": "What the...! Everyone, watch out! The ground's gonna split open!",
+   "speaker": "Kanna",
+   "note": "",
+   "reason": "voice: Kanna rough speech"
+  },
+  {
+   "id": "SK1007.BIN:56",
+   "text": "Koutou Mukei. Once owned by Yamazaki Shinnosuke. Entrusted by Kazuma.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "note cleared: Kazuma confirmed"
+  },
+  {
+   "id": "SK1007.BIN:59",
+   "text": "A lighter entrusted by the inn.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording: item rows are third person"
+  },
+  {
+   "id": "SK1007.BIN:61",
+   "text": "Plates for the welcome party. Sakura asked Ogami to bring them.",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording: third person"
+  },
+  {
+   "id": "SK1007.BIN:104",
+   "text": "Run any macro.",
+   "speaker": "Ogami",
+   "note": "",
+   "reason": "choice: short and parallel"
+  },
+  {
+   "id": "SK1007.BIN:110",
+   "text": "6. Kyogoku Was Alive",
+   "speaker": "unknown",
+   "note": "",
+   "reason": "wording"
+  }
+ ]
+}

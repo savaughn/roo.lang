@@ -1,0 +1,68 @@
+[
+  {
+    "offset": 469836,
+    "source_sha256": "03bf8efb6617a7710a6000df4d51d789d654fbd6b12819f4efb3ecbc6383641b",
+    "japanese": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Equip",
+      "Ritual",
+      "Shop",
+      "Save",
+      "Load",
+      "Setup",
+      "Sortie"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "evidence": "Companion table shares the same menu format and differs in the final glyph. Battle route replay pending. FIT (3 cells = 39 px each): 'INFUSE' -> 'Ritual' (儀式, literal), 'CONFIG' -> 'Setup', 'DEPLOY' (44 px) -> 'Sortie' (出撃; parameter text still says deploy). Title case: capitals are about 10 px wide.",
+    "text_layout": "proportional"
+  },
+  {
+    "offset": 469880,
+    "source_sha256": "4a19720da634a810722b4ac905dd88cf218ffa1471eb1f4948fa78cc6931db01",
+    "japanese": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "english_labels": [
+      "Equip",
+      "Ritual",
+      "Shop",
+      "Save",
+      "Load",
+      "Setup",
+      "Exit"
+    ],
+    "label_cells": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "evidence": "Original stock menu loaded this record into VDP1. FIT (3 cells = 39 px each): 'INFUSE' -> 'Ritual' (儀式, literal), 'CONFIG' -> 'Setup'. Title case: capitals are about 10 px wide.",
+    "text_layout": "proportional"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "target": "T-20115G V1.001",
+  "evidence": "Stock Japanese restore from chapter-advance/chapter.mcs (1575 s). Member 114 offset 1178 is the last scenario dialogue call; no further calls were captured. The scene continues into a tactical battle (initial placement mode, then 'PLAYER TURN').",
+  "result": "no_new_calls",
+  "final_call": {
+    "trace": 55,
+    "offset": 1178,
+    "style": 1,
+    "count": 16,
+    "members": [
+      114
+    ],
+    "source_sha256": "bf094afa0752a686c968b5987d0cd91e8f8432fe84c74f1173739baa90d4f12f"
+  },
+  "static_note": "Member 114 is 2048 bytes. The candidate index finds no message operand after offset 1178; bytes after the record are other opcodes.",
+  "runs": [
+    {
+      "dir": "build/black-matrix/checkpoint-runner/chapter-advance-2",
+      "restore": "chapter-advance/chapter.mcs",
+      "inputs": "A at 1578 through 1668 every 3 s (hold 0.25), seconds 1672",
+      "calls": 56,
+      "blob_count": 56,
+      "blob_identical_to_reference": true,
+      "checkpoint_sha256": "b6b67ab3f78dd77953f79522e33d1a173e3c7d315fd201752c960284d16a9f38",
+      "note": "Screenshot at 1675 (run -3) showed the Japanese label for initial-position change mode in a battle grid."
+    },
+    {
+      "dir": "build/black-matrix/checkpoint-runner/chapter-advance-3",
+      "inputs": "none; screenshots at 1673 and 1674.9 from chapter-advance-2 checkpoint",
+      "calls": 56
+    },
+    {
+      "dir": "build/black-matrix/checkpoint-runner/chapter-advance-4",
+      "inputs": "A at 1677, 1682, 1687; screenshots every 4 s; seconds 1700",
+      "calls": 56,
+      "checkpoint_sha256": "7ce5a07c5cfb5d4c3ac6ba08a16b63856d62564e18b05a46255ab573e32152ea",
+      "note": "A only rotated/changed the placement cursor; still in placement mode."
+    },
+    {
+      "dir": "build/black-matrix/checkpoint-runner/chapter-advance-5",
+      "inputs": "Start at 1702 (placement confirmation prompt: end with A or C, cancel B); C every 4 s 1712-1760; seconds 1765",
+      "calls": 56,
+      "checkpoint_sha256": "0e28ea44ac159fcea65190e75689c13a96c3888c7f6e285505ef9b93c16b06c4",
+      "clock": "3083160934620 105594",
+      "note": "Placement ended, battle at PLAYER TURN with a command menu; no dialogue calls. Blob unchanged."
+    }
+  ],
+  "collect_trace": "python3 games/black-matrix/research/collect_trace.py --image <cue> --blob-dump <run>/blob.bin --trace-audit build/black-matrix/sd-opening-v15/stock-probe/trace-audit.json --reference chapter-advance/calls.json --out <run>/calls.json",
+  "calls": []
+}

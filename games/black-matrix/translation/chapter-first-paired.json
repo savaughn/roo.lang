@@ -1,0 +1,97 @@
+[
+  {
+    "member": 108,
+    "offset": 218,
+    "source_sha256": "2f3d7a527b81ff58a2b0019f8a0851633db1294424541d86975f22c3eb331a56",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Save your progress here?"
+    ],
+    "pair_glyphs": true,
+    "notes": "Confident native glyph reading. Provisional transcription from native glyph sheet; runtime unverified."
+  },
+  {
+    "member": 113,
+    "offset": 302,
+    "source_sha256": "643a8af65a18042499bedf3be19a6df00e1a0e4170782cc1401ded1144bc309b",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "Of all the crimes in this world,"
+    ],
+    "pair_glyphs": true,
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending."
+  },
+  {
+    "member": 113,
+    "offset": 352,
+    "source_sha256": "739d66941d9cf1d078e5f5a634052d261f9a87b90e9c55014267051afe3e91c8",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "the gravest are",
+      "the Seven Deadly Sins."
+    ],
+    "pair_glyphs": true,
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending."
+  },
+  {
+    "member": 113,
+    "offset": 412,
+    "source_sha256": "00f1b4ba74890bcdebe99c4d6f1bd612129b1ea5d0dd96eab969d4b67d42b072",
+    "japanese": [
+      ""
+    ],
+    "english_lines": [
+      "She spoke of love, one of them,"
+    ],
+    "pair_glyphs": true,
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending."
+  },
+  {
+    "member": 113,
+    "offset": 460,
+    "source_sha256": "9ea9b092488fb339ec7e555a31fa7c623e8ab9c25525dc0cb0bc6ebf64de4074",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "and the Inquisitors dragged her",
+      "off somewhere."
+    ],
+    "pair_glyphs": true,
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending."
+  },
+  {
+    "member": 113,
+    "offset": 540,
+    "source_sha256": "5b6c5bf036742441ac92c84c935d7a8efadc533d061ec1aeb4f90fc51c51b403",
+    "japanese": [
+      ""
+    ],
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending. FIT: reworded from 'With memory lost' to fit proportional layout.",
+    "text_layout": "proportional",
+    "english": "Memory lost,"
+  },
+  {
+    "member": 113,
+    "offset": 572,
+    "source_sha256": "380ac39baad558e520bd235ef278b3a4935caac4451407c735e98f3337c8b075",
+    "japanese": [
+      "",
+      ""
+    ],
+    "english_lines": [
+      "and your master,\n",
+      "your world, gone,"
+    ],
+    "pair_glyphs": true,
+    "notes": "Reviewed against the native wording and surrounding dialogue. Localized replay pending."
+  }
+]

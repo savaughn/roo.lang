@@ -1,19 +1,19 @@
 id,japanese,english,note,cue,start,end
-game20_001,何者? ラファーが!,Who are you? Lafarga!,Japanese ASR-assisted; name normalized to Lafarga from scene/name context; not audio-reviewed.,1,805,1061
-game20_002,くっ、仲間か…,Damn... your allies?,Japanese ASR-assisted; final question/statement nuance uncertain.,1,1097,1258
-game20_003,こうなったら!,In that case...,Japanese ASR-assisted.,1,1258,1308
-game20_004,この子を無事返して欲しくば、エスクードの武器をよこしなさい!,Give me your Escudo weapons|if you want her back safe!,Japanese ASR-assisted; split for renderer limits.,1,1346,1618
-game20_005,卑怯者! 貴様!,Coward!,"Japanese ASR-assisted; overlapping shouted speech is present, only the clearer phrase is translated.",1,1654,1746
-game20_006,どこまで根性が腐ってる,How rotten can you get?,Japanese ASR-assisted; source sentence trails off.,1,1768,1888
-game20_007,なんとでもいい,Say what you like.,ASR text is grammatically uncertain; tentative idiom normalization. Future US-version comparison recommended.,1,1930,2008
-game20_008,さあ、どうするの?,Well? What will you do?,Japanese ASR-assisted.,1,2052,2138
-game20_009,マジックナイトのタマゴさんたち,You Magic Knight rookies!,Japanese ASR-assisted. タマゴ (eggs) is treated as taunt meaning inexperienced rookies; tentative.,1,2158,2304
-game20_010,分かった,I understand.,Japanese ASR-assisted.,1,2452,2502
-game20_011,聞き分けがいいこと,How obedient of you.,Japanese ASR-assisted; tone rendered as a taunt.,1,2630,2748
-game20_012,お前……,You...,Japanese ASR-assisted.,1,3546,3694
-game20_013,俺は、正々堂々とやる,I'll fight fair and square.,Full and focused ASR differ slightly at the ending; core meaning stable.,1,3694,3871
-game20_014,そうか……,I see...,Japanese ASR-assisted.,1,3916,4038
-game20_015,お前、ザガート様に戦乱を……,You would rebel against|Lord Zagato?!,"Uncertain Japanese ending: full ASR heard 戦乱; focused retry heard 戦闘. 反乱 is plausible, not confirmed. Future US-version comparison recommended.",1,4038,4212
-game20_016,ラバーガー、ありがとう!,"Thank you, Lafarga!",Name unclear in ASR (ラバーガー / ザ・バーガー); rendered Lafarga based on character context. Future US-version comparison recommended.,1,4302,4438
-game20_017,武器を取れ!,Take up your weapons!,Japanese ASR-assisted.,1,4992,5149
-game20_018,勝負だ!,Face me!,Japanese ASR-assisted. English ASR outro hallucinations at 83–90s rejected; no Japanese outro appears.,1,5356,5412
+game20_001,,Who are you? Rafaga!,Japanese ASR-assisted; name normalized to Lafarga from scene/name context; not audio-reviewed.,1,805,1061
+game20_002,,Damn... your allies?,Japanese ASR-assisted; final question/statement nuance uncertain.,1,1097,1258
+game20_003,,In that case...,Japanese ASR-assisted.,1,1258,1308
+game20_004,,Give me your Escudo weapons|if you want her back safe!,Japanese ASR-assisted; split for renderer limits.,1,1346,1618
+game20_005,,Coward!,"Japanese ASR-assisted; overlapping shouted speech is present, only the clearer phrase is translated.",1,1654,1746
+game20_006,,How rotten can you get?,Japanese ASR-assisted; source sentence trails off.,1,1768,1888
+game20_007,,Say what you like.,ASR text is grammatically uncertain; tentative idiom normalization. Future US-version comparison recommended.,1,1930,2008
+game20_008,,Well? What will you do?,Japanese ASR-assisted.,1,2052,2138
+game20_009,,You Magic Knight rookies!,Japanese ASR-assisted. タマゴ (eggs) is treated as taunt meaning inexperienced rookies; tentative.,1,2158,2304
+game20_010,,I understand.,Japanese ASR-assisted.,1,2452,2502
+game20_011,,How obedient of you.,Japanese ASR-assisted; tone rendered as a taunt.,1,2630,2748
+game20_012,,You...,Japanese ASR-assisted.,1,3546,3694
+game20_013,,I'll fight fair and square.,Full and focused ASR differ slightly at the ending; core meaning stable.,1,3694,3871
+game20_014,,I see...,Japanese ASR-assisted.,1,3916,4038
+game20_015,,You would rebel against|Lord Zagato?!,"Uncertain Japanese ending: full ASR heard 戦乱; focused retry heard 戦闘. 反乱 is plausible, not confirmed. Future US-version comparison recommended.",1,4038,4212
+game20_016,,"Thank you, Rafaga!",Name unclear in ASR (ラバーガー / ザ・バーガー); rendered Lafarga based on character context. Future US-version comparison recommended.,1,4302,4438
+game20_017,,Take up your weapons!,Japanese ASR-assisted.,1,4992,5149
+game20_018,,Face me!,Japanese ASR-assisted. English ASR outro hallucinations at 83–90s rejected; no Japanese outro appears.,1,5356,5412

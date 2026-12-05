@@ -1,0 +1,61 @@
+{
+ "file": "SAKURA1/SK1101.BIN",
+ "rows": [
+  {
+   "id": "SK1101.BIN:235",
+   "text": "Hm.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording: no ellipsis in the Japanese"
+  },
+  {
+   "id": "SK1101.BIN:251",
+   "text": "Well... the Mikasa got off the ground safely.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording: stilted 'too'"
+  },
+  {
+   "id": "SK1101.BIN:264",
+   "text": "...But only if we know the Musashi's weak point.",
+   "speaker": "Reni",
+   "note": "UNCERTAIN: speaker set to Reni from portrait code 8 (held in earlier banks); casual 'dakedo ne' tone could also suit another girl.",
+   "reason": "speaker: code 8 is Reni; Sumire's -wa style absent"
+  },
+  {
+   "id": "SK1101.BIN:272",
+   "text": "Get the Mikasa airborne with no plan at all? That's too sad.",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "wording"
+  },
+  {
+   "id": "SK1101.BIN:289",
+   "text": "Ogami, go! Split the Flower Division in two teams of four and clear the engines!",
+   "speaker": "Yoneda",
+   "note": "",
+   "reason": "meaning: dropped Ogami address, 'fours' unclear"
+  },
+  {
+   "id": "SK1101.BIN:299",
+   "text": "Ensign. Surely you wouldn't dream of leaving me behind, would you?",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "voice: Sumire too plain"
+  },
+  {
+   "id": "SK1101.BIN:305",
+   "text": "...I can't shake the feeling I've been brushed off, though...",
+   "speaker": "Sumire",
+   "note": "",
+   "reason": "wording: gomakasu = brushed off"
+  },
+  {
+   "id": "SK1101.BIN:336",
+   "text": "Leave it to me! The Mikasa's Assault Force tech at its best. We won't lose her!",
+   "speaker": "Kohran",
+   "note": "",
+   "reason": "meaning: kesshou = best of our tech"
+  }
+ ]
+}

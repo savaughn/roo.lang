@@ -1,0 +1,102 @@
+{
+ "fonts": {
+  "credit": [
+   "/System/Library/Fonts/Supplemental/Times New Roman Bold.ttf",
+   0
+  ]
+ },
+ "clips": {
+  "OPENING": {
+   "kind": "fade",
+   "font": "credit",
+   "note": "Four credit cards on near-black; Japanese read from frames (シナリオ原作 / ネコプロダクション, 監修 / B/M doubt, 制作 / NECインターチャネル, 開発 / フライト・プラン). Latin 'B/M doubt' is untouched.",
+   "cards": [
+    {
+     "id": "scenario",
+     "t": [
+      5.6,
+      11.6
+     ],
+     "lines": [
+      "Original Scenario",
+      "Neko Production"
+     ],
+     "box": [
+      0,
+      0,
+      172,
+      42
+     ],
+     "align": "l",
+     "max_size": 15,
+     "track": 0.3
+    },
+    {
+     "id": "supervisor",
+     "t": [
+      21.4,
+      27.8
+     ],
+     "lines": [
+      "Supervised by"
+     ],
+     "region": [
+      112,
+      141,
+      0,
+      192
+     ],
+     "box": [
+      70,
+      117,
+      192,
+      140
+     ],
+     "align": "r",
+     "max_size": 15,
+     "track": 0.3
+    },
+    {
+     "id": "producer",
+     "t": [
+      29.9,
+      36.2
+     ],
+     "lines": [
+      "Produced by",
+      "NEC Interchannel"
+     ],
+     "box": [
+      0,
+      0,
+      172,
+      42
+     ],
+     "align": "l",
+     "max_size": 15,
+     "track": 0.3
+    },
+    {
+     "id": "developer",
+     "t": [
+      46.2,
+      48.3
+     ],
+     "lines": [
+      "Developed by",
+      "Flight-Plan"
+     ],
+     "box": [
+      60,
+      118,
+      192,
+      160
+     ],
+     "align": "r",
+     "max_size": 15,
+     "track": 0.3
+    }
+   ]
+  }
+ }
+}

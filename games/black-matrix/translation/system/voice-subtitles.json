@@ -1,0 +1,789 @@
+[
+ {
+  "voice_index": 72,
+  "speaker": "{f101}",
+  "english": "As long as you're by my side, I don't need anything else.",
+  "member": 118,
+  "offset": 389,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 72,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 7,
+   "record_offset": 3874,
+   "source_sha256": "bb9e9d579b379b8fbcef2dd00201a2517496d203e8b3690ce171f5022a54ff7b",
+   "row_file": "member7-after-meal.json",
+   "japanese": [
+    "【⟦f101⟧⟦001e⟧",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 58,
+  "speaker": "{f101}",
+  "english": "I can't believe we can do this together again.",
+  "member": 118,
+  "offset": 406,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 58,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 7,
+   "record_offset": 2674,
+   "source_sha256": "23c4ea13b4de2621ccbc02da3fbd0ab022a744fc5dc6112832343922af08960c",
+   "row_file": "member7-after-meal.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 80,
+  "speaker": "{f101}",
+  "english": "You aren't used to this world's ways, right?",
+  "member": 118,
+  "offset": 423,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 80,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 7,
+   "record_offset": 4706,
+   "source_sha256": "12789e88a92752b20642430ad33d8e0cd93d6d7472ac4569e8d7458de341ef00",
+   "row_file": "member7-close.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "adapted": "The source row continues an earlier sentence; recast as a standalone line for the flashback (wording otherwise follows the source row and the clip ASR).",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 95,
+  "speaker": "{f101}",
+  "english": "I... I...",
+  "member": 118,
+  "offset": 440,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 95,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 10,
+   "record_offset": 3154,
+   "source_sha256": "2eee1d630391e585f40b8c2d22d9529be135d804e0d3b7f8856273d360facd75",
+   "row_file": "member10-interrogation-close-paired.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 96,
+  "speaker": "{f101}",
+  "english": "I love him. I truly do!!",
+  "member": 118,
+  "offset": 457,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 96,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 10,
+   "record_offset": 3186,
+   "source_sha256": "f8f99acc0ee4ff4871cb9fa95d02ac5359df5d1e1d7c5f7a90cd7f75f7f1d242",
+   "row_file": "member10-interrogation-close-paired.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 290,
+  "speaker": "{f101}",
+  "english": "If you're by my side... I don't need anything else.",
+  "member": 118,
+  "offset": 488,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 290,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 24,
+   "record_offset": 5634,
+   "source_sha256": "92f92b283c7093974b2fd650827fdc0f9570a8487c95b2d3d9468e576e77dde3",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 262,
+  "speaker": "{f101}",
+  "english": "Yay!! I did it! Big brother praised me!!",
+  "member": 118,
+  "offset": 505,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 262,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 24,
+   "record_offset": 3628,
+   "source_sha256": "7c31371a1f7030233f9d930f96d1b20dc2efea354b63c555e869dc6958c1c087",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 308,
+  "speaker": "{f101}",
+  "english": "You've lost all your 'memories' of this world, right?",
+  "member": 118,
+  "offset": 522,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 308,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 24,
+   "record_offset": 7100,
+   "source_sha256": "ba260f5be9efa0b825d11f7b05bcab01b2b22dca10704a2d448329e1829fe3eb",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "adapted": "The source row continues an earlier sentence; recast as a standalone line for the flashback (wording otherwise follows the source row and the clip ASR).",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 324,
+  "speaker": "{f101}",
+  "english": "I... I...",
+  "member": 118,
+  "offset": 539,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 324,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 27,
+   "record_offset": 3444,
+   "source_sha256": "0204fb5b1d685745123ba1ec08707ae32d3c6071efe203fbc64c2482cf205eb5",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 325,
+  "speaker": "{f101}",
+  "english": "I love big brother!!",
+  "member": 118,
+  "offset": 556,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 325,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 27,
+   "record_offset": 3494,
+   "source_sha256": "5ba438274d16961be18ac00ea5e91d87d7b46016a34f12901b6a707863262157",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 526,
+  "speaker": "{f101}",
+  "english": "I'd have to keep living again with my true face hidden.",
+  "member": 118,
+  "offset": 587,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 526,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 41,
+   "record_offset": 4288,
+   "source_sha256": "5ebf515dd0882d9648d59776dc197d58ed2e93f83165a34f355e1c48267a20e9",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 512,
+  "speaker": "{f101}",
+  "english": "It should be so normal... but somehow I'm so happy now!",
+  "member": 118,
+  "offset": 604,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 512,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 41,
+   "record_offset": 3170,
+   "source_sha256": "d368a1f67213faabfeeb814f671efcccceb5e7216616a2f3eeef201046fc46fc",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed.",
+  "adapted": "Shortened to fit the native window (speaker line + 2 lines of 16 cells); the source row is longer."
+ },
+ {
+  "voice_index": 537,
+  "speaker": "{f101}",
+  "english": "You're not used to this world's 'common sense' yet...!?",
+  "member": 118,
+  "offset": 621,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 537,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 41,
+   "record_offset": 5414,
+   "source_sha256": "cc3a880e8847df03d67ef5a5a33acd02e456a6b9065b5c0471516eab4cc2c496",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "adapted": "The source row continues an earlier sentence; recast as a standalone line for the flashback (wording otherwise follows the source row and the clip ASR).",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 552,
+  "speaker": "{f101}",
+  "english": "I...",
+  "member": 118,
+  "offset": 638,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 552,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 44,
+   "record_offset": 3198,
+   "source_sha256": "fc7c48a8c8d91e8e1f2a6cecbf81b7c89963f68c94fe88c1e7ad8950cf7034fc",
+   "row_file": "full-rows.json",
+   "japanese": [
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 553,
+  "speaker": "{f101}",
+  "english": "I 'love' him!",
+  "member": 118,
+  "offset": 655,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 553,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 44,
+   "record_offset": 3228,
+   "source_sha256": "3fd57021217053cef8ee4a4a1fbfb558f10ce0b7bacafa726e1153586af28c47",
+   "row_file": "full-rows.json",
+   "japanese": [
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 780,
+  "speaker": "{f101}",
+  "english": "I think only with you could I ever let myself be spoiled...",
+  "member": 118,
+  "offset": 686,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 780,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 58,
+   "record_offset": 5760,
+   "source_sha256": "90bec79a17c14fd0de51bd50d8ecc8c605fb45deb20bb002eec6274b77c9e783",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed.",
+  "adapted": "Shortened to fit the native window (speaker line + 2 lines of 16 cells); the source row is longer."
+ },
+ {
+  "voice_index": 754,
+  "speaker": "{f101}",
+  "english": "Huh... me? I'm fine!",
+  "member": 118,
+  "offset": 703,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 754,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 58,
+   "record_offset": 4076,
+   "source_sha256": "e903851a4cba25023dbe7f44fd533e7fc960eca87a53f722c75f5cdbcd21416d",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 792,
+  "speaker": "{f101}",
+  "english": "You're not used to this world's 'common sense', right?",
+  "member": 118,
+  "offset": 720,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 792,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 58,
+   "record_offset": 6802,
+   "source_sha256": "4f2affc57c855f43738ffaa2dd9ebbf8aa5e0ea5ed9abab97f52ee23105888ae",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "adapted": "The source row continues an earlier sentence; recast as a standalone line for the flashback (wording otherwise follows the source row and the clip ASR).",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 805,
+  "speaker": "{f101}",
+  "english": "I... I...",
+  "member": 118,
+  "offset": 737,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 805,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 61,
+   "record_offset": 3266,
+   "source_sha256": "fe57a05853c0ddab32bd6e46c596d2e01fa97bcc50f672596b0d902fa30eaaee",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 806,
+  "speaker": "{f101}",
+  "english": "I 'love' him!!",
+  "member": 118,
+  "offset": 754,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 806,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 61,
+   "record_offset": 3310,
+   "source_sha256": "6d56a4191795dab2fe6853f680f636fbc852246fec868147d86299ae15d43d37",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 998,
+  "speaker": "{f101}",
+  "english": "Always... You'll be with me... always.",
+  "member": 118,
+  "offset": 785,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 998,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 75,
+   "record_offset": 3964,
+   "source_sha256": "3d7ce1af3666e7b848c44e2c44bf15bb8d9e2a8617542152e5c482496b9d3edc",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "【【f101 dynamic name】】",
+    "",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 985,
+  "speaker": "{f101}",
+  "english": "I never imagined I'd end up doing something like this!",
+  "member": 118,
+  "offset": 802,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 985,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 75,
+   "record_offset": 3008,
+   "source_sha256": "781cd772350260bbc734012580a03b2c37f6900573b8dbf7f56b5b965eb39669",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1011,
+  "speaker": "{f101}",
+  "english": "You can't be used to this world's 'common sense'.",
+  "member": 118,
+  "offset": 819,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1011,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 75,
+   "record_offset": 5254,
+   "source_sha256": "6753132365d43db7b390cf3834cda671f0111273709f02f6f42f38e697620d3f",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "adapted": "The source row continues an earlier sentence; recast as a standalone line for the flashback (wording otherwise follows the source row and the clip ASR).",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1026,
+  "speaker": "{f101}",
+  "english": "I...",
+  "member": 118,
+  "offset": 836,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1026,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 78,
+   "record_offset": 3286,
+   "source_sha256": "0c94a2aeb68b48741bea2f292c33376a1f6f23c88156a520d5e0fa4ad175b7b6",
+   "row_file": "full-rows.json",
+   "japanese": [
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1027,
+  "speaker": "{f101}",
+  "english": "I absolutely 'love' him!!",
+  "member": 118,
+  "offset": 853,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1027,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 78,
+   "record_offset": 3314,
+   "source_sha256": "22648cc2884d92847917ab162b8f09d4a2b56fcdb1956160d190a713fc5aa728",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1200,
+  "speaker": "{f101}",
+  "english": "I'd do anything for you!",
+  "member": 118,
+  "offset": 869,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1200,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 92,
+   "record_offset": 3752,
+   "source_sha256": "2ca5b6eea04575e38da2bc0543197f0f5f375dc12e2eb1cd43cd0e59ebf87e3e",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1182,
+  "speaker": "{f101}",
+  "english": "Good.",
+  "member": 118,
+  "offset": 886,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1182,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 92,
+   "record_offset": 2596,
+   "source_sha256": "ca51a0273492de19636e71cd4034fbb737b4f971d21202d93e539623117ae1cb",
+   "row_file": "full-rows.json",
+   "japanese": [
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1208,
+  "speaker": "{f101}",
+  "english": "You can't be used to this world's 'common sense'.",
+  "member": 118,
+  "offset": 903,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1208,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 92,
+   "record_offset": 4538,
+   "source_sha256": "9c46bea27c4e7cb81b72caeba0c782e370114003d2aedafcd8131e8966557fc0",
+   "row_file": "full-rows.json",
+   "japanese": [
+    "",
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "adapted": "The source row continues an earlier sentence; recast as a standalone line for the flashback (wording otherwise follows the source row and the clip ASR).",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1226,
+  "speaker": "{f101}",
+  "english": "I... this guy...",
+  "member": 118,
+  "offset": 920,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1226,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 95,
+   "record_offset": 3304,
+   "source_sha256": "430b1727042ee0076da22afa16c95cf16b03f96487ab79b1f0a26aa5da730a62",
+   "row_file": "full-rows.json",
+   "japanese": [
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 1227,
+  "speaker": "{f101}",
+  "english": "I 'love' him!!",
+  "member": 118,
+  "offset": 937,
+  "next_opcode": 56,
+  "file": "PCM1.DAT",
+  "file_member": 1227,
+  "skip_flag": 1,
+  "status": "reused-reviewed-row",
+  "source": {
+   "member": 95,
+   "record_offset": 3348,
+   "source_sha256": "a3f06aa2908df65b351388205ef862714d45849d7d6a83c4fb77f5755eb8ed55",
+   "row_file": "full-rows.json",
+   "japanese": [
+    ""
+   ]
+  },
+  "asr_ja": "",
+  "evidence": "Same PCM clip as the text-paired line at the source record (static script analysis); English copied from that reviewed row. Speaker is the master name (F101), as in the source scenes. Member 118 branches on variable 0x0702; ASR-assisted, not audio-reviewed."
+ },
+ {
+  "voice_index": 2502,
+  "speaker": null,
+  "english": "Hey.",
+  "member": 217,
+  "offset": 5120,
+  "next_opcode": 45,
+  "file": "PCM2.DAT",
+  "file_member": 261,
+  "skip_flag": 0,
+  "status": "tentative",
+  "asr_ja": "",
+  "evidence": "ASR-assisted (faster-whisper medium, low confidence, 1.9 s); no text record. Plays after Baal's incantation (217:0x1286) and before his 'Death to all who defy me!!' (217:0x1460); the script continues (next opcode 45) while it plays. Speaker unknown, so no label. Could also be a shout rather than a greeting; not audio-reviewed."
+ },
+ {
+  "voice_index": 3644,
+  "speaker": null,
+  "english": null,
+  "member": 324,
+  "offset": 532,
+  "next_opcode": 56,
+  "file": "PCM2.DAT",
+  "file_member": 1403,
+  "skip_flag": 0,
+  "status": "skipped",
+  "asr_ja": null,
+  "evidence": "26.5 s clip; ASR output is mixed-language noise ('行くと驚きながら大当りで、 ilsu ting kgroup ...'), so it is probably not speech (music or effects). Plays at the start of member 324 before Philip's 'Wh-what is this place?'. Left without a subtitle; not audio-reviewed."
+ },
+ {
+  "voice_index": 4044,
+  "speaker": "Rupirupi",
+  "english": "We'll always be together.",
+  "member": 359,
+  "offset": 8607,
+  "next_opcode": 14,
+  "file": "PCM2.DAT",
+  "file_member": 1803,
+  "skip_flag": 0,
+  "status": "asr-assisted",
+  "asr_ja": "",
+  "evidence": "ASR-assisted (medium, not low confidence). Follows Rupirupi's line 'From now on, we'll be together forever.' (359:0x2148) and echoes it; speaker inferred from context."
+ },
+ {
+  "voice_index": 4078,
+  "speaker": "Rupirupi",
+  "english": "Master!",
+  "member": 360,
+  "offset": 3578,
+  "next_opcode": 56,
+  "file": "PCM2.DAT",
+  "file_member": 1837,
+  "skip_flag": 0,
+  "status": "tentative",
+  "asr_ja": "",
+  "evidence": "ASR-assisted, low confidence ('おっしゃーさま', 1.7 s). Read as お師匠さま, Rupirupi's form of address for John (141:0x310 'お師匠さま?', translated 'Master'). It answers John's thought 'Rupirupi, I love you' (360:0xdc2) while he wears the armor holding her soul. Inference, not audio-reviewed."
+ }
+]

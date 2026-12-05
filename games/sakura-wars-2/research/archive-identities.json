@@ -1,0 +1,450 @@
+[
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Demo).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Demo) (Track 1).bin",
+        "bytes": 53348064,
+        "zip_crc32": "ea342a1e",
+        "sha256": "855d344c8b0834c4d7ac1484c38b1d60ff29639e9d48534e91254ec9b1133065",
+        "ip": {
+          "product": "6106864",
+          "version": "V1.001",
+          "date": "19980117",
+          "disc": "CD-1/1",
+          "area": "J",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "abd9662c"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Demo) (Track 2).bin",
+        "bytes": 3880800,
+        "zip_crc32": "ea2afe21",
+        "sha256": "deb011d334e19728d1ae584f1a5c51045a16dd00e18e0925157c6346d4350f02"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Demo).cue",
+        "bytes": 315,
+        "zip_crc32": "b98ffac4",
+        "sha256": "0c449c5db516133da0eeceaa5e196334baf7e351f4134f80ee02f6ad412e9a05"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Rev A).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Rev A) (Track 1).bin",
+        "bytes": 655554144,
+        "zip_crc32": "d45c6b0c",
+        "sha256": "654cc1d9af1cd6d5eef2e7d9bf8a64b7d5d31a453ea5124020a7b58c67b12d56",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.004",
+          "date": "19980324",
+          "disc": "CD-1/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "0480f70d"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Rev A) (Track 2).bin",
+        "bytes": 4092480,
+        "zip_crc32": "9d69744d",
+        "sha256": "d25726681a38b0fa403c833a66785fbc1e98cd35917f5e21f6a9a0a3f8f2aa01"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Rev A).cue",
+        "bytes": 335,
+        "zip_crc32": "524cc4e3",
+        "sha256": "a0fb0039808d1d0c511a6de3a97b7f070b881b1dca3c6f68ce4928fa43ad5afe"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban) (1M, 3M, 4M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban) (1M, 3M, 4M) (Track 1).bin",
+        "bytes": 655554144,
+        "zip_crc32": "d7b04497",
+        "sha256": "32ea052345517cad2efcb77eb0906ba36d8d9a01e97000aa3905932906921c71",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-1/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "31e079b5"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban) (1M, 3M, 4M) (Track 2).bin",
+        "bytes": 4092480,
+        "zip_crc32": "a49c5592",
+        "sha256": "850257397590c309d8232bbcf000852e65f1d12bce8e5862ecf2c1f0ba603ccf"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban) (1M, 3M, 4M).cue",
+        "bytes": 385,
+        "zip_crc32": "ddf5ad3c",
+        "sha256": "7e1b59e29c9f87659ca9b4d486f71b5748092dc8804a3de5a3822358b5d0e6cd"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban) (Track 1).bin",
+        "bytes": 655554144,
+        "zip_crc32": "d7b04497",
+        "sha256": "32ea052345517cad2efcb77eb0906ba36d8d9a01e97000aa3905932906921c71",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-1/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "31e079b5"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban) (Track 2).bin",
+        "bytes": 4092480,
+        "zip_crc32": "b4c46bdb",
+        "sha256": "8508138ef12abd1b4718fb6020738c0d1b4feea20bb92b7796127ef55a9a0fd1"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Shokai Tokutenban).cue",
+        "bytes": 359,
+        "zip_crc32": "de225465",
+        "sha256": "959e746a6f50dabd6c8137b641dc98f8928dbe03ca5ee217ee9907a59f29a1ce"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (10M, 11M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (10M, 11M) (Track 1).bin",
+        "bytes": 652296624,
+        "zip_crc32": "47363867",
+        "sha256": "599041f31bab4d6862fb903c3601c109199c695e2ce913113000eab2ce907d19",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.004",
+          "date": "19980324",
+          "disc": "CD-2/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "624c361f"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (10M, 11M) (Track 2).bin",
+        "bytes": 6740832,
+        "zip_crc32": "21444588",
+        "sha256": "3f7333f807620c11d12380ac54111589fc7d991beb9fbf6df430f6615acfab76"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (10M, 11M).cue",
+        "bytes": 357,
+        "zip_crc32": "fcb86312",
+        "sha256": "efb51121b90d3e2dc07bf893f832c0d880a776d84e25cd6413834d2e5176d9bf"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (12M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (12M) (Track 1).bin",
+        "bytes": 652296624,
+        "zip_crc32": "47363867",
+        "sha256": "599041f31bab4d6862fb903c3601c109199c695e2ce913113000eab2ce907d19",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.004",
+          "date": "19980324",
+          "disc": "CD-2/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "624c361f"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (12M) (Track 2).bin",
+        "bytes": 6740832,
+        "zip_crc32": "a646e3b7",
+        "sha256": "fd458aa0109fd343bc4e6cbfea0293ffb27a91cdd985180198ba2873d8e719d3"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (12M).cue",
+        "bytes": 347,
+        "zip_crc32": "59869f14",
+        "sha256": "5396390cd5dbf2b3c942fc7dbbe104c79d8511188cdc9d317f8d6c916d9a6841"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (1M, 2M, 4M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (1M, 2M, 4M) (Track 1).bin",
+        "bytes": 652296624,
+        "zip_crc32": "92b0049f",
+        "sha256": "e0813efa120b8e29eb8875050d918042ad7f42de7a1d80c3004f9531b4ce1820",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-2/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "572cb8a7"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (1M, 2M, 4M) (Track 2).bin",
+        "bytes": 6740832,
+        "zip_crc32": "2b8b1e4d",
+        "sha256": "80b294ddd7286ca978bc3651ef47d1e98b722632ac9939e47aa35ccb6426cd10"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (1M, 2M, 4M).cue",
+        "bytes": 385,
+        "zip_crc32": "fac381bf",
+        "sha256": "707f0ec4400749b722571190fde8f743f9f375d5a5dc65e287a05fed0e7c5886"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (3M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (3M) (Track 1).bin",
+        "bytes": 652296624,
+        "zip_crc32": "92b0049f",
+        "sha256": "e0813efa120b8e29eb8875050d918042ad7f42de7a1d80c3004f9531b4ce1820",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-2/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "572cb8a7"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (3M) (Track 2).bin",
+        "bytes": 6740832,
+        "zip_crc32": "a3ffb325",
+        "sha256": "46082e7ff67a17ac22adf5121aeabb0d17122fba49192670c84eefd4407ba1ca"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (3M).cue",
+        "bytes": 369,
+        "zip_crc32": "691d04c0",
+        "sha256": "d80b4d186ff125bfc5407e42e2170728f4e5d27e87e1822aef1b1b6577ca79a7"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (Track 1).bin",
+        "bytes": 652296624,
+        "zip_crc32": "92b0049f",
+        "sha256": "e0813efa120b8e29eb8875050d918042ad7f42de7a1d80c3004f9531b4ce1820",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-2/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "572cb8a7"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban) (Track 2).bin",
+        "bytes": 6740832,
+        "zip_crc32": "58d32f02",
+        "sha256": "dfb07f83582862d615c8408cae5741301e5dffee9e78c231f4bfd3e8e91fc61d"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Shokai Tokutenban).cue",
+        "bytes": 359,
+        "zip_crc32": "b1ea4a26",
+        "sha256": "59af7b03b593cdcafb45fda9b3ddf5750bb19d31cd9a947bbcaf8f93da1d82c3"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (12M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (12M) (Track 1).bin",
+        "bytes": 654707424,
+        "zip_crc32": "96bc2dbd",
+        "sha256": "add2dbdf5f5fffed10f6179da049339b5740bb855f610b0122daa1709e764e59",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.004",
+          "date": "19980324",
+          "disc": "CD-3/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "f6d88b2e"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (12M) (Track 2).bin",
+        "bytes": 5825904,
+        "zip_crc32": "25eba83b",
+        "sha256": "436650af6d716ec1afc0da177f627ec64df51dabae59e83136d802ddb6dc19be"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (12M).cue",
+        "bytes": 347,
+        "zip_crc32": "594077b0",
+        "sha256": "cd878dc1bbe380f7fad728e95f8d0c6d6c19424c324da4dcc37fa186b28b1f02"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (13M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (13M) (Track 1).bin",
+        "bytes": 654707424,
+        "zip_crc32": "96bc2dbd",
+        "sha256": "add2dbdf5f5fffed10f6179da049339b5740bb855f610b0122daa1709e764e59",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.004",
+          "date": "19980324",
+          "disc": "CD-3/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "f6d88b2e"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (13M) (Track 2).bin",
+        "bytes": 5825904,
+        "zip_crc32": "e5debf19",
+        "sha256": "fd005587e1c0d6730e0cfde7d700b521adab334ea9f14c37ac2b2e3329f6e5a5"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (13M).cue",
+        "bytes": 347,
+        "zip_crc32": "bec95816",
+        "sha256": "50e0916d6c6754f24ae60d55ec25e67f914db2ebdd4bfba5aa80542a2921809f"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (2M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (2M) (Track 1).bin",
+        "bytes": 654709776,
+        "zip_crc32": "23c25c87",
+        "sha256": "639e86eceda13e86d279872e6cbbac90b926f0655905214e591f4ea4e9cd4d06",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-3/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "c3b80596"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (2M) (Track 2).bin",
+        "bytes": 5825904,
+        "zip_crc32": "e5debf19",
+        "sha256": "fd005587e1c0d6730e0cfde7d700b521adab334ea9f14c37ac2b2e3329f6e5a5"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (2M).cue",
+        "bytes": 369,
+        "zip_crc32": "dc090528",
+        "sha256": "8dff1662ef59a026029f10008362371ce47e1e6b6e8c75636547b4dd3b614cad"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (3M, 4M, 5M, 6M).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (3M, 4M, 5M, 6M) (Track 1).bin",
+        "bytes": 654709776,
+        "zip_crc32": "23c25c87",
+        "sha256": "639e86eceda13e86d279872e6cbbac90b926f0655905214e591f4ea4e9cd4d06",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-3/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "c3b80596"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (3M, 4M, 5M, 6M) (Track 2).bin",
+        "bytes": 5825904,
+        "zip_crc32": "e63c3196",
+        "sha256": "c4e6fdf9f96ff34e2b0feeaabaf6a051ab17c9561c85714019d3bf493756370d"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (3M, 4M, 5M, 6M).cue",
+        "bytes": 393,
+        "zip_crc32": "c7f192e6",
+        "sha256": "22f6f3a5e6766c1cbf4c02514018e0e05ae0a385492c83c19962ab887cec65a6"
+      }
+    ]
+  },
+  {
+    "path": "/path/to/redump/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban).zip",
+    "members": [
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (Track 1).bin",
+        "bytes": 654709776,
+        "zip_crc32": "23c25c87",
+        "sha256": "639e86eceda13e86d279872e6cbbac90b926f0655905214e591f4ea4e9cd4d06",
+        "ip": {
+          "product": "GS-9169",
+          "version": "V1.002",
+          "date": "19980317",
+          "disc": "CD-3/3",
+          "area": "JT",
+          "title": "SAKURA TAISEN2"
+        },
+        "boot_crc32": "c3b80596"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban) (Track 2).bin",
+        "bytes": 5825904,
+        "zip_crc32": "5cc0ced7",
+        "sha256": "6de619e8962c5ce4f443f3f12076b1576e359a5433bacf118f71ab6292298460"
+      },
+      {
+        "name": "Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Shokai Tokutenban).cue",
+        "bytes": 359,
+        "zip_crc32": "94adbfe7",
+        "sha256": "21269333e7d710eb9e021ad5cc31636ed4129c43b73436076a9eb98541b9841e"
+      }
+    ]
+  }
+]

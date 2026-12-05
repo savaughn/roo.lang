@@ -2,6 +2,7 @@
  * The builder verifies the four original call-target literals before patching.
  */
 #include "../../../runtime/subtitle_core.h"
+#include "addresses.h"
 typedef unsigned long u32;
 extern const struct subtitle_renderer rayearth_renderer;
 extern void overlay_register_source(unsigned short (*source)(unsigned));
@@ -15,7 +16,7 @@ static struct subtitle_session session;
  * hooks must pass paused samples or abort/reopen explicitly. */
 static subtitle_u32 movie_clock(void)
 {
-    return *(volatile u32 *)0x060bc9f8u;
+    return *(volatile u32 *)RAY_MOVIE_CLOCK;
 }
 
 /* entry.S calls this instead of vblank_install. */
@@ -25,9 +26,9 @@ static subtitle_u32 movie_clock(void)
  * Never read those write-only hardware registers to try to save state. */
 static unsigned short movie_register(unsigned off)
 {
-    if(off<0xe0) return *(volatile unsigned short *)(0x060ba8d0u+off);
-    if(off<0xfe) return *(volatile unsigned short *)(0x060bb7ccu+off-0xe0);
-    return *(volatile unsigned short *)(0x060bb7eau+off-0x100);
+    if(off<0xe0) return *(volatile unsigned short *)(RAY_VDP2_SHADOW_000+off);
+    if(off<0xfe) return *(volatile unsigned short *)(RAY_VDP2_SHADOW_0E0+off-0xe0);
+    return *(volatile unsigned short *)(RAY_VDP2_SHADOW_100+off-0x100);
 }
 
 void movie_install(void)
@@ -46,18 +47,18 @@ u32 movie_open(const char *name)
 {
     subtitle_open(&session,name);
     /* Clear the bitmap before CPK creates/starts the streaming movie. */
-    return ((u32 (*)(const char *))0x060ac8d4u)(name);
+    return ((u32 (*)(const char *))RAY_MOVIE_OPEN)(name);
 }
 
 void movie_start(void *handle)
 {
-    ((void (*)(void *))0x060ac0d6u)(handle);
+    ((void (*)(void *))RAY_MOVIE_START)(handle);
     subtitle_start(&session,handle,movie_clock());
 }
 
 u32 movie_status(void *handle)
 {
-    u32 status=((u32 (*)(void *))0x060ac3eau)(handle);
+    u32 status=((u32 (*)(void *))RAY_MOVIE_STATUS)(handle);
     subtitle_tick(&session,handle,movie_clock(),0);
     return status;
 }
@@ -65,7 +66,7 @@ u32 movie_status(void *handle)
 void movie_destroy(void *handle)
 {
     subtitle_end(&session);
-    ((void (*)(void *))0x060abb84u)(handle);
+    ((void (*)(void *))RAY_MOVIE_DESTROY)(handle);
 }
 
 /* entry.S retains an unused legacy interrupt trampoline. Never installed by

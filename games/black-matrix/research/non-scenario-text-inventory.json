@@ -1,0 +1,344 @@
+{
+  "target": "T-20115G V1.001 (rerelease)",
+  "method": "static scan; no runtime claims",
+  "generator": "games/black-matrix/research/inventory_text.py",
+  "font_map": "translation/japanese-font-map.json + japanese-kana + japanese-extra-glyphs + latin-glyphs; kanji confidence varies (aligned-low/shape-low)",
+  "files": [
+    {
+      "name": "1ST.BIN",
+      "fad": 174,
+      "size": 638352
+    },
+    {
+      "name": "BM_ABS.TXT",
+      "fad": 172,
+      "size": 108
+    },
+    {
+      "name": "BM_BIB.TXT",
+      "fad": 173,
+      "size": 80
+    },
+    {
+      "name": "BM_CPY.TXT",
+      "fad": 171,
+      "size": 47
+    },
+    {
+      "name": "CHAP02.AVI",
+      "fad": 183535,
+      "size": 2890588
+    },
+    {
+      "name": "CHAP03.AVI",
+      "fad": 184947,
+      "size": 2866152
+    },
+    {
+      "name": "CHAP04.AVI",
+      "fad": 186347,
+      "size": 2853580
+    },
+    {
+      "name": "CHAP05.AVI",
+      "fad": 187741,
+      "size": 2904296
+    },
+    {
+      "name": "CHAP06.AVI",
+      "fad": 189160,
+      "size": 3033544
+    },
+    {
+      "name": "CHAP07.AVI",
+      "fad": 190642,
+      "size": 2896290
+    },
+    {
+      "name": "CHAP08.AVI",
+      "fad": 192057,
+      "size": 2883284
+    },
+    {
+      "name": "CHAP09.AVI",
+      "fad": 193465,
+      "size": 2850740
+    },
+    {
+      "name": "CHAP10.AVI",
+      "fad": 194857,
+      "size": 2914116
+    },
+    {
+      "name": "CHAR.DAT",
+      "fad": 32917,
+      "size": 5443584
+    },
+    {
+      "name": "ENDING_A.AVI",
+      "fad": 212400,
+      "size": 16207174
+    },
+    {
+      "name": "ENDING_B.AVI",
+      "fad": 220314,
+      "size": 15036716
+    },
+    {
+      "name": "ENDING_C.AVI",
+      "fad": 227657,
+      "size": 16996850
+    },
+    {
+      "name": "ENDING_D.AVI",
+      "fad": 235957,
+      "size": 17564458
+    },
+    {
+      "name": "ENDING_E.AVI",
+      "fad": 244534,
+      "size": 18371794
+    },
+    {
+      "name": "ENDING_F.AVI",
+      "fad": 253505,
+      "size": 16654794
+    },
+    {
+      "name": "EPILOGUE.AVI",
+      "fad": 196280,
+      "size": 1946242
+    },
+    {
+      "name": "EVENT.DAT",
+      "fad": 35575,
+      "size": 23822336
+    },
+    {
+      "name": "FACE.DAT",
+      "fad": 24841,
+      "size": 2220032
+    },
+    {
+      "name": "GRAPHIC.DAT",
+      "fad": 25925,
+      "size": 14319616
+    },
+    {
+      "name": "MAP.DAT",
+      "fad": 7173,
+      "size": 36184064
+    },
+    {
+      "name": "MINIGAME.DAT",
+      "fad": 47207,
+      "size": 632832
+    },
+    {
+      "name": "OPDEMO.AVI",
+      "fad": 149100,
+      "size": 33549604
+    },
+    {
+      "name": "OPENING.AVI",
+      "fad": 165482,
+      "size": 7689750
+    },
+    {
+      "name": "PARAMETA.DAT",
+      "fad": 1593,
+      "size": 362496
+    },
+    {
+      "name": "PCM1.DAT",
+      "fad": 47516,
+      "size": 102010880
+    },
+    {
+      "name": "PCM2.DAT",
+      "fad": 97326,
+      "size": 105572352
+    },
+    {
+      "name": "PROLOGUE.AVI",
+      "fad": 169237,
+      "size": 29282198
+    },
+    {
+      "name": "SCENARIO.DAT",
+      "fad": 996,
+      "size": 1222656
+    },
+    {
+      "name": "SOUND.DAT",
+      "fad": 1770,
+      "size": 11065344
+    },
+    {
+      "name": "STAFF.AVI",
+      "fad": 197231,
+      "size": 31064126
+    },
+    {
+      "name": "SYSTEM.DAT",
+      "fad": 486,
+      "size": 1044480
+    }
+  ],
+  "sources": [
+    {
+      "source": "1st-bin-labels",
+      "file": "1ST.BIN",
+      "dump": "build/black-matrix/non-scenario-text/1st-bin-labels.jsonl",
+      "records": 30,
+      "total_cells": 376,
+      "member": null,
+      "range": "1ST.BIN 0x70ec4-0x72b90 (file offsets; address = 0x06008400 + offset)",
+      "format": "counted BE16 token records, fixed-width cells inside (3-cell menu labels, 8-cell spell columns, 18-byte name stride)",
+      "width": "fixed per record; 3 cells/label (menus), 8 cells (spell/skill columns, inferred), names <=8",
+      "consumer": "0x0604caa4 initializer (status messages, call 0x0604680c); map menu table 0x0607ab94; others untraced",
+      "supported": "partial: exec-rows covers 0x72814 (SAVE/LOAD, decimal 468884), 0x72bcc/0x72bf8 (town/battle menus, decimal 469836/469880) and drafted status messages 0x727b6.. (research/status-message-table.json); the rest needs exec-rows entries (same builder path, replace_executable_labels, no code change)",
+      "confidence": "high that the text is real and the counts are exact; medium for inferred label widths; low for consumers"
+    },
+    {
+      "source": "parameta-m5-messages",
+      "file": "PARAMETA.DAT",
+      "dump": "build/black-matrix/non-scenario-text/parameta-m5-messages.jsonl",
+      "records": 86,
+      "total_cells": 1321,
+      "member": 5,
+      "range": "PARAMETA.DAT member 5, 96 x 128-byte slots",
+      "format": "counted token record per slot, up to 63 tokens, 0xf000 newlines",
+      "width": "fixed slot (128 bytes); per-line cell widths in dump",
+      "consumer": "initializer receives slot at 0x2020e000 (+0x80*slot) from 0x06060de8 (slot 64 proven; others untraced)",
+      "supported": "yes: build_sd.py --parameter-rows (slots 41 and 64 done; save/battle drafts in translation/parameter-*-draft.json)",
+      "confidence": "high"
+    },
+    {
+      "source": "parameta-m6-descriptions",
+      "file": "PARAMETA.DAT",
+      "dump": "build/black-matrix/non-scenario-text/parameta-m6-descriptions.jsonl",
+      "records": 32,
+      "total_cells": 1253,
+      "member": 6,
+      "range": "PARAMETA.DAT member 6, 32 x 128-byte slots",
+      "format": "counted token record per slot: 2-3 lines of description + 属性【..】 element line",
+      "width": "fixed slot (128 bytes)",
+      "consumer": "unknown (spell/skill description pane)",
+      "supported": "no: build_sd.py --parameter-rows asserts member 5; needs member parameter (slot stride 128 already supported by replace_messages record_stride)",
+      "confidence": "high text, low consumer"
+    },
+    {
+      "source": "parameta-m1-items",
+      "file": "PARAMETA.DAT",
+      "dump": "build/black-matrix/non-scenario-text/parameta-m1-items.jsonl",
+      "records": 986,
+      "total_cells": 18036,
+      "member": 1,
+      "range": "PARAMETA.DAT member 1 'ILD ' table: 493 items, 132-byte records from +8",
+      "format": "per record: counted name (<=8 cells at +0), counted description at +0x1e (<=50 tokens, 0xf000 line breaks); stat bytes between",
+      "width": "name 8 cells, description 50 cells (3 lines)",
+      "consumer": "unknown (item/weapon list and description)",
+      "supported": "no: needs a member-1 replacement path with stride 132 and field offsets; hash-checked records",
+      "confidence": "high that all 493 names/descriptions are real; field boundaries verified by count/token validity only"
+    },
+    {
+      "source": "parameta-m8-names",
+      "file": "PARAMETA.DAT",
+      "dump": "build/black-matrix/non-scenario-text/parameta-m8-names.jsonl",
+      "records": 124,
+      "total_cells": 643,
+      "member": 8,
+      "range": "PARAMETA.DAT member 8 'EID ' table (136-byte stride from +0x10)",
+      "format": "counted names (units/classes/titles); kana-dense subset only",
+      "width": "<=10 observed",
+      "consumer": "unknown",
+      "supported": "no",
+      "confidence": "medium: kanji-only names not enumerated; member 9 appears to be a variant copy (same sizes)"
+    },
+    {
+      "source": "parameta-m9-names",
+      "file": "PARAMETA.DAT",
+      "dump": "build/black-matrix/non-scenario-text/parameta-m9-names.jsonl",
+      "records": 124,
+      "total_cells": 643,
+      "member": 9,
+      "range": "PARAMETA.DAT member 9 'EID ' table",
+      "format": "same as member 8",
+      "width": "same",
+      "consumer": "unknown",
+      "supported": "no",
+      "confidence": "medium"
+    },
+    {
+      "source": "char-m3-battle-strings",
+      "file": "CHAR.DAT",
+      "dump": "build/black-matrix/non-scenario-text/char-m3-battle-strings.jsonl",
+      "records": 1,
+      "total_cells": 1016,
+      "member": 3,
+      "range": "CHAR.DAT member 3 'BSD ' (2048 bytes, header 0x10)",
+      "format": "token stream of battle UI messages (placement-mode help, end-placement confirm, summon conditions, item/ability restrictions); first records counted (0x10: 48, 0x72: 32), later boundaries unresolved",
+      "width": "16-cell lines",
+      "consumer": "unknown",
+      "supported": "no: needs boundary recovery (trace consumer) then a CHAR.DAT member 3 path",
+      "confidence": "medium: text real, record framing unresolved; 初期位置変更モード not found in this member by font-map search"
+    },
+    {
+      "source": "system-m18-save-screen",
+      "file": "SYSTEM.DAT",
+      "dump": "build/black-matrix/non-scenario-text/system-m18-save-screen.jsonl",
+      "records": 63,
+      "total_cells": 577,
+      "member": 18,
+      "range": "SYSTEM.DAT member 18 (4096 bytes)",
+      "format": "counted records: save-slot template (場所/名前N), error messages (容量が足りません etc.)",
+      "width": "per record",
+      "consumer": "unknown",
+      "supported": "no",
+      "confidence": "medium-high"
+    },
+    {
+      "source": "system-m3-input-grid",
+      "file": "SYSTEM.DAT",
+      "dump": "build/black-matrix/non-scenario-text/system-m3-input-grid.jsonl",
+      "records": 8,
+      "total_cells": 96,
+      "member": 3,
+      "range": "SYSTEM.DAT member 3 +0x9c4..",
+      "format": "12-token rows at 0x80 stride: font-order kana/kanji tables (glyph sets, not prose)",
+      "width": "12",
+      "consumer": "unknown",
+      "supported": "no",
+      "confidence": "low as translatable text; probably glyph layout tables"
+    }
+  ],
+  "shift_jis": {
+    "files": {
+      "BM_ABS.TXT": {
+        "size": 108,
+        "sha256": "80ed2b40ad7c8f30df843a259a7db7041e483b16283ee0fb4d84275e13bfedfa"
+      },
+      "BM_BIB.TXT": {
+        "size": 80,
+        "sha256": "64b41c8989492deff3a34591fdcf41f211dc8b0d7209f3dc253a91afeecd8f39"
+      },
+      "BM_CPY.TXT": {
+        "size": 47,
+        "sha256": "decb664414092c5c8c50e91626f36d99d9dc2d7a6c2e21adce9bfd087ea813a0"
+      }
+    },
+    "note": "BM_ABS/BIB/CPY.TXT are disc metadata (abstract/bibliographic/copyright), not player-visible. No Shift-JIS strings found in 1ST.BIN or the DAT archives after filtering; unfiltered hits were binary noise."
+  },
+  "hashes": {
+    "1ST.BIN": "fb9f8484510437d89623a96fc4d0678cd525dd52f95934729cd2b74b6e44daa3",
+    "PARAMETA.DAT": "7db3b1c1a08dca99ae383a3ab3e0d883cbedc9ec4fc7b060139b5d54e2487f57"
+  },
+  "rejected_noise": "SOUND.DAT, MAP.DAT, GRAPHIC.DAT, CHAR.DAT members other than 3, EVENT.DAT, FACE.DAT, MINIGAME.DAT: token-range runs are tilemap/sprite indices, not text (no kana density in context); SYSTEM.DAT 16/25, CHAR.DAT 54, GRAPHIC.DAT 133/150/175 hold copies of the kanji font-order table (glyph layout, not prose).",
+  "pre_rendered_leads": [
+    "OPENING.AVI/OPDEMO.AVI/PROLOGUE.AVI/CHAP02-10.AVI/EPILOGUE.AVI/ENDING_A-F.AVI/STAFF.AVI: FMV; any titles, chapter cards or credits are baked into video frames (STAFF.AVI = credits)",
+    "GRAPHIC.DAT: ~100 members of ~88-90 KiB (indices 120-224) plus large image members (3, 7, 11, 15 ...) preceded by 2 KiB header/palette members: likely title/menu/banner art, format unverified",
+    "FACE.DAT (portraits), MINIGAME.DAT (minigame art/text, no native token text found), CHAR.DAT member sprite sets: battle banners (PLAYER TURN, command icons) probably sprite/graphic members, no text bytes found"
+  ],
+  "not_found": "初期位置変更モード and the end-placement confirm were not located as font tokens by the map-based search (kanji map confidence); キャラクタ配置変更 text is in CHAR.DAT member 3."
+}

@@ -38,3 +38,12 @@ __pycache__/
 # Working drafts and review backups stay local
 /games/rayearth/text/drafts/
 *.pre-parent-review
+*.PAC
+*.pac
+
+# Local review workspaces: they quote the game script at length
+/apps/rayearth-review/
+/games/rayearth/reviews/**
+!/games/rayearth/reviews/*/
+!/games/rayearth/reviews/2026-11-06-neutral-english/terminology-policy.json
+/games/black-matrix/research/prologue-largev3-asr.txt

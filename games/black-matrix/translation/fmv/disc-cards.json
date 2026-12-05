@@ -1,0 +1,9 @@
+{
+ "note": "Physical-disc captions only (movie_captions.py). The SD pack repaints the credit cards inside the picture; on a real disc the Japanese card stays and the English lines of opening.json are shown beside it. frames = decode index of the first and last frame on which the Japanese card is clearly visible, measured on the ffmpeg decode of the original OPENING.AVI (pixels brighter than 90 of 255 in the card's corner, at least 35% of the peak count); 15 frames a second.",
+ "OPENING": {
+  "scenario": {"frames": [91, 165]},
+  "supervisor": {"frames": [277, 351]},
+  "producer": {"frames": [457, 534]},
+  "developer": {"frames": [641, 716]}
+ }
+}

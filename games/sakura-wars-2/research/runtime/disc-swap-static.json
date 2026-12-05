@@ -1,0 +1,95 @@
+[
+  {
+    "disc": 1,
+    "cue": "build/sakura-wars-2/disc1/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Rev A).cue",
+    "inf_first8": "SAKURA21",
+    "executable_sha256": "d99677c92a7f757f7f07a8168ce18ca2e3512c7e5a633ddea52879fa81343b0f",
+    "etc_sha256": "3ee5210f19c6b866f6f405f50221af8c9a84149705002baa221c232e2ddff75a",
+    "checks": {
+      "0x60053d4": "2fe66ef3d1016010000b6ef6",
+      "0x60082e2": "d616d416d117410be508",
+      "0x601f6a2": "300cd128011d31208b24",
+      "0x601f6f6": "d11562127211e11b2210",
+      "0x600ce82": "d60fd517d418d110410b0009d117410b64a3",
+      "0x600a510": "e76bd205d305612577ff471523118dfa7302",
+      "0x6075222": "46158b05614676ff461525128dfa7504"
+    },
+    "normal_chapter_map": {
+      "0-35": 1,
+      "36-75": 2,
+      "76-92": 3
+    },
+    "special_chapter_map": {
+      "93": 2,
+      "94": 2,
+      "95": 1,
+      "96": 3,
+      "97": 3,
+      "98": 3,
+      "99": 3
+    },
+    "status": "static control flow; no boundary save/load execution"
+  },
+  {
+    "disc": 2,
+    "cue": "build/sakura-wars-2/disc2/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 2) (Rev A) (10M, 11M).cue",
+    "inf_first8": "SAKURA22",
+    "executable_sha256": "d99677c92a7f757f7f07a8168ce18ca2e3512c7e5a633ddea52879fa81343b0f",
+    "etc_sha256": "3ee5210f19c6b866f6f405f50221af8c9a84149705002baa221c232e2ddff75a",
+    "checks": {
+      "0x60053d4": "2fe66ef3d1016010000b6ef6",
+      "0x60082e2": "d616d416d117410be508",
+      "0x601f6a2": "300cd128011d31208b24",
+      "0x601f6f6": "d11562127211e11b2210",
+      "0x600ce82": "d60fd517d418d110410b0009d117410b64a3",
+      "0x600a510": "e76bd205d305612577ff471523118dfa7302",
+      "0x6075222": "46158b05614676ff461525128dfa7504"
+    },
+    "normal_chapter_map": {
+      "0-35": 1,
+      "36-75": 2,
+      "76-92": 3
+    },
+    "special_chapter_map": {
+      "93": 2,
+      "94": 2,
+      "95": 1,
+      "96": 3,
+      "97": 3,
+      "98": 3,
+      "99": 3
+    },
+    "status": "static control flow; no boundary save/load execution"
+  },
+  {
+    "disc": 3,
+    "cue": "build/sakura-wars-2/disc3/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 3) (Rev A) (12M).cue",
+    "inf_first8": "SAKURA23",
+    "executable_sha256": "d99677c92a7f757f7f07a8168ce18ca2e3512c7e5a633ddea52879fa81343b0f",
+    "etc_sha256": "3ee5210f19c6b866f6f405f50221af8c9a84149705002baa221c232e2ddff75a",
+    "checks": {
+      "0x60053d4": "2fe66ef3d1016010000b6ef6",
+      "0x60082e2": "d616d416d117410be508",
+      "0x601f6a2": "300cd128011d31208b24",
+      "0x601f6f6": "d11562127211e11b2210",
+      "0x600ce82": "d60fd517d418d110410b0009d117410b64a3",
+      "0x600a510": "e76bd205d305612577ff471523118dfa7302",
+      "0x6075222": "46158b05614676ff461525128dfa7504"
+    },
+    "normal_chapter_map": {
+      "0-35": 1,
+      "36-75": 2,
+      "76-92": 3
+    },
+    "special_chapter_map": {
+      "93": 2,
+      "94": 2,
+      "95": 1,
+      "96": 3,
+      "97": 3,
+      "98": 3,
+      "99": 3
+    },
+    "status": "static control flow; no boundary save/load execution"
+  }
+]

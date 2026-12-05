@@ -1,0 +1,2002 @@
+{
+ "files": {
+  "OPMES.PAC": {
+   "0": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 13,
+    "en_ref_glyph_tokens": 12,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "1": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 27,
+    "en_ref_glyph_tokens": 89,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "2": {
+    "records": 8,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 95,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 8,
+     "missing": 0
+    }
+   },
+   "3": {
+    "records": 7,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 87,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 7,
+     "missing": 0
+    }
+   },
+   "4": {
+    "records": 25,
+    "en_ref_records": 20,
+    "jp_glyph_tokens": 288,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 25,
+     "missing": 0
+    }
+   },
+   "5": {
+    "records": 14,
+    "en_ref_records": 12,
+    "jp_glyph_tokens": 149,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 14,
+     "missing": 0
+    }
+   },
+   "6": {
+    "records": 12,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 175,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 12,
+     "missing": 0
+    }
+   },
+   "7": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 146,
+    "en_ref_glyph_tokens": 667,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "8": {
+    "records": 8,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 69,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 8,
+     "missing": 0
+    }
+   },
+   "9": {
+    "records": 19,
+    "en_ref_records": 18,
+    "jp_glyph_tokens": 262,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 19,
+     "missing": 0
+    }
+   },
+   "10": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 56,
+    "en_ref_glyph_tokens": 121,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "11": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 83,
+    "en_ref_glyph_tokens": 240,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "VTKALL.PAC": {
+   "0": {
+    "records": 19,
+    "en_ref_records": 19,
+    "jp_glyph_tokens": 210,
+    "en_ref_glyph_tokens": 740,
+    "alignment": {
+     "aligned": 19,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 125,
+    "en_ref_glyph_tokens": 468,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "2": {
+    "records": 11,
+    "en_ref_records": null,
+    "jp_glyph_tokens": 124,
+    "en_ref_glyph_tokens": 0,
+    "alignment": {
+     "aligned": 0,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 11
+    }
+   },
+   "3": {
+    "records": 27,
+    "en_ref_records": 27,
+    "jp_glyph_tokens": 365,
+    "en_ref_glyph_tokens": 1543,
+    "alignment": {
+     "aligned": 27,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "4": {
+    "records": 26,
+    "en_ref_records": 26,
+    "jp_glyph_tokens": 320,
+    "en_ref_glyph_tokens": 886,
+    "alignment": {
+     "aligned": 26,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "5": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 118,
+    "en_ref_glyph_tokens": 461,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "6": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 109,
+    "en_ref_glyph_tokens": 335,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "7": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 133,
+    "en_ref_glyph_tokens": 363,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "8": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 85,
+    "en_ref_glyph_tokens": 228,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "9": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 125,
+    "en_ref_glyph_tokens": 431,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "10": {
+    "records": 16,
+    "en_ref_records": 16,
+    "jp_glyph_tokens": 180,
+    "en_ref_glyph_tokens": 612,
+    "alignment": {
+     "aligned": 16,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "11": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 150,
+    "en_ref_glyph_tokens": 483,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "12": {
+    "records": 32,
+    "en_ref_records": 32,
+    "jp_glyph_tokens": 393,
+    "en_ref_glyph_tokens": 1350,
+    "alignment": {
+     "aligned": 32,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "13": {
+    "records": 27,
+    "en_ref_records": 27,
+    "jp_glyph_tokens": 310,
+    "en_ref_glyph_tokens": 908,
+    "alignment": {
+     "aligned": 27,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "14": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 160,
+    "en_ref_glyph_tokens": 495,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "15": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 121,
+    "en_ref_glyph_tokens": 424,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "16": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 104,
+    "en_ref_glyph_tokens": 437,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "17": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 103,
+    "en_ref_glyph_tokens": 302,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "TACTEVT.PAC": {
+   "1": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 360,
+    "en_ref_glyph_tokens": 1083,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "3": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 157,
+    "en_ref_glyph_tokens": 628,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "5": {
+    "records": 3,
+    "en_ref_records": 3,
+    "jp_glyph_tokens": 86,
+    "en_ref_glyph_tokens": 78,
+    "alignment": {
+     "aligned": 3,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "7": {
+    "records": 12,
+    "en_ref_records": 12,
+    "jp_glyph_tokens": 232,
+    "en_ref_glyph_tokens": 914,
+    "alignment": {
+     "aligned": 12,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "9": {
+    "records": 5,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 103,
+    "en_ref_glyph_tokens": 298,
+    "alignment": {
+     "aligned": 5,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "11": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 129,
+    "en_ref_glyph_tokens": 474,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "13": {
+    "records": 19,
+    "en_ref_records": 19,
+    "jp_glyph_tokens": 611,
+    "en_ref_glyph_tokens": 1785,
+    "alignment": {
+     "aligned": 19,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "15": {
+    "records": 6,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 114,
+    "en_ref_glyph_tokens": 347,
+    "alignment": {
+     "aligned": 6,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "17": {
+    "records": 26,
+    "en_ref_records": 26,
+    "jp_glyph_tokens": 658,
+    "en_ref_glyph_tokens": 1855,
+    "alignment": {
+     "aligned": 26,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "19": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 390,
+    "en_ref_glyph_tokens": 1577,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "21": {
+    "records": 5,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 66,
+    "en_ref_glyph_tokens": 278,
+    "alignment": {
+     "aligned": 5,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "23": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 95,
+    "en_ref_glyph_tokens": 240,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "25": {
+    "records": 12,
+    "en_ref_records": 12,
+    "jp_glyph_tokens": 366,
+    "en_ref_glyph_tokens": 1033,
+    "alignment": {
+     "aligned": 12,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "27": {
+    "records": 25,
+    "en_ref_records": 25,
+    "jp_glyph_tokens": 711,
+    "en_ref_glyph_tokens": 2184,
+    "alignment": {
+     "aligned": 25,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "29": {
+    "records": 23,
+    "en_ref_records": 23,
+    "jp_glyph_tokens": 535,
+    "en_ref_glyph_tokens": 1293,
+    "alignment": {
+     "aligned": 23,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "31": {
+    "records": 49,
+    "en_ref_records": 49,
+    "jp_glyph_tokens": 1589,
+    "en_ref_glyph_tokens": 3050,
+    "alignment": {
+     "aligned": 49,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "33": {
+    "records": 3,
+    "en_ref_records": 3,
+    "jp_glyph_tokens": 46,
+    "en_ref_glyph_tokens": 60,
+    "alignment": {
+     "aligned": 3,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "35": {
+    "records": 15,
+    "en_ref_records": 15,
+    "jp_glyph_tokens": 470,
+    "en_ref_glyph_tokens": 1543,
+    "alignment": {
+     "aligned": 15,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "37": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 83,
+    "en_ref_glyph_tokens": 254,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "39": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 16,
+    "en_ref_glyph_tokens": 36,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "41": {
+    "records": 22,
+    "en_ref_records": 22,
+    "jp_glyph_tokens": 1120,
+    "en_ref_glyph_tokens": 3221,
+    "alignment": {
+     "aligned": 22,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "43": {
+    "records": 3,
+    "en_ref_records": 3,
+    "jp_glyph_tokens": 81,
+    "en_ref_glyph_tokens": 275,
+    "alignment": {
+     "aligned": 3,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "45": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 147,
+    "en_ref_glyph_tokens": 491,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "47": {
+    "records": 5,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 210,
+    "en_ref_glyph_tokens": 546,
+    "alignment": {
+     "aligned": 5,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "49": {
+    "records": 5,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 122,
+    "en_ref_glyph_tokens": 375,
+    "alignment": {
+     "aligned": 5,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "51": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 271,
+    "en_ref_glyph_tokens": 904,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "53": {
+    "records": 18,
+    "en_ref_records": 18,
+    "jp_glyph_tokens": 467,
+    "en_ref_glyph_tokens": 1419,
+    "alignment": {
+     "aligned": 18,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "55": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 172,
+    "en_ref_glyph_tokens": 444,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "57": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 27,
+    "en_ref_glyph_tokens": 91,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "59": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 99,
+    "en_ref_glyph_tokens": 192,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "61": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 180,
+    "en_ref_glyph_tokens": 526,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "63": {
+    "records": 6,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 133,
+    "en_ref_glyph_tokens": 507,
+    "alignment": {
+     "aligned": 6,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "65": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 11,
+    "en_ref_glyph_tokens": 53,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "67": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 27,
+    "en_ref_glyph_tokens": 120,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "69": {
+    "records": 12,
+    "en_ref_records": 12,
+    "jp_glyph_tokens": 267,
+    "en_ref_glyph_tokens": 779,
+    "alignment": {
+     "aligned": 12,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "71": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 9,
+    "en_ref_glyph_tokens": 15,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "73": {
+    "records": 8,
+    "en_ref_records": 8,
+    "jp_glyph_tokens": 288,
+    "en_ref_glyph_tokens": 984,
+    "alignment": {
+     "aligned": 8,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "75": {
+    "records": 19,
+    "en_ref_records": 19,
+    "jp_glyph_tokens": 590,
+    "en_ref_glyph_tokens": 1926,
+    "alignment": {
+     "aligned": 19,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "77": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 61,
+    "en_ref_glyph_tokens": 196,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "79": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 441,
+    "en_ref_glyph_tokens": 1340,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "81": {
+    "records": 3,
+    "en_ref_records": 3,
+    "jp_glyph_tokens": 61,
+    "en_ref_glyph_tokens": 159,
+    "alignment": {
+     "aligned": 3,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "83": {
+    "records": 19,
+    "en_ref_records": 19,
+    "jp_glyph_tokens": 501,
+    "en_ref_glyph_tokens": 1614,
+    "alignment": {
+     "aligned": 19,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "85": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 126,
+    "en_ref_glyph_tokens": 294,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "87": {
+    "records": 8,
+    "en_ref_records": 8,
+    "jp_glyph_tokens": 300,
+    "en_ref_glyph_tokens": 881,
+    "alignment": {
+     "aligned": 8,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "89": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 147,
+    "en_ref_glyph_tokens": 394,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "91": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 20,
+    "en_ref_glyph_tokens": 15,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "93": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 92,
+    "en_ref_glyph_tokens": 284,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "95": {
+    "records": 5,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 119,
+    "en_ref_glyph_tokens": 301,
+    "alignment": {
+     "aligned": 5,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "97": {
+    "records": 6,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 424,
+    "en_ref_glyph_tokens": 1186,
+    "alignment": {
+     "aligned": 6,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "99": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 313,
+    "en_ref_glyph_tokens": 1037,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "101": {
+    "records": 5,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 77,
+    "en_ref_glyph_tokens": 234,
+    "alignment": {
+     "aligned": 5,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "103": {
+    "records": 16,
+    "en_ref_records": 16,
+    "jp_glyph_tokens": 631,
+    "en_ref_glyph_tokens": 2045,
+    "alignment": {
+     "aligned": 16,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "105": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 165,
+    "en_ref_glyph_tokens": 482,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "107": {
+    "records": 8,
+    "en_ref_records": 8,
+    "jp_glyph_tokens": 218,
+    "en_ref_glyph_tokens": 466,
+    "alignment": {
+     "aligned": 8,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "109": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 52,
+    "en_ref_glyph_tokens": 150,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "111": {
+    "records": 29,
+    "en_ref_records": 29,
+    "jp_glyph_tokens": 1172,
+    "en_ref_glyph_tokens": 3862,
+    "alignment": {
+     "aligned": 29,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "113": {
+    "records": 6,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 101,
+    "en_ref_glyph_tokens": 276,
+    "alignment": {
+     "aligned": 6,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "115": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 222,
+    "en_ref_glyph_tokens": 641,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   },
+   "117": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 434,
+    "en_ref_glyph_tokens": 1286,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK01.PAC": {
+   "1": {
+    "records": 6,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 104,
+    "en_ref_glyph_tokens": 250,
+    "alignment": {
+     "aligned": 6,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK02.PAC": {
+   "1": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 151,
+    "en_ref_glyph_tokens": 442,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK03.PAC": {
+   "1": {
+    "records": 3,
+    "en_ref_records": 3,
+    "jp_glyph_tokens": 49,
+    "en_ref_glyph_tokens": 197,
+    "alignment": {
+     "aligned": 3,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK04.PAC": {
+   "1": {
+    "records": 52,
+    "en_ref_records": 52,
+    "jp_glyph_tokens": 1274,
+    "en_ref_glyph_tokens": 3516,
+    "alignment": {
+     "aligned": 52,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK05.PAC": {
+   "1": {
+    "records": 16,
+    "en_ref_records": 16,
+    "jp_glyph_tokens": 457,
+    "en_ref_glyph_tokens": 1461,
+    "alignment": {
+     "aligned": 16,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK06.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 243,
+    "en_ref_glyph_tokens": 713,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK07.PAC": {
+   "1": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 273,
+    "en_ref_glyph_tokens": 804,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK08.PAC": {
+   "1": {
+    "records": 24,
+    "en_ref_records": 24,
+    "jp_glyph_tokens": 505,
+    "en_ref_glyph_tokens": 1458,
+    "alignment": {
+     "aligned": 24,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK09.PAC": {
+   "1": {
+    "records": 52,
+    "en_ref_records": 52,
+    "jp_glyph_tokens": 1121,
+    "en_ref_glyph_tokens": 3080,
+    "alignment": {
+     "aligned": 52,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK10.PAC": {
+   "1": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 161,
+    "en_ref_glyph_tokens": 393,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK11.PAC": {
+   "1": {
+    "records": 31,
+    "en_ref_records": 31,
+    "jp_glyph_tokens": 889,
+    "en_ref_glyph_tokens": 2119,
+    "alignment": {
+     "aligned": 31,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK12.PAC": {
+   "1": {
+    "records": 15,
+    "en_ref_records": 15,
+    "jp_glyph_tokens": 633,
+    "en_ref_glyph_tokens": 1584,
+    "alignment": {
+     "aligned": 15,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK13.PAC": {
+   "1": {
+    "records": 13,
+    "en_ref_records": 13,
+    "jp_glyph_tokens": 381,
+    "en_ref_glyph_tokens": 1151,
+    "alignment": {
+     "aligned": 13,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK14.PAC": {
+   "1": {
+    "records": 24,
+    "en_ref_records": 24,
+    "jp_glyph_tokens": 742,
+    "en_ref_glyph_tokens": 1800,
+    "alignment": {
+     "aligned": 24,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK15.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 334,
+    "en_ref_glyph_tokens": 956,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK16.PAC": {
+   "1": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 318,
+    "en_ref_glyph_tokens": 849,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK17.PAC": {
+   "1": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 354,
+    "en_ref_glyph_tokens": 852,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK18.PAC": {
+   "1": {
+    "records": 23,
+    "en_ref_records": 23,
+    "jp_glyph_tokens": 836,
+    "en_ref_glyph_tokens": 2241,
+    "alignment": {
+     "aligned": 23,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK19.PAC": {
+   "1": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 51,
+    "en_ref_glyph_tokens": 118,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK20.PAC": {
+   "1": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 701,
+    "en_ref_glyph_tokens": 2361,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK21.PAC": {
+   "1": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 646,
+    "en_ref_glyph_tokens": 1869,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK22.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 237,
+    "en_ref_glyph_tokens": 548,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK23.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 458,
+    "en_ref_glyph_tokens": 1381,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK24.PAC": {
+   "1": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 237,
+    "en_ref_glyph_tokens": 677,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK25.PAC": {
+   "1": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 136,
+    "en_ref_glyph_tokens": 362,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK26.PAC": {
+   "1": {
+    "records": 6,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 302,
+    "en_ref_glyph_tokens": 681,
+    "alignment": {
+     "aligned": 6,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK27.PAC": {
+   "1": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 119,
+    "en_ref_glyph_tokens": 253,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK28.PAC": {
+   "1": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 510,
+    "en_ref_glyph_tokens": 1481,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK29.PAC": {
+   "1": {
+    "records": 5,
+    "en_ref_records": 5,
+    "jp_glyph_tokens": 442,
+    "en_ref_glyph_tokens": 1086,
+    "alignment": {
+     "aligned": 5,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK30.PAC": {
+   "1": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 468,
+    "en_ref_glyph_tokens": 1354,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK31.PAC": {
+   "1": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 148,
+    "en_ref_glyph_tokens": 946,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK32.PAC": {
+   "1": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 428,
+    "en_ref_glyph_tokens": 1427,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK33.PAC": {
+   "1": {
+    "records": 13,
+    "en_ref_records": 13,
+    "jp_glyph_tokens": 822,
+    "en_ref_glyph_tokens": 2323,
+    "alignment": {
+     "aligned": 13,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK34.PAC": {
+   "1": {
+    "records": 38,
+    "en_ref_records": 38,
+    "jp_glyph_tokens": 1156,
+    "en_ref_glyph_tokens": 3351,
+    "alignment": {
+     "aligned": 38,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK35.PAC": {
+   "1": {
+    "records": 3,
+    "en_ref_records": 3,
+    "jp_glyph_tokens": 51,
+    "en_ref_glyph_tokens": 127,
+    "alignment": {
+     "aligned": 3,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK36.PAC": {
+   "1": {
+    "records": 16,
+    "en_ref_records": 16,
+    "jp_glyph_tokens": 458,
+    "en_ref_glyph_tokens": 1209,
+    "alignment": {
+     "aligned": 16,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK37.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 380,
+    "en_ref_glyph_tokens": 1308,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK38.PAC": {
+   "1": {
+    "records": 13,
+    "en_ref_records": 13,
+    "jp_glyph_tokens": 937,
+    "en_ref_glyph_tokens": 2578,
+    "alignment": {
+     "aligned": 13,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK39.PAC": {
+   "1": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 197,
+    "en_ref_glyph_tokens": 685,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK40.PAC": {
+   "1": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 136,
+    "en_ref_glyph_tokens": 372,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK41.PAC": {
+   "1": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 151,
+    "en_ref_glyph_tokens": 459,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK42.PAC": {
+   "1": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 226,
+    "en_ref_glyph_tokens": 799,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK43.PAC": {
+   "1": {
+    "records": 10,
+    "en_ref_records": 10,
+    "jp_glyph_tokens": 313,
+    "en_ref_glyph_tokens": 923,
+    "alignment": {
+     "aligned": 10,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK44.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 321,
+    "en_ref_glyph_tokens": 928,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK45.PAC": {
+   "1": {
+    "records": 12,
+    "en_ref_records": 12,
+    "jp_glyph_tokens": 316,
+    "en_ref_glyph_tokens": 883,
+    "alignment": {
+     "aligned": 12,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK46.PAC": {
+   "1": {
+    "records": 2,
+    "en_ref_records": 2,
+    "jp_glyph_tokens": 61,
+    "en_ref_glyph_tokens": 182,
+    "alignment": {
+     "aligned": 2,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK47.PAC": {
+   "1": {
+    "records": 6,
+    "en_ref_records": 6,
+    "jp_glyph_tokens": 161,
+    "en_ref_glyph_tokens": 381,
+    "alignment": {
+     "aligned": 6,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK48.PAC": {
+   "1": {
+    "records": 3,
+    "en_ref_records": 3,
+    "jp_glyph_tokens": 27,
+    "en_ref_glyph_tokens": 116,
+    "alignment": {
+     "aligned": 3,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK49.PAC": {
+   "1": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 48,
+    "en_ref_glyph_tokens": 102,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK50.PAC": {
+   "1": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 213,
+    "en_ref_glyph_tokens": 1177,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK51.PAC": {
+   "1": {
+    "records": 4,
+    "en_ref_records": 4,
+    "jp_glyph_tokens": 135,
+    "en_ref_glyph_tokens": 439,
+    "alignment": {
+     "aligned": 4,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK52.PAC": {
+   "1": {
+    "records": 7,
+    "en_ref_records": 7,
+    "jp_glyph_tokens": 313,
+    "en_ref_glyph_tokens": 862,
+    "alignment": {
+     "aligned": 7,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK53.PAC": {
+   "1": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 3,
+    "en_ref_glyph_tokens": 5,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK54.PAC": {
+   "1": {
+    "records": 1,
+    "en_ref_records": 1,
+    "jp_glyph_tokens": 74,
+    "en_ref_glyph_tokens": 291,
+    "alignment": {
+     "aligned": 1,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK55.PAC": {
+   "1": {
+    "records": 9,
+    "en_ref_records": 9,
+    "jp_glyph_tokens": 209,
+    "en_ref_glyph_tokens": 592,
+    "alignment": {
+     "aligned": 9,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK56.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 226,
+    "en_ref_glyph_tokens": 666,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK57.PAC": {
+   "1": {
+    "records": 14,
+    "en_ref_records": 14,
+    "jp_glyph_tokens": 294,
+    "en_ref_glyph_tokens": 877,
+    "alignment": {
+     "aligned": 14,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK59.PAC": {
+   "1": {
+    "records": 8,
+    "en_ref_records": 8,
+    "jp_glyph_tokens": 184,
+    "en_ref_glyph_tokens": 565,
+    "alignment": {
+     "aligned": 8,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK60.PAC": {
+   "1": {
+    "records": 11,
+    "en_ref_records": 11,
+    "jp_glyph_tokens": 541,
+    "en_ref_glyph_tokens": 1535,
+    "alignment": {
+     "aligned": 11,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK61.PAC": {
+   "1": {
+    "records": 8,
+    "en_ref_records": 8,
+    "jp_glyph_tokens": 254,
+    "en_ref_glyph_tokens": 662,
+    "alignment": {
+     "aligned": 8,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "EVTTK99.PAC": {
+   "1": {
+    "records": 28,
+    "en_ref_records": 28,
+    "jp_glyph_tokens": 759,
+    "en_ref_glyph_tokens": 1978,
+    "alignment": {
+     "aligned": 28,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "BUP_DATA.PAC": {
+   "4": {
+    "records": 59,
+    "en_ref_records": 59,
+    "jp_glyph_tokens": 637,
+    "en_ref_glyph_tokens": 1114,
+    "alignment": {
+     "aligned": 59,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "SHOPDATA.PAC": {
+   "0": {
+    "records": 168,
+    "en_ref_records": 168,
+    "jp_glyph_tokens": 3700,
+    "en_ref_glyph_tokens": 2752,
+    "alignment": {
+     "aligned": 168,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "STDAT.PAC": {
+   "0": {
+    "records": 84,
+    "en_ref_records": 84,
+    "jp_glyph_tokens": 1314,
+    "en_ref_glyph_tokens": 2529,
+    "alignment": {
+     "aligned": 84,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  },
+  "TITLE.PAC": {
+   "3": {
+    "records": 243,
+    "en_ref_records": 243,
+    "jp_glyph_tokens": 1210,
+    "en_ref_glyph_tokens": 2584,
+    "alignment": {
+     "aligned": 243,
+     "merged": 0,
+     "unaligned": 0,
+     "missing": 0
+    }
+   }
+  }
+ },
+ "parse_failures": [
+  {
+   "file": "VTKALL.PAC",
+   "section": 2,
+   "error": "patch: bad header length 0x3f2"
+  }
+ ],
+ "totals": {
+  "aligned": 2110,
+  "merged": 0,
+  "unaligned": 93,
+  "missing": 11,
+  "records": 2214
+ }
+}
