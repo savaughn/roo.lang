@@ -44,17 +44,6 @@
       "guide": "games/black-matrix/README.md"
     },
     {
-      "game": "Wachenröder",
-      "dist": "SAROO/TRANS/GS-9183_V1.005.lang",
-      "source": "build/wachenroeder/draft-27/wachenroeder.eng",
-      "sha256": "9db4c7686ccea104ee0e8fe1c271383d5de258f5659f2f97b0f045d3b7ff0009",
-      "discs": "GS-9183 V1.005",
-      "covers": "Narration, dialogue, menus, maps, unit and item tables, shop, graphics, save screens",
-      "tested": "Saturn, from the real disc and from an SD-card image",
-      "credit": "English from Glenn Rudy III's translation as transcribed in Knight0fDragon's v0.49 fan patch",
-      "guide": "games/wachenroeder/README.md"
-    },
-    {
       "game": "Sakura Wars 2, disc 1 (Rev A)",
       "dist": "SAROO/TRANS/GS-9169_V1.004.lang",
       "source": "build/sakura-wars-2/pack/realdisc-d1-v1/sakura-wars-2-disc1-realdisc.eng",
@@ -99,6 +88,10 @@
     {
       "game": "Grandia",
       "reason": "The English is the fan translation Grandia English v1.0.1, whose patch says it is not authorized for distribution by third-party groups. Packs build from the user's own patched images with games/grandia/tools."
+    },
+    {
+      "game": "Wachenröder",
+      "reason": "The English is Glenn Rudy III's translation as transcribed in Knight0fDragon's v0.49 fan patch. It is their work and they were not asked, so no pack and no script text is published. Packs build from the user's own disc and patch with games/wachenroeder/tools."
     }
   ]
 }

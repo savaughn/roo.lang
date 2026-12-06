@@ -229,7 +229,11 @@ def test_two_cell_shop_labels_use_generated_glyphs():
     assert len((gfx / 'font_glyphs.bin').read_bytes()) == 32 * 2 * len(meta['words'])
     assert 0xcec <= meta['first_glyph'] and meta['first_glyph'] + 2 * len(meta['words']) <= wachfont.GLYPH_COUNT
     tokens = {w['jp']: [int(t, 16) for t in w['tokens']] for w in meta['words']}
-    shop = json.loads((ROOT / 'games/wachenroeder/text/SHOPDATA.json').read_text(encoding='utf-8'))
+    shop_path = ROOT / 'games/wachenroeder/text/SHOPDATA.json'
+    if not shop_path.exists():
+        import unittest
+        raise unittest.SkipTest('script files not exported (not in Git)')
+    shop = json.loads(shop_path.read_text(encoding='utf-8'))
     en = next(r['en'] for r in shop['sections'][0]['records'] if r['jp'] == '購入\u3000売却')
     rec = {'lead': 0, 'pages': [[[0x0b79] * 5]], 'tail_cue': None, 'terminator': 0x0002}
     words = build_sections.rebuild_shop(rec, en)[0]

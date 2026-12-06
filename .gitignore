@@ -47,3 +47,7 @@ __pycache__/
 !/games/rayearth/reviews/*/
 !/games/rayearth/reviews/2026-11-06-neutral-english/terminology-policy.json
 /games/black-matrix/research/prologue-largev3-asr.txt
+
+# Wachenröder's script files hold a third-party fan translation
+/games/wachenroeder/text/*.json
+/games/wachenroeder/text/extra/
