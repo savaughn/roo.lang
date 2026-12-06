@@ -35,7 +35,7 @@ disc version, pack SHA-256, what you did and what you saw.
 | Sega Rally Championship | `GS-9047` V1.000 | Compressed menu artwork re-encoded in place; on a real disc, runtime pointer patches to English blocks in the pack | [README](games/sega-rally/README.md) |
 | Black/Matrix (rerelease) | `T-20115G` V1.001 | English glyph tiles behind a fixed-pitch font hook, captions painted into the movie decoder's frame buffer; the SD-image version also re-encodes the movies | [README](games/black-matrix/README.md) |
 | Neon Genesis Evangelion | `GS-9051` V1.005 | Movie captions only, painted into each frame and restored before the next | [README](games/evangelion/README.md) |
-| Wachenröder | `GS-9183` V1.005 | English sections handed to the game's archive decoder in place of the Japanese ones; raw screens and sprite labels found by VRAM dumps | [README](games/wachenroeder/README.md) |
+| Wachenröder | `GS-9183` V1.005 | English sections handed to the game's archive decoder in place of the Japanese ones; raw screens and sprite labels found by VRAM dumps. No pack or script text is published: the English is a fan translation | [README](games/wachenroeder/README.md) |
 | Sakura Wars 2 | `GS-9169` V1.004, V1.002 | A bank-loader hook that survives program reloads, per-bank fonts, three discs under one product ID | [README](games/sakura-wars-2/README.md) |
 | Grandia | `T-4507G` V1.002, V1.004 | An existing fan patch ported file by file, with sectors appended to the image (`XTND`) or served from the pack on a real disc. No packs are distributed: the fan patch does not allow it | [README](games/grandia/README.md) |
 | Riglord Saga 2, OutRun, Hissatsu | | Research and early prototypes, no working pack | `games/` |
@@ -43,10 +43,10 @@ disc version, pack SHA-256, what you did and what you saw.
 The [translation playbook](docs/GAME_TRANSLATION_PLAYBOOK.md) compares the
 methods across games and is the place to start before adding a new one.
 
-Wachenröder's English is Glenn Rudy III's translation, as transcribed in
-Knight0fDragon's v0.49 fan patch, used at the repository owner's request.
-Grandia's English is the fan translation "Grandia English v1.0.1"; this
-repository holds only the tools that port it.
+Two games use other people's English, and this repository holds only the
+tools for them. Wachenröder's is Glenn Rudy III's translation, as transcribed
+in Knight0fDragon's v0.49 fan patch. Grandia's is the fan translation
+"Grandia English v1.0.1". Neither is mine, so neither is published here.
 
 ## Make your own
 

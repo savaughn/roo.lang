@@ -42,8 +42,8 @@ python3 games/wachenroeder/tools/export_script.py \
 ## Sources and attribution
 
 Japanese text is extracted from the user's own disc. The English reference is Glenn Rudy III's GameFAQs
-translation as transcribed in Knight0fDragon's v0.49 fan patch; the user supplied both and asked for them to be
-used as the English source. `en_ref` is reference material only, not final text; `en` is empty until written.
+translation as transcribed in Knight0fDragon's v0.49 fan patch; it is their work, so the JSON files in this
+folder are not in Git. Regenerate them as shown above. `en_ref` is reference material only, not final text; `en` is empty until written.
 Nothing here has been checked in game or on hardware.
 
 ## Alignment statistics (154 sections)
