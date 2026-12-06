@@ -127,11 +127,10 @@ class VarsPayloadTests(unittest.TestCase):
         raw = struct.pack('<II', 4, 2) + b''.join(m + e for m, e in [self.ra, dup])
         with self.assertRaisesRegex(ValueError, 'share a product'):
             eng_fmap.parse_vars(self.sections(VARS=raw))
-        # no DISC
+        # no DISC: VARS also serves SD images, so it parses
         s = self.sections(VARS=good)
         del s[b'DISC']
-        with self.assertRaisesRegex(ValueError, 'DISC'):
-            eng_fmap.parse_vars(s)
+        self.assertEqual(eng_fmap.parse_vars(s), (4, [self.ra, self.rb]))
         # word outside BLOB (data is 8 bytes) and non-zero word
         for word in (5, 8, 100):
             with self.assertRaisesRegex(ValueError, 'outside BLOB'):
@@ -313,13 +312,16 @@ class VarsBuildTests(unittest.TestCase):
         out = run(TRANS['check'], argparse.Namespace(pack=str(pack), image=None, disc=VarDisc.registry['b.iso']))
         self.assertIn('Variant 1 of 2', out)
 
+    def test_variants_without_disc_section(self):
+        # SD-image packs take variants too: no DISC section is needed
+        for s in (self.build('variant_images=["b.iso"]\n', disc_word=False),
+                  self.build(disc_word=False, variant_image=['b.iso'])):
+            self.assertNotIn(b'DISC', s)
+            self.assertEqual(len(eng_fmap.parse_vars(s)[1]), 2)
+
     def test_rejections(self):
         with self.assertRaisesRegex(ValueError, 'entry address or original entry bytes differ'):
             self.build('variant_images=["odd.iso"]\n')
-        with self.assertRaisesRegex(ValueError, 'needs disc_word_offset'):
-            self.build('variant_images=["b.iso"]\n', disc_word=False)
-        with self.assertRaisesRegex(ValueError, 'needs disc_word_offset'):
-            self.build(disc_word=False, variant_image=['b.iso'])
         with self.assertRaisesRegex(ValueError, 'outside BLOB'):
             self.build('variant_images=["b.iso"]\nvariant_word_offset=32\n')
         with self.assertRaisesRegex(ValueError, 'share a product'):

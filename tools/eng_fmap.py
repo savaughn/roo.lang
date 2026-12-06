@@ -38,7 +38,11 @@ def parse_pack(data: bytes) -> tuple[int, dict[bytes, bytes]]:
         pass
     if version == 2 and b'FILE' in sections:
         raise ValueError('version 2 packs cannot contain FILE')
-    if version == 2 and b'FMAP' in sections:
+    if version == 2 and b'VMAP' in sections:
+        if b'FMAP' not in sections:
+            raise ValueError('VMAP needs VARS and FMAP')
+        _check_vmap(sections, offsets[b'FMAP'])
+    elif version == 2 and b'FMAP' in sections:
         for _, _, _, _ in _decode_fmap_runs(sections[b'FMAP']):
             pass
         payload = sections[b'FMAP']
@@ -85,7 +89,9 @@ def serialize_pack(sections: dict[bytes, bytes], version: int = 1) -> bytes:
     for tag, payload in sections.items():
         if not isinstance(tag, bytes) or len(tag) != 4 or not isinstance(payload, bytes) or not payload:
             raise ValueError('invalid pack section')
-        if tag == b'FMAP' and version == 2:
+        if tag == b'FMAP' and version == 2 and b'VMAP' in sections:
+            payload = _relayout_vmap(sections, offset)
+        elif tag == b'FMAP' and version == 2:
             # Data offsets are relative to FMAP and the firmware requires absolute
             # pack-file 512-byte alignment.
             runs = _decode_fmap_runs(payload) if not payload.startswith(b'FMRAW1\0\0') else _decode_fmap_raw(payload)
@@ -249,7 +255,10 @@ def combine_replacements(source: bytes, replacements: dict[int, bytes], disc) ->
     return serialize_pack(result, version=2)
 
 
-def validate_replacements(sections: dict[bytes, bytes], version: int, disc, entry_fad: int) -> None:
+def validate_replacements(sections: dict[bytes, bytes], version: int, disc, entry_fad: int,
+                          variant: int | None = None) -> None:
+    """Check the pack's replacement runs against `disc`. With a variant index and a
+    VMAP section, that variant's runs are checked; otherwise the plain FMAP is."""
     if version == 2 and b'FILE' in sections:
         raise ValueError('version 2 packs cannot contain FILE')
     if b'FILE' in sections:
@@ -258,7 +267,11 @@ def validate_replacements(sections: dict[bytes, bytes], version: int, disc, entr
             if zlib.crc32(disc.read(fad)) != old_crc:
                 raise ValueError(f'FILE source CRC mismatch at FAD {fad}')
     if version == 2 and b'FMAP' in sections:
-        for fad, count, old_crc, fresh in _decode_fmap_runs(sections[b'FMAP']):
+        if variant is not None and b'VMAP' in sections:
+            runs = variant_runs(sections, variant, version)[0]
+        else:
+            runs = _decode_fmap_runs(sections[b'FMAP'])
+        for fad, count, old_crc, fresh in runs:
             original = bytearray()
             for index in range(count):
                 _validate_sector(disc, fad + index, entry_fad)
@@ -390,7 +403,7 @@ def vars_payload(word_offset: int, records) -> bytes:
 
 def parse_vars(sections: dict[bytes, bytes]):
     """(word offset, [(MTCH, ENTR), ...]) from a pack's VARS section, or None
-    without one. Checks the layout, that record 0 is the pack's own MTCH and
+    without one. A DISC section is not needed: VARS also applies to SD images. Checks the layout, that record 0 is the pack's own MTCH and
     ENTR, and that the variant word is inside BLOB and still 0."""
     if b'VARS' not in sections:
         return None
@@ -406,8 +419,6 @@ def parse_vars(sections: dict[bytes, bytes]):
         raise ValueError('VARS record 0 is not the pack\'s MTCH and ENTR')
     if len({mtch[:20] for mtch, _ in records}) != count:
         raise ValueError('VARS variants share a product, version and IP CRC')
-    if b'DISC' not in sections:
-        raise ValueError('VARS needs a DISC section (physical-disc packs only)')
     if word != NO_WORD:
         blob = sections.get(b'BLOB', b'')
         if word + 4 > len(blob) - 8:
@@ -415,3 +426,187 @@ def parse_vars(sections: dict[bytes, bytes]):
         if blob[8 + word:12 + word] != bytes(4):
             raise ValueError('VARS variant word is not 0 in BLOB')
     return word, records
+
+
+VMAP_RECORD = 12
+
+
+def _vmap_tables(sections: dict[bytes, bytes]):
+    """[(table offset in FMAP, run count, XTND count), ...] from VMAP, checked for
+    length against VARS and for the table lying inside FMAP."""
+    vars_payload_ = sections.get(b'VARS')
+    if vars_payload_ is None or b'FMAP' not in sections:
+        raise ValueError('VMAP needs VARS and FMAP')
+    vmap = sections[b'VMAP']
+    count = struct.unpack_from('<I', vars_payload_, 4)[0] if len(vars_payload_) >= 8 else 0
+    if not 1 <= count <= VARS_LIMIT or len(vmap) != count * VMAP_RECORD:
+        raise ValueError('VMAP layout mismatch')
+    fmap_len = len(sections[b'FMAP'])
+    tables = []
+    for i in range(count):
+        off, runs, extra = struct.unpack_from('<III', vmap, i * VMAP_RECORD)
+        if not 1 <= runs <= RUN_LIMIT:
+            raise ValueError(f'VMAP variant {i} run count outside 1..{RUN_LIMIT}')
+        if off + runs * 20 > fmap_len:
+            raise ValueError(f'VMAP variant {i} run table is outside FMAP')
+        if extra > XTND_LIMIT:
+            raise ValueError(f'VMAP variant {i} XTND count outside 0..{XTND_LIMIT}')
+        tables.append((off, runs, extra))
+    return tables
+
+
+def _table_records(payload: bytes, off: int, runs: int):
+    """Raw (fad, sectors, data_off, source_crc, new_crc) records of one run table
+    at `off` in FMAP, after the structure and replacement-CRC checks."""
+    table_end = off + runs * 20
+    out = []
+    previous_end = None
+    for i in range(runs):
+        fad, sectors, data_off, old_crc, new_crc = struct.unpack_from('<IIIII', payload, off + i * 20)
+        size = sectors * SECTOR_SIZE
+        if (not sectors or data_off < table_end or data_off > len(payload) or
+                size > len(payload) - data_off or (previous_end is not None and fad < previous_end)):
+            raise ValueError('invalid FMAP run')
+        if zlib.crc32(payload[data_off:data_off + size]) != new_crc:
+            raise ValueError('FMAP replacement CRC mismatch')
+        out.append((fad, sectors, data_off, old_crc, new_crc))
+        previous_end = fad + sectors
+    return out
+
+
+def _check_vmap(sections: dict[bytes, bytes], fmap_offset: int) -> None:
+    variants = parse_vars(sections)
+    if variants is None:
+        raise ValueError('VMAP needs VARS and FMAP')
+    tables = _vmap_tables(sections)
+    fmap = sections[b'FMAP']
+    for index, (off, runs, extra) in enumerate(tables):
+        entry_fad = struct.unpack_from('<I', variants[1][index][1])[0]
+        for fad, sectors, data_off, _, _ in _table_records(fmap, off, runs):
+            if (fmap_offset + data_off) & 511:
+                raise ValueError('FMAP replacement data is not 512-byte aligned')
+            if fad <= entry_fad < fad + sectors:
+                raise ValueError(f'VMAP variant {index} replaces the ENTR sector')
+    if b'XTND' in sections:
+        if xtnd_count(sections, 2) != tables[0][2]:
+            raise ValueError('XTND does not equal variant 0\'s VMAP XTND count')
+
+
+def variant_runs(sections: dict[bytes, bytes], variant: int = 0, version: int = 2):
+    """(runs, xtnd) for one variant: runs as _decode_fmap_runs gives them
+    ((fad, sectors, source_crc, replacement) tuples) and the XTND sector count.
+    A pack without VMAP serves every variant from its plain FMAP and XTND."""
+    vars_ = sections.get(b'VARS')
+    count = struct.unpack_from('<I', vars_, 4)[0] if vars_ is not None and len(vars_) >= 8 else 1
+    if not 0 <= variant < count:
+        raise ValueError(f'variant {variant} outside 0..{count - 1}')
+    if version == 2 and b'VMAP' in sections:
+        off, runs, extra = _vmap_tables(sections)[variant]
+        fmap = sections[b'FMAP']
+        return [(fad, sectors, old_crc, fmap[data_off:data_off + sectors * SECTOR_SIZE])
+                for fad, sectors, data_off, old_crc, _ in _table_records(fmap, off, runs)], extra
+    runs = _decode_fmap_runs(sections[b'FMAP']) if version == 2 and b'FMAP' in sections else []
+    return runs, xtnd_count(sections, version)
+
+
+def _relayout_vmap(sections: dict[bytes, bytes], section_offset: int) -> bytes:
+    """FMAP payload with every run's data offset moved so the shared data area
+    starts on a 512-byte boundary of the file. Tables stay where they are."""
+    payload = sections[b'FMAP']
+    tables = _vmap_tables(sections)
+    table_end = max(off + runs * 20 for off, runs, _ in tables)
+    positions = [off + i * 20 for off, runs, _ in tables for i in range(runs)]
+    first = min(struct.unpack_from('<I', payload, pos + 8)[0] for pos in positions)
+    start = ((section_offset + table_end + 511) // 512) * 512 - section_offset
+    shift = start - first
+    head = bytearray(payload[:table_end])
+    for pos in positions:
+        data_off = struct.unpack_from('<I', head, pos + 8)[0]
+        struct.pack_into('<I', head, pos + 8, data_off + shift)
+    return bytes(head) + bytes(start - table_end) + payload[first:]
+
+
+def _find_aligned(data: bytearray, blob: bytes) -> int:
+    at = data.find(blob)
+    while at >= 0:
+        if at % SECTOR_SIZE == 0:
+            return at
+        at = data.find(blob, at + 1)
+    return -1
+
+
+MERGE_OWN = (b'MTCH', b'ENTR', b'FMAP', b'XTND')
+
+
+def merge_variants(packs, word_offset: int = NO_WORD) -> bytes:
+    """One version-2 pack serving several pressings, from single-pressing packs.
+    packs[0] becomes variant 0. Raises ValueError for anything the pack format or
+    the runtime's shared BLOB cannot express."""
+    packs = list(packs)
+    if not 1 <= len(packs) <= VARS_LIMIT:
+        raise ValueError('variant count outside 1..%d' % VARS_LIMIT)
+    parsed = []
+    for i, data in enumerate(packs):
+        version, sections = parse_pack(data)
+        if version != 2:
+            raise ValueError(f'pack {i} is not version 2')
+        for tag in (b'VARS', b'VMAP'):
+            if tag in sections:
+                raise ValueError(f'pack {i} already has {tag.decode()}')
+        for tag in (b'MTCH', b'ENTR', b'BLOB'):
+            if tag not in sections:
+                raise ValueError(f'pack {i} has no {tag.decode()} section')
+        parsed.append(sections)
+    first = parsed[0]
+    for i, sections in enumerate(parsed[1:], 1):
+        for tag in sorted(set(first) | set(sections)):
+            if tag not in MERGE_OWN and first.get(tag) != sections.get(tag):
+                raise ValueError(f'pack {i} differs from pack 0 in section {tag.decode()}')
+        if sections[b'ENTR'][8:] != first[b'ENTR'][8:]:
+            raise ValueError(f'pack {i}: entry address or original entry bytes differ from pack 0')
+    keys = [s[b'MTCH'][:20] for s in parsed]
+    if len(set(keys)) != len(keys):
+        raise ValueError('packs share a product, version and IP CRC')
+    if word_offset != NO_WORD:
+        blob = first[b'BLOB']
+        if not 0 <= word_offset <= len(blob) - 12:
+            raise ValueError('variant word offset outside BLOB')
+        if blob[8 + word_offset:12 + word_offset] != bytes(4):
+            raise ValueError('variant word is not 0 in BLOB')
+    with_fmap = [b'FMAP' in s for s in parsed]
+    if any(with_fmap) and not all(with_fmap):
+        raise ValueError('some packs have FMAP and others do not')
+    if not any(with_fmap) and any(b'XTND' in s for s in parsed):
+        raise ValueError('XTND without FMAP')
+    out = {tag: payload for tag, payload in first.items() if tag not in (b'FMAP', b'XTND')}
+    out[b'VARS'] = vars_payload(word_offset, [(s[b'MTCH'], s[b'ENTR']) for s in parsed])
+    if all(with_fmap):
+        data = bytearray()
+        per_variant = []
+        for sections in parsed:
+            records = []
+            for fad, sectors, old_crc, replacement in _decode_fmap_runs(sections[b'FMAP']):
+                at = _find_aligned(data, replacement)
+                if at < 0:
+                    at = len(data)
+                    data += replacement
+                records.append((fad, sectors, at, old_crc, zlib.crc32(replacement)))
+            per_variant.append((records, xtnd_count(sections, 2)))
+        total = sum(len(records) for records, _ in per_variant)
+        table_end = 4 + total * 20
+        start = (table_end + 511) // 512 * 512      # provisional; serialize_pack realigns
+        fmap = bytearray(struct.pack('<I', len(per_variant[0][0])))
+        vmap = bytearray()
+        for records, extra in per_variant:
+            vmap += struct.pack('<III', len(fmap), len(records), extra)
+            for fad, sectors, at, old_crc, new_crc in records:
+                fmap += struct.pack('<IIIII', fad, sectors, start + at, old_crc, new_crc)
+        out[b'FMAP'] = bytes(fmap) + bytes(start - len(fmap)) + bytes(data)
+        out[b'VMAP'] = bytes(vmap)
+        if per_variant[0][1]:
+            out[b'XTND'] = struct.pack('<I', per_variant[0][1])
+    if len(out) > SECTION_LIMIT:
+        raise ValueError('merged pack would have more than %d sections' % SECTION_LIMIT)
+    result = serialize_pack(out, version=2)
+    parse_pack(result)
+    return result

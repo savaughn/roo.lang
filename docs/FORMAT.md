@@ -100,8 +100,8 @@ manifest key `disc_word_offset` (an offset, a BLOB symbol, or `"none"`), and
 fixing offsets and FMAP alignment. `trans dump` accepts a pack and lists its
 sections.
 
-`VARS` (optional, physical-disc packs) lets one pack serve several pressings
-or discs of a game. All integers are little-endian:
+`VARS` (optional) lets one pack serve several pressings or discs of a game, on
+a physical disc or from an SD image. All integers are little-endian:
 
 | `VARS` field | Type | Meaning |
 |---|---|---|
@@ -116,24 +116,73 @@ word 0. On a physical-disc boot the Saturn menu sends the disc's 16 product
 and version bytes and its IP CRC; the firmware compares those 20 bytes with
 the pack's own `MTCH`, then with each record in order, takes the first that is
 equal, returns that record's `MTCH` and `ENTR` to the menu and writes its
-index to the variant word, as it writes the `DISC` mode word. The first-read
+index to the variant word, as it writes the `DISC` mode word. For an SD image
+the firmware compares the image's own identity (the same 20 bytes) with the
+pack's `MTCH`, then with each record in order, and writes the matching index
+to the variant word in BLOB. The first-read
 CRC and the entry bytes are then checked against that record, as for any
 pack. No record equal: no pack is applied. A menu older than `VARS` sends no
 CRC, and the first record with the disc's product and version is returned;
-that menu's own CRC compare then refuses a wrong one. A pack with `VARS`
-needs `DISC`. The firmware selects a variant and writes one number; the pack's
-runtime reads the word and uses that variant's addresses. SD-image loads
-ignore `VARS` and use the pack's own `MTCH` and `ENTR`; variants for `FMAP`
-packs are not defined. The runtime's entry stub restores the entry bytes from
+that menu's own CRC compare then refuses a wrong one. `VARS` does not need
+`DISC`. The firmware selects a variant and writes one number; the pack's
+runtime reads the word and uses that variant's addresses. The runtime's entry stub restores the entry bytes from
 BLOB, so `trans build` requires the entry address and the 12 original entry
 bytes to be the same on every variant. `trans build` adds the section from the
 manifest keys `variant_images` (a list of further images; the manifest's
 `image` is variant 0) and `variant_word_offset` (an offset, a BLOB symbol, or
 `"none"`), or from `--variant-image` on the command line; a build for one
-image has no `VARS`. `trans dump` lists the variants, and `trans check PACK
-IMAGE` prints which variant the image matches and checks that one. Rayearth
+image has no `VARS`. `trans merge` builds the section from packs already built one per pressing
+(below). `trans dump` lists the variants, and `trans check PACK IMAGE` prints
+which variant the image matches and checks that one, with that variant's
+`FMAP` runs and `XTND` count. Rayearth
 (`GS-9018`, V1.006 and V1.007) is the first user; see
 [MULTI_REVISION_PACKS.md](MULTI_REVISION_PACKS.md).
+
+A `VARS` pack with `FMAP` and no `VMAP` uses the plain `FMAP` (and `XTND`) for
+every variant, so it suits pressings whose replaced sectors are the same. A pack
+that replaces sectors at different FADs per pressing adds `VMAP`.
+
+`VMAP` (optional, v2 only, requires `VARS` and `FMAP`) gives each variant its
+own run table and `XTND` count. Its length is exactly the `VARS` count x 12
+bytes: one little-endian record per variant, in `VARS` order.
+
+| `VMAP` record field | Type | Meaning |
+|---|---|---|
+| table offset | u32 | Byte offset within the `FMAP` section of this variant's run records |
+| run count | u32 | Number of runs, 1 to 512 |
+| `XTND` count | u32 | Sectors appended to track 1 for this variant: 0 for none, else 1 to 262,144 |
+
+A table is the 20-byte `FMAP` records described above, with no count prefix.
+Each run's data offset stays relative to the start of `FMAP`. For every
+variant, each run's data must start at or after the end of that variant's own
+table (table offset + runs x 20) and lie inside `FMAP`, and the section's file
+offset plus the data offset must be a multiple of 512. Within a variant, runs
+are in ascending FAD order, do not overlap, and do not cover that variant's
+`ENTR` sector. Runs of different variants may point at the same or overlapping
+data, so replacement sectors that are the same on several pressings are stored
+once. A run in appended sectors uses the zero-data source CRC, as for `XTND` above.
+
+The builder lays `FMAP` out with the tables first, one after another, then
+padding to a 512-byte file boundary, then the shared data. Variant 0's table is
+at offset 4 and `FMAP`'s own run count word is variant 0's run count, so a
+reader that does not know `VMAP` sees variant 0's table. If the pack has an
+`XTND` section it equals variant 0's `XTND` count; a pack whose variant 0 has
+count 0 has no `XTND` section. With `VMAP` the firmware takes the `XTND` count
+from `VMAP`. A loader without `VMAP` support ignores the section.
+
+`trans merge OUT --pack PACK IMAGE [--pack PACK IMAGE ...] [--variant-word
+OFFSET|none]` combines version 2 packs built one per pressing (first one is
+variant 0). It checks each pack against its own image as `trans check` does,
+then writes `MTCH` and `ENTR` of variant 0, `VARS`, and for packs with `FMAP`
+the merged `FMAP`, `VMAP` and, if variant 0 has one, `XTND`. It refuses packs
+whose other sections (`BLOB`, `CUES`, `PTCH`, `DISC` and so on) are not
+byte-identical, packs that already have `VARS` or `VMAP`, packs with different
+entry addresses or original entry bytes, packs that share a product, version
+and IP CRC, more than 16 packs, a mix of packs with and without `FMAP`, and a
+variant word that is outside `BLOB` or not 0. Replacement data that appears in
+several packs, whole or as part of a longer run at a 2048-byte boundary, is
+stored once. `trans dump` lists each variant's runs, sectors and `XTND` count
+and compares the stored replacement bytes with the sum over variants.
 
 `XTND` (optional, v2 only, 4 bytes) appends sectors to the first track, for
 SD images whose replacement data no longer fits the original data track. It
