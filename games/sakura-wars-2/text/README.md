@@ -111,6 +111,6 @@ in the middle of the original (leading/trailing ones are copied by the
 builder) and `{SP}` for one blank cell, used at the start of the suffix row
 after a runtime-inserted name so the name and the suffix do not touch.
 
-English status per bank is in `translationStatus`: `agent-draft` (cheap
+English status per bank is in `translationStatus`: `agent-draft` (drafting
 model, unreviewed), `agent-reviewed` (changed by a reviewer),
 `agent-reviewed-unchanged` (read by a reviewer, kept), `left-original`.

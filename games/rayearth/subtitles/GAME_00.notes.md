@@ -1,6 +1,6 @@
 # GAME_00 wording review note
 
-The user supplied [Anime Lyrics: “Negai”](https://www.animelyrics.com/anime/mkr/mkrnegai.htm), which credits Takayama Miyuki transliteration/translation. Its romaji and English independently support the existing Japanese readings for `song_03` (sea color, 海の色) and `song_04` (weightlessness, 無重力状態), resolving the two prior ASR wording uncertainties. The existing Japanese captions, English captions, and timings were retained unchanged. No new lyric text or website translation was copied.
+I supplied [Anime Lyrics: “Negai”](https://www.animelyrics.com/anime/mkr/mkrnegai.htm), which credits Takayama Miyuki transliteration/translation. Its romaji and English independently support the existing Japanese readings for `song_03` (sea color, 海の色) and `song_04` (weightlessness, 無重力状態), resolving the two prior ASR wording uncertainties. The existing Japanese captions, English captions, and timings were retained unchanged. No new lyric text or website translation was copied.
 
 This was a wording cross-check against the supplied reference, not human listening or official-source verification. No hardware test was performed. The reference does not change the source of the captions or establish a matching official game transcript.
 

@@ -167,7 +167,7 @@ rows in the current editor. The original browser UI export is recorded in
 `build/combined-export/combined-export.jpg`.
 
 The pack was structurally and disc-identity checked. No agent reproduction,
-emulator test, or hardware test was performed. The user later reported a black
+emulator test, or hardware test was performed. I later reported a black
 screen after pressing Continue and waiting several minutes; the installed pack
 and device details are not confirmed. See the
 [Continue black-screen report](RAYEARTH_CONTINUE_BLACK_SCREEN.md). Install this

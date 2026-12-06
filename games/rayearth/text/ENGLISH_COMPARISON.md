@@ -57,11 +57,11 @@ English lettering, not verification of the classic English dub's spelling.
 The supplied USA game supports **Shidou**, **Ceres**, and **Windham**. Thus
 `Shido → Shidou` and `Celes → Ceres` agree across these sources; `Windam`
 requires a choice between USA-game `Windham` and current-anime `Windom`.
-The user approved exactly these three spellings: **Shidou, Ceres, and Windom**
+I approved exactly these three spellings: **Shidou, Ceres, and Windom**
 (current anime). The approval applies to `WINMSG.BIN:9:0`, `:9:1`, `:48:0`,
 and `:49:0` only. Those four English fields and their row notes now record the
 approved spellings and provenance. USA records 9 and 48 agree on Shidou and
-Ceres; record 49 uses Windham, while the user chose current-anime Windom.
+Ceres; record 49 uses Windham, while I chose current-anime Windom.
 
 No other comparison suggestion is approved or applied. Preserve the Japanese
 release's tone and charm, including slightly literal or unusual English; ask

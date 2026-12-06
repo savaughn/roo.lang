@@ -160,7 +160,7 @@ emulator analysis; physical-disc behavior still requires a Saturn test.
   unsplit (`RAMCTL=0x2000`), so the B0 cycle table controls the B1 bitmap.
   VDP2's BGON register reads back as zero in Mednafen even after a write;
   the renderer state and screenshot establish that the overlay was enabled.
-- The user clarified that the US FMV has an English song rather than English
+- I clarified that the US FMV has an English song rather than English
   subtitles, while the JP FMV has the Japanese song. The target is therefore
   timed English subtitle overlays over JP playback, preserving JP audio.
 

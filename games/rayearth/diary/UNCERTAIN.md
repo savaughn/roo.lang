@@ -13,7 +13,7 @@ ignored `build/rayearth/diary/drafts/`.
 ## How much was checked
 
 - Every page's Japanese was read once, from the page picture, by a
-  lower-cost model. There is no second reading, no text dump to compare
+  AI model. There is no second reading, no text dump to compare
   with (the writing only exists as pixels), and no outside source was used.
 - Parent review read the Japanese and English of about 38 rows: the ones
   marked uncertain, the ones with unfamiliar names, the whole seven-page

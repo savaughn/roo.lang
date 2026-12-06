@@ -2,7 +2,7 @@
 
 ## User-reported observation
 
-On 2026-11-01, the user reported: “I waited several minutes after pressing
+On 2026-11-01, What I saw: “I waited several minutes after pressing
 continue in mkr but I only saw a black screen.” No recovery was reported.
 This records the symptom as reported; it does not establish a crash, silence,
 the point of failure, or a cause.

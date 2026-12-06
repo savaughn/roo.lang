@@ -24,7 +24,7 @@ No official dialogue source was checked. No preview, pack, editor synchronizatio
 
 ## Parent-reviewed draft and preview update
 
-The parent reviewed the proposed captions and requested the following normalization: `邪魔な芽は早めに摘むがよかろう` and `仰せのままに`. The name is normalized to `アルシオーネ` / `Alcyone` from the ASR phonetics and prior cast-name knowledge; this remains an inference, not confirmation from the exact game audio. The idiom reading is explicitly a contextual homophone correction inferred from ASR, not listening-confirmed. All rows remain ASR-assisted, and the parent review is not user confirmation.
+Review of the proposed captions asked for the following normalization: `邪魔な芽は早めに摘むがよかろう` and `仰せのままに`. The name is normalized to `アルシオーネ` / `Alcyone` from the ASR phonetics and prior cast-name knowledge; this remains an inference, not confirmation from the exact game audio. The idiom reading is explicitly a contextual homophone correction inferred from ASR, not listening-confirmed. All rows remain ASR-assisted, and the parent review is not user confirmation.
 
 `subtitles.json`, `script-reviewed.csv`, and `GAME_05.srt` were regenerated from the same row set. `subtitled-preview.mp4` was rendered from the original cached CPK with those SRT captions; `preview-frame.png` is a frame at 7.50 seconds, during row 3. Preview checked visually for caption presence/placement. Frame and preview checks establish rendering only, not final translation accuracy or runtime timing. No pack, editor synchronization, or hardware test was performed.
 

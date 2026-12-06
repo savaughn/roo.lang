@@ -2,6 +2,12 @@
 
 **Hardware, 2026-12-04 (reported by the repository owner):** the packs in the example download (`GS-9169_V1.004.lang`, `GS-9169_V1.002.lang`, `sakura-wars-2-disc2/GS-9169_V1.004.lang`, `sakura-wars-2-disc3/GS-9169_V1.004.lang`, listed in [release/packs.json](../../release/packs.json)) were tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
 
+The English here is an AI draft made to exercise the pack format, not a
+finished translation. For that, use the complete fan translation by
+NoahSteam's and CJ_Iwakura's teams
+([SegaXtreme](https://segaxtreme.net/resources/sakura-wars-2-english-translation.412/)).
+Nothing in this repository is taken from it.
+
 ## Physical-disc packs (2026-11-30)
 
 Packs for the real disc in the Saturn's drive now exist for all three discs.
@@ -70,9 +76,9 @@ editor project for this game.
   "Full-script pass" and "Control-word pass" below for totals. First passes: chapter 1 (SK0101-SK0104, 3,079 rows), chapter 2
   (SK0201-SK0203, SK0205-SK0208, 3,611 rows; 17 control-code rows left
   Japanese) and chapter 3 (SK0301-SK0304, SK0306, 2,091 rows; 21
-  control-code rows left Japanese). Method: Haiku drafters in bounded batches of about 230 rows
+  control-code rows left Japanese). Method: drafts by Claude Haiku in bounded batches of about 230 rows
   (`tools/briefs/draft.md`), merged with `tools/merge_drafts.py`, then
-  Sonnet reviewers reading every row against the Japanese
+  Claude Sonnet reading every row against the Japanese
   (`tools/briefs/review.md`, about 480-600 rows each); drafts, fix-up and
   review files stay in `text/drafts/`. Chapter 2 review (2026-11-09):
   8 reviewers changed 293 of 3,611 rows (12 / 124 / 27 / 10 / 63 / 52 / 5
@@ -517,7 +523,7 @@ cannot be inferred from the V1.004 code investigation.
 
 ## Disc changes: follow-up research
 
-The user accepts manually changing the active SD translation file per disc.
+I accept manually changing the active SD translation file per disc.
 That makes save, power down, install the next exact-disc pack, and fresh
 cartridge boot the initial design. Native disc/chapter checks and controlled
 emulator lid tests support a restart-based approach. Tests observed work RAM

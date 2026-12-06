@@ -18,7 +18,7 @@ change for gameplay risk instead of trusting it byte for byte. Audit so far:
   handoff (`0x060260B0`) clears VDP2 and `0x0600A000`, copies the embedded
   Japanese `0` (byte-identical, at file offset `0x73D50`) there, sets byte
   `0x06000D70` to 1 (nothing else on the disc reads it), restores SP and jumps
-  to `0x0600A000`. The user asked for the splash to go, so the pack keeps the
+  to `0x0600A000`. I wanted the splash gone, so the pack keeps the
   Japanese `0`; the builder fails if the fan `0` stops embedding it intact.
   The splash text says the patch is "not authorized for distribution by any
   third-party groups": personal use only, do not distribute these packs.
@@ -291,7 +291,7 @@ walking in Parm), `warp.sh`/`warp2.sh` (debug page 9 map warp, disc 1/disc 2),
 ## Source of the English
 
 The English is the fan translation "Grandia English v1.0.1 Final", supplied
-by the user on 2026-11-09 as pre-patched images ("here's localization work
+by me on 2026-11-09 as pre-patched images ("here's localization work
 that's already been done"):
 `/path/to/translations/grandia-english-v-1.0.1-final-disc-1/`
 (both discs; one `.bin` per disc holds data and audio). This project did not
@@ -397,7 +397,7 @@ smoke-test runtime, no hooks). v1 disc 1 carried the fan splash program in a 487
 Emulator command (zsh): `P=(--press 15:start --press 25:start --press 50:start); for t in $(seq 60 3 600); do P+=(--press "${t}:c:0.2"); done; ssrun --backend saroo --bios-jp /path/to/bios/sega_101.bin --cue "build/grandia/disc1/Grandia (Japan) (Disc 1) (4M).cue" --pack build/grandia/pack/disc1-v1/grandia-disc1.eng --out DIR --seconds 600 --fast --shot-every 15 "${P[@]}"`.
 The SAROO backend links the firmware sources, so it was rebuilt with
 `saroo-macos/emu/mednafen/build.sh` after the XTND change (the previous
-binary is backed up in the session scratchpad only).
+binary is not kept in this repository).
 
 ## Open
 

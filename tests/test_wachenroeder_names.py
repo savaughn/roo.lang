@@ -1,5 +1,5 @@
 """Wachenroeder unit-name tables (PSEL s6, STDAT s1, MM*.PS s8). Disc-data tests need WACH_ORIG=<extracted
-disc dir> (default: the session scratchpad copy) and are skipped when it is missing."""
+disc dir> (default: a local copy outside the repository) and are skipped when it is missing."""
 import hashlib
 import os
 import struct

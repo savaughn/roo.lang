@@ -6,11 +6,11 @@ These defaults apply unless the user gives different instructions.
 
 Read [docs/GAME_TRANSLATION_PLAYBOOK.md](docs/GAME_TRANSLATION_PLAYBOOK.md) for the cross-game method and status board, then [docs/TRANSLATION_WORKFLOW.md](docs/TRANSLATION_WORKFLOW.md), the game README, and `git status` before editing. [docs/BUILDING_PACKS.md](docs/BUILDING_PACKS.md) covers building, checking, naming and installing a pack. Inspect the latest live/saved editor project and preserve unrelated user changes. Check that cached media, local models, and generated artifacts still exist; old `/tmp` scripts and localhost URLs are not durable.
 
-## Use lower-cost models
+## Delegate routine work
 
-- Delegate routine translation work to the lowest-cost capable model advertised for this session. Prefer `gpt-6-luna` when available, or another advertised fast/affordable model. Do not invent model availability or prices.
+- Delegate routine, bounded work to a smaller model when one is available. Do not invent model availability or prices. Every delegated draft is read against the Japanese before it is kept.
 - Delegate clip preparation, ASR orchestration, first translation drafts, timestamp cleanup, format checks, artifact assembly, and routine documentation. Give each agent one bounded clip and explicit file ownership.
-- Use deterministic tools for extraction, conversions, timing transforms, validation, and serialization. A lower-cost agent can run the cached medium speech model; do not downgrade ASR quality just because the agent is cheaper.
+- Use deterministic tools for extraction, conversions, timing transforms, validation, and serialization. Any agent can run the cached medium speech model; do not downgrade ASR quality.
 - Reserve stronger-model work for unresolved Japanese, translation review, runtime/code changes, and material risk. Avoid duplicating the worker's full transcription/translation; review its evidence and the uncertain parts. Batch findings and reuse model caches.
 
 ## Preserve work and evidence

@@ -1,5 +1,5 @@
 """Wachenroeder graphics tests. Disc-data tests need WACH_ORIG=<extracted disc dir>
-(default: the session scratchpad copy) and are skipped when it is missing."""
+(default: a local copy outside the repository) and are skipped when it is missing."""
 import os
 import sys
 from pathlib import Path

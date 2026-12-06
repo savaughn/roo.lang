@@ -16,7 +16,7 @@ not automatic spelling corrections. Any USA-sourced overwrite
 of these translations requires explicit user approval; keep proposed changes
 separate until approved. See [the release comparison](ENGLISH_COMPARISON.md).
 
-The user approved the current-anime spellings **Hikaru Shidou**, **Ceres**,
+I approved the current-anime spellings **Hikaru Shidou**, **Ceres**,
 and **Windom** for `WINMSG.BIN` rows 9:0, 9:1, 48:0, and 49:0. The official
 [current anime character page](https://rayearth-anime.com/character/) uses
 these spellings. USA records 9 and 48 also use Shidou and Ceres; USA record 49
@@ -49,7 +49,7 @@ movie subtitles in one v2 FMAP pack:
 It replaces 34 sectors in two runs and passed `tools/trans check` against the
 matching cached CUE. Thirty-six translated rows exceed the approximate
 17-tile layout width and need visual review. No agent reproduction, hardware,
-or new emulator test was performed. The user later reported a black screen
+or new emulator test was performed. I later reported a black screen
 after pressing Continue and waiting several minutes; the installed pack and
 device details are not confirmed. See the
 [Continue black-screen report](../../../docs/RAYEARTH_CONTINUE_BLACK_SCREEN.md).

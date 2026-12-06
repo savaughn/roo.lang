@@ -81,7 +81,7 @@ values during an RGB555 replay caused black text with a red shadow.
 replays, including mode 1's RGB555 format, and same-line palette recovery.
 The mode selection is documented in Sega's
 [VDP2 manual](https://www.infochunk.com/saturn/segahtml_en/hard/vdp2/hon/p15_20.htm).
-The user confirmed the replay color fix on a physical Saturn on 2026-11-01.
+I confirmed the replay color fix on a physical Saturn on 2026-11-01.
 
 The runtime sets NBG0 priority to 7 and VDP1 sprite priorities to 6, so
 VDP2 composites the letters in front of the movie. Rayearth leaves VRAM B

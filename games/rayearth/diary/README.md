@@ -26,7 +26,7 @@ own entry sizes on the pages tried.
   `original` is blank in the repository, as for the other Rayearth text. The
   drafts with the Japanese transcription are in the ignored
   `build/rayearth/diary/drafts/`.
-- How the text was made: lower-cost agents read enlarged page images,
+- How the text was made: AI agents read enlarged page images,
   transcribed the Japanese and drafted the English under a length limit per
   writer. The Japanese was read from the pictures only; nothing was checked
   against another source. Parent review covered the rows marked uncertain,
@@ -113,7 +113,7 @@ The compiler must accept `-m2`; a Dreamcast `sh-elf-gcc` does not.
 
 ## Checks
 
-- Every page preview was looked at by lower-cost agents on contact sheets;
+- Every page preview was looked at by AI agents on contact sheets;
   their findings (signature overlaps, leftovers on the two picture-less Hikaru
   pages, stray marks) were fixed and a sample of the affected pages looked at
   again by the parent. Two Umi pages still run their last line over her

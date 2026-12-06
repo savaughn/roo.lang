@@ -2,7 +2,7 @@
 
 **Conclusion: disc changes are feasible for a native physical-disc + SD pack
 design. Use saved progress and a fresh cartridge boot for each disc as the
-initial supported workflow.** The user explicitly accepts manually replacing
+initial supported workflow.** I explicitly accept manually replacing
 the active `.eng` file on SD for each disc. This avoids depending on transparent
 BIOS relaunch hooks, automatic pack switching, or mid-session SD reads.
 

@@ -1,13 +1,13 @@
 # Rayearth dialogue reflow handoff
 
-The user subsequently reported "Watchin / g" splitting in the reflowed text.
+I subsequently reported "Watchin / g" splitting in the reflowed text.
 The original renderer still wrapped per glyph, so this candidate does not
 provide word-aware wrapping. The [RVW2 follow-up](RAYEARTH_WORD_WRAP.md)
 supersedes it for further testing; English wording remains unchanged.
 
 ## Reported symptom and scope
 
-The user reported a dialogue wrapping problem in the opening confrontation with
+I reported a dialogue wrapping problem in the opening confrontation with
 Zagato, `STAGE03/EV005.MSG`. Separately, Fuu's “Let me” / “help you!” example
 comes from the earlier Tokyo Tower dog scene, `STAGE01/EV000.MSG`. The latter is
 the bounded data reproduction documented below; it is not the Zagato scene.
