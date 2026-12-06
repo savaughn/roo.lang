@@ -154,15 +154,15 @@ writing the variant word in `loader.c`.
   unsupported pressing carries what is needed to add it.
 - **Disc swap.** The check runs at boot only. A multi-disc pack has to cope
   with the next disc itself, as the single-disc packs already must.
-- **SD-image packs are out of scope for the first version.** Their `FMAP`
+- **SD-image packs were out of scope for the first version.** Their `FMAP`
   runs carry CRCs of the original sectors, and the entry sector differs per
   pressing, so one sector-replacement pack for several pressings needs
-  per-variant runs. The same `VARS` record selection would apply; the run
-  tables are the extra work.
+  per-variant runs. Added 2026-12-06: see "SD-image variants" below.
 
 ## Order of work
 
-Steps 1 to 3 are done except the console run; 4 and 5 are not.
+Steps 1 to 3 are done except the console run. Step 5 is done in the format,
+tools and firmware, with no game pack built yet. Step 4 is not done.
 
 1. Format and tools: `VARS` in `docs/FORMAT.md`, `trans dump`, `trans check`,
    a serializer, host tests.
@@ -174,7 +174,48 @@ Steps 1 to 3 are done except the console run; 4 and 5 are not.
    checked in the emulator against both images, then on the user's V1.006
    disc.
 4. Sakura Wars 2 (three discs, BLOB size permitting) and Grandia (two discs).
-5. Later: variants for SD-image packs.
+5. Variants for SD-image packs.
+
+## SD-image variants
+
+Added 2026-12-06. Checked in host tests and the STM32 emulator; not run in the
+Saturn emulator or on a console, and no game pack uses it yet.
+
+An SD image picks its variant as a disc does, but the MCU does all of it
+because it reads the image itself. It runs the whole identity check against
+the pack's own `MTCH` and `ENTR`, then against each `VARS` record, takes the
+first that passes and writes its index to the variant word. Such a pack needs
+no `DISC` section.
+
+A `VMAP` section gives each variant its own run table and `XTND` count
+(`docs/FORMAT.md`). The replacement sectors stay in `FMAP` and are stored
+once when pressings share them. Only the selected variant's runs are checked
+and served. A `VARS` pack without `VMAP` uses the plain `FMAP` for every
+variant, which is enough when the replaced sectors sit at the same place on
+every pressing.
+
+- Tools: `trans merge OUT --pack PACK IMAGE [--pack PACK IMAGE ...]
+  [--variant-word OFFSET|none]` joins packs built per pressing into one. It
+  checks each pack against its own image first. Every section but `MTCH`,
+  `ENTR`, `FMAP` and `XTND` must be the same in all of them, so the runtime
+  has to be built once with a table of addresses per variant, as for a disc
+  pack. The entry address and the 12 entry bytes must also be the same.
+  `trans check` validates the matching variant's runs and `trans dump` shows
+  how much data the variants share. `tests/test_vmap.py`: 30 host tests, pass.
+- Sharing is by run: a run's data is reused when the same bytes are already
+  stored at a sector boundary, whole or inside a longer run. A longer run
+  that contains an earlier shorter one is stored again in full.
+- Firmware: `mcuapp.bin` 64,888 to 65,056 bytes (+168); 480 free. `ssfirm` is
+  unchanged. The verified-sector marker is now named from the pack's path and
+  the image's IP CRC, so one pack is verified once per pressing; markers from
+  older firmware are not found and each pack is verified once more.
+- Firmware test: `emu/vmap_test.py` in the saroo-macos repository, 161 checks,
+  pass; with `ROO_LANG` set to this checkout it also loads two `trans merge`
+  packs (168 checks). `emu/vars_test.py` (49) and `emu/fwtest.py` pass on the
+  same build.
+- Not done: a game pack with SD variants; Automatic lookup of one pack file
+  for several discs in one folder (each image still needs a pack with its own
+  base name, or a saved choice in the picker); variants in the cart loader.
 
 ## Decided
 
