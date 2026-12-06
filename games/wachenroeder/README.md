@@ -37,7 +37,7 @@ Files:
 | `gfx/make_bup.py`, `gfx/BUP_DATA_s1.bin`, `gfx/BUP_DATA_s3.bin` | English save-screen menu sprites (System RAM / Cartridge RAM, Save / Load) and the load/save header strip (Load: System RAM) |
 | `tools/halfwidth.py` | Half-width letter pairs for the narration captions; glyphs generated at build time and copied into the font at run time |
 | `tools/render_preview.py` | Offline render of rebuilt message sections with the game font and the added glyphs |
-| `text/*.json` | Translation source: Japanese, English reference, final English |
+| `text/*.json` | Translation source: Japanese, English reference, final English. Not in Git (third-party English); made by `tools/export_script.py` |
 | `research/message-format.md` | Message format, controls and file classification |
 | `translation.c` | Superseded boot smoke test from the SDK template; not built |
 
@@ -128,6 +128,6 @@ Routine work went to lower-cost Sonnet subagents (`model: "sonnet"`; the main se
 ## Sources and provenance
 
 - Japanese: extracted from the user's own disc.
-- English: Glenn Rudy III's translation on GameFAQs (faqs/25258), as typed into Knight0fDragon's v0.49 Sega Saturn Patcher patch (2021). The user supplied both and chose them as the English source. `text/*.json` therefore contains that third-party English in `en_ref`; the user stated on 2026-11-08 that they have permission to reuse it (stated in this session, not documented here). The folder is not committed yet.
+- English: Glenn Rudy III's translation on GameFAQs (faqs/25258), as typed into Knight0fDragon's v0.49 Sega Saturn Patcher patch (2021). It is their work, so the script files (`text/*.json`, `text/extra/`) and the built pack are not published: Git ignores them. `tools/export_script.py` and `tools/export_extra.py` make them again from your own disc and patch.
 - The patch's files were reconstructed in a scratch directory only to read their text. No patch bytes, patch code or reconstructed game files are part of this project. The runtime is independent of the patch's executable changes.
 - `en_source` on a record says where its `en` came from: `patch` (1:1 from a patch section that failed to parse), `patch-realigned` (patch wording moved to the Japanese line it translates) or `new` (translated here because the patch has no counterpart).
