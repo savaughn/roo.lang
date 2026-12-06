@@ -1,6 +1,6 @@
 # GAME_06 review notes
 
-Status: **deferred_user_requested_us_comparison**. The user does not speak Japanese and requested comparison with the US version. Keep captions empty until that comparison is available. This does not mean the clip is silent.
+Status: **deferred_user_requested_us_comparison**. Keep captions empty until that comparison is available. This does not mean the clip is silent.
 
 Source: `CINEPAK/GAME_06.CPK` from the imported Magic Knight Rayearth Japan 4M image (`GS-9018 V1.007`), cache key `b55b8aab4b5091473783fb9254a3ba7b`. The manifest’s original image path was on an external volume; the cached CPK was used as source. Original audio was extracted to `original.wav` at 22,254 Hz mono; `speech.wav` is a separate mono 16 kHz ASR copy. The cached lossy MP4 is retained as `source-preview-cache.mp4`. `subtitled-preview.mp4` is re-encoded directly from the original cached CPK (H.264 video, AAC audio) and has no caption overlay because the reviewed row set is empty. `preview-frame.png` and `contact-sheet.jpg` are frames extracted directly from the original CPK.
 

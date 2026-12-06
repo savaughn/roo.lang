@@ -37,13 +37,13 @@ on the same SD card and Japanese cue/bin image, booted with A/Start:
 | none | none | no | none | no | **clean** |
 | `rayearth-clean-cue-only.eng` | cleaned production tick | yes | reads ID/frame, increments shared frame every VBlank | no | **stutters** |
 | `rayearth-readonly.eng` | diagnostic read-only tick | yes | reads ID/frame when active; never writes shared frame | no | **stutters** |
-| `rayearth-noop-with-cues.eng` | assembly no-op tick | yes | none in tick | no | **clean** (user reported 2026-11-01) |
+| `rayearth-noop-with-cues.eng` | assembly no-op tick | yes | none in tick | no | **clean** (my own test 2026-11-01) |
 
 The last result shows that the **per-frame shared cue write is not
 required** for the failure. It does **not** prove that the cache-through
 read alone is responsible: the cue-only and read-only packs also install
 the VBlank hook and enable the MCU's CUES scan and cue-start writes.
-The user now reports that no-op-tick **with CUES** plays without stutter.
+I now report that no-op-tick **with CUES** plays without stutter.
 This implicates the cue-reading tick or its C path/timing; the wrapper and
 MCU CUES activity alone are insufficient to reproduce the failure. The
 firmware hash was not independently re-read after this hardware run.
@@ -170,7 +170,7 @@ the **no-op tick with CUES diagnostic**. The read-only pack was preserved
 as `.eng.readonly`; backups under `.eng.clean-tick`, `.eng.cue-only`,
 `.eng.noop-tick`, `.eng.no-vblank`, `.eng.off`, etc. remain beside it.
 Recheck the card and MCU hash before any next run;
-the user has intentionally updated the MCU app during this investigation.
+I have intentionally updated the MCU app during this investigation.
 
 Do not call the stutter fixed until a **full subtitle pack** both renders
 English lines and plays clean audio on the physical Saturn with a fixed
@@ -254,7 +254,7 @@ hardware diagnostics are not required by the current investigation plan.
 
 ## Follow-up: actual DMA trace and matched read control
 
-The user clarified that the MCU update only adds system-boot logging.
+I clarified that the MCU update only adds system-boot logging.
 The card currently contains the 51,596-byte app with SHA-256
 `8d3331cec4f17ccd3c9f7040f7e196ec86400817557a368a16dc26da3bde0d38`.
 Keep it fixed for subsequent tests; it was not modified here.
@@ -299,7 +299,7 @@ the control SHA. The MCU app was verified unchanged.
   implicated even without cue target reads. Relocation/cache/bus behavior
   deserves priority; a cue mailbox protocol alone is not the fix.
 
-The user reported that this matched read-control **also stutters**. Target
+I reported that this matched read-control **also stutters**. Target
 cue reads are therefore unnecessary for the failure. The C tick/code-fetch
 or pointer-variable path is still implicated.
 
@@ -328,13 +328,13 @@ the title screen. The emulator does not prove clean audio on Saturn hardware.
 On the next SD mount, the active pack had changed back to the older
 `rayearth-clean-tick.eng` (SHA prefix `393354973d61`), and `mcuapp.bin`
 had changed to a 52,240-byte build (SHA prefix `5458797837a4`). The
-installation assertion stopped before writing anything. The user then
+installation assertion stopped before writing anything. I then
 approved installing the movie-loop pack with this newer firmware. The active
 `.eng` was installed and read back at SHA prefix `ea7121e3eff0`; the previous
 active pack was preserved beside it as `.eng.before-movie-loop`. The MCU app
 was rechecked unchanged at SHA prefix `5458797837a4`.
 
-**Physical Saturn result:** The user tested the installed movie-loop pack
+**Physical Saturn result:** I tested the installed movie-loop pack
 and reported that it is working, in response to the explicit request to
 verify both rendered subtitles and audio without stutter. This confirms the
 objective for this JP SD-image revision on the 52,240-byte MCU build. The
@@ -366,5 +366,5 @@ matches the scene that reproduced the old failure.
 The corrected pack was installed on the SD card and read back with the SHA-256
 above. The previous pack was preserved as
 `.eng.before-palette-mode-fix-a456e9bb7229`; MCU firmware was unchanged,
-and the card was safely ejected. On 2026-11-01, the user confirmed the
+and the card was safely ejected. On 2026-11-01, I confirmed the
 replay subtitle color bug is fixed on the physical Saturn.

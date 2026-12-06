@@ -313,7 +313,7 @@ now.
   (phase 4).
 - Whether the 16 MB at `0x03000000` really decodes (the address logic only
   shows A23–A0 reaching the SDRAM).
-- Whether any game the user wants clears or tests CS0 at `0x02800000`. The
+- Whether any game I want clears or tests CS0 at `0x02800000`. The
   stub can check that the pack area is intact at each VBlank, and log it.
 - Slave SH-2: patches to slave code need the slave's cache purged too, which
   the stub can only do once the slave is running. One option is a `load`

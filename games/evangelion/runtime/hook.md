@@ -156,7 +156,7 @@ Per-movie cost and fixed limits, reviewed for 240 movies / 1,300 rows:
 
 ## Draft-11: fewer cartridge reads while a clip streams
 
-Reason: on hardware, `english-draft-10` brought back a rare audio echo in long dialogs (user report, 2026-11-09). The cause was not isolated. Draft-11 reduces every cartridge read that happens while a clip streams to less than what the hardware-clean draft-09 did at the same event. Sections above that describe the glyph cache, `eva_cfg.font`, 68-byte hot rows and the linear movie scan describe draft-09 and draft-10.
+Reason: on hardware, `english-draft-10` brought back a rare audio echo in long dialogs (my own test, 2026-11-09). The cause was not isolated. Draft-11 reduces every cartridge read that happens while a clip streams to less than what the hardware-clean draft-09 did at the same event. Sections above that describe the glyph cache, `eva_cfg.font`, 68-byte hot rows and the linear movie scan describe draft-09 and draft-10.
 
 | Event | draft-09 / draft-10 cartridge read | draft-11 cartridge read |
 |---|---|---|

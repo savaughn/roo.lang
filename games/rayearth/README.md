@@ -2,6 +2,15 @@
 
 **Hardware, 2026-12-04 (reported by the repository owner):** the pack in the example download (`GS-9018.lang`, listed in [release/packs.json](../../release/packs.json)) was tested on a Saturn from the real disc and from an SD-card image. Statements below that a pack is emulator-only or untested on a console predate this report.
 
+The English here is a proof of concept, not a finished translation. The game
+had an official English release by Working Designs; nothing in this repository
+is taken from it. Cutscene subtitles are made this way: speech recognition
+transcribes the Japanese audio, I check the transcript, the lines are
+translated with the game's context in the [translation editor](#translation-editor),
+and the editor's export is put into the pack by Claude. Clips where the
+transcript could not be trusted are left without captions and listed in
+[subtitles/](subtitles/).
+
 The illustrated diary (Travel Memories) has English as of 2026-12-03, in an
 SD-image pack and in a newer real-disc pack for both pressings
 (`build/rayearth/diary/disc-multi-v1/GS-9018.lang`, emulator only, on the card
@@ -14,10 +23,10 @@ decompressor's call literal.
 One pack with a `VARS` section for both pressings (next subsection), and two
 older per-pressing packs, for a Japanese disc in the Saturn's own drive:
 `GS-9018 V1.007` (Redump "(4M)") and `GS-9018 V1.006` (Redump "(Genteiban)
-(1M)" and "(Genteiban) (2M, 3M)", which share one data track). The user's own
+(1M)" and "(Genteiban) (2M, 3M)", which share one data track). My own
 disc is V1.006: it was read in the Mac's drive on 2026-12-03 and all 246,379
 sectors of its data track equal the Redump V1.006 image. Emulator evidence
-only: neither pack has been reported working on a console. The user tried the
+only: neither pack has been reported working on a console. I tried the
 V1.007 pack with the V1.006 disc and the firmware reported a version mismatch,
 which is the identity check doing its job. The V1.006 pack is described in
 [its own part](#the-v1006-pack) below; the rest of this section was written
@@ -272,10 +281,9 @@ read and as 4-sector reads.
 
 ### Not tested, and what stays Japanese
 
-- No console run of either pack has been reported as working. The user owns
+- No console run of either pack has been reported as working. I own
   the V1.006 disc; the V1.007 pack was tried with it and refused for the
-  version, as it should be. An earlier line here said the user reported in
-  early November not owning this disc.
+  version, as it should be. An earlier line here wrongly said I did not own this disc.
 - Only five of the 298 files were read in play (the four above and
   `ADV/INITIAL.BIN`); the rest are covered by the host rebuild only. No stage
   after the first room, no battle, no shop, no ending.

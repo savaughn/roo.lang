@@ -2,9 +2,9 @@
 
 ## Report and source
 
-The user reports GAME_00 subtitles work on Saturn, while GAME_01 and GAME_02
+On my Saturn GAME_00 subtitles work, while GAME_01 and GAME_02
 become black during subtitle rendering, with neither movie nor captions visible.
-The user identified this exact installed candidate:
+I identified this exact installed candidate:
 `build/rayearth-export-nov03/Rayearth-pass27-with-movies/Magic Knight Rayearth (Japan) (4M).eng`.
 SHA-256: `21a2de6553eb21d6c348897d5dbca66eebc24f1c6ee443eff2e08be392207417`.
 It has 94 captions and 63 FMAP runs covering 10,845 replacement sectors.
@@ -64,7 +64,7 @@ Hardware confirmation remains pending. The editor has not been synchronized.
 
 ## Latest spacing-fixed base and replacement
 
-The user subsequently supplied the newer base
+I subsequently supplied the newer base
 `build/rayearth-spacing-nov03/Magic Knight Rayearth (Japan) (4M).eng`,
 SHA-256 `ab483346221cc96a4c83499ab603a41be786f711367e3eca61c61c18e597ea4f`.
 It includes the RVWF proportional dialogue renderer, executable code appended

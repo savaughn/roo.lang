@@ -4,7 +4,7 @@ Updated November 4, 2026. The cumulative **v6** pack translates SELECT GAME,
 the no-save startup warning, and its 80-block capacity notice, verified in the
 **SAROO emulator only**. No physical Saturn test or installation of v5 or v6
 was performed.
-v4 has now worked on a physical Saturn from the SD image (user report, 2026-11-04).
+v4 has now worked on a physical Saturn from the SD image (my own test, 2026-11-04).
 
 
 ## Current candidate: v6 80-block capacity notice (November 4)
@@ -222,7 +222,7 @@ in `build/sega-rally/extraction-check.json`. ISO inventory is in
 `build/sega-rally/inventory.json`; data-track assets are in
 `build/sega-rally/files/`. Original media was not modified.
 
-The user identified Japanese **inside the Championship/Practice boxes and
+I identified Japanese **inside the Championship/Practice boxes and
 along the bottom of SELECT GAME**, after entering Arcade. The supplied photo
 is `IMG_1061.HEIC`; its converted local copy is
 `build/sega-rally/user-screen.png`. The exact screen was reproduced in the
@@ -378,7 +378,7 @@ before resuming. No ASR or audio tools were needed.
 ## Pack history
 
 **Do not install v1, v2, or v3.** v4 has worked on a physical Saturn from the
-SD image (user report, 2026-11-04). The report gave no per-screen detail.
+SD image (my own test, 2026-11-04). The report gave no per-screen detail.
 
 | Folder under `build/sega-rally/` | Outcome |
 | --- | --- |
@@ -386,7 +386,7 @@ SD image (user report, 2026-11-04). The report gave no per-screen detail.
 | `menu-v1/` | Failed; do not install. Edited the wrong asset (`CGDATAAD.DAT`). Loader accepted it, but the game remained black. Recompression shrank segment 0 across a sector boundary while the next payload stayed at the old offset. |
 | `menu-v2/` | Failed; do not install. Edited the wrong asset (`CGDATAAD.DAT`). Added valid empty BPE blocks to keep each segment's sector count; game booted. Input timings did not reach the intended screen during that run. |
 | `menu-v3/` | Failed; do not install. Edited the wrong asset (`CGDATAAD.DAT`). Used binary artwork masks so palette indices do not interpolate. Game booted, but English graphics appeared over the title and SELECT GAME remained Japanese. |
-| `menu-v4/` | **Current candidate.** Edits `SCRL_SLT.DAT`. SAROO emulator verified. Physical Saturn: worked from the SD image (user report, 2026-11-04). |
+| `menu-v4/` | **Current candidate.** Edits `SCRL_SLT.DAT`. SAROO emulator verified. Physical Saturn: worked from the SD image (my own test, 2026-11-04). |
 
 Failed-attempt evidence for v3:
 
@@ -400,7 +400,7 @@ Failed-attempt evidence for v3:
 
 ### Current candidate: v4
 
-- Physical Saturn: v4 worked from the SD image (user report, 2026-11-04). The
+- Physical Saturn: v4 worked from the SD image (my own test, 2026-11-04). The
   report gave no per-screen detail, so no per-screen results are recorded.
 - Pack: `build/sega-rally/menu-v4/Sega Rally Championship (Japan).eng`,
   16,712 bytes, SHA-256

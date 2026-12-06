@@ -2,7 +2,7 @@
 
 ## User request and scope
 
-The user clarified that wording should stay unchanged. The requested change is
+I clarified that wording should stay unchanged. The requested change is
 word-boundary wrapping in the Rayearth dialogue renderer. A prior RVW1 reflow
 merged Japanese source newlines that divided English sentences, but the legacy
 runtime still wrapped proportionally spaced text one glyph at a time. In the

@@ -33,7 +33,7 @@ Movie IDs refer to the matching GS-9051 V1.005 FILM catalog. CSV times use each 
 Method and evidence labels:
 
 - **Japanese:** ASR-assisted only (cached medium model, `build/evangelion/translation/NNNN/asr-ja.json`). Nobody listened to the audio. ASR errors in names and terms were read through from context (for example シュタ as 使徒, ミスアト as Misato) and each such reading is stated in the row's `note`.
-- **English:** first drafts by lower-cost agents in six groups from `skeleton.csv` files written by `games/evangelion/draft_rows.py skeleton`, following `build/evangelion/translation/reports/BRIEF.md`. Their reports, with omitted segments and uncertain rows, are `build/evangelion/translation/reports/group-A.md` to `group-F.md`.
+- **English:** first drafts by AI agents in six groups from `skeleton.csv` files written by `games/evangelion/draft_rows.py skeleton`, following `build/evangelion/translation/reports/BRIEF.md`. Their reports, with omitted segments and uncertain rows, are `build/evangelion/translation/reports/group-A.md` to `group-F.md`.
 - **Lead review:** one pass over every new row against the ASR text and scene context. 110 rows were reworded; those carry "English revised in lead review ... not audio-reviewed" in `note`. The pre-review CSVs are in `build/evangelion/translation/backup-pre-review/`.
 - **Tentative rows:** an id ending in `?` marks a row whose Japanese or meaning is uncertain. Treat these first in any audio review.
 - **Timing:** draft, from ASR segment times. Rows shorter than about 0.9 s were extended into following silence where there was room. No timing was checked against picture.

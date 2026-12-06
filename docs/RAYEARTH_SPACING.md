@@ -81,7 +81,7 @@ unverified. The live editor was not changed during this work.
 
 ## Enlarged dialogue correction — November 4, 2026
 
-The user supplied `IMG_1056.HEIC`, showing enlarged, overlapping English in
+I supplied `IMG_1056.HEIC`, showing enlarged, overlapping English in
 Rayearth's dialogue box. The RVW1 renderer stretched each 16×16 source texture
 to the game's requested dimensions, but used the unscaled English advance for
 wrapping and cursor movement. A host harness executing the actual C renderer

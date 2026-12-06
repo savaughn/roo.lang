@@ -48,6 +48,12 @@ tools for them. Wachenröder's is Glenn Rudy III's translation, as transcribed
 in Knight0fDragon's v0.49 fan patch. Grandia's is the fan translation
 "Grandia English v1.0.1". Neither is mine, so neither is published here.
 
+If you want to play these games in English, use the finished translations,
+not the packs here. Sakura Wars 2 has a complete fan translation by NoahSteam's
+and CJ_Iwakura's teams
+([SegaXtreme](https://segaxtreme.net/resources/sakura-wars-2-english-translation.412/)).
+Magic Knight Rayearth had an official English release by Working Designs.
+
 ## Make your own
 
 The [executable translation SDK](sdk/README.md) compiles your own
@@ -69,8 +75,8 @@ packs. Earlier design research on shared subtitle helpers is in
 [Subtitle engine and game adapters](docs/SUBTITLE_ADAPTER_DESIGN.md).
 
 For translation work in an agent session, read [AGENTS.md](AGENTS.md) and the
-[translation workflow](docs/TRANSLATION_WORKFLOW.md). Routine work defaults to
-lower-cost agents; translation and timing uncertainty must remain visible.
+[translation workflow](docs/TRANSLATION_WORKFLOW.md). Translation and timing
+uncertainty must remain visible.
 
 ## Translation editor
 

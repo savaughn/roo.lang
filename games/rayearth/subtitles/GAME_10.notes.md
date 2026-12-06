@@ -12,7 +12,7 @@
 - Full Japanese pass: 0.00-3.60 s, `みずな~~~ видел~~!!!!`, average log probability `-2.9535`. This is unreliable mixed Japanese/Cyrillic output with very low token confidence; it is retained verbatim in `asr-ja.json` and not translated as a confirmed phrase.
 - Independent English translate pass: 0.00-0.50 s, `water!`. Its short timestamp does not align with the initial Japanese span and it does not establish the spoken line. Raw output is retained in `asr-en-translate.json`.
 - Focused Japanese pass: 2.0-4.0 s produced no segments, retained in `asr-ja-focused.json`; this is a recognition gap, not confirmed silence.
-- Captions are intentionally empty in `subtitles.json` (`[]`), `script-reviewed.csv` (header only), and `GAME_10.srt` (empty). Parent requested an empty row set pending US script comparison; do not infer a water attack/name from the picture.
+- Captions are intentionally empty in `subtitles.json` (`[]`), `script-reviewed.csv` (header only), and `GAME_10.srt` (empty). The row set is left empty pending US script comparison; do not infer a water attack/name from the picture.
 
 ## Preview and checks
 

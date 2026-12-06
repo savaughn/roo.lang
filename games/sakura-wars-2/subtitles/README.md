@@ -102,7 +102,7 @@ build/evangelion/speech-env/bin/python games/sakura-wars-2/tools/transcribe_movi
   --image "build/sakura-wars-2/disc1/Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare (Japan) (Disc 1) (Rev A).cue" \
   --models build/speech-models --out build/sakura-wars-2/movies
 
-# 4. CSV rows were written from one reviewed row set (kept outside the repo, in the session scratchpad),
+# 4. CSV rows were written from one reviewed row set (kept outside the repo),
 #    then validated:
 python3 games/sakura-wars-2/tools/transcribe_movies.py --validate
 ```
